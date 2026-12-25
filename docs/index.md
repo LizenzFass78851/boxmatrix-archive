@@ -1,49 +1,41 @@
 ---
-hide:
-  - toc
+layout: default
+title: BoxMatrix Web Archive
 ---
 
 # BoxMatrix Web Archive
 
 Welcome to the locally stored web archive of **boxmatrix.info**.
 
-!!! warning "Archive status"
-    This project contains a downloaded copy of boxmatrix.info. Zensical does
-    not modify the archived files. Content, links, and functionality may depend
-    on the state of the original website at the time of capture.
+## Archive status
 
-!!! info "Archive not included yet"
-    Place the copy created with `wayback-machine-downloader` in
-    `docs/boxmatrix.info/`. The download is intentionally not part of this
-    project and is never started automatically by the build.
+This repository contains a downloaded copy of boxmatrix.info. The archived
+website files are kept as a static copy and are not modified by the publishing
+process. Content, links, and functionality may depend on the state of the
+original website at the time of capture.
 
 ## Open the archive
 
-[Open the archived BoxMatrix website](boxmatrix.info/index.html){ .md-button .md-button--primary }
-
-The Zensical navigation, search, and notices belong to the project landing
-page. The web archive remains an unchanged static copy and is served directly
-from its archive directory.
-
-## Local preview
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r zensical.txt
-zensical serve
-```
-
-The project landing page is then available at the address printed by Zensical.
-The archive is available at `/boxmatrix.info/index.html`.
+[Open the archived BoxMatrix website](boxmatrix.info/index.html)
 
 ## Adding the archive
 
-1. Create the Wayback copy separately.
-2. Copy its contents to `docs/boxmatrix.info/`.
-3. Make sure that `docs/boxmatrix.info/index.html` exists.
-4. Build or publish the site with Zensical.
+The archive is stored in `docs/boxmatrix.info/`.
 
-The archive is not included in Zensical's search because it consists of static
-HTML, CSS, JavaScript, and asset files. The search indexes the Markdown pages
-of this project.
+To replace or update it:
+
+1. Create a copy of the website separately, for example with
+   `wayback-machine-downloader`.
+2. Copy the downloaded files into `docs/boxmatrix.info/`.
+3. Make sure that `docs/boxmatrix.info/index.html` exists.
+4. Commit and push the changes to the `main` branch.
+
+GitHub Actions publishes the contents of the `docs/` directory to GitHub Pages.
+The archive is served as static files; no website download is started during
+the build.
+
+## About this archive
+
+The archive is a separate, locally stored copy of the original website.
+Its HTML, CSS, JavaScript, images, and other assets are delivered as static
+files. The landing page is a simple Markdown page rendered by GitHub Pages.
