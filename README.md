@@ -1,55 +1,50 @@
 # BoxMatrix Web Archive
 
-Zensical-based presentation for a locally stored web archive of boxmatrix.info.
-The archive itself is intentionally not downloaded by this repository.
+A static, locally stored web archive of **boxmatrix.info**, published with
+GitHub Pages. The archive itself is downloaded separately and is not fetched
+or modified by the build.
 
 ## Development
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r zensical.txt
-zensical serve
-```
+The landing page is written in Markdown and rendered by GitHub Pages using
+Jekyll. No local Python environment, theme package, or site generator setup
+is required to edit the content.
 
-Build the deployable static site with:
+To preview the site locally, install Ruby and Bundler, then use Jekyll:
 
 ```bash
-zensical build --clean
+gem install jekyll bundler
+cd docs
+jekyll serve
 ```
 
-The generated site is written to `site/`. Pushes to `main` are deployed to GitHub Pages
-through `.github/workflows/gh_page.yml`.
+The preview is available at the local address printed by Jekyll. The archived
+website is available at `/boxmatrix.info/index.html`.
 
-The GitHub Actions build uses the Python installation provided by `ubuntu-slim` and caches
-Pip packages with `actions/cache` based on `zensical.txt`. The workflow can also be started
-manually with `workflow_dispatch`.
+## Publishing
 
-> [!NOTE]
-> The build is fully local and does not download a website automatically.
-> The archive is created separately and then copied into the documentation area.
+Pushes to the `main` branch that change `docs/**` or the Pages workflow
+automatically build and deploy the contents of `docs/` to GitHub Pages.
+The workflow can also be started manually with `workflow_dispatch`.
 
-## Adding the archive
+GitHub Actions uses Jekyll to render Markdown pages and copies the archived
+website files as static assets. It does not download the website or alter
+the archived files.
 
-Place the separately created copy of boxmatrix.info in its own documentation
-subdirectory. The archive entry point must be available there as `index.html`.
-The build does not download a website or modify the archived files.
+## Adding or updating the archive
 
-## Features
-
-- Modern Zensical theme
-- Responsive header, navigation tabs, sidebars, breadcrumbs, footer and back-to-top button
-- Dismissible announcement bar linking to the archived website
-- Client-side search for the Markdown project pages
-- Static delivery of the unchanged BoxMatrix archive
+1. Create the Wayback copy separately, for example with
+   [wayback-machine-downloader](https://pypi.org/project/wayback-machine-downloader/).
+2. Copy its contents into `docs/boxmatrix.info/`.
+3. Make sure that `docs/boxmatrix.info/index.html` exists.
+4. Commit and push the changes to `main`.
 
 ## File structure
 
-- The project configuration defines the Zensical site and its navigation.
-- The documentation area contains the landing page and the separately downloaded archive.
-- Theme overrides provide the announcement bar and visual customizations.
-- The dependency file pins the Zensical version.
-- GitHub Actions build and deploy the site to GitHub Pages.
+- `docs/index.md` is the project landing page.
+- `docs/boxmatrix.info/` contains the separately downloaded website archive.
+- `.github/workflows/gh_page.yml` builds and deploys the site to GitHub Pages.
+- `.github/dependabot.yml` keeps GitHub Actions dependencies up to date.
 
 ## Rights and licensing
 
