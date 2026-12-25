@@ -1,0 +1,53 @@
+[project]
+site_url = "https://lizenzfass78851.github.io/boxmatrix"
+site_name = "BoxMatrix Web Archive"
+site_description = "Archived copy of boxmatrix.info"
+site_author = "LizenzFass78851"
+repo_url = "https://github.com/LizenzFass78851/boxmatrix"
+repo_name = "LizenzFass78851/boxmatrix"
+copyright = "BoxMatrix Web Archive"
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = false
+
+nav = [
+  { "Home" = "index.md" },
+  { "Open archive" = "boxmatrix.info/index.html" },
+]
+
+extra_css = []
+
+[project.theme]
+variant = "modern"
+language = "en"
+custom_dir = "overrides"
+features = [
+  "announce.dismiss",
+  "navigation.instant",
+  "navigation.instant.progress",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.sections",
+  "navigation.expand",
+  "navigation.path",
+  "navigation.tracking",
+  "navigation.top",
+  "toc.follow",
+  "search.suggest",
+  "search.highlight",
+]
+
+[project.theme.icon]
+logo = "fontawesome/solid/archive"
+repo = "fontawesome/brands/github"
+search = "fontawesome/solid/magnifying-glass"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
