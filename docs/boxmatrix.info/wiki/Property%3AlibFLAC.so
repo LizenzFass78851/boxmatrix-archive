@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libFLAC.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libFLAC.so","wgTitle":"libFLAC.so","wgCurRevisionId":29126,"wgRevisionId":29126,"wgArticleId":10247,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libFLAC.so","wgRelevantArticleId":10247,"wgRequestId":"Y9SPZo@hWJPJ2mQe@x24NQAAABU","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["0"],"firmw":["5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - 6.64","5.27 - 6.64","5.27 - '''7.51'''","5.27 - 6.110","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","6.10 - '''7.51'''","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - 6.110","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","6.10 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - 6.06","5.27 - 6.06","5.27 - 6.06","5.27 - 6.06","5.27 - 6.06","5.27 - 6.06","5.27 - 6.06","5.27 - 6.06","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - 6.06","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - 6.06","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","6.10 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - '''7.51'''","5.27 - 6.64","6.98 - '''7.51'''"],"symbol":["FLAC__MD5Accumulate","FLAC__MD5Final","FLAC__MD5Init","FLAC__bitmath_ilog2","FLAC__bitmath_ilog2_wide","FLAC__bitmath_silog2","FLAC__bitmath_silog2_wide","FLAC__bitreader_bits_left_for_byte_alignment","FLAC__bitreader_clear","FLAC__bitreader_delete","FLAC__bitreader_dump","FLAC__bitreader_free","FLAC__bitreader_get_input_bits_unconsumed","FLAC__bitreader_get_read_crc16","FLAC__bitreader_init","FLAC__bitreader_is_consumed_byte_aligned","FLAC__bitreader_new","FLAC__bitreader_read_byte_block_aligned_no_crc","FLAC__bitreader_read_raw_int32","FLAC__bitreader_read_raw_uint32","FLAC__bitreader_read_raw_uint64","FLAC__bitreader_read_rice_signed","FLAC__bitreader_read_rice_signed_block","FLAC__bitreader_read_uint32_little_endian","FLAC__bitreader_read_unary_unsigned","FLAC__bitreader_read_utf8_uint32","FLAC__bitreader_read_utf8_uint64","FLAC__bitreader_reset_read_crc16","FLAC__bitreader_skip_bits_no_crc","FLAC__bitreader_skip_byte_block_aligned_no_crc","FLAC__bitreader_skip_byte_block_aligned_no_crc_2","FLAC__bitwriter_clear","FLAC__bitwriter_delete","FLAC__bitwriter_dump","FLAC__bitwriter_free","FLAC__bitwriter_get_buffer","FLAC__bitwriter_get_input_bits_unconsumed","FLAC__bitwriter_get_write_crc16","FLAC__bitwriter_get_write_crc8","FLAC__bitwriter_init","FLAC__bitwriter_is_byte_aligned","FLAC__bitwriter_new","FLAC__bitwriter_release_buffer","FLAC__bitwriter_rice_bits","FLAC__bitwriter_write_byte_block","FLAC__bitwriter_write_raw_int32","FLAC__bitwriter_write_raw_uint32","FLAC__bitwriter_write_raw_uint32_little_endian","FLAC__bitwriter_write_raw_uint64","FLAC__bitwriter_write_rice_signed","FLAC__bitwriter_write_rice_signed_block","FLAC__bitwriter_write_unary_unsigned","FLAC__bitwriter_write_utf8_uint32","FLAC__bitwriter_write_utf8_uint64","FLAC__bitwriter_write_zeroes","FLAC__bitwriter_zero_pad_to_byte_boundary","FLAC__cpu_info","FLAC__crc16","FLAC__crc8","FLAC__crc8_update","FLAC__crc8_update_block","FLAC__fixed_compute_best_predictor","FLAC__fixed_compute_best_predictor_wide","FLAC__fixed_compute_residual","FLAC__fixed_restore_signal","FLAC__fixedpoint_log2","FLAC__format_cuesheet_is_legal","FLAC__format_entropy_coding_method_partitioned_rice_contents_clear","FLAC__format_entropy_coding_method_partitioned_rice_contents_ensure_size","FLAC__format_entropy_coding_method_partitioned_rice_contents_init","FLAC__format_get_max_rice_partition_order","FLAC__format_get_max_rice_partition_order_from_blocksize","FLAC__format_get_max_rice_partition_order_from_blocksize_limited_max_and_predictor_order","FLAC__format_picture_is_legal","FLAC__format_sample_rate_is_subset","FLAC__format_sample_rate_is_valid","FLAC__format_seektable_is_legal","FLAC__format_seektable_sort","FLAC__format_vorbiscomment_entry_is_legal","FLAC__format_vorbiscomment_entry_name_is_legal","FLAC__format_vorbiscomment_entry_value_is_legal","FLAC__lpc_compute_autocorrelation","FLAC__lpc_compute_best_order","FLAC__lpc_compute_expected_bits_per_residual_sample","FLAC__lpc_compute_expected_bits_per_residual_sample_with_error_scale","FLAC__lpc_compute_lp_coefficients","FLAC__lpc_compute_residual_from_qlp_coefficients","FLAC__lpc_compute_residual_from_qlp_coefficients_wide","FLAC__lpc_quantize_coefficients","FLAC__lpc_restore_signal","FLAC__lpc_restore_signal_wide","FLAC__lpc_window_data","FLAC__memory_alloc_aligned","FLAC__memory_alloc_aligned_int32_array","FLAC__memory_alloc_aligned_real_array","FLAC__memory_alloc_aligned_uint32_array","FLAC__memory_alloc_aligned_uint64_array","FLAC__memory_alloc_aligned_unsigned_array","FLAC__metadata_chain_check_if_tempfile_needed","FLAC__metadata_chain_delete","FLAC__metadata_chain_merge_padding","FLAC__metadata_chain_new","FLAC__metadata_chain_read","FLAC__metadata_chain_read_ogg","FLAC__metadata_chain_read_ogg_with_callbacks","FLAC__metadata_chain_read_with_callbacks","FLAC__metadata_chain_sort_padding","FLAC__metadata_chain_status","FLAC__metadata_chain_write","FLAC__metadata_chain_write_with_callbacks","FLAC__metadata_chain_write_with_callbacks_and_tempfile","FLAC__metadata_get_cuesheet","FLAC__metadata_get_picture","FLAC__metadata_get_streaminfo","FLAC__metadata_get_tags","FLAC__metadata_iterator_delete","FLAC__metadata_iterator_delete_block","FLAC__metadata_iterator_get_block","FLAC__metadata_iterator_get_block_type","FLAC__metadata_iterator_init","FLAC__metadata_iterator_insert_block_after","FLAC__metadata_iterator_insert_block_before","FLAC__metadata_iterator_new","FLAC__metadata_iterator_next","FLAC__metadata_iterator_prev","FLAC__metadata_iterator_set_block","FLAC__metadata_object_application_set_data","FLAC__metadata_object_clone","FLAC__metadata_object_cuesheet_calculate_cddb_id","FLAC__metadata_object_cuesheet_delete_track","FLAC__metadata_object_cuesheet_insert_blank_track","FLAC__metadata_object_cuesheet_insert_track","FLAC__metadata_object_cuesheet_is_legal","FLAC__metadata_object_cuesheet_resize_tracks","FLAC__metadata_object_cuesheet_set_track","FLAC__metadata_object_cuesheet_track_clone","FLAC__metadata_object_cuesheet_track_delete","FLAC__metadata_object_cuesheet_track_delete_data","FLAC__metadata_object_cuesheet_track_delete_index","FLAC__metadata_object_cuesheet_track_insert_blank_index","FLAC__metadata_object_cuesheet_track_insert_index","FLAC__metadata_object_cuesheet_track_new","FLAC__metadata_object_cuesheet_track_resize_indices","FLAC__metadata_object_delete","FLAC__metadata_object_delete_data","FLAC__metadata_object_is_equal","FLAC__metadata_object_new","FLAC__metadata_object_picture_is_legal","FLAC__metadata_object_picture_set_data","FLAC__metadata_object_picture_set_description","FLAC__metadata_object_picture_set_mime_type","FLAC__metadata_object_seektable_delete_point","FLAC__metadata_object_seektable_insert_point","FLAC__metadata_object_seektable_is_legal","FLAC__metadata_object_seektable_resize_points","FLAC__metadata_object_seektable_set_point","FLAC__metadata_object_seektable_template_append_placeholders","FLAC__metadata_object_seektable_template_append_point","FLAC__metadata_object_seektable_template_append_points","FLAC__metadata_object_seektable_template_append_spaced_points","FLAC__metadata_object_seektable_template_append_spaced_points_by_samples","FLAC__metadata_object_seektable_template_sort","FLAC__metadata_object_vorbiscomment_append_comment","FLAC__metadata_object_vorbiscomment_delete_comment","FLAC__metadata_object_vorbiscomment_entry_from_name_value_pair","FLAC__metadata_object_vorbiscomment_entry_matches","FLAC__metadata_object_vorbiscomment_entry_to_name_value_pair","FLAC__metadata_object_vorbiscomment_find_entry_from","FLAC__metadata_object_vorbiscomment_insert_comment","FLAC__metadata_object_vorbiscomment_remove_entries_matching","FLAC__metadata_object_vorbiscomment_remove_entry_matching","FLAC__metadata_object_vorbiscomment_replace_comment","FLAC__metadata_object_vorbiscomment_resize_comments","FLAC__metadata_object_vorbiscomment_set_comment","FLAC__metadata_object_vorbiscomment_set_vendor_string","FLAC__metadata_simple_iterator_delete","FLAC__metadata_simple_iterator_delete_block","FLAC__metadata_simple_iterator_get_application_id","FLAC__metadata_simple_iterator_get_block","FLAC__metadata_simple_iterator_get_block_length","FLAC__metadata_simple_iterator_get_block_offset","FLAC__metadata_simple_iterator_get_block_type","FLAC__metadata_simple_iterator_init","FLAC__metadata_simple_iterator_insert_block_after","FLAC__metadata_simple_iterator_is_last","FLAC__metadata_simple_iterator_is_writable","FLAC__metadata_simple_iterator_new","FLAC__metadata_simple_iterator_next","FLAC__metadata_simple_iterator_prev","FLAC__metadata_simple_iterator_set_block","FLAC__metadata_simple_iterator_status","FLAC__stream_decoder_delete","FLAC__stream_decoder_finish","FLAC__stream_decoder_flush","FLAC__stream_decoder_get_bits_per_sample","FLAC__stream_decoder_get_blocksize","FLAC__stream_decoder_get_channel_assignment","FLAC__stream_decoder_get_channels","FLAC__stream_decoder_get_decode_position","FLAC__stream_decoder_get_input_bytes_unconsumed","FLAC__stream_decoder_get_md5_checking","FLAC__stream_decoder_get_resolved_state_string","FLAC__stream_decoder_get_sample_rate","FLAC__stream_decoder_get_state","FLAC__stream_decoder_get_total_samples","FLAC__stream_decoder_init_FILE","FLAC__stream_decoder_init_file","FLAC__stream_decoder_init_ogg_FILE","FLAC__stream_decoder_init_ogg_file","FLAC__stream_decoder_init_ogg_stream","FLAC__stream_decoder_init_stream","FLAC__stream_decoder_init_stream_2","FLAC__stream_decoder_new","FLAC__stream_decoder_process_single","FLAC__stream_decoder_process_until_end_of_metadata","FLAC__stream_decoder_process_until_end_of_stream","FLAC__stream_decoder_reset","FLAC__stream_decoder_seek_absolute","FLAC__stream_decoder_set_md5_checking","FLAC__stream_decoder_set_metadata_ignore","FLAC__stream_decoder_set_metadata_ignore_all","FLAC__stream_decoder_set_metadata_ignore_application","FLAC__stream_decoder_set_metadata_respond","FLAC__stream_decoder_set_metadata_respond_all","FLAC__stream_decoder_set_metadata_respond_application","FLAC__stream_decoder_set_ogg_serial_number","FLAC__stream_decoder_skip_single_frame","bitreader_read_from_client_","safe_malloc_mul_2op_p"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@19g768u",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libFLAC.so - Reference Codec for native and Ogg FLAC and its Metadata - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libFLAC.so" href="/w/index.php?title=Special:ExportRDF/Property:libFLAC.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libFLAC_so rootpage-Property_libFLAC_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 02:58, 28 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libFLAC.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libFLAC.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3AlibFLAC.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3AlibFLAC.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3AlibFLAC.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3AlibFLAC.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3AlibFLAC.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3AlibFLAC.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseo5114"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libFLAC.so</b>    -   type <b><a href="/wiki/libFLAC.so" class="mw-redirect" title="libFLAC.so">Link</a></b>, Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libFLAC.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libFLAC.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libFLAC.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libFLAC.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libFLAC.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libFLAC.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /lib<br>Lab+Rel: /lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 95.9k - 151k, Link   -   Firmware: 5.27 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Reference <a href="/wiki/Codec" class="mw-redirect" title="Codec">Codec</a> for native and Ogg <a href="/w/index.php?title=FLAC&amp;action=edit&amp;redlink=1" class="new" title="FLAC (page does not exist)">FLAC</a> and its <a href="/w/index.php?title=Metadata&amp;action=edit&amp;redlink=1" class="new" title="Metadata (page does not exist)">Metadata</a>
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><p><b>   </b>
+</p><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2023-01-27 07:15 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">22
+</td>
+<td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.36
+</td>
+<td>Networking, I/O and helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">63
+</td>
+<td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">5.27 - 6.110
+</td>
+<td><a href="/w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libm.so" title="Property:libm.so">libm.so</a></b>
+</td>
+<td style="text-align:center;">28
+</td>
+<td style="text-align:center;">6.25 - 6.110
+</td>
+<td>C math library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:fritznasdb_(avmcmd)" title="Property:fritznasdb (avmcmd)">fritznasdb</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">5.27 - 6.07
+</td>
+<td>Daemon maintaining a <a href="/w/index.php?title=Metatdata&amp;action=edit&amp;redlink=1" class="new" title="Metatdata (page does not exist)">Metatdata</a> database of all files on the <a href="/w/index.php?title=NAS&amp;action=edit&amp;redlink=1" class="new" title="NAS (page does not exist)">NAS</a>.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">6 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2023-01-27 05:54 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_WLAN_3270" title="FRITZ!Box WLAN 3270">FRITZ!Box WLAN 3270</a></b>
+</td>
+<td style="text-align:center;">5.29 - 5.54
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">151k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_WLAN_3270_v3" title="FRITZ!Box WLAN 3270 v3">FRITZ!Box WLAN 3270 v3</a></b>
+</td>
+<td style="text-align:center;">5.29 - 5.54
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">151k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_WLAN_3270_IT" title="FRITZ!Box WLAN 3270 IT">FRITZ!Box WLAN 3270 IT</a></b>
+</td>
+<td style="text-align:center;">5.51 - 5.52
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">151k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3272" title="FRITZ!Box 3272">FRITZ!Box 3272</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.88
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">106k - 134k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_WLAN_3370" title="FRITZ!Box WLAN 3370">FRITZ!Box WLAN 3370</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.55
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3390" title="FRITZ!Box 3390">FRITZ!Box 3390</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.55
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3490" title="FRITZ!Box 3490">FRITZ!Box 3490</a></b> (main)
+</td>
+<td style="text-align:center;">6.20 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4020" title="FRITZ!Box 4020">FRITZ!Box 4020</a></b>
+</td>
+<td style="text-align:center;">6.27 - 6.83
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 130k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;">6.50 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.9k - 104k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;">7.26 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">101k - 105k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5490" title="FRITZ!Box 5490">FRITZ!Box 5490</a></b> (main)
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 129k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5491" title="FRITZ!Box 5491">FRITZ!Box 5491</a></b> (main)
+</td>
+<td style="text-align:center;">7.01 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 127k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (main)
+</td>
+<td style="text-align:center;">7.21 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (arm)
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">101k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6360_Cable" title="FRITZ!Box 6360 Cable">FRITZ!Box 6360 Cable</a></b>
+</td>
+<td style="text-align:center;">6.04
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">116k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.84 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">107k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.84 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">107k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">107k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">107k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.83 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">107k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.83 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">107k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">108k - 121k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">108k - 121k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">110k - 121k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">110k - 121k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">113k - 121k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">113k - 121k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6840_LTE" title="FRITZ!Box 6840 LTE">FRITZ!Box 6840 LTE</a></b>
+</td>
+<td style="text-align:center;">5.27 - 6.87
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6842_LTE" title="FRITZ!Box 6842 LTE">FRITZ!Box 6842 LTE</a></b>
+</td>
+<td style="text-align:center;">6.01 - 6.04
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">124k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">101k - 127k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">101k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 129k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 129k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 129k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7240" title="FRITZ!Box Fon WLAN 7240">FRITZ!Box Fon WLAN 7240</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.06
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">151k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7270_v2" title="FRITZ!Box Fon WLAN 7270 v2">FRITZ!Box Fon WLAN 7270 v2</a></b>
+</td>
+<td style="text-align:center;">5.27 - 6.06
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">151k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7270_v3" title="FRITZ!Box Fon WLAN 7270 v3">FRITZ!Box Fon WLAN 7270 v3</a></b>
+</td>
+<td style="text-align:center;">5.27 - 6.06
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">151k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7272" title="FRITZ!Box 7272">FRITZ!Box 7272</a></b>
+</td>
+<td style="text-align:center;">5.55 - 6.88
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">106k - 134k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7320" title="FRITZ!Box Fon WLAN 7320">FRITZ!Box Fon WLAN 7320</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.03
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">124k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7330" title="FRITZ!Box 7330">FRITZ!Box 7330</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.03
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">124k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7330_SL" title="FRITZ!Box 7330 SL">FRITZ!Box 7330 SL</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.03
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">124k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7340" title="FRITZ!Box Fon WLAN 7340">FRITZ!Box Fon WLAN 7340</a></b>
+</td>
+<td style="text-align:center;">5.51 - 6.06
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">124k - 127k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7360_SL" title="FRITZ!Box Fon WLAN 7360 SL">FRITZ!Box Fon WLAN 7360 SL</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.03
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">124k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7360_v1" title="FRITZ!Box Fon WLAN 7360 v1">FRITZ!Box Fon WLAN 7360 v1</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.06
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">124k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7360_v2" title="FRITZ!Box Fon WLAN 7360 v2">FRITZ!Box Fon WLAN 7360 v2</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.87
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7362_SL" title="FRITZ!Box 7362 SL">FRITZ!Box 7362 SL</a></b>
+</td>
+<td style="text-align:center;">5.53 - <b>7.13</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7369" title="FRITZ!Box 7369">FRITZ!Box 7369</a></b>
+</td>
+<td style="text-align:center;">6.30 - 6.32
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7390" title="FRITZ!Box Fon WLAN 7390">FRITZ!Box Fon WLAN 7390</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.06
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">124k - 127k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7430" title="FRITZ!Box 7430">FRITZ!Box 7430</a></b>
+</td>
+<td style="text-align:center;">6.26 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">5.57 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">105k - 133k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;">7.30 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">101k - 105k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.9k - 101k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;">7.30 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">101k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;">6.93 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.9k - 101k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">101k - 105k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7560" title="FRITZ!Box 7560">FRITZ!Box 7560</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 129k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7580" title="FRITZ!Box 7580">FRITZ!Box 7580</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 129k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7581" title="FRITZ!Box 7581">FRITZ!Box 7581</a></b>
+</td>
+<td style="text-align:center;">6.54 - <b>7.16</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">96.8k - 104k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7582" title="FRITZ!Box 7582">FRITZ!Box 7582</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.16</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">96.8k - 104k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583" title="FRITZ!Box 7583">FRITZ!Box 7583</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.31</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 127k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583_VDSL" title="FRITZ!Box 7583 VDSL">FRITZ!Box 7583 VDSL</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 129k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 127k, Link
+</td></tr><tr><th scope="row" colspan="4">63 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2023-01-27 07:15 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__MD5Accumulate</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__MD5Final</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__MD5Init</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.64
+</td>
+<td><b>FLAC__bitmath_ilog2</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.64
+</td>
+<td><b>FLAC__bitmath_ilog2_wide</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitmath_silog2</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitmath_silog2_wide</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_bits_left_for_byte_alignment</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_clear</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_delete</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_dump</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_free</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_get_input_bits_unconsumed</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_get_read_crc16</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_init</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_is_consumed_byte_aligned</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_new</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_byte_block_aligned_no_crc</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_raw_int32</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_raw_uint32</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_raw_uint64</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_rice_signed</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_rice_signed_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_uint32_little_endian</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_unary_unsigned</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_utf8_uint32</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_read_utf8_uint64</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_reset_read_crc16</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_skip_bits_no_crc</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_skip_byte_block_aligned_no_crc</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>FLAC__bitreader_skip_byte_block_aligned_no_crc_2</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_clear</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_delete</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_dump</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_free</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_get_buffer</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_get_input_bits_unconsumed</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_get_write_crc16</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_get_write_crc8</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_init</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_is_byte_aligned</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_new</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_release_buffer</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_rice_bits</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_byte_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_raw_int32</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_raw_uint32</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_raw_uint32_little_endian</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_raw_uint64</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_rice_signed</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_rice_signed_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_unary_unsigned</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_utf8_uint32</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_utf8_uint64</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_write_zeroes</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.110
+</td>
+<td><b>FLAC__bitwriter_zero_pad_to_byte_boundary</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__cpu_info</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__crc16</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__crc8</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__crc8_update</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__crc8_update_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__fixed_compute_best_predictor</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__fixed_compute_best_predictor_wide</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__fixed_compute_residual</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__fixed_restore_signal</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>FLAC__fixedpoint_log2</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_cuesheet_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_entropy_coding_method_partitioned_rice_contents_clear</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_entropy_coding_method_partitioned_rice_contents_ensure_size</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_entropy_coding_method_partitioned_rice_contents_init</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_get_max_rice_partition_order</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_get_max_rice_partition_order_from_blocksize</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_get_max_rice_partition_order_from_blocksize_limited_max_and_predictor_order</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_picture_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_sample_rate_is_subset</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_sample_rate_is_valid</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_seektable_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_seektable_sort</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_vorbiscomment_entry_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_vorbiscomment_entry_name_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__format_vorbiscomment_entry_value_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_compute_autocorrelation</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_compute_best_order</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_compute_expected_bits_per_residual_sample</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_compute_expected_bits_per_residual_sample_with_error_scale</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_compute_lp_coefficients</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_compute_residual_from_qlp_coefficients</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_compute_residual_from_qlp_coefficients_wide</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_quantize_coefficients</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__lpc_restore_signal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__lpc_restore_signal_wide</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__lpc_window_data</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__memory_alloc_aligned</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__memory_alloc_aligned_int32_array</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.06
+</td>
+<td><b>FLAC__memory_alloc_aligned_real_array</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__memory_alloc_aligned_uint32_array</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__memory_alloc_aligned_uint64_array</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__memory_alloc_aligned_unsigned_array</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_check_if_tempfile_needed</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_delete</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_merge_padding</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_new</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_read</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_read_ogg</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_read_ogg_with_callbacks</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_read_with_callbacks</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_sort_padding</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_status</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_write</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_write_with_callbacks</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_chain_write_with_callbacks_and_tempfile</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_get_cuesheet</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_get_picture</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_get_streaminfo</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_get_tags</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_delete</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_delete_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_get_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_get_block_type</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_init</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_insert_block_after</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_insert_block_before</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_new</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_next</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_prev</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_iterator_set_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_application_set_data</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_clone</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_calculate_cddb_id</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_delete_track</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_insert_blank_track</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_insert_track</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_resize_tracks</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_set_track</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_track_clone</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_track_delete</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_track_delete_data</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_track_delete_index</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_track_insert_blank_index</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_track_insert_index</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_track_new</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_cuesheet_track_resize_indices</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_delete</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_delete_data</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_is_equal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_new</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_picture_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_picture_set_data</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_picture_set_description</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_picture_set_mime_type</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_delete_point</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_insert_point</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_is_legal</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_resize_points</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_set_point</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_template_append_placeholders</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_template_append_point</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_template_append_points</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_template_append_spaced_points</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_template_append_spaced_points_by_samples</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_seektable_template_sort</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_append_comment</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_delete_comment</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_entry_from_name_value_pair</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_entry_matches</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_entry_to_name_value_pair</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_find_entry_from</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_insert_comment</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_remove_entries_matching</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_remove_entry_matching</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_replace_comment</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_resize_comments</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_set_comment</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_object_vorbiscomment_set_vendor_string</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_delete</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_delete_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_get_application_id</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_get_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_get_block_length</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_get_block_offset</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_get_block_type</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_init</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_insert_block_after</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_is_last</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_is_writable</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_new</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_next</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_prev</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_set_block</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__metadata_simple_iterator_status</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_delete</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_finish</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_flush</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_bits_per_sample</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_blocksize</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_channel_assignment</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_channels</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_decode_position</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_input_bytes_unconsumed</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_md5_checking</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_resolved_state_string</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_sample_rate</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_state</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_get_total_samples</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_init_FILE</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_init_file</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_init_ogg_FILE</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_init_ogg_file</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_init_ogg_stream</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_init_stream</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_init_stream_2</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_new</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_process_single</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_process_until_end_of_metadata</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_process_until_end_of_stream</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_reset</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_seek_absolute</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_set_md5_checking</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_set_metadata_ignore</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_set_metadata_ignore_all</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_set_metadata_ignore_application</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_set_metadata_respond</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_set_metadata_respond_all</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_set_metadata_respond_application</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_set_ogg_serial_number</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>FLAC__stream_decoder_skip_single_frame</b>
+</td></tr><tr><td style="text-align:center;">5.27 - 6.64
+</td>
+<td><b>bitreader_read_from_client_</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>safe_malloc_mul_2op_p</b>
+</td></tr><tr><th scope="row" colspan="2">229 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libFLAC.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libFLAC.so" title="Property:libFLAC.so">Property:libFLAC.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libFLAC.so&amp;oldid=29126">https://boxmatrix.info/w/index.php?title=Property:libFLAC.so&amp;oldid=29126</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libFLAC.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libFLAC.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libFLAC.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libFLAC.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3AlibFLAC.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:libFLAC.so" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:libFLAC.so" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:libFLAC.so&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:libFLAC.so&amp;oldid=29126" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:libFLAC.so&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:libFLAC.so" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 25 August 2018, at 02:29.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.280","walltime":"0.304","ppvisitednodes":{"value":5441,"limit":1000000},"ppgeneratednodes":{"value":8260,"limit":1000000},"postexpandincludesize":{"value":151995,"limit":4194304},"templateargumentsize":{"value":17982,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1473,"limit":5000000},"timingprofile":["100.00%  200.049      1 -total","100.00%  200.049      1 Template:SharedLibrary"," 99.37%  198.790      1 Template:Command"," 29.45%   58.915    229 Template:command_symbol"," 22.47%   44.951     63 Template:command_model","  3.05%    6.102      1 Template:Navi","  2.50%    4.995      3 Template:updated","  2.37%    4.743      6 Template:dependency","  2.20%    4.393      1 Template:seo","  1.22%    2.450      1 Template:Navi-Sections"]},"cachereport":{"timestamp":"20230128025847","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":975});});</script></body></html>

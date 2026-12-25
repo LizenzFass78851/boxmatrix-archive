@@ -1,0 +1,148 @@
+
+00000080  hunk 1 [8] - string = ''
+00000088  hunk 3 #0 [14] - info = 'FIT for HW256'
+000000a4  hunk 3 #12 [4] - timestamp = 0x5fa13e4a = 1604402762
+000000b4  hunk 3 #22 [4] - avm,gu-version = 0x0001451a = 83226
+
+000000c4  hunk 1 [12] - string = 'images'
+
+000000d0  hunk 1 [28] - string = 'brcma9TZ_HW256_kernel'
+000000ec  hunk 3 #0 [26] - info = 'Kernel for brcma9TZ_HW256'
+00000114  hunk 3 #37 [1] - avm,variants = ''
+00000124  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00000134  hunk 3 #65 [192275] - data = <binary blob>
+0002f054  hunk 3 #70 [7] - type = 'kernel'
+0002f068  hunk 3 #75 [4] - arch = 'arm'
+0002f078  hunk 3 #80 [6] - os = 'linux'
+0002f08c  hunk 3 #83 [5] - compression = 'lzma'
+0002f0a0  hunk 3 #95 [4] - load = 0x10800000
+0002f0b0  hunk 3 #100 [4] - entry = 0x10800000 = 276824064
+0002f0c0  hunk 1 [12] - string = 'hash_0'
+0002f0cc  hunk 3 #106 [6] - algo = 'crc32'
+0002f0e0  hunk 3 #111 [4] - value = 0xf653ffe8
+
+0002f0f0  hunk 2 [40] - string = 'brcma9TZ_HW256_flat_dt_0'
+0002f118  hunk 3 #0 [33] - info = 'Device Tree for brcma9TZ_HW256_0'
+0002f148  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0002f158  hunk 3 #65 [599] - data = <binary blob>
+0002f3bc  hunk 3 #70 [8] - type = 'flat_dt'
+0002f3d0  hunk 3 #75 [4] - arch = 'arm'
+0002f3e0  hunk 3 #83 [5] - compression = 'lzma'
+0002f3f4  hunk 3 #95 [4] - load = 0x10000000
+0002f404  hunk 3 #117 [1] - avm,kernel-args = ''
+0002f414  hunk 1 [12] - string = 'hash_0'
+0002f420  hunk 3 #106 [6] - algo = 'crc32'
+0002f434  hunk 3 #111 [4] - value = 0x2040d9dd
+
+0002f444  hunk 2 [32] - string = 'brcma9_HW256_kernel'
+0002f464  hunk 3 #0 [24] - info = 'Kernel for brcma9_HW256'
+0002f488  hunk 3 #37 [1] - avm,variants = ''
+0002f498  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0002f4a8  hunk 3 #65 [2671938] - data = <binary blob>
+002bb9f8  hunk 3 #70 [7] - type = 'kernel'
+002bba0c  hunk 3 #75 [4] - arch = 'arm'
+002bba1c  hunk 3 #80 [6] - os = 'linux'
+002bba30  hunk 3 #83 [5] - compression = 'lzma'
+002bba44  hunk 3 #95 [4] - load = 0xc0008000
+002bba54  hunk 3 #100 [4] - entry = 0xc0008000 = 3221258240
+002bba64  hunk 1 [12] - string = 'hash_0'
+002bba70  hunk 3 #106 [6] - algo = 'crc32'
+002bba84  hunk 3 #111 [4] - value = 0x34ac9b5e
+
+002bba94  hunk 2 [24] - string = 'avm,kallsyms'
+002bbaac  hunk 3 #133 [3] - avm,endianess = 'LE'
+002bbabc  hunk 3 #147 [4] - avm,kernel_text_start = 0xc0008000 = 3221258240
+002bbacc  hunk 3 #169 [4] - avm,names = 0xc0520920 = 3226601760
+002bbadc  hunk 3 #179 [4] - avm,token_table = 0xc058c9c0 = 3227044288
+002bbaec  hunk 3 #195 [4] - avm,token_index = 0xc058cd40 = 3227045184
+002bbafc  hunk 3 #211 [4] - avm,num_syms = 0xc0520910 = 3226601744
+002bbb0c  hunk 3 #224 [4] - avm,addresses = 0xc04fb9d0 = 3226450384
+002bbb1c  hunk 3 #238 [0] - avm,relative_base = <empty>
+002bbb28  hunk 3 #256 [0] - avm,offsets = <empty>
+
+002bbb34  hunk 2 [36] - string = 'brcma9_HW256_flat_dt_1'
+002bbb58  hunk 3 #0 [31] - info = 'Device Tree for brcma9_HW256_1'
+002bbb84  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+002bbb94  hunk 3 #65 [3815] - data = <binary blob>
+002bca88  hunk 3 #70 [8] - type = 'flat_dt'
+002bca9c  hunk 3 #75 [4] - arch = 'arm'
+002bcaac  hunk 3 #83 [5] - compression = 'lzma'
+002bcac0  hunk 3 #95 [4] - load = 0xc07ab000
+002bcad0  hunk 1 [12] - string = 'hash_0'
+002bcadc  hunk 3 #106 [6] - algo = 'crc32'
+002bcaf0  hunk 3 #111 [4] - value = 0x5edb6c64
+
+002bcb00  hunk 2 [36] - string = 'brcma9_HW256_flat_dt_0'
+002bcb24  hunk 3 #0 [31] - info = 'Device Tree for brcma9_HW256_0'
+002bcb50  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+002bcb60  hunk 3 #65 [3817] - data = <binary blob>
+002bda58  hunk 3 #70 [8] - type = 'flat_dt'
+002bda6c  hunk 3 #75 [4] - arch = 'arm'
+002bda7c  hunk 3 #83 [5] - compression = 'lzma'
+002bda90  hunk 3 #95 [4] - load = 0xc07ab000
+002bdaa0  hunk 1 [12] - string = 'hash_0'
+002bdaac  hunk 3 #106 [6] - algo = 'crc32'
+002bdac0  hunk 3 #111 [4] - value = 0xa7ded150
+
+002bdad0  hunk 2 [48] - string = 'brcma9_HW256_squashFS_filesystem'
+002bdb00  hunk 3 #0 [26] - info = 'squashFS for brcma9_HW256'
+002bdb28  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+002bdb38  hunk 3 #268 [4] - avm,data-align = 0x00001000 = 4096
+002bdb48  hunk 3 #65 [31858688] - data = <binary blob>
+0211fb54  hunk 3 #70 [11] - type = 'filesystem'
+0211fb6c  hunk 3 #83 [5] - compression = 'none'
+0211fb80  hunk 3 #95 [4] - load = 0x19c00000
+0211fb90  hunk 3 #117 [97] - avm,kernel-args = 'mtdram=ram-filesystem,0x19c00000,0x1bb00000 mtdparts_ext=ram-filesystem:31858688@0x0(rootfs_ram)'
+0211fc00  hunk 1 [12] - string = 'hash_0'
+0211fc0c  hunk 3 #106 [6] - algo = 'crc32'
+0211fc20  hunk 3 #111 [4] - value = 0x29c318fc
+
+0211fc30  hunk 2 [32] - string = 'configurations'
+
+0211fc50  hunk 1 [28] - string = 'brcma9TZ_HW256_config_0'
+0211fc6c  hunk 3 #283 [22] - kernel = 'brcma9TZ_HW256_kernel'
+0211fc90  hunk 3 #290 [25] - fdt = 'brcma9TZ_HW256_flat_dt_0'
+
+0211fcb8  hunk 2 [32] - string = 'brcma9_HW256_config_1'
+0211fcd8  hunk 3 #283 [20] - kernel = 'brcma9_HW256_kernel'
+0211fcf8  hunk 3 #290 [23] - fdt = 'brcma9_HW256_flat_dt_1'
+0211fd1c  hunk 3 #294 [33] - squashFS = 'brcma9_HW256_squashFS_filesystem'
+
+0211fd4c  hunk 2 [32] - string = 'brcma9_HW256_config_0'
+0211fd6c  hunk 3 #283 [20] - kernel = 'brcma9_HW256_kernel'
+0211fd8c  hunk 3 #290 [23] - fdt = 'brcma9_HW256_flat_dt_0'
+0211fdb0  hunk 3 #294 [33] - squashFS = 'brcma9_HW256_squashFS_filesystem'
+
+# Devicetree Blob (DTB) strings
+
+0211fde0  hunk 2 [28] - string = 'description'
+
+0211fdfc  hunk -> [9] - array[] = 'timestamp'
+0211fe06  hunk -> [14] - array[] = 'avm,gu-version'
+0211fe15  hunk -> [12] - array[] = 'avm,variants'
+0211fe22  hunk -> [14] - array[] = '#address-cells'
+0211fe31  hunk -> [4] - array[] = 'data'
+0211fe36  hunk -> [4] - array[] = 'type'
+0211fe3b  hunk -> [4] - array[] = 'arch'
+0211fe40  hunk -> [2] - array[] = 'os'
+0211fe43  hunk -> [11] - array[] = 'compression'
+0211fe4f  hunk -> [4] - array[] = 'load'
+0211fe54  hunk -> [5] - array[] = 'entry'
+0211fe5a  hunk -> [4] - array[] = 'algo'
+0211fe5f  hunk -> [5] - array[] = 'value'
+0211fe65  hunk -> [15] - array[] = 'avm,kernel-args'
+0211fe75  hunk -> [13] - array[] = 'avm,endianess'
+0211fe83  hunk -> [21] - array[] = 'avm,kernel_text_start'
+0211fe99  hunk -> [9] - array[] = 'avm,names'
+0211fea3  hunk -> [15] - array[] = 'avm,token_table'
+0211feb3  hunk -> [15] - array[] = 'avm,token_index'
+0211fec3  hunk -> [12] - array[] = 'avm,num_syms'
+0211fed0  hunk -> [13] - array[] = 'avm,addresses'
+0211fede  hunk -> [17] - array[] = 'avm,relative_base'
+0211fef0  hunk -> [11] - array[] = 'avm,offsets'
+0211fefc  hunk -> [14] - array[] = 'avm,data-align'
+0211ff0b  hunk -> [6] - array[] = 'kernel'
+0211ff12  hunk -> [3] - array[] = 'fdt'
+0211ff16  hunk -> [8] - array[] = 'squashFS'
+
+0211ff1f  hunk 0 [0] - hunk end

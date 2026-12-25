@@ -1,0 +1,2743 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>dsl_monitor - AVM-Commands - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:dsl_monitor_(avmcmd)","wgTitle":"dsl monitor (avmcmd)","wgCurRevisionId":125144,"wgRevisionId":125144,"wgArticleId":8924,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Collision-Objects","AVM-Commands","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:dsl_monitor_(avmcmd)","wgRelevantArticleId":8924,"wgRequestId":"Y9LtpfmqisCjDVPfrRN9RwAAAAI","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["2"],"firmw":["7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","5.29 - '''7.51'''","6.36 - '''7.51'''","5.29 - '''7.51'''","5.29 - '''7.51'''","5.29 - '''7.51'''","5.55 - '''7.51'''","5.55 - '''7.51'''","6.98 - '''7.51'''","5.29 - '''7.51'''","7.19 - '''7.51'''","6.10 - '''7.51'''","6.84 - '''7.51'''","6.84 - '''7.51'''","6.69 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","7.39 - '''7.51'''","5.27 - '''7.51'''","7.08 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","5.29 - '''7.31'''","5.58 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","5.29 - 6.06","5.29 - '''7.31'''","6.25 - '''7.51'''","5.27","5.27","6.10 - '''7.51'''","5.29 - '''7.51'''","5.29 - 6.06","5.29 - '''7.51'''","5.29 - '''7.51'''","6.25 - '''7.51'''","5.27 - '''7.31'''","5.27","5.27 - '''7.31'''","5.27","5.27 - '''7.31'''","5.27","5.27","5.27","5.27","5.27","6.10 - '''7.31'''","5.29 - '''7.31'''","5.29 - '''7.31'''","5.29 - '''7.31'''","5.58 - 6.06","6.10 - '''7.51'''","7.08 - '''7.51'''","6.80 - 6.87","6.83 - '''7.51'''","6.83 - '''7.51'''","6.25 - '''7.51'''","7.08 - '''7.31'''","7.08 - '''7.51'''","7.08 - '''7.24'''","6.10 - '''7.51'''","6.83 - '''7.51'''","7.08 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","7.08 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","6.84 - '''7.51'''","6.83 - '''7.51'''","7.39 - '''7.51'''","6.84 - '''7.51'''","6.84 - '''7.51'''","6.84 - '''7.51'''","6.84 - '''7.51'''","6.84 - '''7.51'''","6.98","6.98","6.98","7.08 - '''7.39'''","7.08 - '''7.51'''","5.29 - 6.06","6.83 - '''7.51'''","6.36 - '''7.51'''","6.36 - '''7.51'''","6.36 - '''7.51'''","5.29 - '''7.51'''","6.25 - '''7.51'''","6.84 - '''7.51'''","6.25 - '''7.51'''","6.25 - '''7.51'''","6.25 - '''7.51'''","6.25 - '''7.51'''","7.08 - '''7.51'''","6.25 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","6.84 - '''7.51'''","7.08 - '''7.51'''","6.20 - '''7.51'''","6.10 - 6.35","6.25 - '''7.51'''","7.08 - '''7.51'''","6.25 - '''7.51'''","6.10 - 6.35","6.10 - 6.93","6.10 - 6.93","6.10 - '''7.51'''","6.10 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","6.83 - '''7.51'''","6.84 - '''7.51'''","6.84 - '''7.51'''","6.83 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.24'''","7.24 - '''7.51'''","6.10 - '''7.51'''","7.19 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","7.19 - '''7.51'''","6.10 - '''7.51'''","7.24 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.26 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.25 - '''7.51'''","6.10 - '''7.51'''","6.51 - '''7.51'''","6.10 - '''7.51'''","7.24 - '''7.51'''","7.24 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.51 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","5.58 - '''7.51'''","5.58 - '''7.51'''","5.58 - '''7.51'''","5.59 - '''7.51'''","5.58 - '''7.51'''","5.59 - '''7.51'''","5.58 - '''7.51'''","7.08 - '''7.51'''","5.58 - '''7.51'''","7.08 - '''7.51'''","5.58 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","5.29 - '''7.51'''","7.08 - '''7.51'''","7.08 - '''7.51'''","5.29 - '''7.51'''","5.29 - '''7.51'''","7.08 - '''7.51'''","5.29 - '''7.51'''","5.29 - '''7.51'''","5.01 - '''7.51'''","7.08 - '''7.51'''","5.58 - 6.06","5.58 - 6.06","5.58 - '''7.51'''","6.36 - '''7.51'''","5.29 - '''7.51'''","5.29 - '''7.51'''","7.08 - '''7.51'''"],"symbol":["CalcValues","CheckCoPrime","ComputeCWSize","ComputeRates","FindAlphaMinusFinal","FindAlphaMinusOther","FindAlphaPlusFinal","FindAlphaPlusOther","Find_MinORMax_Of2Fractions","FormVDSL2FramingParams","IsSingleEcho","PN9_11","avmFramingConfigAlgo","calculate_total_bits","ceil16","ceil32","ceil32u","checkDSLAMecho","derotateVDSL","dsl_dr_handle_get_arch","dsl_dr_handle_on_check_cable_timeout","dsl_dr_handle_set","dsl_dr_merge_params_on_dsl_get_notify","dsl_dr_stat_merge_dsl_dr_stat_in_full_stat","dsl_local_stat_compute_derivates_on_showtime_enter_stats","dsl_local_stat_compute_derivates_on_showtime_timer_stats","dsl_local_stat_initialize_nonpersistent_portinfos","dsl_local_stat_merge_local_stat_in_full_stat","dsl_local_stat_merge_persistent_datapump_version","dsl_local_stat_save_or_merge_persistant_showtime_negotiated_stats","dsl_local_stat_update_minmax_bit","dsl_local_stat_update_minmax_snr","dsl_long_time_stat_get_total_unplanned_resyncs","dsl_long_time_stat_handle_event","dsl_long_time_stat_merge_lts_stat_in_full_stat","dsl_long_time_stat_reset_traffic_counter_circ_buffer","dsl_manager","dsl_manager_stat","dsl_mgr_arch_common_config_set","dsl_mgr_arch_common_dsl_dr_set","dsl_mgr_arch_common_event_set_arch_increment_counter","dsl_mgr_arch_common_inventory_set","dsl_mgr_arch_common_retrain_set","dsl_mgr_arch_common_trigger_stat","dsl_mgr_arch_config_set","dsl_mgr_arch_deinit","dsl_mgr_arch_diagnose_create_data_access_handle","dsl_mgr_arch_diagnose_destroy_data_access_handle","dsl_mgr_arch_diagnose_read_data","dsl_mgr_arch_dsl_datarate_limit_set_status","dsl_mgr_arch_dsl_datarate_limit_update","dsl_mgr_arch_dsl_dr_get","dsl_mgr_arch_dsl_dr_set","dsl_mgr_arch_get_supported_xtse_modes","dsl_mgr_arch_handle_dsl_full_stat_event","dsl_mgr_arch_handle_dsl_params_get_event","dsl_mgr_arch_handle_on_init_enter","dsl_mgr_arch_handle_on_showtime_enter","dsl_mgr_arch_handle_on_sync_loss","dsl_mgr_arch_handle_on_training_enter","dsl_mgr_arch_handle_pwrmgmt_event","dsl_mgr_arch_init","dsl_mgr_arch_inventory_set","dsl_mgr_arch_params_set","dsl_mgr_arch_retrain_set","dsl_mgr_arch_trigger_dsl_get","dsl_mgr_arch_trigger_full_stat","dsl_mgr_arch_trigger_g997_perf_chan","dsl_mgr_arch_trigger_g997_perf_line","dsl_mgr_arch_trigger_g997_status_bitsps","dsl_mgr_arch_trigger_g997_status_rates","dsl_mgr_arch_trigger_g997_status_snrps","dsl_mgr_arch_trigger_ghs_stat","dsl_mgr_arch_trigger_init_stat","dsl_mgr_arch_trigger_showtime_enter_stat","dsl_mgr_arch_trigger_training_stat","dsl_mgr_arch_update_ByteCounter","dsl_mgr_arch_update_TrafficCounter","dsl_mgr_arch_update_pwr_on_changed_bonded_state","dsl_mgr_arch_vx180_monitor_gvect_us_crc","dsl_mgr_btfind__find_bts","dsl_mgr_btfind__post_eval_bts","dsl_mgr_check_error_thresholds","dsl_mgr_diagnose_collector_start","dsl_mgr_diagnose_collector_stop","dsl_mgr_diagnose_get_platform","dsl_mgr_diagnose_handle_set","dsl_mgr_diagnose_tr69_chk_timer","dsl_mgr_diagnose_tr69_ctrl","dsl_mgr_diagnose_tr69_exit","dsl_mgr_diagnose_tr69_init","dsl_mgr_eval_hlog__eval_hlog","dsl_mgr_eval_hlog__get_first_relevant_index","dsl_mgr_eval_hlog__get_last_relevant_index","dsl_mgr_eval_hlog__in_band","dsl_mgr_eval_hlog__in_specific_band","dsl_mgr_eval_hlog__root32","dsl_mgr_eventlog_port_report_adsl2plike_fallback_profile","dsl_mgr_eventlog_port_report_bridgetap","dsl_mgr_eventlog_port_showtime_enter","dsl_mgr_eventlog_port_showtime_leave","dsl_mgr_eventlog_port_training","dsl_mgr_eventlog_port_uses_dynamic_data_rate","dsl_mgr_eventlog_showtime_enter","dsl_mgr_eventlog_showtime_leave","dsl_mgr_eventlog_training","dsl_mgr_get_dev_num_ports","dsl_mgr_handle_dsl_any_stat_event_from_arch","dsl_mgr_handle_dsl_full_stat_event","dsl_mgr_inventory_fill","dsl_mgr_psdtool_arch_mode_set","dsl_mgr_psdtool_handle","dsl_mgr_psdtool_handle_config_get_arch","dsl_mgr_report_power_status_to_fbox","dsl_mgr_reset_port_stats","dsl_mgr_sched_check_and_handle_entry_timeout","dsl_mgr_sched_deinit_semas","dsl_mgr_sched_init_semas","dsl_mgr_sched_merge_sched_type_in_full_stat","dsl_mgr_sched_process","dsl_mgr_sched_pull","dsl_mgr_sched_push","dsl_mgr_shm_refresh_last_request_timestamp","dsl_mgr_shm_writer_try_lock","dsl_mgr_shm_writer_unlock","dsl_mgr_spec_support_mgmt_init","dsl_mgr_supportdata_bonded_stats","dsl_mgr_supportdata_create","dsl_mgr_supportdata_create_worker","dsl_mgr_supportdata_dsl","dsl_mgr_supportdata_dsl_shm_pi","dsl_mgr_supportdata_overview","dsl_mgr_supportdata_send_thread_creation_failure","dsl_mgr_supportdata_utilities_GetVendorID","dsl_mgr_supportdata_utilities_GetVendorVersion","dsl_mgr_supportdata_utilities_convert_BandConfig","dsl_mgr_supportdata_utilities_convert_array","dsl_mgr_supportdata_utilities_convert_bt_frequ","dsl_mgr_supportdata_utilities_convert_bt_index","dsl_mgr_supportdata_utilities_convert_bt_length","dsl_mgr_supportdata_utilities_convert_bt_likely","dsl_mgr_supportdata_utilities_convert_bt_num","dsl_mgr_supportdata_utilities_convert_bt_rateloss_ds","dsl_mgr_supportdata_utilities_convert_bt_rateloss_us","dsl_mgr_supportdata_utilities_convert_bt_severe","dsl_mgr_supportdata_utilities_convert_detected_rfi","dsl_mgr_supportdata_utilities_convert_dslaminfo","dsl_mgr_supportdata_utilities_convert_fast_pll_status","dsl_mgr_supportdata_utilities_convert_latn_per_band","dsl_mgr_supportdata_utilities_convert_long_reach_state","dsl_mgr_supportdata_utilities_convert_psd_submode_mask","dsl_mgr_supportdata_utilities_convert_rtx_active","dsl_mgr_supportdata_utilities_convert_rtx_used","dsl_mgr_supportdata_utilities_convert_snrm_per_band","dsl_mgr_supportdata_utilities_convert_toneset","dsl_mgr_supportdata_utilities_convert_train_state","dsl_mgr_supportdata_utilities_convert_trained_mode","dsl_mgr_supportdata_utilities_convert_transfer_mode","dsl_mgr_supportdata_utilities_convert_vdslBandPlanName","dsl_mgr_supportdata_utilities_convert_vdslProfile","dsl_mgr_supportdata_utilities_dump_dsl_dr_array","dsl_mgr_supportdata_utilities_get_inp","dsl_mgr_supportdata_utilities_get_maxDataRate","dsl_mgr_supportdata_utilities_get_minDataRate","dsl_mgr_supportdata_utilities_get_up_time","dsl_mgr_supportdata_utilities_is_bitswap_enabled","dsl_mgr_supportdata_utilities_is_fallback_fw_in_use","dsl_mgr_supportdata_utilities_is_sra_enabled","dsl_mgr_supportdata_utilities_print_hex_array","dsl_mgr_supportdata_utilities_print_str_array","dsl_mgr_supportdata_utilities_sCharArrayXML","dsl_mgr_supportdata_utilities_sendHLOGArrayXML","dsl_mgr_supportdata_utilities_sendQLNArrayXML","dsl_mgr_supportdata_utilities_u16ArrayXML","dsl_mgr_supportdata_utilities_uCharArrayXML","dsl_mgr_supportdata_weekstat_convert_all_hours_uint32","dsl_mgr_supportdata_weekstat_get_7Days_stats","dsl_mgr_supportdata_weekstat_get_last_n","dsl_mgr_update_arch_interface_status","dsl_monitor_print_cmdstring","dsl_monitor_signalHandler","dsl_monitor_start","dsl_smart_compute_new_maxL_and_more","dsl_smart_compute_new_snrm","dsl_smart_handle_on_showtime_enter_stats","dsl_smart_handle_on_showtime_timer_stats","dsl_smart_handle_set","dsl_smart_merge_params_on_dsl_get_notify","dsl_smart_merge_stat_in_full_stat","dsl_smart_predic","dsl_smart_predic_adsl2","dsl_smart_predic_upstream","dsl_smart_predic_vdsl2","dsl_smart_recalc_USConRate","floor32","ftdr_analyse","get_bitloss_ds","get_bitloss_us","kiss_fft","kiss_fft_alloc","kiss_fft_stride","kiss_fftr_alloc","kiss_fftri","main","mod16","proc_byte_counter_parser_destroy","proc_byte_counter_parser_init","proc_parser_byte_counter_get_data","proc_parser_pdu_counter_get_data","q31cos","q31sin","sqrt32"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1gkucoz",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="dsl_monitor - DSL frontend status and statistics monitoring daemon. - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:dsl monitor (avmcmd)" href="../../w/index.php?title=Special:ExportRDF/Property:dsl_monitor_(avmcmd)&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_dsl_monitor_avmcmd rootpage-Property_dsl_monitor_avmcmd skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 21:16, 26 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:dsl monitor (avmcmd)</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; dsl_monitor (avmcmd)</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__qf153744039b4/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q263e1fcd9e80/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q8799e00a5e69/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q73426ace8da4/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q619e313a51a2/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q587dbcda3d33/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><b><a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a></b>
+</td>
+<td align="left"><a href="../../wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="../../wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Disambig.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/6/69/Disambig.png/48px-Disambig.png" width="48" height="38" srcset="/w/images/thumb/6/69/Disambig.png/72px-Disambig.png 1.5x, /w/images/thumb/6/69/Disambig.png/96px-Disambig.png 2x"></a></div>  </td>
+<td><b><a href="../../wiki/dsl_monitor" title="dsl monitor">Name-Collision</a> - multiple objects in this wiki use the name <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>!</b>
+<table class="sortable wikitable smwtable"><tbody><tr><td><b><a class="mw-selflink selflink">dsl_monitor</a></b> (avmcmd)
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend status and statistics monitoring daemon.
+</td></tr><tr><td><b><a href="../../wiki/Property:dsl_monitor_(process)" title="Property:dsl monitor (process)">dsl_monitor</a></b> (process)
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend status and statistics monitoring daemon.
+</td></tr><tr><td><b><a href="../../wiki/Property:dsl_monitor_(watchdog)" title="Property:dsl monitor (watchdog)">dsl_monitor</a></b> (watchdog)
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend status and statistics monitoring daemon.
+</td></tr></tbody></table></td></tr></tbody></table><hr><h2><span class="mw-headline" id="AVM-Command">AVM-Command</span></h2>
+<p id="wikiseoda2b"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>dsl_monitor</b> (avmcmd)   -   type Exec</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q86861d449040/index.html" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q5b9b28aae556/index.html" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q0994fffac6ad/index.html" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q50cd5f069dc0/index.html" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q6bd0fded6dba/index.html" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q85681b8ffcf2/index.html" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Commands</a>   -   <a href="../../w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /usr/sbin<br>Lab+Rel: /usr/sbin
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 11.3k - 310k   -   Firmware: 5.01 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend status and statistics monitoring daemon.
+</td></tr></tbody></table><p><b>Goto:   <a href="#Examples">Examples</a>  -  <a href="#Events">Events</a>  -  <a href="#Source">Source</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>dsl_monitor</b> is a <a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend status and statistics monitoring daemon. It has realtime access to all informations of the <a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a><br>
+subsystem, and sends events to the system. Starting in fw 7.39 it also encapsulates the gathered info into special <a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a><br>
+messages and sends them to the system. An adapted variant for fiber is <a href="../../wiki/fiber_monitor" title="fiber monitor">fiber_monitor</a>.
+</p><p>dsl_monitor can also be run in client mode, which is mainly used by <a href="../../wiki/supportdata" class="mw-redirect" title="supportdata">supportdata</a>. Have a look at the <a href="#Examples">Examples</a> below to see a<br>
+snapshot of the enormous amount of information which is gathered about the <a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> subsystem..
+</p><p>fw 7.29 help:
+</p>
+<pre>fritz3:/var/media/ftp $ dsl_monitor -?
+
+Usage: dsl_monitor [OPTIONS]
+
+Options:
+       -h,--help   this help
+       -r path     root path, to find startup and shutdown scripts (default: "/etc/init.d")
+       -S name     name of startup script (default: <a href="../../wiki/E40-dsl" class="mw-redirect" title="E40-dsl">E40-dsl</a>)
+       -s name     name of shutdown script (default: <a href="../../wiki/e40-dsl" title="e40-dsl">e40-dsl</a>)
+       -D          name of dump type (line_test_calib or line_test_measure)
+       -d,--daemon start this program as daemon
+
+CLIENT MODE Options:
+
+       --supportdata all : print all DSL supportdata to stdout
+       --supportdata "param" : print single param out of supportdata to stdout. 
+           Example: dsl_monitor --supportdata "DSL DSP FW Version"
+
+       --psdtool "mode" : start specified mode for psd measurement. 
+           Example: dsl_monitor --psdtool "freeze showtime"
+
+         supported modes:
+         ----------------
+         freeze showtime
+         force quiet
+         normal
+
+       --shutdown      kill dslmanager
+</pre>
+<p>The fw 7.39 <a href="../../wiki/strings" class="mw-redirect" title="strings">strings</a> show these valid supportdata &lt;params&gt;, most of which are just a whitelist of regular expressions:
+</p>
+<div style="height:20em; overflow:auto"><pre>Bonded Training State
+Bonded Transfer Mode
+Bonding Status
+Bonded Downstream Rate
+Bonded Upstream Rate
+Bonded Downstream Bonding Corr Rate
+Bonded Upstream Bonding Corr Rate
+Bonded Upstream Vect Corr Rate
+Bonded Downstream RTX ETR Corr Rate
+Bonded Upstream RTX ETR Corr Rate
+DSP FW Version
+Training State
+State reached for
+Best Training State
+Estimated loop length
+Fast Pll Setting
+VDSL2 Long Reach Status
+Last different PHY reinit reasons
+ATUC Vendor ID
+ATUC Vendor Info
+ATUC Inventory Vendor
+ATUC Inventory VendorID
+ATUC Inventory VersionNumber
+ATUC Inventory SerialNumber
+ATUC Inventory VceMacAddress
+Trained Mode
+Downstream Rate
+Upstream Rate
+Showtime reached for
+DS Max Rate
+DS Min Rate
+DS Attainable
+DS Delay
+DS INP
+DS Trellis
+DS Bitswap
+DS Bitswap Cnt
+DS Margin (dB)
+DS Margin per Band (0.1dB)
+DS Attenuation (dB)
+DS Attenuation per Band (0.1dB)
+DS Powercutback
+DS SRA
+DS SRA Cnt
+DS ES
+DS SES
+DS total CRC
+DS total FEC
+DS CRC per Minute (0.01)
+DS FEC per Minute (0.01)
+DS CRC 15 Minutes
+DS FEC 15 Minutes
+DS RTX active
+DS RTX used
+DS RTX intra DTU ilv active
+DS RTX INP against REIN
+DS RTX expected throughput (kbit/s)
+DS RTX min error free throughput (kbit/s)
+DS RTX uncorrected DTUs
+DS RTX corrected DTUs
+DS RTX retransmitted DTUs
+DS RTX Uncorrected per Minute (0.01)
+DS RTX Corrected per Minute (0.01)
+DS RTX Uncorrected 15 Minutes
+DS RTX Corrected 15 Minutes
+US Max Rate
+US Min Rate
+US Attainable
+US Delay
+US INP
+US Trellis
+US Bitswap
+US Bitswap Cnt
+US Margin (dB)
+US Margin per Band(0.1dB)
+US Attenuation (dB)
+US Attenuation per Band (0.1dB)
+US Powercutback
+US SRA
+US SRA Cnt
+US ES
+US SES
+US total CRC
+US total FEC
+US CRC per Minute
+US FEC per Minute
+US CRC 15 Minutes
+US FEC 15 Minutes
+US RTX active
+US RTX used
+US RTX intra DTU ilv active
+US RTX INP against REIN
+US RTX expected throughput (kbit/s)
+US RTX min error free throughput (kbit/s)
+US RTX uncorrected DTUs
+US RTX corrected DTUs
+US RTX retransmitted DTUs
+US RTX Uncorrected per Minute (0.01)
+US RTX Corrected per Minute (0.01)
+US RTX Uncorrected 15 Minutes
+US RTX Corrected 15 Minutes
+G.Hs Toneset
+PSD Submode Mask
+L2_act
+VDSL2 AELE mode
+kl0 per band
+UPBO Param a
+UPBO Param b
+VDSL2 Bandplan
+VDSL2 Profile
+ADSL2p-like fallback profile active
+VDSL2 US0 Type
+VDSL2 US GVECT
+VDSL2 DS GVECT
+VDSL2 US GVECT FDPS
+VDSL2 GVECT error sample packets request
+VDSL2 GVECT error sample packets send
+VDSL2 GVECT error sample packets drop
+VDSL2 GVECT error sample packets size
+Downstream Booked Max Rate
+Upstream Booked Max Rate
+Overhead Booked Max Rate
+Arch Not Supported Features
+Pilot Array
+BAT Num Groups
+BAT Bins per Group
+Bits Array
+Bits Min Array
+Bits Max Array
+Bits Sync Array
+Bits Array G.Fast US
+Bits Min Array G.Fast US
+Bits Max Array G.Fast US
+Bits Sync Array G.Fast US
+SNRT Num Groups
+SNRT Bins per Group
+SNR Array
+SNR Min Array
+SNR Max Array
+SNR Sync Array
+SNR Array G.Fast US
+SNR Min Array G.Fast US
+SNR Max Array G.Fast US
+SNR Sync Array G.Fast US
+HLOG DS Array
+HLOG US Array
+QLN Array
+Detected RFI Array
+US Bands
+DS Bands
+BT index
+BT frequency (kHz)
+BT length (m)
+BT likelihood (%)
+BT severity (dB)
+BT loss DS (kbit/s)
+BT loss US (kbit/s)
+BT found dips
+Parameter a (1/GHz^1/2)
+Parameter b (1/GHz)
+Fit deviation
+Global deviation
+Expected available
+US Expected Analysis
+US Expected Con Rate
+US Expected Margin
+DS Expected Analysis
+DS Expected Con Rate
+DS Expected Margin
+DS Expected INP Act
+DS Expected Delay
+SNR Max-Min Peak
+Calibrate Array Dump
+Measure Array Dump
+</pre></div>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Examples">Examples</span></h2> </span>
+<p><a href="../../wiki/7330" class="mw-redirect" title="7330">7330</a> fw 7.39 in <a href="../../w/index.php?title=DSL-Router&amp;action=edit&amp;redlink=1" class="new" title="DSL-Router (page does not exist)">DSL-Router</a> mode on <a href="../../w/index.php?title=ADSL2%2B&amp;action=edit&amp;redlink=1" class="new" title="ADSL2+ (page does not exist)">ADSL2+</a> - all supportdata:
+</p>
+<div style="height:20em; overflow:auto"><pre>root@fritz1:/var/mod/root# dsl_monitor --supportdata all
+
+#### BEGIN SECTION DSLManager_admin_stats
+
+DSL MGR ADMIN INFOS
+<hr>
+
+DSL MGR up time (s): days: 36 hours: 12 minutes: 33 seconds: 15
+DSL avm_event_handle: 9
+DSL avm_event_stat_handle: 14
+DSL eva_flags: 0x00
+DSL ARCH user interface ready: 1
+DSL ARCH kernel interface ready: 0
+DSL ARCH interface ready: 1
+
+CPE Inventory available = 1
+CPE Inventory System Serial Number = DC396FSECRET F!Box7520 175.07.29
+CPE Inventory System Vendor ID = 040041564d000000
+
+DSL ARCH port 0 VDSL2 profiles supported: 0x000001ff
+DSL ARCH port 0 G.Fast profiles supported: 0x00000000
+
+DSL MGR ADMIN STATS
+<hr>
+
+DSL SHARED MEMORY
+<hr>
+
+Semaphore Managment:
+     Counter: reader=0 writer=0 user=0
+
+Values of all used semas:
+    SEMA_NO_WAITING: 1
+    SEMA_NO_ACCESSING: 1
+    SEMA_COUNTER_MUTEX: 1
+    SEMA_TRY_WR_LOCK: 1
+    SEMA_LIB_MGR: 1
+
+Statistik der Semaphoren:
+     Reader: Lock=   88 Unlock=   88    MaxReader=    1 Abort=0 Unexpected=0
+Writer(TRY):  cnt=52795   succ=52795         busy=    0
+     Writer: Lock=52795 Unlock=52795 UnlockBefore=    0
+
+SHARED MEM SEMA DEBUG INFO:
+Writer infos:
+User 1:
+caller (id=0xb6c6c058) dsl_mgr_shm_writer_try_lock:
+lock=52795 unlock=0 semas=[ff:ff:01:ff]
+User 2:
+caller (id=0xb6c6c098) dsl_mgr_shm_writer_unlock:
+lock=0 unlock=52795 semas=[ff:ff:ff:ff]
+Reader infos:
+User 1:
+caller (id=0xb6c6c158) avmDslRemoteMgmtIfUpdatePortInfoData:
+lock=1 unlock=1 semas=[ff:ff:ff:ff]
+User 2:
+caller (id=0xb6c6c198) avmDslRemoteMgmtIfPollTriggeredEventRe:
+lock=1 unlock=1 semas=[ff:ff:ff:ff]
+User 3:
+caller (id=0xb6c6c1d8) dsl_remote_mgmt_get_bonded_info:
+lock=1 unlock=1 semas=[ff:ff:ff:ff]
+User 4:
+caller (id=0xb6c6c218) sar_get_carrier_state:
+lock=85 unlock=85 semas=[ff:ff:ff:ff]
+
+
+DSL CONFIG
+<hr>
+
+ControlBits 0x00000000
+OffsetDsMargin 0x00
+DsINP 0x00
+RFI_mode 0x00
+UsNoiseBits 0x00
+XTSE 0x00 0x00 0X00 0X00 0x00 0x00 0X00 0X00
+
+DSL SMART PlannedParamsEval 0x00
+
+DSL DR Calibrate 0x03
+DSL DR Measure 0x00
+
+DSL DIAG ControlBits 0x00000000
+
+DSL DSL AVM EVENTS
+<hr>
+
+DSL event user_source_notify cnt 200
+	subevent dsl_status cnt 193
+	subevent dsl_get cnt 6
+	subevent dsl_set_arch cnt 1
+	subevent fiber_set_arch cnt 0
+	subevent default cnt 0
+DSL event powermanagment status cnt 2
+	subevent dsl_status cnt 2
+	subevent default cnt 0
+DSL event dsl_set cnt 2
+	subevent dsl_params_set cnt 1
+	subevent dsl_retrain_set cnt 0
+	subevent dsl_reset_minmax_snrbit_set cnt 0
+	subevent default cnt 1
+DSL event dsl_get_arch_kernel cnt 0
+DSL event dsl_get_arch cnt 52805
+DSL event fiber_get_arch cnt 0
+	subevent dsl_config_get_arch cnt 0
+	subevent dsl_dr_get_arch cnt 0
+	subevent dsl_diag_config_get_arch cnt 0
+	subevent dsl_psdtool_config_get_arch cnt 0
+	subevent dsl_get_interface_status cnt 1
+	subevent dsl_inventory_get_arch cnt 0
+	subevent default cnt 52804
+DSL event default cnt 0
+
+DSL state event / async shm unlock user_source_notify cnt 7
+	subevent dsl_connect_status cnt 7
+	subevent default cnt 0
+DSL state event / async shm unlock dsl_get_arch cnt 52805
+DSL state event / async shm unlock fiber_get_arch cnt 0
+DSL state event / async shm unlock dsl_get_arch_kernel cnt 0
+	subevent dsl_init_stat_get_arch cnt 2
+	subevent dsl_ghs_stat_get_arch cnt 3
+	subevent dsl_training_stat_get_arch cnt 2
+	subevent dsl_showtime_enter_stat_get_arch cnt 1
+	subevent dsl_full_stat_get_arch cnt 52785
+	subevent dsl_connect_status_get_arch cnt 11
+	subevent default cnt 1
+	subevent payload_or_port_err cnt 0
+	subevent header_err cnt 0
+DSL status event default cnt 0
+
+DSL TX event dsl_status cnt 193
+DSL TX event dsl_connect_status cnt 32
+DSL TX event dsl_get cnt 6
+	subevent dsl_params_get cnt 6
+DSL TX event dsl_set_arch cnt 52794
+	subevent dsl_config_arch_set cnt 0
+	subevent dsl_dr_set_arch cnt 0
+	subevent dsl_diag_config_set_arch cnt 0
+	subevent dsl_psdtool_config_set_arch cnt 0
+	subevent dsl_retrain_set_arch cnt 0
+	subevent dsl_inventory_set_arch cnt 1
+	subevent dsl_init_stat_trigger_arch cnt 2
+	subevent dsl_ghs_stat_trigger_arch cnt 3
+	subevent dsl_training_stat_trigger_arch cnt 2
+	subevent dsl_showtime_enter_stat_trigger_arch cnt 1
+	subevent dsl_full_stat_trigger_arch cnt 52785
+
+DSL MANAGER SCHEDULER
+<hr>
+
+sched push tries cnt 52793
+sched push fail interface not ready cnt 0
+sched push fail sched full cnt 0
+sched push fail malloc cnt 0
+sched push success cnt 52793
+sched process unknown type cnt 0
+sched process unknown subtype cnt 0
+sched process unknown state cnt 0
+sched process dropped task cnt 0
+sched pull tries cnt 52793
+sched pull sched empty cnt 0
+sched pull fail invalid data cnt 0
+sched pull fail unexpected sched to pull cnt 0
+sched pull success cnt 52793
+sched flush cnt 0
+sched max allocated entries 2
+
+sched curr allocated entries 0
+sched curr stack top (nil)
+sched curr running elt: state 0, delay 0, port_state 6, type 0, subtype 5, port_num 0, prev (nil), next (nil)
+
+DSL DR STATS
+<hr>
+
+DSL DR port 0 internal status (ui_check_cable_connected) 0x00000004
+DSL DR busy reject cnt 0
+DSL DR calibration try cnt 0
+DSL DR measurement try cnt 0
+DSL DR measurement failed no calib cnt 0
+
+DSL ERROR COUNTERS STATS
+<hr>
+
+Suspicious US/DS FEC: 0/0 US/DS CRC: 52778/0 US/DS ES: 52781/0 US/DS SES: 52781/0
+Periodic current index port 0: 3
+Periodic non ordered US FEC port 0: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+Periodic non ordered DS FEC port 0: 860391, 860391, 860391, 860628, 860361, 860361, 860390, 860390, 860390, 860390, 860390, 860391, 860391, 860391, 860391, 
+Periodic non ordered US CRC port 0: 2218597420, 2218312920, 2218028420, 2217743920, 2221726920, 2221442420, 2221157920, 2220873420, 2220588920, 2220304420, 2220019920, 2219735420, 2219450920, 2219166420, 2218881920, 
+Periodic non ordered DS CRC port 0: 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 
+Periodic non ordered US ES port 0: 266730328, 266653728, 266577128, 266500528, 267572928, 267496328, 267419728, 267343128, 267266528, 267189928, 267113328, 267036728, 266960128, 266883528, 266806928, 
+Periodic non ordered DS ES port 0: 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 
+Periodic non ordered US SES port 0: 3309469114, 3309450374, 3309431634, 3309412894, 3309675254, 3309656514, 3309637774, 3309619034, 3309600294, 3309581554, 3309562814, 3309544074, 3309525334, 3309506594, 3309487854, 
+Periodic non ordered DS SES port 0: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+
+LTS valid calendar time 1
+DSL LONG TIME STATS
+<hr>
+
+LTS valid calendar time 1
+LTS current wday 3
+LTS current hour 12
+LTS sync loss events cnt 0
+LTS sw retrain events cnt 0
+LTS calendar events cnt 52594
+LTS state events cnt 8
+LTS showtime timer events cnt 52593
+
+LTS port 0 non ordered noiseMarginMin_ds: 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 
+LTS port 0 non ordered noiseMarginMin_us: 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 
+LTS port 0 non ordered crc_ds: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 
+LTS port 0 non ordered resync: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+LTS port 0 non ordered crc_us: 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4279319796, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 4277897296, 
+#### END SECTION DSLManager_admin_stats
+
+
+#### BEGIN SECTION DSLManager_bonding_stats
+DSL Bonded Stats
+<hr>
+
+Bonded Training State: showtime
+Bonded Transfer Mode: ATM
+Bonding Status: off
+Bonded Downstream Rate: 14741 kBits/s
+Bonded Upstream Rate: 1149 kBits/s
+Bonded Downstream Bonding Corr Rate: 0 kBits/s
+Bonded Upstream Bonding Corr Rate: 0 kBits/s
+Bonded Upstream Vect Corr Rate: 0 kBits/s
+Bonded Downstream RTX ETR Corr Rate: 0 kBits/s
+Bonded Upstream RTX ETR Corr Rate: 0 kBits/s
+
+DSL PORT INDEPENDENT
+<hr>
+
+Downstream Booked Max Rate: 0 kBits/s
+Upstream Booked Max Rate: 0 kBits/s
+Overhead Booked Max Rate: 15 %
+Arch Not Supported Features: 0x00000000
+
+#### END SECTION DSLManager_bonding_stats
+
+#### BEGIN SECTION DSLManager_port_1_1
+DSL Overview
+<hr>
+
+DSP FW Version: 1.180.3.17
+Training State: showtime
+State reached for: 3155521 secs
+Best Training State: showtime
+Estimated loop length: -1
+Fast Pll Setting: unknown
+Last different PHY reinit reasons: 0x09030041 0x00000000 0x00000000 0x00000000 0x00000000
+Trained Mode: ADSL 2+ (ITU G.992.5) Annex B
+VDSL2 Long Reach Status: off
+Showtime reached for: 3155521 secs
+Downstream Rate: 14741 kBits/s
+Upstream Rate: 1149 kBits/s
+
+ATUC Vendor ID: Broadcom
+ATUC Vendor Info: 10.7.119 (163.247)
+ATUC Inventory Vendor: Unknown
+ATUC Inventory VendorID: B5004244434D0000
+ATUC Inventory VendorID string: � BDCM  
+ATUC Inventory VersionNumber: 7631302E30372E313139202020202000
+ATUC Inventory VersionNumber string: v10.07.119      
+ATUC Inventory SerialNumber: 0000000000000000000000000000000000000000000000000000000000000000
+ATUC Inventory SerialNumber string:                                 
+ATUC Inventory VceMacAddress: 00:00:00:SECRET
+
+DSL
+---
+
+DS Max Rate: 18144
+DS Min Rate: 224
+DS Attainable: 14741
+DS Delay: 8
+DS INP: 2.1
+DS Trellis: 16
+DS Bitswap: 1
+DS Bitswap Cnt: 246
+DS Margin (dB): 6
+DS Margin per Band (0.1dB): 0
+DS Attenuation (dB): 19
+DS Attenuation per Band (0.1dB): 0
+DS Powercutback: 0
+DS SRA: 0
+DS SRA Cnt: 0
+DS ES: 68
+DS SES: 0
+DS total CRC: 80
+DS total FEC: 860628
+DS CRC per Minute (0.01): 0
+DS FEC per Minute (0.01): 1636
+DS CRC 15 Minutes: 0
+DS FEC 15 Minutes: 304
+DS RTX active: 0
+DS RTX used: RTX not in use, not supported by the XTU-R
+DS RTX intra DTU ilv active: 0
+DS RTX INP against REIN: 0
+DS RTX expected throughput (kbit/s): 0
+DS RTX min error free throughput (kbit/s): 0
+DS RTX uncorrected DTUs: 0
+DS RTX corrected DTUs: 0
+DS RTX retransmitted DTUs: 0
+DS RTX Uncorrected per Minute (0.01): 0
+DS RTX Corrected per Minute (0.01): 0
+DS RTX Uncorrected 15 Minutes: 0
+DS RTX Corrected 15 Minutes: 0
+
+US Max Rate: 1152
+US Min Rate: 224
+US Attainable: 1297
+US Delay: 0
+US INP: 0.0
+US Trellis: 128
+US Bitswap: 1
+US Bitswap Cnt: 13
+US Margin (dB): 11
+US Margin per Band(0.1dB): 0
+US Attenuation (dB): 12
+US Attenuation per Band (0.1dB): 0
+US Powercutback: 0
+US SRA: 0
+US SRA Cnt: 0
+US ES: 266500528
+US SES: 3309412894
+US total CRC: 2217743920
+US total FEC: 0
+US CRC per Minute: 51928
+US FEC per Minute: 0
+US CRC 15 Minutes: 4290699796
+US FEC 15 Minutes: 0
+US RTX active: 0
+US RTX used: RTX not in use, RTX_MODE = FORBIDDEN
+US RTX intra DTU ilv active: 0
+US RTX INP against REIN: 0
+US RTX expected throughput (kbit/s): 0
+US RTX min error free throughput (kbit/s): 0
+US RTX uncorrected DTUs: 0
+US RTX corrected DTUs: 0
+US RTX retransmitted DTUs: 0
+US RTX Uncorrected per Minute (0.01): 0
+US RTX Corrected per Minute (0.01): 0
+US RTX Uncorrected 15 Minutes: 0
+US RTX Corrected 15 Minutes: 0
+
+G.Hs Toneset: B43
+PSD Submode Mask: 
+L2: 0
+L2_act: 0
+
+VDSL2 Bandplan: 0
+VDSL2 Profile: n.a.
+VDSL2 US0 Type: 0
+VDSL2 AELE mode: 0
+kl0: 0
+kl0 per band: 0,0,0,0,0
+UPBO Param a: 0,0,0,0,0
+UPBO Param b: 0,0,0,0,0
+VDSL2 US GVECT: 0
+VDSL2 DS GVECT: 0
+
+DSL Spectrum
+<hr>
+
+Pilot Array: 304
+
+BAT Num Groups: 512
+BAT Bins per Group: 1
+Bits Array: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,12,12,12,13,13,13,13,13,13,14,14,14,14,13,13,13,12,12,12,11,11,10,9,9,0,0,0,0,0,0,14,14,14,13,13,14,13,14,14,14,14,14,14,14,14,14,12,14,13,13,14,14,14,14,14,14,13,13,12,13,12,12,13,12,12,12,13,12,13,12,12,13,12,13,12,13,13,12,13,13,13,13,13,13,13,12,13,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,11,11,12,11,11,11,11,11,12,11,11,11,12,12,12,12,11,11,12,12,11,11,12,12,11,12,11,11,12,12,12,12,11,11,11,11,12,11,12,11,11,12,10,11,11,11,10,11,11,12,11,11,11,11,11,10,10,10,10,11,10,11,10,11,10,10,11,10,10,10,10,10,11,11,11,10,11,11,10,10,10,11,10,10,10,10,11,11,10,11,10,10,11,11,11,10,11,10,11,10,11,10,10,10,10,10,10,10,10,10,10,11,10,11,10,11,10,10,11,10,10,10,10,10,10,10,11,10,11,11,10,11,11,10,10,10,10,10,10,10,10,10,10,11,10,10,10,10,10,10,11,11,10,11,11,10,10,10,10,10,10,10,10,10,10,0,10,10,10,10,11,10,11,10,10,10,10,10,11,11,10,10,10,10,10,10,10,10,10,11,10,10,11,10,10,10,10,10,10,10,10,10,10,9,10,9,10,9,10,9,9,9,9,9,9,10,9,9,9,9,9,9,9,9,9,10,9,9,9,9,9,10,9,10,9,9,9,9,9,9,9,9,9,10,10,9,9,9,9,9,9,9,10,10,9,10,10,9,9,9,9,9,10,9,10,10,10,10,9,10,9,10,10,9,9,10,9,10,9,9,9,10,9,9,9,9,9,9,9,9,9,9,9,9,8,9,9,9,9,9,9,10,9,9,9,9,9,9,9,9,9,9,9,9,9,8,8,8,8,8,8,8,9,8,8,9,8,8,8,9,8,8,9,8,7,7,7,7,7,8,7,7,6,6,6,7,6,6,6,5,5,5,5,4,4,4,4,5,4,4,4,4,4,3,4,4,4,4,4,4,4,4,0
+Bits Min Array: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,12,12,12,12,12,13,13,13,13,13,13,13,13,13,13,12,12,12,12,11,11,10,9,9,0,0,0,0,0,0,12,13,13,13,13,13,13,13,13,13,13,13,13,12,13,13,12,13,13,13,13,13,12,13,13,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,11,12,11,12,12,12,12,12,12,12,11,12,12,11,11,11,11,11,12,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,10,11,11,11,11,11,10,10,10,10,10,10,10,10,10,10,10,10,10,11,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,9,10,10,9,10,10,10,9,10,10,9,10,9,10,10,10,10,9,10,10,10,10,9,10,10,10,10,10,10,10,10,10,9,9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,9,10,10,10,10,9,10,10,10,9,10,10,10,10,10,10,10,9,10,10,10,0,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,9,10,10,10,10,10,10,10,10,10,10,10,10,9,9,9,10,8,9,7,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,8,9,9,9,9,10,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,8,8,9,7,9,8,9,9,9,9,9,9,9,9,8,8,9,9,9,9,9,9,9,9,9,9,10,9,8,8,8,8,8,8,8,8,9,8,8,9,8,9,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,7,7,7,7,7,7,7,7,7,7,6,7,6,6,6,6,6,6,6,5,5,5,5,5,5,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,0
+Bits Max Array: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,12,12,13,13,13,13,13,14,14,14,14,14,14,14,13,13,13,13,12,12,11,11,10,9,0,0,0,0,0,0,15,14,15,15,15,15,14,15,15,15,15,15,15,15,14,15,14,15,15,14,14,14,14,14,14,14,14,14,14,14,13,13,14,13,14,14,14,13,13,13,14,14,13,13,13,14,14,12,13,13,13,13,13,14,13,13,14,13,13,13,13,13,13,13,13,13,13,13,13,13,12,12,13,12,13,12,12,13,12,12,13,13,13,12,11,13,11,13,13,13,12,12,12,13,12,13,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,11,12,12,12,12,12,11,12,12,11,12,11,12,11,12,11,12,11,11,11,12,11,11,11,11,12,12,11,11,11,12,12,11,11,11,11,11,11,12,12,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12,11,11,11,11,11,12,11,11,11,11,11,12,11,11,11,11,12,11,11,11,11,11,11,11,12,12,12,11,11,11,11,12,12,11,11,11,11,11,0,11,12,11,11,11,12,11,12,12,11,11,12,11,12,12,12,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,10,11,11,10,11,11,11,10,11,10,11,10,10,10,10,11,11,11,10,10,11,11,11,10,10,10,10,10,11,10,10,10,10,10,10,10,10,11,10,11,10,11,11,10,10,11,10,10,10,10,11,10,10,11,10,10,10,10,11,10,10,11,10,10,10,10,10,10,10,11,10,10,10,10,10,10,10,10,10,9,9,10,10,10,10,10,9,10,9,9,9,10,10,10,10,10,10,9,10,10,9,10,9,10,10,10,10,10,9,9,10,10,10,9,9,9,10,9,9,10,9,9,10,9,9,9,9,9,9,9,8,8,9,9,9,8,8,8,7,7,7,8,7,7,7,6,6,6,6,6,6,5,5,5,6,5,5,5,5,4,4,4,4,4,4,4,4,5,5,0
+Bits Sync Array: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,12,12,13,13,13,13,13,13,13,13,13,14,14,14,13,13,12,12,12,11,11,10,9,9,0,0,0,0,0,0,13,13,14,13,13,14,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,11,12,11,11,11,11,11,12,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,10,10,11,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,10,11,11,11,11,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,9,10,10,9,9,9,9,9,9,9,9,9,9,10,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,8,8,8,8,8,8,8,8,8,8,8,7,8,7,7,7,7,7,7,7,6,6,6,5,5,5,5,5,4,4,4,4,4,4,3,3,3,3,3,3,3,4,4,4,0
+
+Bits Array G.Fast US: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bits Min Array G.Fast US: 15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15
+Bits Max Array G.Fast US: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bits Sync Array G.Fast US: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+SNRT Num Groups: 512
+SNRT Bins per Group: 1
+SNR Array: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,98,98,98,98,98,98,98,98,98,98,98,98,98,98,98,96,96,96,96,96,96,94,94,94,94,94,94,92,92,94,92,92,92,92,92,92,92,92,92,92,90,90,90,90,90,90,92,90,90,90,90,88,88,90,90,90,88,88,88,88,88,88,88,88,88,88,86,88,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,84,86,86,84,84,84,84,84,84,84,84,82,84,84,82,84,84,82,82,82,84,82,80,82,82,82,82,82,82,82,80,82,82,82,82,82,82,82,82,82,82,82,82,82,82,82,80,82,80,80,80,80,80,80,80,80,80,80,80,78,78,78,80,78,78,78,78,78,80,78,78,78,78,78,78,76,78,78,78,78,78,78,76,76,76,76,76,78,76,78,78,78,76,76,76,76,78,76,76,78,78,76,76,76,76,78,76,76,76,76,76,78,78,78,76,78,78,78,76,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,76,78,76,78,78,76,78,78,78,78,78,78,78,78,78,78,78,80,80,80,80,78,80,80,78,78,78,78,78,78,76,78,78,78,78,78,78,78,78,78,78,78,76,76,76,78,76,76,76,76,76,76,76,76,76,76,76,74,76,74,74,74,74,74,76,76,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,74,72,74,74,72,72,74,72,72,72,72,72,72,72,72,72,72,72,72,72,74,72,72,72,70,72,72,70,70,72,70,72,70,72,70,70,70,70,70,70,70,70,68,70,70,70,70,70,72,70,70,70,70,70,70,70,70,70,70,68,70,70,70,70,68,68,68,68,68,68,70,68,68,68,68,68,68,68,68,68,68,68,68,66,66,66,68,66,66,66,66,64,64,64,64,64,62,62,62,60,60,58,58,58,56,56,56,54,52,52,52,50,48,48,46,46,44,42,42,42,42,40,40,40,42,42,42,42,42,40,42,42,44,46,46,0
+SNR Min Array: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,92,94,96,96,96,96,94,94,94,94,94,96,96,94,96,94,90,94,94,94,92,92,92,92,92,92,92,92,92,92,92,90,90,90,90,90,90,90,90,90,90,90,90,90,88,88,90,88,88,88,88,88,88,86,86,88,88,86,86,86,86,86,86,86,86,86,86,86,84,86,84,84,84,84,84,84,84,84,84,84,84,84,84,82,84,82,82,82,82,82,82,82,82,82,82,82,82,82,82,82,80,82,80,80,80,80,80,80,82,80,80,80,80,80,80,80,80,80,80,80,80,78,80,80,80,80,80,80,80,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,74,74,76,74,74,74,76,76,76,76,76,74,74,76,76,76,74,74,74,74,76,74,76,74,74,76,74,74,76,74,76,76,76,76,76,76,76,76,76,76,76,74,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,74,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,76,74,76,74,76,74,74,76,74,74,74,68,74,58,74,74,72,72,72,72,72,74,72,72,72,72,72,72,72,72,72,72,68,70,72,70,70,70,72,72,72,70,72,72,72,70,72,72,70,72,70,70,70,70,70,70,60,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,68,66,66,68,66,68,68,68,68,66,66,66,68,68,66,66,66,66,66,66,66,66,66,66,66,66,66,64,64,64,64,64,64,62,62,62,62,62,60,60,58,58,56,58,56,56,54,52,54,52,52,50,48,48,48,46,44,44,42,42,40,40,38,40,38,38,38,38,38,38,38,40,38,40,38,40,44,0
+SNR Max Array: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,106,106,106,106,106,106,106,106,104,104,104,104,106,104,104,104,102,104,104,102,102,102,102,102,102,102,102,100,100,100,100,98,100,100,100,100,100,100,98,98,98,98,98,98,98,98,98,98,96,96,96,96,96,96,96,96,98,96,96,96,94,94,96,96,94,94,94,94,94,94,94,94,94,94,92,94,94,94,94,94,94,92,92,92,92,92,92,92,90,90,90,90,92,92,92,90,92,92,92,92,90,92,92,92,90,90,90,90,90,88,90,88,90,90,90,90,90,90,88,88,88,88,88,88,88,88,88,88,88,88,88,86,88,86,86,88,88,86,86,86,86,86,86,86,86,86,86,86,86,84,86,86,86,84,86,86,84,86,84,86,84,84,84,84,84,84,84,84,84,84,84,84,84,84,86,84,84,84,84,86,84,84,82,84,84,84,84,84,84,84,86,84,84,84,84,84,84,84,86,84,84,84,86,86,84,86,84,84,84,86,84,84,84,84,84,84,86,84,84,84,84,84,84,84,86,86,84,86,84,84,84,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,82,84,82,82,82,82,82,82,82,82,82,82,80,80,80,82,80,82,80,80,82,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,80,78,80,80,80,80,80,78,80,78,78,80,80,80,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,76,78,76,76,76,76,76,76,78,78,76,76,76,76,76,76,76,76,76,78,76,78,76,76,76,76,76,76,74,76,76,76,76,76,74,76,74,74,74,74,74,74,74,74,74,74,74,72,72,72,74,72,72,70,70,70,70,70,70,68,68,68,66,66,66,64,64,64,62,62,60,60,58,58,56,56,54,54,54,52,52,50,50,50,48,48,50,50,48,50,50,50,50,50,50,54,0
+SNR Sync Array: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,100,100,100,98,98,100,100,98,98,96,96,98,98,98,96,96,94,96,96,96,94,94,94,94,94,96,94,94,92,94,92,92,92,94,92,92,92,92,92,92,92,92,90,90,90,90,90,90,90,90,90,90,90,88,90,90,90,88,88,88,88,88,90,90,88,88,88,86,88,88,88,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,82,84,84,82,82,84,82,84,82,82,84,82,82,82,80,82,82,84,82,82,82,80,80,80,80,80,80,80,82,80,80,80,80,80,80,78,80,78,80,80,78,78,78,78,78,78,78,80,78,78,78,78,80,78,78,76,76,78,76,78,76,76,76,78,78,78,78,78,76,76,78,78,78,78,76,76,78,78,78,78,78,76,78,78,78,76,76,78,76,76,78,78,78,78,78,78,78,80,78,78,76,78,78,78,78,78,78,78,78,76,78,76,78,78,78,78,78,78,78,78,78,80,78,78,78,78,78,78,78,78,80,80,80,78,78,78,80,80,78,80,78,78,78,78,78,78,78,78,78,78,78,78,78,78,78,76,78,76,78,76,76,78,78,76,76,76,76,76,76,76,76,76,76,76,74,74,74,76,74,76,74,74,74,74,74,74,74,72,72,72,72,72,72,72,74,74,72,74,74,72,74,74,72,72,72,72,72,74,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,72,70,70,70,70,70,70,72,70,72,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,68,68,68,70,68,70,68,68,68,68,68,68,66,68,68,66,68,68,66,66,66,66,66,66,64,64,64,64,64,64,62,62,62,60,60,58,60,60,58,56,56,56,54,54,52,52,50,50,48,48,46,46,44,44,44,42,42,42,42,42,42,42,42,44,44,46,44,46,0
+
+SNR Array G.Fast US: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SNR Min Array G.Fast US: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SNR Max Array G.Fast US: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SNR Sync Array G.Fast US: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+HLOG DS Array: -963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-963,-119,-118,-118,-118,-118,-117,-117,-117,-117,-117,-118,-118,-118,-118,-118,-118,-118,-119,-120,-121,-122,-122,-123,-124,-125,-125,-125,-126,-127,-127,-128,-128,-129,-129,-129,-130,-131,-132,-133,-133,-134,-135,-136,-136,-137,-138,-139,-139,-140,-140,-141,-141,-141,-142,-144,-145,-146,-146,-147,-147,-148,-148,-149,-150,-151,-152,-153,-153,-154,-154,-155,-155,-155,-156,-157,-157,-158,-159,-161,-161,-162,-162,-162,-162,-163,-163,-164,-164,-164,-165,-166,-166,-167,-167,-168,-168,-169,-169,-170,-170,-171,-171,-172,-172,-173,-173,-174,-175,-176,-176,-176,-176,-177,-177,-178,-178,-179,-179,-179,-180,-181,-181,-181,-181,-182,-182,-183,-184,-185,-185,-185,-185,-186,-187,-188,-189,-191,-191,-191,-191,-191,-191,-191,-191,-191,-191,-192,-192,-193,-193,-194,-194,-195,-195,-196,-196,-197,-197,-198,-198,-199,-200,-201,-201,-201,-201,-202,-202,-203,-203,-204,-204,-205,-205,-206,-207,-208,-208,-208,-208,-209,-209,-210,-211,-212,-212,-212,-212,-213,-213,-213,-213,-214,-214,-215,-216,-217,-217,-217,-217,-217,-218,-219,-220,-221,-221,-222,-222,-222,-222,-223,-223,-223,-224,-225,-225,-226,-226,-227,-227,-228,-228,-228,-228,-229,-229,-230,-231,-232,-232,-232,-232,-233,-233,-233,-233,-233,-233,-233,-233,-234,-235,-236,-237,-238,-238,-238,-238,-238,-238,-238,-238,-238,-238,-239,-240,-241,-241,-241,-241,-241,-241,-242,-242,-243,-244,-245,-245,-246,-246,-247,-247,-248,-248,-248,-248,-249,-249,-249,-249,-249,-250,-251,-251,-252,-252,-253,-252,-252,-253,-254,-255,-256,-256,-256,-256,-257,-257,-258,-258,-258,-258,-259,-259,-260,-260,-260,-260,-261,-261,-262,-262,-262,-262,-263,-263,-264,-264,-264,-264,-265,-266,-267,-267,-267,-267,-267,-267,-268,-268,-268,-268,-269,-270,-271,-271,-272,-272,-273,-272,-272,-272,-273,-274,-276,-276,-276,-277,-278,-277,-277,-277,-278,-279,-280,-280,-280,-281,-282,-282,-282,-283,-284,-284,-284,-284,-285,-286,-287,-287,-288,-288,-289,-289,-290,-291,-292,-293,-294,-294,-295,-295,-295,-296,-297,-298,-299,-300,-301,-302,-303,-304,-305,-305,-306,-307,-309,-309,-310,-311,-313,-313,-313,-314,-316,-317,-318,-319,-320,-321,-323,-325,-327,-327,-328,-330,-333,-334,-336,-338,-340,-341,-343,-345,-348,-349,-351,-354,-357,-360,-364,-365,-366,-369,-373,-378,-383,-385,-388,-389,-391,-394,-398,-400,-403,-405,-408,-408
+HLOG US Array: 60
+
+QLN Array: -1505,-1055,-1055,-1055,-1055,-1055,-1055,-1055,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1050,-1045,-1030,-1025,-1015,-1010,-1010,-1000,-1000,-1000,-990,-990,-985,-990,-990,-980,-985,-980,-970,-970,-970,-970,-965,-975,-975,-975,-980,-980,-990,-1060,-1070,-1075,-1080,-1075,-1075,-1075,-1075,-1070,-1065,-1060,-1065,-1060,-1035,-1055,-1065,-1060,-1065,-1055,-1055,-1040,-1060,-1060,-1055,-1045,-1045,-1045,-1040,-1050,-1055,-1055,-1060,-1045,-1050,-1050,-1045,-1040,-1045,-1045,-1040,-1040,-1045,-1035,-1045,-1050,-1045,-1040,-1045,-1045,-1040,-1050,-1050,-1040,-1045,-1045,-1040,-1040,-1040,-1045,-1045,-1050,-1040,-1045,-1045,-1040,-1040,-1045,-1050,-1045,-1045,-1045,-1050,-1045,-1045,-1050,-1040,-1050,-1045,-1040,-1045,-1040,-1045,-1050,-1045,-1045,-1040,-1055,-1045,-1045,-1045,-1045,-1045,-1045,-1040,-1045,-1045,-1045,-1050,-1045,-1040,-1045,-1050,-1045,-1045,-1050,-1045,-1040,-1050,-1050,-1050,-1045,-1045,-1050,-1045,-1045,-1040,-1045,-1055,-1045,-1045,-1045,-1045,-1045,-1050,-1045,-1040,-1050,-1045,-1045,-1040,-1045,-1055,-1040,-1040,-1040,-1040,-1045,-1040,-1045,-1045,-1050,-1045,-1045,-1050,-1045,-1045,-1040,-1040,-1045,-1045,-1040,-1040,-1040,-1035,-1040,-1045,-1040,-1040,-1045,-1045,-1040,-1040,-1040,-1050,-1045,-1040,-1045,-1040,-1045,-1045,-1045,-1040,-1040,-1045,-1050,-1050,-1050,-1045,-1055,-1045,-1050,-1050,-1055,-1050,-1050,-1050,-1050,-1050,-1060,-1055,-1060,-1055,-1055,-1060,-1060,-1055,-1045,-1055,-1060,-1060,-1060,-1060,-1065,-1065,-1065,-1065,-1065,-1065,-1070,-1065,-1070,-1060,-1060,-1065,-1070,-1070,-1065,-1070,-1070,-1065,-1070,-1070,-1070,-1070,-1075,-1070,-1075,-1075,-1075,-1075,-1075,-1080,-1080,-1080,-1075,-1080,-1085,-1085,-1085,-1090,-1085,-1085,-1090,-1090,-1085,-1090,-1090,-1100,-1100,-1105,-1105,-1100,-1100,-1105,-1100,-1100,-1105,-1100,-1100,-1115,-1105,-1105,-1105,-1110,-1110,-1110,-1105,-1110,-1120,-1115,-1115,-1115,-1115,-1120,-1125,-1115,-1115,-1125,-1120,-1125,-1120,-1120,-1120,-1125,-1120,-1120,-1120,-1130,-1130,-1125,-1130,-1130,-1130,-1125,-1130,-1125,-1130,-1130,-1135,-1135,-1130,-1140,-1130,-1135,-1140,-1140,-1140,-1145,-1140,-1145,-1145,-1150,-1150,-1150,-1155,-1155,-1160,-1150,-1160,-1150,-1150,-1150,-1150,-1155,-1155,-1155,-1160,-1155,-1150,-1155,-1160,-1160,-1155,-1160,-1160,-1155,-1155,-1155,-1160,-1160,-1155,-1160,-1155,-1165,-1155,-1160,-1165,-1160,-1160,-1155,-1155,-1160,-1155,-1160,-1165,-1160,-1160,-1160,-1160,-1160,-1165,-1165,-1165,-1165,-1165,-1160,-1170,-1170,-1170,-1165,-1175,-1165,-1170,-1165,-1170,-1165,-1175,-1180,-1180,-1175,-1175,-1180,-1175,-1170,-1175,-1175,-1175,-1175,-1175,-1175,-1180,-1180,-1175,-1175,-1175,-1175,-1180,-1180,-1175,-1190,-1185,-1180,-1180,-1180,-1180,-1175,-1175,-1175,-1180,-1180,-1180,-1175,-1170,-1175,-1170,-1170,-1170,-1165,-1165,-1165,-1160,-1165,-1155,-1155,-1150,-1150,-1140,-1135,-1140,-1135,-1135,-1130,-1125,-1130,-1120,-1115,-1120,-1120,-1120,-1120,-1120,-1130,-1135,-1135,-1145,-1150,-1150,-1160,-1165,-1175,-1180,-1190
+
+Detected RFI Array: 0,0,0,0
+
+US Bands: 28,63
+DS Bands: 64,511
+
+HLOG fit
+<hr>
+Parameter a (1/GHz^1/2): 0
+Parameter b (1/GHz): 0
+Fit deviation: 0
+Global deviation: 0
+
+Bridgetaps
+<hr>
+BT index: no bridge taps found.
+BT frequency (kHz): no bridge taps found.
+BT length (m): no bridge taps found.
+BT likelihood (%): no bridge taps found.
+BT severity (dB): no bridge taps found.
+BT loss DS (kbit/s): no bridge taps found.
+BT loss US (kbit/s): no bridge taps found.
+BT found dips: no bridge taps found.
+
+DSL 24 Hours Stats
+<hr>
+
+CurrentHour  : 12
+Resyncs      : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Host triggered Retrains: 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Minutes in Sync: 55,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60
+Best State   : 6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+Best Mode    : 6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+Ds Rate      : 14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741
+Us Rate      : 1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149,1149
+Ds Max Rate  : 18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144
+Us Max Rate  : 1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152,1152
+Ds Used Rate : 3,16,8,5,4,2300,2,2,3,5,17,10,1738,6,11,9,15,8,7,25,14,23,7,8
+Us Used Rate : 2,4,2,1,1,77,2,2,1,3,3,3,71,2,3,3,5,3,2,4,4,4,3,4
+Ds Bit Err Rate : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Us Bit Err Rate : 71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427,71427
+DS Min Margin: 6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+US Min Margin: 11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11
+Ds FEC       : 1324,888,924,375,376,363,400,274,923,684,621,305,363,1093,663,1424,829,604,1412,730,1315,406,2487,2309
+Us FEC       : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Ds CRC       : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,2
+Us CRC       : 4279319796,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296,4277897296
+Ds ES        : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1
+Us ES        : 4290754296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296,4290371296
+Ds SES       : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Us SES       : 4293936596,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896,4293842896
+Ds RTX corr  : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Us RTX corr  : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Ds RTX uncorr  : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Us RTX uncorr  : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+DSL 7 Day Stats
+<hr>
+
+Current Day           : 3
+Resyncs        (Total) : 0,0,0,0,0,0,0
+Host triggered Retrains (Total): 0,0,0,0,0,0,0
+Minutes in Sync (Total): 775,1440,1440,1440,1440,1440,1440
+Best State     (Max)   : 6,6,6,6,6,6,6
+Best Mode      (Max)   : 6,6,6,6,6,6,6
+Ds Rate        (Min)   : 14741,14741,14741,14741,14741,14741,14741
+Us Rate        (Min)   : 1149,1149,1149,1149,1149,1149,1149
+Ds Max Rate    (Min)   : 18144,18144,18144,18144,18144,18144,18144
+Us Max Rate    (Min)   : 1152,1152,1152,1152,1152,1152,1152
+Ds Used Rate   (Avg)   : 316,224,144,266,977,303,229
+Us Used Rate   (Avg)   : 13,10,8,14,34,15,10
+Ds Bit Err Rate (Avg)  : 0,0,0,0,0,0,0
+Us Bit Err Rate (Avg)  : 71427,71427,71427,71427,71427,71427,71427
+Ds Min Margin  (Avg)   : 6,6,6,6,6,6,6
+Us Min Margin  (Avg)   : 11,11,11,11,11,11,11
+Ds FEC         (Total)   : 7820,22836,21214,14581,26297,20400,21025
+Us FEC         (Total)   : 0,0,0,0,0,0,0
+Ds CRC         (Total)   : 0,4,4,1,3,0,0
+Us CRC         (Total)   : 4074479796,3885287296,3885287296,3885287296,3885287296,3885287296,3885287296
+Ds ES          (Total)   : 0,3,2,1,3,0,0
+Us ES          (Total)   : 4235602296,4184663296,4184663296,4184663296,4184663296,4184663296,4184663296
+Ds SES         (Total)   : 0,0,0,0,0,0,0
+Us SES         (Total)   : 4280443796,4267981696,4267981696,4267981696,4267981696,4267981696,4267981696
+Ds RTX corr    (Total)   : 0,0,0,0,0,0,0
+Us RTX corr    (Total)   : 0,0,0,0,0,0,0
+Ds RTX uncorr  (Total)   : 0,0,0,0,0,0,0
+Us RTX uncorr  (Total)   : 0,0,0,0,0,0,0
+
+DSL 7 Day per Hour Stats
+<hr>
+
+Current Day                : 3
+CurrentHour                : 12
+Ds Max Rate (kbit/s)       : 18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144,18144
+Ds Att Rate (kbit/s)       : 14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741
+Ds Con Rate (kbit/s)       : 14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741,14741
+Ds Used Rate (kbit/s)      : 3,16,8,5,4,2300,2,2,3,5,17,10,1738,6,11,9,15,8,7,25,14,23,7,8,24,37,20,2,3,3879,2,10,20,235,969,34,14,23,14,12,12,8,12,55,73,14,38,13,16,774,22,10,8,2290,8,11,8,9,19,8,12,13,1864,13,28,15,12,56,26,13,12,15,16,25,13,12,299,3877,18,12,8,17,9,10,17,12,17,11,20,15,10,11,62,72,13,12,13,13,11,27,8880,13086,883,5,9,25,189,32,20,5,18,19,10,7,7,292,9,16,21,595,261,793,3,10,4,3869,2,6,2,1324,7,2,4,5,4,5,17,2,2,2,4,18,773,5,8,20,10,4,6,4595,2,6,6,2,3,9,5,3,3,7,3,5,732,11,3,5,19,14
+Ds Bit Err Thrpt ( bit/s)  : 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+DSL SMART
+<hr>
+
+Expected available: 1
+US Expected Analysis: 0
+US Expected Con Rate: 0
+US Expected Margin: 0
+DS Expected Analysis: 0
+DS Expected Con Rate: 0
+DS Expected Margin: 0
+DS Expected INP Act: 0
+DS Expected Delay: 0
+
+DSL DPM
+<hr>
+
+SNR Max-Min Peak: 1470563 Hz (group index 340 plc_inband 0) val/weigth 24/752
+SNR Max-Min Peak: 1656000 Hz (group index 383 plc_inband 0) val/weigth 20/728
+SNR Max-Min Peak: 280313 Hz (group index 64 plc_inband 0) val/weigth 14/392
+SNR Max-Min Peak: 720188 Hz (group index 166 plc_inband 0) val/weigth 12/734
+SNR Max-Min Peak: 1099688 Hz (group index 254 plc_inband 0) val/weigth 12/714
+SNR Max-Min Peak: 1884563 Hz (group index 436 plc_inband 0) val/weigth 12/692
+SNR Max-Min Peak: 2057063 Hz (group index 476 plc_inband 2) val/weigth 12/726
+SNR Max-Min Peak: 470063 Hz (group index 108 plc_inband 0) val/weigth 10/744
+
+DSL DR
+<hr>
+
+Calibrate Array Dump: factory defaults if available
+
+Measure Array Dump: not issued yet
+
+#### END SECTION DSLManager_port_1_1
+</pre></div>
+<p>Same device, just ask the training state:
+</p>
+<pre>root@fritz1:/var/mod/root# dsl_monitor --supportdata 'Training State'
+
+Training State: showtime
+</pre>
+<p>When dsl_monitor is launched in daemon mode it creates 2 pipes in <code>/var/dsl/pipe</code> for its client:
+</p>
+<pre>root@fritz1:/var/mod/root# <a href="../../wiki/ls" class="mw-redirect" title="ls">ls</a> -l /var/dsl/pipe
+...
+prwxr-xr-x    1 root     root             0 May  4 14:28 <a href="../../w/index.php?title=dslmanager.ack&amp;action=edit&amp;redlink=1" class="new" title="dslmanager.ack (page does not exist)">dslmanager.ack</a>|
+prwxr-xr-x    1 root     root             0 May  4 14:28 <a href="../../w/index.php?title=dslmanager.cmd&amp;action=edit&amp;redlink=1" class="new" title="dslmanager.cmd (page does not exist)">dslmanager.cmd</a>|
+</pre>
+<p><a href="../../w/index.php?title=dslmanager.cmd&amp;action=edit&amp;redlink=1" class="new" title="dslmanager.cmd (page does not exist)">dslmanager.cmd</a> is to send a command and <a href="../../w/index.php?title=dslmanager.ack&amp;action=edit&amp;redlink=1" class="new" title="dslmanager.ack (page does not exist)">dslmanager.ack</a> to receive the response.<br>
+The above example sends <code>supportdata/Training State</code> to <a href="../../w/index.php?title=dslmanager.cmd&amp;action=edit&amp;redlink=1" class="new" title="dslmanager.cmd (page does not exist)">dslmanager.cmd</a> and prints the response of <a href="../../w/index.php?title=dslmanager.ack&amp;action=edit&amp;redlink=1" class="new" title="dslmanager.ack (page does not exist)">dslmanager.ack</a>.
+</p><p>dsl_monitor in daemon mode creates a log in <code>/var/log/<a href="../../w/index.php?title=dsl_monitor.txt&amp;action=edit&amp;redlink=1" class="new" title="dsl monitor.txt (page does not exist)">dsl_monitor.txt</a></code>:
+</p>
+<pre>root@fritz1:/var/mod/root# <a href="../../wiki/cat" class="mw-redirect" title="cat">cat</a> /var/log/<a href="../../w/index.php?title=dsl_monitor.txt&amp;action=edit&amp;redlink=1" class="new" title="dsl monitor.txt (page does not exist)">dsl_monitor.txt</a>
+
+[1970-00-01T01:00:27] [COMMON][INFO]started..
+[1970-00-01T01:00:27] [COMMON][INFO]DSL STARTUP SCRIPT is set to: /etc/init.d/E40-dsl
+[1970-00-01T01:00:27] [COMMON][INFO]DSL SHUTDOWN SCRIPT is set to: /etc/init.d/e40-dsl
+[1970-00-01T01:00:27] [COMMON][INFO]Daemon is not running
+[1970-00-01T01:00:27] [COMMON][INFO]Start deamon now
+[1970-00-01T01:00:27] [COMMON][INFO]Start as daemon
+[1970-00-01T01:00:27] [COMMON][INFO]register watchdog
+[1970-00-01T01:00:27] [COMMON][INFO]into arch_vrx_init
+[1970-00-01T01:00:29] [COMMON][INFO]DSL ARCH INTERFACE READY!
+[1970-00-01T01:00:29] [COMMON][INFO]arch_interface_ready set to 1
+[1970-00-01T01:00:32] [COMMON][WARN]dsl_mgr_check_dsl_dr_set_required: dsl dr set not required
+[1970-00-01T01:00:32] [COMMON][WARN]dsl_mgr_check_dsl_smart_set_required: dsl smart set not required
+[1970-00-01T01:00:32] [COMMON][WARN]dsl_mgr_check_params_set_required: dsl params set not required
+[1970-00-01T01:00:32] [COMMON][INFO]../../src/dsl_manager.c 1192: unknown dsl_set.substatus 3
+
+[2022-04-04T12:54:22] [COMMON][INFO]started..
+[2022-04-04T12:54:22] [COMMON][INFO]DSL STARTUP SCRIPT is set to: /etc/init.d/E40-dsl
+[2022-04-04T12:54:22] [COMMON][INFO]DSL SHUTDOWN SCRIPT is set to: /etc/init.d/e40-dsl
+[2022-04-04T12:54:22] [COMMON][INFO]program terminate not running as a daemon
+</pre>
+<p>The entries dated 1970 are the daemon startup before the system time was set, the 2022 entries are one client access.<br>
+The commands sent by the client and the response are not logged, just the client access.
+</p><p><b>DSL ARCH interface:</b>
+</p><p>dsl_monitor contains DSL frontend architecture specific glue code, which consists of a user and a kernel interface.
+</p><p><b>VR9</b>
+</p>
+<ul><li>/dev/mei_vr9</li>
+<li>/proc/eth/dsl_rx_bytes, dsl_tx_bytes, dsl_rx_pdus, dsl_tx_pdus</li></ul><pre>root@fritz3:/var/mod/root# dsl_monitor --supportdata all | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> ARCH
+
+DSL ARCH user interface ready: 1
+DSL ARCH kernel interface ready: 0
+DSL ARCH interface ready: 1
+DSL ARCH port 0 VDSL2 profiles supported: 0xff000000
+DSL ARCH port 0 G.Fast profiles supported: 0x00000000
+</pre>
+<p><b>VRX</b>
+</p>
+<ul><li>/dev/mei_cpe/0</li>
+<li>/proc/driver/ltq_vrx318/dsl_rx_bytes, dsl_tx_bytes, /dsl_rx_pdus, dsl_tx_pdus</li>
+<li>/proc/driver/vrx518/dsl_rx_bytes, dsl_tx_bytes, /dsl_rx_pdus, dsl_tx_pdus</li>
+<li>/proc/bus/pci/devices/ - filter for '^([[:alnum:]]+[[:space:]]+){3}([[:alnum:]]+).*vrx518$'</li>
+<li>/dev/mem</li></ul><pre>root@fritz1:/var/mod/root# dsl_monitor --supportdata all | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> ARCH
+
+DSL ARCH user interface ready: 1
+DSL ARCH kernel interface ready: 0
+DSL ARCH interface ready: 1
+DSL ARCH port 0 VDSL2 profiles supported: 0x000001ff
+DSL ARCH port 0 G.Fast profiles supported: 0x00000000
+</pre>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Events">Events</span></h2> </span>
+<p>Daily updated index of <a href="../../wiki/AVM-Events" title="AVM-Events">AVM-Events</a> and <a href="../../wiki/AVMIPC-Datastore" title="AVMIPC-Datastore">AVMIPC-Datastore</a> nodes affecting this command. Last update: 2023-01-26 06:35 GMT.<br>
+The owners of <a href="../../wiki/Event-Sinks" title="Event-Sinks">Event-Sinks</a> and <a href="../../wiki/Event-Sources" title="Event-Sources">Event-Sources</a> are manual research, which may be incomplete or even wrong.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br>
+A <code>**</code> in the <code>Mod</code> column marks info from <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a> probes, which by their nature will stay way more incomplete.<br>
+A <code>-</code> in the <code>Mod</code> column marks manual research, the <code>Firmware</code> then shows where the item occurs, not the <code>Relation</code>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td><b><a href="../../wiki/Event-Sink" class="mw-redirect" title="Event-Sink">Sink</a></b>
+</td>
+<td style="text-align:center;">evsink
+</td>
+<td><b><a href="../../wiki/Property:dsl_manager_(evsink)" title="Property:dsl manager (evsink)">dsl_manager</a></b> (evsink)
+</td>
+<td style="text-align:center;">30*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/Event-Sink" class="mw-redirect" title="Event-Sink">Event-Sink</a> of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_get_arch" title="Property:dsl get arch">dsl_get_arch</a></b>
+</td>
+<td style="text-align:center;">30*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> frontend architecture details
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_get_arch_kernel" title="Property:dsl get arch kernel">dsl_get_arch_kernel</a></b>
+</td>
+<td style="text-align:center;">8*
+</td>
+<td style="text-align:center;">6.30 - 6.55
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend kernel details
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_set" title="Property:dsl set">dsl_set</a></b>
+</td>
+<td style="text-align:center;">30*
+</td>
+<td style="text-align:center;">6.30 - <b>7.39</b>
+</td>
+<td>Set <a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> frontend config
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:powermanagment_status_(event)" title="Property:powermanagment status (event)">powermanagment_status</a></b> (event)
+</td>
+<td style="text-align:center;">28*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> power saving status
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:user_source_notify" title="Property:user source notify">user_source_notify</a></b>
+</td>
+<td style="text-align:center;">30*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/Event-Sink" class="mw-redirect" title="Event-Sink">Sink</a></b>
+</td>
+<td style="text-align:center;">evsink
+</td>
+<td><b><a href="../../wiki/Property:dsl_manager_stat_(evsink)" title="Property:dsl manager stat (evsink)">dsl_manager_stat</a></b> (evsink)
+</td>
+<td style="text-align:center;">29*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/Event-Sink" class="mw-redirect" title="Event-Sink">Event-Sink</a> of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_get_arch" title="Property:dsl get arch">dsl_get_arch</a></b>
+</td>
+<td style="text-align:center;">29*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> frontend architecture details
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:user_source_notify" title="Property:user source notify">user_source_notify</a></b>
+</td>
+<td style="text-align:center;">21*
+</td>
+<td style="text-align:center;">6.90 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/Event-Source" class="mw-redirect" title="Event-Source">Source</a></b>
+</td>
+<td style="text-align:center;">evsrc
+</td>
+<td><b><a href="../../wiki/Property:dsl_manager_(evsrc)" title="Property:dsl manager (evsrc)">dsl_manager</a></b> (evsrc)
+</td>
+<td style="text-align:center;">30*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/Event-Source" class="mw-redirect" title="Event-Source">Event-Source</a> of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Sends
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_connect_status" title="Property:dsl connect status">dsl_connect_status</a></b>
+</td>
+<td style="text-align:center;">15*
+</td>
+<td style="text-align:center;">6.30 - 6.87
+</td>
+<td><a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> modem sync changes
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Sends
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_get" title="Property:dsl get">dsl_get</a></b>
+</td>
+<td style="text-align:center;">30*
+</td>
+<td style="text-align:center;">6.30 - <b>7.31</b>
+</td>
+<td><a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> frontend details
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Sends
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_set_arch" title="Property:dsl set arch">dsl_set_arch</a></b>
+</td>
+<td style="text-align:center;">30*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td>Set <a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> frontend architecture config
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Sends
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_status" title="Property:dsl status">dsl_status</a></b>
+</td>
+<td style="text-align:center;">30*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> modem sync details
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/Event-Source" class="mw-redirect" title="Event-Source">Source</a></b>
+</td>
+<td style="text-align:center;">evsrc
+</td>
+<td><b><a href="../../wiki/Property:dsl_manager_stat_(evsrc)" title="Property:dsl manager stat (evsrc)">dsl_manager_stat</a></b> (evsrc)
+</td>
+<td style="text-align:center;">22*
+</td>
+<td style="text-align:center;">6.90 - <b>7.31</b>
+</td>
+<td><a href="../../wiki/Event-Source" class="mw-redirect" title="Event-Source">Event-Source</a> of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Sends
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="../../wiki/Property:dsl_connect_status" title="Property:dsl connect status">dsl_connect_status</a></b>
+</td>
+<td style="text-align:center;">22*
+</td>
+<td style="text-align:center;">6.90 - <b>7.31</b>
+</td>
+<td><a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> modem sync changes
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/AVMIPC-Endpoint" class="mw-redirect" title="AVMIPC-Endpoint">Endpoint</a></b>
+</td>
+<td style="text-align:center;">sock
+</td>
+<td><b><a href="../../wiki/Property:me_dsl_mgr_diagnose_tr69.ctl" title="Property:me dsl mgr diagnose tr69.ctl">me_dsl_mgr_diagnose_tr69.ctl</a></b>
+</td>
+<td style="text-align:center;">20*
+</td>
+<td style="text-align:center;">6.85 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/avmipc" class="mw-redirect" title="avmipc">avmipc</a> endpoint of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Listens to
+</td>
+<td style="text-align:center;">avmipc
+</td>
+<td><b><a href="../../wiki/Property:AVM_DSL_DIAG_TR69_CTRL" title="Property:AVM DSL DIAG TR69 CTRL">AVM_DSL_DIAG_TR69_CTRL</a></b>
+</td>
+<td style="text-align:center;">10**
+</td>
+<td style="text-align:center;">7.12 - <b>7.51</b>
+</td>
+<td>Trigger event requesting <a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> modem diagnosis.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/AVMIPC-Endpoint" class="mw-redirect" title="AVMIPC-Endpoint">Endpoint</a></b>
+</td>
+<td style="text-align:center;">sock
+</td>
+<td><b><a href="../../wiki/Property:me_dsl_monitor.ctl" title="Property:me dsl monitor.ctl">me_dsl_monitor.ctl</a></b>
+</td>
+<td style="text-align:center;">5*
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/avmipc" class="mw-redirect" title="avmipc">avmipc</a> endpoint of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Listens to
+</td>
+<td style="text-align:center;">avmipc
+</td>
+<td><b><a href="../../wiki/Property:@" title="Property:@">@</a></b>
+</td>
+<td style="text-align:center;">5**
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Special event for listeners of nameless private messages.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Listens to
+</td>
+<td style="text-align:center;">avmipc
+</td>
+<td><b><a href="../../wiki/Property:BBPD_EVENT_DSL_RESET_MINMAX_SNRBIT" title="Property:BBPD EVENT DSL RESET MINMAX SNRBIT">BBPD_EVENT_DSL_RESET_MINMAX_SNRBIT</a></b>
+</td>
+<td style="text-align:center;">5**
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Trigger event requesting reset of the <a href="../../w/index.php?title=SNR&amp;action=edit&amp;redlink=1" class="new" title="SNR (page does not exist)">SNR</a> min / max recording.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Listens to
+</td>
+<td style="text-align:center;">avmipc
+</td>
+<td><b><a href="../../wiki/Property:BBPD_EVENT_DSL_RETRAIN" title="Property:BBPD EVENT DSL RETRAIN">BBPD_EVENT_DSL_RETRAIN</a></b>
+</td>
+<td style="text-align:center;">5**
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Trigger event requesting <a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> modem retraining / resync.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Listens to
+</td>
+<td style="text-align:center;">avmipc
+</td>
+<td><b><a href="../../wiki/Property:BBPD_STATE_PARAMS_DSL" title="Property:BBPD STATE PARAMS DSL">BBPD_STATE_PARAMS_DSL</a></b>
+</td>
+<td style="text-align:center;">5**
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>State of the <a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend in <a href="../../w/index.php?title=JSON&amp;action=edit&amp;redlink=1" class="new" title="JSON (page does not exist)">JSON</a> format.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Listens to
+</td>
+<td style="text-align:center;">avmipc
+</td>
+<td><b><a href="../../wiki/Property:BBPD_STATE_PARAMS_FIBER" title="Property:BBPD STATE PARAMS FIBER">BBPD_STATE_PARAMS_FIBER</a></b>
+</td>
+<td style="text-align:center;">5**
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>State of the <a href="../../w/index.php?title=Fiber&amp;action=edit&amp;redlink=1" class="new" title="Fiber (page does not exist)">Fiber</a> frontend in <a href="../../w/index.php?title=JSON&amp;action=edit&amp;redlink=1" class="new" title="JSON (page does not exist)">JSON</a> format.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Listens to
+</td>
+<td style="text-align:center;">avmipc
+</td>
+<td><b><a href="../../wiki/Property:BBPD_STATE_PARAMS_SFP" title="Property:BBPD STATE PARAMS SFP">BBPD_STATE_PARAMS_SFP</a></b>
+</td>
+<td style="text-align:center;">5**
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>State of the currently plugged in <a href="../../w/index.php?title=SFP&amp;action=edit&amp;redlink=1" class="new" title="SFP (page does not exist)">SFP</a> module in <a href="../../w/index.php?title=JSON&amp;action=edit&amp;redlink=1" class="new" title="JSON (page does not exist)">JSON</a> format.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/AVMIPC-Endpoint" class="mw-redirect" title="AVMIPC-Endpoint">Endpoint</a></b>
+</td>
+<td style="text-align:center;">sock
+</td>
+<td><b><a href="../../wiki/Property:me_dsl_monitor_stat.ctl" title="Property:me dsl monitor stat.ctl">me_dsl_monitor_stat.ctl</a></b>
+</td>
+<td style="text-align:center;">5*
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/avmipc" class="mw-redirect" title="avmipc">avmipc</a> endpoint of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">26 event relations for this command
+</th></tr></tbody></table><p><b><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> event and subevent statistics:</b> - filtered for non zero counters - fw 7.29
+</p>
+<pre>root@fritz1:/var/mod/root# dsl_monitor --supportdata all | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> event | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> -v  ' 0$'
+
+DSL avm_event_handle: 9
+DSL avm_event_stat_handle: 14
+
+DSL event <a href="../../wiki/user_source_notify" class="mw-redirect" title="user source notify">user_source_notify</a> cnt 60
+	subevent dsl_status cnt 58
+	subevent dsl_get cnt 1
+	subevent dsl_set_arch cnt 1
+
+DSL event <a href="../../wiki/powermanagment_status" title="powermanagment status">powermanagment_status</a> cnt 2
+	subevent dsl_status cnt 2
+
+DSL event <a href="../../wiki/dsl_set" class="mw-redirect" title="dsl set">dsl_set</a> cnt 2
+	subevent dsl_params_set cnt 1
+	subevent default cnt 1
+
+DSL event <a href="../../wiki/dsl_get_arch" class="mw-redirect" title="dsl get arch">dsl_get_arch</a> cnt 946
+	subevent dsl_get_interface_status cnt 1
+	subevent default cnt 945
+
+DSL state event / async shm unlock <a href="../../wiki/user_source_notify" class="mw-redirect" title="user source notify">user_source_notify</a> cnt 7
+	subevent dsl_connect_status cnt 7
+
+DSL state event / async shm unlock <a href="../../wiki/dsl_get_arch" class="mw-redirect" title="dsl get arch">dsl_get_arch</a> cnt 946
+	subevent dsl_init_stat_get_arch cnt 2
+	subevent dsl_ghs_stat_get_arch cnt 3
+	subevent dsl_training_stat_get_arch cnt 2
+	subevent dsl_showtime_enter_stat_get_arch cnt 1
+	subevent dsl_full_stat_get_arch cnt 926
+	subevent dsl_connect_status_get_arch cnt 11
+	subevent default cnt 1
+
+DSL TX event <a href="../../wiki/dsl_status" class="mw-redirect" title="dsl status">dsl_status</a> cnt 58
+
+DSL TX event <a href="../../wiki/dsl_connect_status" class="mw-redirect" title="dsl connect status">dsl_connect_status</a> cnt 32
+
+DSL TX event <a href="../../wiki/dsl_get" class="mw-redirect" title="dsl get">dsl_get</a> cnt 1
+	subevent dsl_params_get cnt 1
+
+DSL TX event <a href="../../wiki/dsl_set_arch" class="mw-redirect" title="dsl set arch">dsl_set_arch</a> cnt 935
+	subevent dsl_inventory_set_arch cnt 1
+	subevent dsl_init_stat_trigger_arch cnt 2
+	subevent dsl_ghs_stat_trigger_arch cnt 3
+	subevent dsl_training_stat_trigger_arch cnt 2
+	subevent dsl_showtime_enter_stat_trigger_arch cnt 1
+	subevent dsl_full_stat_trigger_arch cnt 926
+
+LTS calendar events cnt 870
+LTS state events cnt 8
+LTS showtime timer events cnt 869
+</pre>
+<p><b><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> event and subevent statistics:</b> - unfiltered - fw 7.29
+</p>
+<pre>root@fritz1:/var/mod/root# dsl_monitor --supportdata all | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> event 
+
+DSL avm_event_handle: 9
+DSL avm_event_stat_handle: 14
+
+DSL event <a href="../../wiki/user_source_notify" class="mw-redirect" title="user source notify">user_source_notify</a> cnt 24
+	subevent dsl_status cnt 22
+	subevent dsl_get cnt 1
+	subevent dsl_set_arch cnt 1
+	subevent fiber_set_arch cnt 0
+	subevent default cnt 0
+
+DSL event <a href="../../wiki/powermanagment_status" title="powermanagment status">powermanagment_status</a> cnt 2
+	subevent dsl_status cnt 2
+	subevent default cnt 0
+
+DSL event <a href="../../wiki/dsl_set" class="mw-redirect" title="dsl set">dsl_set</a> cnt 2
+	subevent dsl_params_set cnt 1
+	subevent dsl_retrain_set cnt 0
+	subevent dsl_reset_minmax_snrbit_set cnt 0
+	subevent default cnt 1
+
+DSL event <a href="../../wiki/dsl_get_arch_kernel" class="mw-redirect" title="dsl get arch kernel">dsl_get_arch_kernel</a> cnt 0
+
+DSL event <a href="../../wiki/dsl_get_arch" class="mw-redirect" title="dsl get arch">dsl_get_arch</a> cnt 705
+
+DSL event <a href="../../wiki/fiber_get_arch" class="mw-redirect" title="fiber get arch">fiber_get_arch</a> cnt 0
+	subevent dsl_config_get_arch cnt 0
+	subevent dsl_dr_get_arch cnt 0
+	subevent dsl_diag_config_get_arch cnt 0
+	subevent dsl_psdtool_config_get_arch cnt 0
+	subevent dsl_get_interface_status cnt 1
+	subevent dsl_inventory_get_arch cnt 0
+	subevent default cnt 704
+
+DSL event default cnt 0
+
+DSL state event / async shm unlock <a href="../../wiki/user_source_notify" class="mw-redirect" title="user source notify">user_source_notify</a> cnt 7
+	subevent dsl_connect_status cnt 7
+	subevent default cnt 0
+
+DSL state event / async shm unlock <a href="../../wiki/dsl_get_arch" class="mw-redirect" title="dsl get arch">dsl_get_arch</a> cnt 705
+
+DSL state event / async shm unlock <a href="../../wiki/fiber_get_arch" class="mw-redirect" title="fiber get arch">fiber_get_arch</a> cnt 0
+
+DSL state event / async shm unlock <a href="../../wiki/dsl_get_arch_kernel" class="mw-redirect" title="dsl get arch kernel">dsl_get_arch_kernel</a> cnt 0
+	subevent dsl_init_stat_get_arch cnt 2
+	subevent dsl_ghs_stat_get_arch cnt 3
+	subevent dsl_training_stat_get_arch cnt 2
+	subevent dsl_showtime_enter_stat_get_arch cnt 1
+	subevent dsl_full_stat_get_arch cnt 685
+	subevent dsl_connect_status_get_arch cnt 11
+	subevent default cnt 1
+	subevent payload_or_port_err cnt 0
+	subevent header_err cnt 0
+
+DSL status event default cnt 0
+
+DSL TX event <a href="../../wiki/dsl_status" class="mw-redirect" title="dsl status">dsl_status</a> cnt 22
+
+DSL TX event <a href="../../wiki/dsl_connect_status" class="mw-redirect" title="dsl connect status">dsl_connect_status</a> cnt 32
+
+DSL TX event <a href="../../wiki/dsl_get" class="mw-redirect" title="dsl get">dsl_get</a> cnt 1
+	subevent dsl_params_get cnt 1
+
+DSL TX event <a href="../../wiki/dsl_set_arch" class="mw-redirect" title="dsl set arch">dsl_set_arch</a> cnt 694
+	subevent dsl_config_arch_set cnt 0
+	subevent dsl_dr_set_arch cnt 0
+	subevent dsl_diag_config_set_arch cnt 0
+	subevent dsl_psdtool_config_set_arch cnt 0
+	subevent dsl_retrain_set_arch cnt 0
+	subevent dsl_inventory_set_arch cnt 1
+	subevent dsl_init_stat_trigger_arch cnt 2
+	subevent dsl_ghs_stat_trigger_arch cnt 3
+	subevent dsl_training_stat_trigger_arch cnt 2
+	subevent dsl_showtime_enter_stat_trigger_arch cnt 1
+	subevent dsl_full_stat_trigger_arch cnt 685
+
+LTS sync loss events cnt 0
+LTS sw retrain events cnt 0
+LTS calendar events cnt 665
+LTS state events cnt 8
+LTS showtime timer events cnt 664
+</pre>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Source">Source</span></h2> </span>
+<p>The names of source files compiled into an executable often help to understand function blocks (and show gaps in the docs).<br>fw 7.39 (<a href="../../wiki/7530" class="mw-redirect" title="7530">7530</a>) source files:
+</p>
+<pre>$ <a href="../../wiki/strings" class="mw-redirect" title="strings">strings</a> /usr/sbin/dsl_monitor | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> -e '\.c$' -e '\.cpp$'
+
+dsl_monitor.c
+dsl_manager.c
+dsl_mgr_supportdata_utilities.c
+dsl_mgr_sched.c
+dsl_mgr_eval_hlog.c
+dsl_dr.c
+<b>arch_vrx.c</b>
+dsl_mgr_diagnose_tr69.c
+dsl_mgr_diagnose_lantiq.c
+</pre>
+<p>fw 7.29 (<a href="../../wiki/7490" class="mw-redirect" title="7490">7490</a>) source files: 
+</p>
+<pre>$ <a href="../../wiki/strings" class="mw-redirect" title="strings">strings</a> /usr/sbin/dsl_monitor | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> -e '\.c$' -e '\.cpp$'
+
+dsl_monitor.c
+dsl_manager.c
+dsl_mgr_supportdata_utilities.c
+dsl_mgr_sched.c
+dsl_mgr_eval_hlog.c
+dsl_dr.c
+<b>arch_vr9.c</b>
+dsl_mgr_diagnose_tr69.c
+dsl_mgr_diagnose_lantiq.c
+</pre>
+<p>While there have been massive changes to the code with fw 7.39 the source files only differ in the architechture.  
+</p>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this command. Last update: 2023-01-26 07:14 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Runs as
+</td>
+<td style="text-align:center;">proc
+</td>
+<td><b><a href="../../wiki/Property:dsl_monitor_(process)" title="Property:dsl monitor (process)">dsl_monitor</a></b> (process)
+</td>
+<td style="text-align:center;">42*
+</td>
+<td style="text-align:center;">5.04 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend status and statistics monitoring daemon.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Registers
+</td>
+<td style="text-align:center;">wdog
+</td>
+<td><b><a href="../../wiki/Property:dsl_monitor_(watchdog)" title="Property:dsl monitor (watchdog)">dsl_monitor</a></b> (watchdog)
+</td>
+<td style="text-align:center;">33*
+</td>
+<td style="text-align:center;">6.30 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> frontend status and statistics monitoring daemon.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Serving
+</td>
+<td style="text-align:center;">sock
+</td>
+<td><b><a href="../../wiki/Property:me_dsl_mgr_diagnose_tr69.ctl" title="Property:me dsl mgr diagnose tr69.ctl">me_dsl_mgr_diagnose_tr69.ctl</a></b>
+</td>
+<td style="text-align:center;">20*
+</td>
+<td style="text-align:center;">6.85 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/avmipc" class="mw-redirect" title="avmipc">avmipc</a> endpoint of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Serving
+</td>
+<td style="text-align:center;">sock
+</td>
+<td><b><a href="../../wiki/Property:me_dsl_monitor.ctl" title="Property:me dsl monitor.ctl">me_dsl_monitor.ctl</a></b>
+</td>
+<td style="text-align:center;">5*
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/avmipc" class="mw-redirect" title="avmipc">avmipc</a> endpoint of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Serving
+</td>
+<td style="text-align:center;">sock
+</td>
+<td><b><a href="../../wiki/Property:me_dsl_monitor_stat.ctl" title="Property:me dsl monitor stat.ctl">me_dsl_monitor_stat.ctl</a></b>
+</td>
+<td style="text-align:center;">5*
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/avmipc" class="mw-redirect" title="avmipc">avmipc</a> endpoint of <a href="../../wiki/dsl_monitor" title="dsl monitor">dsl_monitor</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">17
+</td>
+<td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:lib_bb_serialize.so" title="Property:lib bb serialize.so">lib_bb_serialize.so</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Structures for <a href="../../w/index.php?title=Brodband&amp;action=edit&amp;redlink=1" class="new" title="Brodband (page does not exist)">Brodband</a> messages
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libavm_event.so" title="Property:libavm event.so">libavm_event.so</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">5.01 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/AVM-Events" title="AVM-Events">AVM-Events</a> management <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td>Networking, I/O and helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libbacktrace.so" title="Property:libbacktrace.so">libbacktrace.so</a></b>
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td>Crash handler and logger
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libbb.so" title="Property:libbb.so">libbb.so</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> connection information helpers
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libbbeventlog.so" title="Property:libbbeventlog.so">libbbeventlog.so</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/bbpd" title="bbpd">bbpd</a> event notification <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libboxenv.so" title="Property:libboxenv.so">libboxenv.so</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td><a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> to the <a href="../../wiki/rc.conf" class="mw-redirect" title="rc.conf">rc.conf</a> enhanced <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libboxlib.so" title="Property:libboxlib.so">libboxlib.so</a></b>
+</td>
+<td style="text-align:center;">36
+</td>
+<td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td>Box status, logging and statistics functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">5.01 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libdl.so" title="Property:libdl.so">libdl.so</a></b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">5.27 - <b>7.39</b>
+</td>
+<td>Dynamic linking library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libdslsmiface.so" title="Property:libdslsmiface.so">libdslsmiface.so</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> subsystem shared memory <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libdslutils.so" title="Property:libdslutils.so">libdslutils.so</a></b>
+</td>
+<td style="text-align:center;">22
+</td>
+<td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=Broadband&amp;action=edit&amp;redlink=1" class="new" title="Broadband (page does not exist)">Broadband</a> frontend information helpers
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">5.01 - 6.88
+</td>
+<td><a href="../../w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libled2.so" title="Property:libled2.so">libled2.so</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=LED&amp;action=edit&amp;redlink=1" class="new" title="LED (page does not exist)">LED</a> <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> - second+third generation
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libm.so" title="Property:libm.so">libm.so</a></b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">5.29 - <b>7.39</b>
+</td>
+<td>C math library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libpthread.so" title="Property:libpthread.so">libpthread.so</a></b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">5.01 - <b>7.39</b>
+</td>
+<td><a href="../../w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> threading library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:librt.so" title="Property:librt.so">librt.so</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">5.29 - <b>7.39</b>
+</td>
+<td><a href="../../w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> realtime extensions library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libwdt.so" title="Property:libwdt.so">libwdt.so</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/AVM-Watchdogs" title="AVM-Watchdogs">AVM-Watchdogs</a> management <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">24 dependencies for this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this command for each model. Last update: 2023-01-26 05:52 GMT.<br><b>Showing all models using this command.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="../../wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270" title="FRITZ!Box WLAN 3270">FRITZ!Box WLAN 3270</a></b>
+</td>
+<td style="text-align:center;">5.05 - 5.54
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 56.6k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270_v3" title="FRITZ!Box WLAN 3270 v3">FRITZ!Box WLAN 3270 v3</a></b>
+</td>
+<td style="text-align:center;">5.05 - 5.54
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 56.6k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270_IT" title="FRITZ!Box WLAN 3270 IT">FRITZ!Box WLAN 3270 IT</a></b>
+</td>
+<td style="text-align:center;">5.23 - 5.52
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 56.6k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_3272" title="FRITZ!Box 3272">FRITZ!Box 3272</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.88
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">40.8k - 108k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3370" title="FRITZ!Box WLAN 3370">FRITZ!Box WLAN 3370</a></b>
+</td>
+<td style="text-align:center;">5.01 - 6.55
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 132k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_3390" title="FRITZ!Box 3390">FRITZ!Box 3390</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.55
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">46.2k - 132k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_3490" title="FRITZ!Box 3490">FRITZ!Box 3490</a></b> (main)
+</td>
+<td style="text-align:center;">6.20 - <b>7.30</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">105k - 249k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;">7.26 - <b>7.39</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">301k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">183k - 301k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">183k - 301k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">183k - 301k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7240" title="FRITZ!Box Fon WLAN 7240">FRITZ!Box Fon WLAN 7240</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.06
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 56.9k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7270_v2" title="FRITZ!Box Fon WLAN 7270 v2">FRITZ!Box Fon WLAN 7270 v2</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.06
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 56.9k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7270_v3" title="FRITZ!Box Fon WLAN 7270 v3">FRITZ!Box Fon WLAN 7270 v3</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.06
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 56.9k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7272" title="FRITZ!Box 7272">FRITZ!Box 7272</a></b>
+</td>
+<td style="text-align:center;">5.55 - 6.88
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">39.0k - 108k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7312" title="FRITZ!Box 7312">FRITZ!Box 7312</a></b>
+</td>
+<td style="text-align:center;">5.23 - 6.55
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 99.5k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7320" title="FRITZ!Box Fon WLAN 7320">FRITZ!Box Fon WLAN 7320</a></b>
+</td>
+<td style="text-align:center;">5.09 - 6.34
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 80.2k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7330" title="FRITZ!Box 7330">FRITZ!Box 7330</a></b>
+</td>
+<td style="text-align:center;">5.06 - 6.55
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 99.5k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7330_SL" title="FRITZ!Box 7330 SL">FRITZ!Box 7330 SL</a></b>
+</td>
+<td style="text-align:center;">5.08 - 6.55
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 99.5k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7340" title="FRITZ!Box Fon WLAN 7340">FRITZ!Box Fon WLAN 7340</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.06
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 102k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7360_SL" title="FRITZ!Box Fon WLAN 7360 SL">FRITZ!Box Fon WLAN 7360 SL</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.34
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 124k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7360_v1" title="FRITZ!Box Fon WLAN 7360 v1">FRITZ!Box Fon WLAN 7360 v1</a></b>
+</td>
+<td style="text-align:center;">5.06 - 6.35
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 124k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7360_v2" title="FRITZ!Box Fon WLAN 7360 v2">FRITZ!Box Fon WLAN 7360 v2</a></b>
+</td>
+<td style="text-align:center;">5.22 - 6.87
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 148k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7362_SL" title="FRITZ!Box 7362 SL">FRITZ!Box 7362 SL</a></b>
+</td>
+<td style="text-align:center;">5.53 - <b>7.13</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">46.3k - 181k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7369" title="FRITZ!Box 7369">FRITZ!Box 7369</a></b>
+</td>
+<td style="text-align:center;">6.30 - 6.32
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">83.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7390" title="FRITZ!Box Fon WLAN 7390">FRITZ!Box Fon WLAN 7390</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.87
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">11.3k - 129k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7412" title="FRITZ!Box 7412">FRITZ!Box 7412</a></b>
+</td>
+<td style="text-align:center;">6.21 - 6.87
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">107k - 135k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7430" title="FRITZ!Box 7430">FRITZ!Box 7430</a></b>
+</td>
+<td style="text-align:center;">6.26 - <b>7.29</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">123k - 249k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">5.57 - <b>7.51</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">49.5k - 258k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;">7.30 - <b>7.39</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">256k - 265k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.50</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">148k - 269k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;">7.30 - <b>7.50</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">240k - 249k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;">6.93 - <b>7.50</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">131k - 269k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">212k - 245k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7560" title="FRITZ!Box 7560">FRITZ!Box 7560</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">156k - 301k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7580" title="FRITZ!Box 7580">FRITZ!Box 7580</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">156k - 301k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7581" title="FRITZ!Box 7581">FRITZ!Box 7581</a></b>
+</td>
+<td style="text-align:center;">6.54 - <b>7.16</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">85.9k - 136k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7582" title="FRITZ!Box 7582">FRITZ!Box 7582</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.16</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">92.3k - 136k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7583" title="FRITZ!Box 7583">FRITZ!Box 7583</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.31</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">202k - 301k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7583_VDSL" title="FRITZ!Box 7583 VDSL">FRITZ!Box 7583 VDSL</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">297k - 301k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">171k - 310k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/usr/sbin
+</td>
+<td style="text-align:center;">293k - 310k
+</td></tr><tr><th scope="row" colspan="4">42 models use this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this command. Last update: 2023-01-26 07:14 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>CalcValues</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>CheckCoPrime</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>ComputeCWSize</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>ComputeRates</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>FindAlphaMinusFinal</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>FindAlphaMinusOther</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>FindAlphaPlusFinal</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>FindAlphaPlusOther</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>Find_MinORMax_Of2Fractions</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>FormVDSL2FramingParams</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>IsSingleEcho</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>PN9_11</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>avmFramingConfigAlgo</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>calculate_total_bits</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>ceil16</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>ceil32</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>ceil32u</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>checkDSLAMecho</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>derotateVDSL</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_dr_handle_get_arch</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>dsl_dr_handle_on_check_cable_timeout</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_dr_handle_set</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_dr_merge_params_on_dsl_get_notify</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_dr_stat_merge_dsl_dr_stat_in_full_stat</b>
+</td></tr><tr><td style="text-align:center;">5.55 - <b>7.51</b>
+</td>
+<td><b>dsl_local_stat_compute_derivates_on_showtime_enter_stats</b>
+</td></tr><tr><td style="text-align:center;">5.55 - <b>7.51</b>
+</td>
+<td><b>dsl_local_stat_compute_derivates_on_showtime_timer_stats</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>dsl_local_stat_initialize_nonpersistent_portinfos</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_local_stat_merge_local_stat_in_full_stat</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>dsl_local_stat_merge_persistent_datapump_version</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_local_stat_save_or_merge_persistant_showtime_negotiated_stats</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_local_stat_update_minmax_bit</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_local_stat_update_minmax_snr</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>dsl_long_time_stat_get_total_unplanned_resyncs</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_long_time_stat_handle_event</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_long_time_stat_merge_lts_stat_in_full_stat</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>dsl_long_time_stat_reset_traffic_counter_circ_buffer</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.51</b>
+</td>
+<td><b>dsl_manager</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_manager_stat</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_common_config_set</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_common_dsl_dr_set</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_common_event_set_arch_increment_counter</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_common_inventory_set</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_common_retrain_set</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_common_trigger_stat</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_config_set</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_deinit</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_diagnose_create_data_access_handle</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_diagnose_destroy_data_access_handle</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_diagnose_read_data</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_dsl_datarate_limit_set_status</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_dsl_datarate_limit_update</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.06
+</td>
+<td><b>dsl_mgr_arch_dsl_dr_get</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_dsl_dr_set</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_get_supported_xtse_modes</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_handle_dsl_full_stat_event</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_handle_dsl_params_get_event</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_handle_on_init_enter</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_handle_on_showtime_enter</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.06
+</td>
+<td><b>dsl_mgr_arch_handle_on_sync_loss</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_handle_on_training_enter</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_handle_pwrmgmt_event</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_init</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_inventory_set</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_params_set</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_retrain_set</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_trigger_dsl_get</b>
+</td></tr><tr><td style="text-align:center;">5.27 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_trigger_full_stat</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_trigger_g997_perf_chan</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_trigger_g997_perf_line</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_trigger_g997_status_bitsps</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_trigger_g997_status_rates</b>
+</td></tr><tr><td style="text-align:center;">5.27
+</td>
+<td><b>dsl_mgr_arch_trigger_g997_status_snrps</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_trigger_ghs_stat</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_trigger_init_stat</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_trigger_showtime_enter_stat</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_arch_trigger_training_stat</b>
+</td></tr><tr><td style="text-align:center;">5.58 - 6.06
+</td>
+<td><b>dsl_mgr_arch_update_ByteCounter</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_update_TrafficCounter</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_arch_update_pwr_on_changed_bonded_state</b>
+</td></tr><tr><td style="text-align:center;">6.80 - 6.87
+</td>
+<td><b>dsl_mgr_arch_vx180_monitor_gvect_us_crc</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_btfind__find_bts</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_btfind__post_eval_bts</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_check_error_thresholds</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.31</b>
+</td>
+<td><b>dsl_mgr_diagnose_collector_start</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_diagnose_collector_stop</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.24</b>
+</td>
+<td><b>dsl_mgr_diagnose_get_platform</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_diagnose_handle_set</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_diagnose_tr69_chk_timer</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_diagnose_tr69_ctrl</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_diagnose_tr69_exit</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_diagnose_tr69_init</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eval_hlog__eval_hlog</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eval_hlog__get_first_relevant_index</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eval_hlog__get_last_relevant_index</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eval_hlog__in_band</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eval_hlog__in_specific_band</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eval_hlog__root32</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eventlog_port_report_adsl2plike_fallback_profile</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eventlog_port_report_bridgetap</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eventlog_port_showtime_enter</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eventlog_port_showtime_leave</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eventlog_port_training</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_eventlog_port_uses_dynamic_data_rate</b>
+</td></tr><tr><td style="text-align:center;">6.98
+</td>
+<td><b>dsl_mgr_eventlog_showtime_enter</b>
+</td></tr><tr><td style="text-align:center;">6.98
+</td>
+<td><b>dsl_mgr_eventlog_showtime_leave</b>
+</td></tr><tr><td style="text-align:center;">6.98
+</td>
+<td><b>dsl_mgr_eventlog_training</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.39</b>
+</td>
+<td><b>dsl_mgr_get_dev_num_ports</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_handle_dsl_any_stat_event_from_arch</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.06
+</td>
+<td><b>dsl_mgr_handle_dsl_full_stat_event</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_inventory_fill</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_psdtool_arch_mode_set</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_psdtool_handle</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_psdtool_handle_config_get_arch</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_report_power_status_to_fbox</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_reset_port_stats</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_sched_check_and_handle_entry_timeout</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_sched_deinit_semas</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_sched_init_semas</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_sched_merge_sched_type_in_full_stat</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_sched_process</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_sched_pull</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_sched_push</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_shm_refresh_last_request_timestamp</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_shm_writer_try_lock</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_shm_writer_unlock</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_spec_support_mgmt_init</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_bonded_stats</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_create</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.35
+</td>
+<td><b>dsl_mgr_supportdata_create_worker</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_dsl</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_dsl_shm_pi</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_overview</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.35
+</td>
+<td><b>dsl_mgr_supportdata_send_thread_creation_failure</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.93
+</td>
+<td><b>dsl_mgr_supportdata_utilities_GetVendorID</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.93
+</td>
+<td><b>dsl_mgr_supportdata_utilities_GetVendorVersion</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_BandConfig</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_array</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_bt_frequ</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_bt_index</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_bt_length</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_bt_likely</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_bt_num</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_bt_rateloss_ds</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_bt_rateloss_us</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_bt_severe</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_detected_rfi</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.24</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_dslaminfo</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_fast_pll_status</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_latn_per_band</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_long_reach_state</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_psd_submode_mask</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_rtx_active</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_rtx_used</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_snrm_per_band</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_toneset</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_train_state</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_trained_mode</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_transfer_mode</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_vdslBandPlanName</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_convert_vdslProfile</b>
+</td></tr><tr><td style="text-align:center;">6.26 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_dump_dsl_dr_array</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_get_inp</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_get_maxDataRate</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_get_minDataRate</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_get_up_time</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_is_bitswap_enabled</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_is_fallback_fw_in_use</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_is_sra_enabled</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_print_hex_array</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_print_str_array</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_sCharArrayXML</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_sendHLOGArrayXML</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_sendQLNArrayXML</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_u16ArrayXML</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_utilities_uCharArrayXML</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_weekstat_convert_all_hours_uint32</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_weekstat_get_7Days_stats</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_supportdata_weekstat_get_last_n</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>dsl_mgr_update_arch_interface_status</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_monitor_print_cmdstring</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_monitor_signalHandler</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_monitor_start</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_compute_new_maxL_and_more</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_compute_new_snrm</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_handle_on_showtime_enter_stats</b>
+</td></tr><tr><td style="text-align:center;">5.59 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_handle_on_showtime_timer_stats</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_handle_set</b>
+</td></tr><tr><td style="text-align:center;">5.59 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_merge_params_on_dsl_get_notify</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_merge_stat_in_full_stat</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_predic</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_predic_adsl2</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_predic_upstream</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_predic_vdsl2</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>dsl_smart_recalc_USConRate</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>floor32</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>ftdr_analyse</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>get_bitloss_ds</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>get_bitloss_us</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>kiss_fft</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>kiss_fft_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>kiss_fft_stride</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>kiss_fftr_alloc</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>kiss_fftri</b>
+</td></tr><tr><td style="text-align:center;">5.01 - <b>7.51</b>
+</td>
+<td><b>main</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>mod16</b>
+</td></tr><tr><td style="text-align:center;">5.58 - 6.06
+</td>
+<td><b>proc_byte_counter_parser_destroy</b>
+</td></tr><tr><td style="text-align:center;">5.58 - 6.06
+</td>
+<td><b>proc_byte_counter_parser_init</b>
+</td></tr><tr><td style="text-align:center;">5.58 - <b>7.51</b>
+</td>
+<td><b>proc_parser_byte_counter_get_data</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>proc_parser_pdu_counter_get_data</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>q31cos</b>
+</td></tr><tr><td style="text-align:center;">5.29 - <b>7.51</b>
+</td>
+<td><b>q31sin</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>sqrt32</b>
+</td></tr><tr><th scope="row" colspan="2">212 symbols for this command
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="dsl_monitor_(avmcmd)#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="../../wiki/Help%3A$smwgBrowseByApi/index.html">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="../../wiki/Property:dsl_monitor_(avmcmd)" title="Property:dsl monitor (avmcmd)">Property:dsl monitor (avmcmd)</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q7eb820f44a22.php">https://boxmatrix.info/w/index.php?title=Property:dsl_monitor_(avmcmd)&amp;oldid=125144</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../w/index.php?title=Category:Collision-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:Collision-Objects (page does not exist)">Collision-Objects</a></li><li><a href="../../w/index.php?title=Category:AVM-Commands&amp;action=edit&amp;redlink=1" class="new" title="Category:AVM-Commands (page does not exist)">AVM-Commands</a></li><li><a href="../../wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="../../w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="../../w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="../../wiki/Property:dsl_monitor_(avmcmd)">Property</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Property_talk:dsl_monitor_(avmcmd)&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Property:dsl_monitor_(avmcmd)&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Property:dsl_monitor_(avmcmd)&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Property%3Adsl+monitor+%28avmcmd%29" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Property:dsl_monitor_(avmcmd)" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Property:dsl_monitor_(avmcmd)" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Property:dsl_monitor_(avmcmd)&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Property:dsl_monitor_(avmcmd)&amp;oldid=125144" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Property:dsl_monitor_(avmcmd)&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Property:dsl-5Fmonitor-5F(avmcmd)" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="../../wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 2 June 2022, at 20:03.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.002},"limitreport":{"cputime":"0.367","walltime":"0.392","ppvisitednodes":{"value":6275,"limit":1000000},"ppgeneratednodes":{"value":10683,"limit":1000000},"postexpandincludesize":{"value":398762,"limit":4194304},"templateargumentsize":{"value":240165,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1573,"limit":5000000},"timingprofile":["100.00%  233.721      1 -total","100.00%  233.721      1 Template:AVMCommand"," 99.42%  232.354      1 Template:Command"," 23.79%   55.609    212 Template:command_symbol"," 13.02%   30.429     42 Template:command_model"," 12.66%   29.582     50 Template:dependency"," 11.73%   27.419      1 Template:events","  4.22%    9.857      1 Template:show_collision","  3.72%    8.692      1 Template:doshow_collision","  2.72%    6.360      4 Template:updated"]},"cachereport":{"timestamp":"20230126211622","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1381});});</script></body></html>

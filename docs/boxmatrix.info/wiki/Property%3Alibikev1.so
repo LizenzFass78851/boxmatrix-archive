@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libikev1.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libikev1.so","wgTitle":"libikev1.so","wgCurRevisionId":126139,"wgRevisionId":126139,"wgArticleId":61922,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libikev1.so","wgRelevantArticleId":61922,"wgRequestId":"Y9O@cvCcXj4XdM4rDeWbpAAAAAI","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["4"],"firmw":["7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''"],"symbol":["Add_ISAKMP_Hdr","AggressiveExchange","AppendInitialContactPayload","AppendVendorPayloads","Append_NAT_D_Payloads","AssignExchangeContext","AttributeAdd2List","BuildAttributPayload","BuildCertPayload","BuildCertReqPayload","BuildDeletePayload","BuildGenericPayloadHeader","BuildHashPayload","BuildIDPayload","BuildKeyPayload","BuildNoncePayload","BuildNotifyPayload","BuildProposalHeader","BuildProposalPayload","BuildSaPayload","BuildSigPayload","BuildTransactionMsg","BuildTransformPayload","BuildVendorIdPayload","Build_PSuite_from_Transforms","Build_Phase1_Negotiation_Data","Build_Phase2_Negotiation_Data","CERTSRV_Check","CERTSRV_Check_and_Sign","CERTSRV_CloseSession","CERTSRV_RegisterClient","CERTSRV_Sign","CERTSRV_Start_Session","CERTSRV_UnregisterClient","CERTSRV_poll","CFG_CTX_Create","CFG_CTX_clear_request","CFG_CTX_free","CFG_CTX_free_reply","CFG_CreateReplyAttribute","CFG_GetSetData","CFG_IsAttributInCfgRange","CFG_Receive_ACK","CFG_Start_Local","CFG_Timeout","CFG_create_msg_id","CPI_get_range","CertSrvCheckAndSign","CheckIsakmpHeader","CheckMsgLength","CheckNextPayloadValue","CheckProposal","CheckProtocolAndExchangetype","CheckSizeOfReceived_DHKey","CheckVendorIdPayloads","ChooseCompressionTransform","ChooseProposal","ChooseTransform","CloseExchange","Close_IKE_Server","CompareIDs","CompareSpiWithCookies","CompareTransforms","CompareWithCtxSpis","Complete_isakmp_sa","Config_Mode","ConvertID_Payload_to_ID","CopyIVfromRunningExchange","CreateAttribut","CreateAttributBuffer","CreateConfigExchangeLocal","CreateID_DataBuffer","CreateIPsecSA_Desc","CreateInfoMsg","CreateInfomodeExchangeLocal","CreateInfomodeExchangeRemote","CreateIsakmpSpi","CreateQuickmodeExchangeLocal","CreateQuickmodeExchangeRemote","CreateTransactionExchangeRemote","Create_AGGR_ExchangeContext","Create_ID_Data","Create_IPSEC_Transform","Create_ISAKMP_Transform","Create_MM_AGGR_ExchangeLocal","Create_MM_AGGR_ExchangeRemote","Create_MM_IDP_ExchangeLocal","Create_MM_IDP_ExchangeRemote","Create_NAT_D_HashValues","DecryptConfigMsg","DecryptInfoMsg","Del_ISAKMP_SA_when_expired","Del_IkeCtx_After_Delay","DeleteAttribut","DeleteExchangeCtx","DeleteIkeTimer","DeleteLocal_SA","DeleteProposal","DeleteRemote_SA","DeleteTransactionModeStartTimer","DeleteTransform","DoublePaketCheck","DupAttribut","DupID","DupIPsecProtectionSuite","DupTransform","Dup_IDPayload","Dup_ISAKMP_ProtectionSuite","Dup_Phase2Negotiation_Data_with_new_id","EncryptInfoMsg","EncryptPayloads","ErrorHandling","EvaluateSAPayload","FinishMainMode","FinishQuickMode","FreeDeletePayload","FreeID","FreeIDPayload","FreeIPsecSA_Desc","FreeIPsec_SA","FreeIPsec_SA_Set","FreeInfoMsg","FreeNotifyPayload","FreePacket","FreePayload","FreePhase1NegotiationData","FreePhase2NegotiationData","FreeSaPl","FreeSessionKeys","Free_ISAKMP_PS","Free_Payload","Free_SA_Desc_Set","GenerateNonce","GenerateSessionKeys","Generate_IPsec_Keymat","GetExchTypAsStr","GetFirstRecvPL","GetInfoModeAddrData","GetInitiatorID","GetMsgID","GetNewCookie","GetNewCpi","GetNewMsgID","GetNewSpi","GetNextRecvPL","GetPayloadAsStr","GetRecvIdPL","GetRecvLocalID","GetRecvRemoteID","GetRecvSaPL","GetResponderID","GetTransformID_as_String","IDP_EXCH_BuildIdHash","IDP_EXCH_BuildMsgIdHash","IDP_EXCH_BuildMsgKeNo","IDP_EXCH_BuildMsgSa","IKECTX_Set_Auth_type","IKECTX_check_ipsec_protection_suites_for_spi","IKECTX_set_remote_ip_and_port","IKE_PAYL_NAT_D_by_ctx","IKE_Timeout","IKE_UDP_ENCAPSULATED_TRANSPORT_by_ctx","IKE_UDP_ENCAPSULATED_TUNNEL_by_ctx","ISAKMP_SA_Update_Lifetime","IdentityProtetectionExchange","Ike_IncCounter","IncConnectionCounter","IncCounter","IncNeighbourCounter","InformalExchange","InitIkeServer","Is_SADescSet_Empty","IsakmpProtectionSuite_Set_XAUTH_Auth_Methode","LinkExchangeContext","LoadAuthenticatonData","MM_BuildResponderLiftimePayload","MM_EvaluateRecvPayloads","MM_EvaluateVendorPayload","MM_Handle_Responder_Lifetime","NAT_T_CreateNAT_D_Payload","NAT_T_HashCtx_free","NAT_T_ValidateNAT_D_Hash","PrepareSessionKeyForAggrMode","PrintError","QM_BuildMsgHA","QM_BuildMsgSA_NI","QM_EXCH_EvaluateRecvPayloads","QM_Handle_Responder_Lifetime_Msg","QuickModeExchange","ReInitQuickModePayloadList","ReadAndCheckProposal","ReadAndCheckTransformPayload","ReadAttribut","ReadDeletePayload","ReadIDPayload","ReadNotifyPayload","ReadPayload","ReadProposalPayloadHeader","ReadRecvPayloads","ReadSAPayloadHeader","ReadTransformHeader","Read_ISAKMP_Hdr","Read_Payload","Read_SA_Pl","Renew_ISAKMP_SA","ReportError","SaveInitiatorCookie","SaveQuickModePayload","SaveRecvNonce","SaveRecv_DHkey","SaveResponderCookie","SendInfoMsg","SendInfoMsgs","SendInitialContactMsg","SendMsg","SendQuickHackDeleteMsg","SendSorryBabe","SendUThere","SetDebugMsgFlags","SetDeleteCtxTimer","SetISAKMP_SA_Values","SetIV","SetIkeError","SetIkeTimer","SetInfoMsg","SetKeepAliveCtxTimer","Set_ISAKMP_SA_Complete","Set_ISAKMP_SA_Valid","Set_TransactionMode_IkeTimer","Start_Configmode_Timeout","Start_XAUTH_Timeout","TransactionExchange","TransformUpdateLifeTime","UnlinkExchangeContext","UpdateQM_ExchCtx_Remote","Update_MM_AGGR_Exchange_Remote_Ctx","ValidateHash","ValidateID","ValidateNotifyHash","ValidateRecvDHkey","WriteAttribute","XAUTH_CTX_Create","XAUTH_CTX_free","XAUTH_CTX_set_state","XAUTH_Exchange","XAUTH_GetVendorId","XAUTH_IsAttributInXauthRange","XAUTH_REPLY_free","XAUTH_REQUEST_clear","XAUTH_Set_Authentication_Methode","XAUTH_Start_Local","XAUTH_Start_Remote","XAUTH_Timeout","XAUTH_user_query_reply","cookie2str","delete_neighbour","get_vpn_connected_event_string","hdr2str","ikeconn_add","ikeconn_certuser_check_reply","ikeconn_certuser_query_reply","ikeconn_cfgmode_query_reply","ikeconn_create_sa","ikeconn_delete","ikeconn_delete_sa","ikeconn_dpd_trigger_check","ikeconn_nat_t_portchanged","ikeconn_register","ikeconn_rename","ikeconn_set_cfgmode","ikeconn_set_xauth","ikeconn_setparams","ikeconn_unregister","ikeconn_user_query_reply","ikeconn_user_xauth_query_reply","ikeconn_xauth_query_reply","ikev1_iface_dgramrcv","ikev1_iface_exit","ikev1_iface_init","ikev1_iface_is_active_connection","ikv1_iface_cfgmode_callback","ikv1_iface_cfgmode_complete","ikv1_iface_cfgmode_query","ikv1_iface_dpd_got_ack","ikv1_iface_get_ikesrvapi_handle","ikv1_iface_ikeapi_cb_sa_create_failed","ikv1_iface_ikeapi_cb_sa_created","ikv1_iface_ikeapi_cb_sa_deleted","ikv1_iface_send_ike_packet","ikv1_iface_user_changed","ikv1_iface_user_failed","ikv1_iface_user_query","ikv1_iface_user_xauth_query","ikv1_iface_xauth_complete","ikv1_iface_xauth_query","ipsec_sa2_str","isakmpsa_link","isakmpsa_unlink","new_neighbour_template","phase1sa2_str","start_keepalive_timer","start_vpn_keepalive","stop_vpn_keepalive","tID2str","wolke_add_neighbour_sa","wolke_cert_add_key_ca","wolke_cert_add_trusted_ca","wolke_cert_build_certreq_payloads","wolke_cert_del_key_ca","wolke_cert_del_trusted_ca","wolke_cert_free_cas","wolke_cert_get_first_available_sessid","wolke_cert_get_mydn_for_sessid","wolke_cert_get_sessid_for_ca","wolke_cert_is_cas_init_complete","wolke_cert_set_key_cas_init_complete","wolke_cert_set_trusted_cas_init_complete","wolke_certsrv_alive","wolke_certsrv_dead","wolke_configmode_error","wolke_configmode_ready","wolke_connection_error","wolke_connection_ready","wolke_connection_set_status","wolke_ctx_del_cfg_exchange","wolke_ctx_del_xauth_exchange","wolke_ctx_process_stored_transmode_paket","wolke_ctx_set_cfg_ctx","wolke_ctx_set_xauth_ctx","wolke_ctx_store_transmode_paket","wolke_del_connection_ahSA","wolke_del_connection_espSA","wolke_del_connection_exchange","wolke_del_neighbor_all_ipsec_sas","wolke_del_neighbor_all_isakmp_sas","wolke_del_neighbor_all_isakmp_sas_but","wolke_del_neighbor_all_isakmp_sas_but_ipaddr","wolke_del_neighbour_exchange","wolke_del_neighbour_sa","wolke_del_neighbour_sa_by_remote","wolke_dns_reinit","wolke_exit","wolke_find_connection_ctx","wolke_find_ctx","wolke_find_neighbour","wolke_find_neighbour_ctx","wolke_find_neighbour_sa","wolke_find_user_application","wolke_get_connection_by_id","wolke_get_connection_by_outspi","wolke_get_connection_ctx_by_spi","wolke_get_neighbour_by_cookies","wolke_get_neighbour_by_id","wolke_get_neighbour_by_ipaddr_and_port","wolke_get_neighbour_by_name","wolke_get_transaction_ctx_by_msgid","wolke_init","wolke_inital_contact_message_received","wolke_neighbour_certuser_check","wolke_neighbour_check_remoteid","wolke_neighbour_del_exchange_and_isakmpsa","wolke_neighbour_error","wolke_neighbour_is_alive","wolke_neighbour_ready","wolke_neighbour_renew_sa","wolke_neighbour_sa_inuse","wolke_neighbour_set_status","wolke_neighbour_to_match_isakmp_sas","wolke_set_ikecfg_ctx","wolke_set_ikexauth_ctx","wolke_stop_transaction_mode_retry_timer","wolke_userreq_find_by_hdr","wolke_userreq_find_by_id","wolke_userreq_send","wolke_write_neighbor_sa_image","wolke_xauth_error","wolke_xauth_ready"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@19g768u",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libikev1.so - IPSec IKE v1 protocol (RFC-2409) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libikev1.so" href="/w/index.php?title=Special:ExportRDF/Property:libikev1.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libikev1_so rootpage-Property_libikev1_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 12:07, 27 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libikev1.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libikev1.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibikev1.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibikev1.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibikev1.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibikev1.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibikev1.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibikev1.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseo5f14"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libikev1.so</b>    -   type <b><a href="/wiki/libikev1.so" class="mw-redirect" title="libikev1.so">Link</a></b>, Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libikev1.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libikev1.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libikev1.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libikev1.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libikev1.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libikev1.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /lib<br>Lab+Rel: /lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 213k - 288k, Link   -   Firmware: 7.39 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/w/index.php?title=IPSec&amp;action=edit&amp;redlink=1" class="new" title="IPSec (page does not exist)">IPSec</a> <a href="/w/index.php?title=IKE&amp;action=edit&amp;redlink=1" class="new" title="IKE (page does not exist)">IKE</a> v1 protocol (RFC-2409)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Config">Config</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p>todo
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Config">Config</span></h2> </span>
+<p>Daily updated index of <a href="/wiki/Configuration" title="Configuration">Configuration</a> files accessed by this library. Last update: 2023-01-27 06:37 GMT.<br>
+A <code>-</code> in the <code>Mod</code> column marks manual research, the <code>Firmware</code> then shows where the item occurs, not the <code>Relation</code>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Config from
+</td>
+<td style="text-align:center;">tffs
+</td>
+<td><b><a href="/wiki/Property:ipsec.cfg_(tffs)" title="Property:ipsec.cfg (tffs)">ipsec.cfg</a></b> (tffs)
+</td>
+<td style="text-align:center;">-
+</td>
+<td style="text-align:center;">
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">1 config relation for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2023-01-27 07:15 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libar7cfg.so" title="Property:libar7cfg.so">libar7cfg.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/TFFS-Configuration" title="TFFS-Configuration">TFFS-Configuration</a> <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> to <a href="/wiki/ar7.cfg" title="ar7.cfg">ar7.cfg</a> and many more.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmauth.so" title="Property:libavmauth.so">libavmauth.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Fritzbox authentification helpers
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmcipher.so" title="Property:libavmcipher.so">libavmcipher.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=AES&amp;action=edit&amp;redlink=1" class="new" title="AES (page does not exist)">AES</a> / <a href="/w/index.php?title=DES&amp;action=edit&amp;redlink=1" class="new" title="DES (page does not exist)">DES</a> / <a href="/w/index.php?title=Rijndael&amp;action=edit&amp;redlink=1" class="new" title="Rijndael (page does not exist)">Rijndael</a> encryption / decryption.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Networking, I/O and helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmfbconf.so" title="Property:libavmfbconf.so">libavmfbconf.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> to hardcoded <a href="/wiki/fbconf.cfg" class="mw-redirect" title="fbconf.cfg">fbconf.cfg</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmfbstate.so" title="Property:libavmfbstate.so">libavmfbstate.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=IPC&amp;action=edit&amp;redlink=1" class="new" title="IPC (page does not exist)">IPC</a> fritzbox state notification
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmhmac.so" title="Property:libavmhmac.so">libavmhmac.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=HMAC&amp;action=edit&amp;redlink=1" class="new" title="HMAC (page does not exist)">HMAC</a> / <a href="/w/index.php?title=SHA&amp;action=edit&amp;redlink=1" class="new" title="SHA (page does not exist)">SHA</a> / <a href="/w/index.php?title=MD5&amp;action=edit&amp;redlink=1" class="new" title="MD5 (page does not exist)">MD5</a> hashing.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libboxlib.so" title="Property:libboxlib.so">libboxlib.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Box status, logging and statistics functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcrypto.so" title="Property:libcrypto.so">libcrypto.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=OpenSSL&amp;action=edit&amp;redlink=1" class="new" title="OpenSSL (page does not exist)">OpenSSL</a> general crypto and X.509 library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdl.so" title="Property:libdl.so">libdl.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>Dynamic linking library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdputil.so" title="Property:libdputil.so">libdputil.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>DataPipe / packet utilities
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libewnwlinux.so" title="Property:libewnwlinux.so">libewnwlinux.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a> networking functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libewnwnet.so" title="Property:libewnwnet.so">libewnwnet.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Internet helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libikeapi.so" title="Property:libikeapi.so">libikeapi.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/avmike" title="avmike">avmike</a> client / server communication <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libikecrypto.so" title="Property:libikecrypto.so">libikecrypto.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=IPSec&amp;action=edit&amp;redlink=1" class="new" title="IPSec (page does not exist)">IPSec</a> crypto core
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libikeossl.so" title="Property:libikeossl.so">libikeossl.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=IPSec&amp;action=edit&amp;redlink=1" class="new" title="IPSec (page does not exist)">IPSec</a> <a href="/w/index.php?title=OpenSSL&amp;action=edit&amp;redlink=1" class="new" title="OpenSSL (page does not exist)">OpenSSL</a> key generator
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpthread.so" title="Property:libpthread.so">libpthread.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> threading library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:librt.so" title="Property:librt.so">librt.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> realtime extensions library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsvctl.so" title="Property:libsvctl.so">libsvctl.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/supervisor" title="supervisor">supervisor</a> control library
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libtiinterpreter.so" title="Property:libtiinterpreter.so">libtiinterpreter.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Preprocessor for <a href="/wiki/SSI-Files" title="SSI-Files">SSI-Files</a> by <a href="/w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwdt.so" title="Property:libwdt.so">libwdt.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/AVM-Watchdogs" title="AVM-Watchdogs">AVM-Watchdogs</a> management <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwebkpiclient.so" title="Property:libwebkpiclient.so">libwebkpiclient.so</a></b>
+</td>
+<td style="text-align:center;">22
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/KPI" class="mw-redirect" title="KPI">KPI</a> sensor for system parts which use <a href="/wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> / <a href="/wiki/HTTPS" title="HTTPS">HTTPS</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwebsrv.so" title="Property:libwebsrv.so">libwebsrv.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> / <a href="/wiki/HTTPS" title="HTTPS">HTTPS</a> webserver and tools.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libz.so" title="Property:libz.so">libz.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=Zlib&amp;action=edit&amp;redlink=1" class="new" title="Zlib (page does not exist)">Zlib</a> compressor / decompressor
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:avmike_(avmcmd)" title="Property:avmike (avmcmd)">avmike</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=ISAKMP&amp;action=edit&amp;redlink=1" class="new" title="ISAKMP (page does not exist)">ISAKMP</a> / <a href="/w/index.php?title=IPSec&amp;action=edit&amp;redlink=1" class="new" title="IPSec (page does not exist)">IPSec</a> negotiation server / proxy.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">28 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2023-01-27 05:54 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">223k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">223k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">231k - 283k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">231k - 283k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">231k - 283k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">231k - 283k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">240k - 288k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">240k - 288k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">240k - 288k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">240k - 288k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">240k - 288k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">240k - 288k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">215k - 262k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">223k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">262k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">262k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">262k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">266k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">223k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">223k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">223k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">215k - 223k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">213k - 225k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">258k - 266k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">258k - 266k, Link
+</td></tr><tr><th scope="row" colspan="4">25 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2023-01-27 07:15 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Add_ISAKMP_Hdr</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>AggressiveExchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>AppendInitialContactPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>AppendVendorPayloads</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Append_NAT_D_Payloads</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>AssignExchangeContext</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>AttributeAdd2List</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildAttributPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildCertPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildCertReqPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildDeletePayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildGenericPayloadHeader</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildHashPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildIDPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildKeyPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildNoncePayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildNotifyPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildProposalHeader</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildProposalPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildSaPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildSigPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildTransactionMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildTransformPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>BuildVendorIdPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Build_PSuite_from_Transforms</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Build_Phase1_Negotiation_Data</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Build_Phase2_Negotiation_Data</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CERTSRV_Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CERTSRV_Check_and_Sign</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CERTSRV_CloseSession</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CERTSRV_RegisterClient</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CERTSRV_Sign</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CERTSRV_Start_Session</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CERTSRV_UnregisterClient</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CERTSRV_poll</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_CTX_Create</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_CTX_clear_request</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_CTX_free</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_CTX_free_reply</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_CreateReplyAttribute</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_GetSetData</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_IsAttributInCfgRange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_Receive_ACK</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_Start_Local</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_Timeout</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CFG_create_msg_id</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CPI_get_range</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CertSrvCheckAndSign</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CheckIsakmpHeader</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CheckMsgLength</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CheckNextPayloadValue</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CheckProposal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CheckProtocolAndExchangetype</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CheckSizeOfReceived_DHKey</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CheckVendorIdPayloads</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ChooseCompressionTransform</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ChooseProposal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ChooseTransform</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CloseExchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Close_IKE_Server</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CompareIDs</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CompareSpiWithCookies</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CompareTransforms</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CompareWithCtxSpis</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Complete_isakmp_sa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Config_Mode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ConvertID_Payload_to_ID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CopyIVfromRunningExchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateAttribut</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateAttributBuffer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateConfigExchangeLocal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateID_DataBuffer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateIPsecSA_Desc</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateInfoMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateInfomodeExchangeLocal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateInfomodeExchangeRemote</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateIsakmpSpi</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateQuickmodeExchangeLocal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateQuickmodeExchangeRemote</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>CreateTransactionExchangeRemote</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_AGGR_ExchangeContext</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_ID_Data</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_IPSEC_Transform</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_ISAKMP_Transform</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_MM_AGGR_ExchangeLocal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_MM_AGGR_ExchangeRemote</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_MM_IDP_ExchangeLocal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_MM_IDP_ExchangeRemote</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Create_NAT_D_HashValues</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DecryptConfigMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DecryptInfoMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Del_ISAKMP_SA_when_expired</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Del_IkeCtx_After_Delay</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DeleteAttribut</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DeleteExchangeCtx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DeleteIkeTimer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DeleteLocal_SA</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DeleteProposal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DeleteRemote_SA</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DeleteTransactionModeStartTimer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DeleteTransform</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DoublePaketCheck</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DupAttribut</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DupID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DupIPsecProtectionSuite</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>DupTransform</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Dup_IDPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Dup_ISAKMP_ProtectionSuite</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Dup_Phase2Negotiation_Data_with_new_id</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>EncryptInfoMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>EncryptPayloads</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ErrorHandling</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>EvaluateSAPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FinishMainMode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FinishQuickMode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeDeletePayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeIDPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeIPsecSA_Desc</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeIPsec_SA</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeIPsec_SA_Set</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeInfoMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeNotifyPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreePacket</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreePayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreePhase1NegotiationData</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreePhase2NegotiationData</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeSaPl</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>FreeSessionKeys</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Free_ISAKMP_PS</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Free_Payload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Free_SA_Desc_Set</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GenerateNonce</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GenerateSessionKeys</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Generate_IPsec_Keymat</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetExchTypAsStr</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetFirstRecvPL</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetInfoModeAddrData</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetInitiatorID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetMsgID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetNewCookie</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetNewCpi</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetNewMsgID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetNewSpi</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetNextRecvPL</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetPayloadAsStr</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetRecvIdPL</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetRecvLocalID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetRecvRemoteID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetRecvSaPL</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetResponderID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>GetTransformID_as_String</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IDP_EXCH_BuildIdHash</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IDP_EXCH_BuildMsgIdHash</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IDP_EXCH_BuildMsgKeNo</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IDP_EXCH_BuildMsgSa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IKECTX_Set_Auth_type</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IKECTX_check_ipsec_protection_suites_for_spi</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IKECTX_set_remote_ip_and_port</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IKE_PAYL_NAT_D_by_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IKE_Timeout</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IKE_UDP_ENCAPSULATED_TRANSPORT_by_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IKE_UDP_ENCAPSULATED_TUNNEL_by_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ISAKMP_SA_Update_Lifetime</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IdentityProtetectionExchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Ike_IncCounter</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IncConnectionCounter</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IncCounter</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IncNeighbourCounter</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>InformalExchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>InitIkeServer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Is_SADescSet_Empty</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>IsakmpProtectionSuite_Set_XAUTH_Auth_Methode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>LinkExchangeContext</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>LoadAuthenticatonData</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>MM_BuildResponderLiftimePayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>MM_EvaluateRecvPayloads</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>MM_EvaluateVendorPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>MM_Handle_Responder_Lifetime</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>NAT_T_CreateNAT_D_Payload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>NAT_T_HashCtx_free</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>NAT_T_ValidateNAT_D_Hash</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>PrepareSessionKeyForAggrMode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>PrintError</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>QM_BuildMsgHA</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>QM_BuildMsgSA_NI</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>QM_EXCH_EvaluateRecvPayloads</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>QM_Handle_Responder_Lifetime_Msg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>QuickModeExchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReInitQuickModePayloadList</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadAndCheckProposal</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadAndCheckTransformPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadAttribut</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadDeletePayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadIDPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadNotifyPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadPayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadProposalPayloadHeader</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadRecvPayloads</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadSAPayloadHeader</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReadTransformHeader</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Read_ISAKMP_Hdr</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Read_Payload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Read_SA_Pl</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Renew_ISAKMP_SA</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ReportError</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SaveInitiatorCookie</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SaveQuickModePayload</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SaveRecvNonce</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SaveRecv_DHkey</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SaveResponderCookie</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SendInfoMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SendInfoMsgs</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SendInitialContactMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SendMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SendQuickHackDeleteMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SendSorryBabe</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SendUThere</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SetDebugMsgFlags</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SetDeleteCtxTimer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SetISAKMP_SA_Values</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SetIV</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SetIkeError</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SetIkeTimer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SetInfoMsg</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>SetKeepAliveCtxTimer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Set_ISAKMP_SA_Complete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Set_ISAKMP_SA_Valid</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Set_TransactionMode_IkeTimer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Start_Configmode_Timeout</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Start_XAUTH_Timeout</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>TransactionExchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>TransformUpdateLifeTime</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>UnlinkExchangeContext</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>UpdateQM_ExchCtx_Remote</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>Update_MM_AGGR_Exchange_Remote_Ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ValidateHash</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ValidateID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ValidateNotifyHash</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ValidateRecvDHkey</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>WriteAttribute</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_CTX_Create</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_CTX_free</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_CTX_set_state</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_Exchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_GetVendorId</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_IsAttributInXauthRange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_REPLY_free</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_REQUEST_clear</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_Set_Authentication_Methode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_Start_Local</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_Start_Remote</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_Timeout</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>XAUTH_user_query_reply</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>cookie2str</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>delete_neighbour</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>get_vpn_connected_event_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hdr2str</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_add</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_certuser_check_reply</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_certuser_query_reply</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_cfgmode_query_reply</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_create_sa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_delete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_delete_sa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_dpd_trigger_check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_nat_t_portchanged</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_register</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_rename</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_set_cfgmode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_set_xauth</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_setparams</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_unregister</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_user_query_reply</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_user_xauth_query_reply</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikeconn_xauth_query_reply</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikev1_iface_dgramrcv</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikev1_iface_exit</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikev1_iface_init</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikev1_iface_is_active_connection</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_cfgmode_callback</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_cfgmode_complete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_cfgmode_query</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_dpd_got_ack</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_get_ikesrvapi_handle</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_ikeapi_cb_sa_create_failed</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_ikeapi_cb_sa_created</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_ikeapi_cb_sa_deleted</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_send_ike_packet</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_user_changed</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_user_failed</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_user_query</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_user_xauth_query</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_xauth_complete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ikv1_iface_xauth_query</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ipsec_sa2_str</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>isakmpsa_link</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>isakmpsa_unlink</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>new_neighbour_template</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>phase1sa2_str</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>start_keepalive_timer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>start_vpn_keepalive</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>stop_vpn_keepalive</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>tID2str</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_add_neighbour_sa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_add_key_ca</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_add_trusted_ca</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_build_certreq_payloads</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_del_key_ca</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_del_trusted_ca</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_free_cas</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_get_first_available_sessid</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_get_mydn_for_sessid</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_get_sessid_for_ca</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_is_cas_init_complete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_set_key_cas_init_complete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_cert_set_trusted_cas_init_complete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_certsrv_alive</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_certsrv_dead</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_configmode_error</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_configmode_ready</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_connection_error</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_connection_ready</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_connection_set_status</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_ctx_del_cfg_exchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_ctx_del_xauth_exchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_ctx_process_stored_transmode_paket</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_ctx_set_cfg_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_ctx_set_xauth_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_ctx_store_transmode_paket</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_connection_ahSA</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_connection_espSA</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_connection_exchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_neighbor_all_ipsec_sas</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_neighbor_all_isakmp_sas</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_neighbor_all_isakmp_sas_but</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_neighbor_all_isakmp_sas_but_ipaddr</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_neighbour_exchange</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_neighbour_sa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_del_neighbour_sa_by_remote</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_dns_reinit</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_exit</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_find_connection_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_find_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_find_neighbour</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_find_neighbour_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_find_neighbour_sa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_find_user_application</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_get_connection_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_get_connection_by_outspi</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_get_connection_ctx_by_spi</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_get_neighbour_by_cookies</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_get_neighbour_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_get_neighbour_by_ipaddr_and_port</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_get_neighbour_by_name</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_get_transaction_ctx_by_msgid</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_init</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_inital_contact_message_received</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_certuser_check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_check_remoteid</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_del_exchange_and_isakmpsa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_error</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_is_alive</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_ready</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_renew_sa</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_sa_inuse</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_set_status</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_neighbour_to_match_isakmp_sas</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_set_ikecfg_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_set_ikexauth_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_stop_transaction_mode_retry_timer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_userreq_find_by_hdr</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_userreq_find_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_userreq_send</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_write_neighbor_sa_image</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_xauth_error</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wolke_xauth_ready</b>
+</td></tr><tr><th scope="row" colspan="2">377 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libikev1.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libikev1.so" title="Property:libikev1.so">Property:libikev1.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>l</h3>
+<ul><li><a href="/wiki/libikev1.so" class="mw-redirect" title="libikev1.so">libikev1.so</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libikev1.so&amp;oldid=126139">https://boxmatrix.info/w/index.php?title=Property:libikev1.so&amp;oldid=126139</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libikev1.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libikev1.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libikev1.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libikev1.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Alibikev1.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:libikev1.so" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:libikev1.so" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:libikev1.so&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:libikev1.so&amp;oldid=126139" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:libikev1.so&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:libikev1.so" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 20 June 2022, at 15:15.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.378","walltime":"0.451","ppvisitednodes":{"value":6828,"limit":1000000},"ppgeneratednodes":{"value":11052,"limit":1000000},"postexpandincludesize":{"value":189944,"limit":4194304},"templateargumentsize":{"value":21552,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1481,"limit":5000000},"timingprofile":["100.00%  303.347      1 -total","100.00%  303.347      1 Template:SharedLibrary"," 98.86%  299.887      1 Template:Command"," 32.32%   98.048    377 Template:command_symbol","  6.34%   19.223     25 Template:command_model","  5.84%   17.718      1 Template:config","  5.78%   17.523     29 Template:dependency","  5.19%   15.742      1 Template:Navi","  2.65%    8.030      4 Template:updated","  2.13%    6.451      1 Template:seo"]},"cachereport":{"timestamp":"20230127120715","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":2287});});</script></body></html>

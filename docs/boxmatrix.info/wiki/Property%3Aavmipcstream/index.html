@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>avmipcstream - AVM-Commands - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:avmipcstream","wgTitle":"avmipcstream","wgCurRevisionId":121060,"wgRevisionId":121060,"wgArticleId":62064,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["AVM-Commands","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:avmipcstream","wgRelevantArticleId":62064,"wgRequestId":"Y9SbN2IU33wTB9MTcB855gAAAAk","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["0"],"firmw":["7.39 - '''7.51'''"],"symbol":["main"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@19g768u",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="avmipcstream - Daemon for testing the avmipc_stream capabilities of libavmcsock.so. - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:avmipcstream" href="../../w/index.php?title=Special:ExportRDF/Property:avmipcstream&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_avmipcstream rootpage-Property_avmipcstream skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 03:49, 28 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:avmipcstream</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; avmipcstream</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__qdbf7b2827748/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qd39aebcd08e1/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__qdda494210221/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__qf0433dd19747/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qd90ab783cd5b/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__qd3efda87ae3d/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><b><a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a></b>
+</td>
+<td align="left"><a href="../../wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="../../wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="AVM-Command">AVM-Command</span></h2>
+<p id="wikiseo65f2"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>avmipcstream</b>    -   type Exec</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__qdad1ca4eeef8/index.html" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q014c55ac0766/index.html" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q3101b32d92e9/index.html" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q109797e5554b/index.html" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q6ab46b8c0463/index.html" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q72909eae2c89/index.html" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Commands</a>   -   <a href="../../w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /bin<br>Lab+Rel: /bin
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 9.2k - 13.4k   -   Firmware: 7.39 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Daemon for testing the <a href="../../wiki/avmipc_stream" class="mw-redirect" title="avmipc stream">avmipc_stream</a> capabilities of <a href="../../wiki/libavmcsock.so" class="mw-redirect" title="libavmcsock.so">libavmcsock.so</a>.
+</td></tr></tbody></table><p><b>Goto:   <a href="#Examples">Examples</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>avmipcstream</b> is a proof of concept daemon for testing the <a href="../../wiki/avmipc_stream" class="mw-redirect" title="avmipc stream">avmipc_stream</a> capabilities of <a href="../../wiki/libavmcsock.so" class="mw-redirect" title="libavmcsock.so">libavmcsock.so</a>.<br>
+It does not have any purpose besides giving a perfect example to understand <a href="../../wiki/avmipc_stream" class="mw-redirect" title="avmipc stream">avmipc_streams</a>.<br>
+It can run in client or server mode, both must be running to see it doing its job.
+</p><p>fw 7.39 help:
+</p>
+<pre>root@fritz:/var/mod/root# avmipcstream -?
+
+usage: avmipcstream [options] [endpoint]
+
+options:
+  -?                 - print this help
+  -a STRING          - name for avmipc_create. ("streamtest")
+  -D STRING          - switch debug logs on. (FUNC)
+
+Start server: avmipcstream -a server
+Start client: avmipcstream -a client server
+</pre>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Examples">Examples</span></h2> </span>
+<p>avmipcstream can only run in foreground so it has to be detached. Let's start the server:
+</p>
+<pre>avmipcstream -a server44 &amp;
+</pre>
+<p>This creates the <a href="../../w/index.php?title=IPC&amp;action=edit&amp;redlink=1" class="new" title="IPC (page does not exist)">IPC</a> endpoint <code>me_server44.ctl</code>.
+</p>
+<pre>root@fritz:/var/mod/root# <a href="../../wiki/ps" class="mw-redirect" title="ps">ps</a> | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> avmipcstr
+
+2874 root      2376 S    avmipcstream -a server44
+...
+
+root@fritz:/var/mod/root# <a href="../../wiki/lsof" title="lsof">lsof</a> -p 2874 
+
+COMMAND    PID USER   FD      TYPE     DEVICE SIZE/OFF   NODE NAME
+...
+avmipcstr 2874 root    4u     unix 0xcaa4ed00      0t0 187399 /var/tmp/me_server44.ctl type=DGRAM
+...
+</pre>
+<p>Now let's start the client:
+</p>
+<pre>avmipcstream -a client44 server44 &amp;
+</pre>
+<p>This creates the <a href="../../w/index.php?title=IPC&amp;action=edit&amp;redlink=1" class="new" title="IPC (page does not exist)">IPC</a> endpoint <code>me_client44.ctl</code> and both establish an <a href="../../wiki/avmipc_stream" class="mw-redirect" title="avmipc stream">avmipc_stream</a> session:
+</p>
+<pre>root@fritz:/var/mod/root# <a href="../../wiki/ps" class="mw-redirect" title="ps">ps</a> | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> avmipcstr
+
+2874 root      2376 S    avmipcstream -a server44
+3029 root      2380 T    avmipcstream -a client44 server44
+...
+
+root@fritz:/var/mod/root# <a href="../../wiki/lsof" title="lsof">lsof</a> -p 2874 -p 3029
+
+COMMAND    PID USER   FD      TYPE     DEVICE SIZE/OFF   NODE NAME
+...
+avmipcstr 2874 root    4u     unix 0xcaa4ed00      0t0 187399 /var/tmp/me_server44.ctl type=DGRAM
+avmipcstr 2874 root    6u     IPv4     204142      0t0    TCP localhost:47795-&gt;localhost:11240 (ESTABLISHED)
+...
+avmipcstr 3029 root    4u     unix 0xcaa4f300      0t0 205586 /var/tmp/me_client44.ctl type=DGRAM
+avmipcstr 3029 root    7u     IPv6     205592      0t0    TCP localhost:11240-&gt;localhost:47795 (ESTABLISHED)
+...  
+</pre>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this command. Last update: 2023-01-27 07:15 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Networking, I/O and helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libdl.so" title="Property:libdl.so">libdl.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>Dynamic linking library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libpthread.so" title="Property:libpthread.so">libpthread.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td><a href="../../w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> threading library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:librt.so" title="Property:librt.so">librt.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td><a href="../../w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> realtime extensions library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libsvctl.so" title="Property:libsvctl.so">libsvctl.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/supervisor" title="supervisor">supervisor</a> control library
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libz.so" title="Property:libz.so">libz.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="../../w/index.php?title=Zlib&amp;action=edit&amp;redlink=1" class="new" title="Zlib (page does not exist)">Zlib</a> compressor / decompressor
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">8 dependencies for this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this command for each model. Last update: 2023-01-27 05:54 GMT.<br><b>Showing all models using this command.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="../../wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="../../wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.3k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.2k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.2k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.2k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.2k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.4k - 10.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">10.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">10.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">10.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">10.2k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.3k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">9.5k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">10.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">10.1k
+</td></tr><tr><th scope="row" colspan="4">25 models use this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this command. Last update: 2023-01-27 07:15 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>main</b>
+</td></tr><tr><th scope="row" colspan="2">1 symbol for this command
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="avmipcstream#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="../../wiki/Help%3A$smwgBrowseByApi/index.html">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="../../wiki/Property:avmipcstream" title="Property:avmipcstream">Property:avmipcstream</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>a</h3>
+<ul><li><a href="../../wiki/avmipcstream" class="mw-redirect" title="avmipcstream">avmipcstream</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q21c85fb882fc.php">https://boxmatrix.info/w/index.php?title=Property:avmipcstream&amp;oldid=121060</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../w/index.php?title=Category:AVM-Commands&amp;action=edit&amp;redlink=1" class="new" title="Category:AVM-Commands (page does not exist)">AVM-Commands</a></li><li><a href="../../wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="../../w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="../../w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="../../wiki/Property:avmipcstream">Property</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Property_talk:avmipcstream&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Property:avmipcstream&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Property:avmipcstream&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Property%3Aavmipcstream" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Property:avmipcstream" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Property:avmipcstream" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Property:avmipcstream&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Property:avmipcstream&amp;oldid=121060" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Property:avmipcstream&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Property:avmipcstream" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="../../wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 28 April 2022, at 13:08.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0},"limitreport":{"cputime":"0.103","walltime":"0.123","ppvisitednodes":{"value":1583,"limit":1000000},"ppgeneratednodes":{"value":3844,"limit":1000000},"postexpandincludesize":{"value":49963,"limit":4194304},"templateargumentsize":{"value":9619,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1483,"limit":5000000},"timingprofile":["100.00%   88.167      1 -total","100.00%   88.167      1 Template:AVMCommand"," 98.54%   86.882      1 Template:Command"," 21.41%   18.881     25 Template:command_model","  6.93%    6.106      1 Template:Navi","  6.46%    5.691      8 Template:dependency","  5.53%    4.874      3 Template:updated","  4.94%    4.359      1 Template:seo","  2.80%    2.470      1 Template:Navi-Sections","  2.59%    2.282      1 Template:go"]},"cachereport":{"timestamp":"20230128034912","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":610});});</script></body></html>

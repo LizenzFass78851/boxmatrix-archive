@@ -1,0 +1,1937 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Kernel-Config-Q - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Kernel-Config-Q","wgTitle":"Kernel-Config-Q","wgCurRevisionId":159162,"wgRevisionId":159162,"wgArticleId":81785,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Kernel-Config-Q","wgRelevantArticleId":81785,"wgRequestId":"Z5YJBpdeEu9wSLuScBVSkQAAAAk","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.cite.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1o8fd9q",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.cite.a11y","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.cite.styles%7Cmediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Kernel-Config-Q" href="../../w/index.php?title=Special:ExportRDF/Kernel-Config-Q&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Kernel-Config-Q rootpage-Kernel-Config-Q skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Kernel-Config-Q</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Environment" title="Environment">Environment</a> &gt;&gt; Kernel-Config-Q</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q1d29b4c2ed9b/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qfd3dda96ee27/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__qeb006e973242/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__qf60698082d9a/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qa9619a8ad44f/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q9d42de1fe9b8/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><b><a href="../../wiki/Environment" title="Environment">Environment</a></b>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Bootloader-Environment" title="Bootloader-Environment">Bootloader-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Bootloader-Brandings" title="Bootloader-Brandings">Brandings</a>
+</td>
+<td align="left"><a href="../../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Environment" title="Linux-Environment">Linux-Env</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Environment" title="AVM-Environment">AVM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Config-Environment" title="Config-Environment">Config-Env</a>
+</td>
+<td align="left"><a href="../../wiki/CGI-Environment" title="CGI-Environment">CGI-Env</a>
+</td>
+<td align="left"><a href="../../wiki/WebCM-Environment" title="WebCM-Environment">WebCM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Cfg</a>
+</td>
+<td align="right"><a href="../../wiki/Environment-Research" title="Environment-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Similar to the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which stores compile options to build <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> the Kernel-Config stores compile options to build the respective Kernel. Unlike the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which is accessible as shell variables there is no direct way to access the Kernel-Config. However, there's a nice mechanism called <code>IKCONFIG</code> (Included Kernel-Config, <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a>)<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> which permits to embed the compressed Kernel-Config in the kernel binary. <code>IKCONFIG</code> can be located in the decompressed kernel binary by its signatures and can be accessed from the running kernel at <code>/proc/<a href="../../wiki/config.gz" class="mw-redirect" title="config.gz">config.gz</a></code>, if <a href="../../wiki/CONFIG_IKCONFIG_PROC" class="mw-redirect" title="CONFIG IKCONFIG PROC">CONFIG_IKCONFIG_PROC</a> is enabled. Unfortunately AVM only uses this feature for nearly 40 models. Thanks! Enough to create this section, but not representing all current <a href="../../wiki/Box-Models" title="Box-Models">Box-Models</a>.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Config">Kernel-Config</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:Kernel-Config-Char&amp;action=edit&amp;section=T-1" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><b><big><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Config</a> variables starting with 'CONFIG_Q'</big></b>
+</p>
+<p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a href="../../wiki/Kernel-Config-F" title="Kernel-Config-F">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a href="../../wiki/Kernel-Config-L" title="Kernel-Config-L">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a class="mw-selflink selflink">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a href="../../wiki/Kernel-Config-V" title="Kernel-Config-V">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a href="../../wiki/Kernel-Config-X" title="Kernel-Config-X">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p>
+<p><b>Dear AVM:</b> Please activate <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a> for all kernels and <a href="../../wiki/modules.builtin" class="mw-redirect" title="modules.builtin">modules.builtin</a> (ascii) in rootfs to help developers. Thanks!</p>
+<p>Daily updated index of all kernel config variables found scanning <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> . Last update: 2025-01-26 05:06 GMT.<br>
+The label <code>(kerncfg)</code> in the <code>Variable</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective variable. Click the column header to sort by this number.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Variable
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Value
+</th>
+<th>Description
+</th>
+<th>Kernel
+</th>
+<th>Origin
+</th></tr><tr><td><span id="Q"></span><b><a href="../../wiki/Property:CONFIG_QCA_85XX_SWITCH" title="Property:CONFIG QCA 85XX SWITCH">CONFIG_QCA_85XX_SWITCH</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Driver for 841x, 851x, 861x, 871x family of switches (<a href="../../wiki/qca_85xx_sw.ko" class="mw-redirect" title="qca 85xx sw.ko">qca_85xx_sw.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCA_IPQ40XX_CPUFREQ" title="Property:CONFIG QCA IPQ40XX CPUFREQ">CONFIG_QCA_IPQ40XX_CPUFREQ</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcom IPQ40xx cpufreq support
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCA_NMI_RESERVE" title="Property:CONFIG QCA NMI RESERVE">CONFIG_QCA_NMI_RESERVE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.27</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Reserve a page for NMI handler
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCA_NSS_AVM_FRITZ_BOX" title="Property:CONFIG QCA NSS AVM FRITZ BOX">CONFIG_QCA_NSS_AVM_FRITZ_BOX</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.58 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a> enhanced <a href="../../wiki/NSS" class="mw-redirect" title="NSS">NSS</a> drivers (<a href="../../wiki/offload_pa.ko" class="mw-redirect" title="offload pa.ko">offload_pa.ko</a>)
+</td>
+<td>4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCA_PPE_AVM_FRITZ_BOX" title="Property:CONFIG QCA PPE AVM FRITZ BOX">CONFIG_QCA_PPE_AVM_FRITZ_BOX</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>AVM HW PA for QCA targets with PPE (<a href="../../wiki/offload_pa.ko" class="mw-redirect" title="offload pa.ko">offload_pa.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCA_PPE_AVM_QCA838X_FRITZ_BOX" title="Property:CONFIG QCA PPE AVM QCA838X FRITZ BOX">CONFIG_QCA_PPE_AVM_QCA838X_FRITZ_BOX</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>AVM HW PA for QCA targets with PPE and QCA838X (<a href="../../wiki/offload_pa.ko" class="mw-redirect" title="offload pa.ko">offload_pa.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCA_SCM_RESTART_REASON" title="Property:CONFIG QCA SCM RESTART REASON">CONFIG_QCA_SCM_RESTART_REASON</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [SOC (System On Chip) specific Drivers]
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_ADM" title="Property:CONFIG QCOM ADM">CONFIG_QCOM_ADM</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.19 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm ADM support (<a href="../../wiki/qcom_adm.ko" class="mw-redirect" title="qcom adm.ko">qcom_adm.ko</a>)
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_ADM_DMA" title="Property:CONFIG QCOM ADM DMA">CONFIG_QCOM_ADM_DMA</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [DMA Clients]
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_APCS_IPC" title="Property:CONFIG QCOM APCS IPC">CONFIG_QCOM_APCS_IPC</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Technology Inc APCS IPC driver (<a href="../../wiki/qcom-apcs-ipc-mailbox.ko" class="mw-redirect" title="qcom-apcs-ipc-mailbox.ko">qcom-apcs-ipc-mailbox.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_APM" title="Property:CONFIG QCOM APM">CONFIG_QCOM_APM</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Technologies Inc platform specific APM driver (<a href="../../wiki/apm.ko" class="mw-redirect" title="apm.ko">apm.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_BAM_DMA" title="Property:CONFIG QCOM BAM DMA">CONFIG_QCOM_BAM_DMA</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">6.52 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QCOM BAM DMA support (<a href="../../wiki/bam_dma.ko" class="mw-redirect" title="bam dma.ko">bam_dma.ko</a>, <a href="../../wiki/qcom_bam_dma.ko" class="mw-redirect" title="qcom bam dma.ko">qcom_bam_dma.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_CACHE_DUMP" title="Property:CONFIG QCOM CACHE DUMP">CONFIG_QCOM_CACHE_DUMP</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">6.52 - <b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QCOM cache dumping support (<a href="../../wiki/cache_dump.ko" class="mw-redirect" title="cache dump.ko">cache_dump.ko</a>)
+</td>
+<td>3.14.43 - 4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_CACHE_DUMP_ON_PANIC" title="Property:CONFIG QCOM CACHE DUMP ON PANIC">CONFIG_QCOM_CACHE_DUMP_ON_PANIC</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">6.52 - <b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Dump caches on panic
+</td>
+<td>3.14.43 - 4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_DCC" title="Property:CONFIG QCOM DCC">CONFIG_QCOM_DCC</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QCOM Data Capture and Compare enigne support (<a href="../../wiki/dcc.ko" class="mw-redirect" title="dcc.ko">dcc.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_DLOAD_MODE" title="Property:CONFIG QCOM DLOAD MODE">CONFIG_QCOM_DLOAD_MODE</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable download mode on crashes
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_DLOAD_MODE_APPSBL" title="Property:CONFIG QCOM DLOAD MODE APPSBL">CONFIG_QCOM_DLOAD_MODE_APPSBL</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Application bootloader based download mode handling
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_EXTERNAL_CNSS" title="Property:CONFIG QCOM EXTERNAL CNSS">CONFIG_QCOM_EXTERNAL_CNSS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Dependencies for Qualcomm CNSS module for 11ax and 11be chipsets
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_GLINK_SSR" title="Property:CONFIG QCOM GLINK SSR">CONFIG_QCOM_GLINK_SSR</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.30 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Technology Inc Glink SSR driver (<a href="../../wiki/glink_ssr.ko" class="mw-redirect" title="glink ssr.ko">glink_ssr.ko</a>, <a href="../../wiki/qcom_glink_ssr.ko" class="mw-redirect" title="qcom glink ssr.ko">qcom_glink_ssr.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_GSBI" title="Property:CONFIG QCOM GSBI">CONFIG_QCOM_GSBI</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QCOM General Serial Bus Interface (<a href="../../wiki/qcom_gsbi.ko" class="mw-redirect" title="qcom gsbi.ko">qcom_gsbi.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_HFPLL" title="Property:CONFIG QCOM HFPLL">CONFIG_QCOM_HFPLL</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>High-Frequency PLL (HFPLL) Clock Controller (<a href="../../wiki/hfpll.ko" class="mw-redirect" title="hfpll.ko">hfpll.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_MDT_LOADER" title="Property:CONFIG QCOM MDT LOADER">CONFIG_QCOM_MDT_LOADER</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QTI MDT based peripheral image downloader (<a href="../../wiki/mdt_loader.ko" class="mw-redirect" title="mdt loader.ko">mdt_loader.ko</a>, <a href="../../wiki/qcom_mdt_loader.ko" class="mw-redirect" title="qcom mdt loader.ko">qcom_mdt_loader.ko</a>, <a href="../../wiki/rproc_mdt_loader.ko" class="mw-redirect" title="rproc mdt loader.ko">rproc_mdt_loader.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_MEMORY_DUMP_V2" title="Property:CONFIG QCOM MEMORY DUMP V2">CONFIG_QCOM_MEMORY_DUMP_V2</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QCOM Memory Dump V2 Support (<a href="../../wiki/memory_dump_v2.ko" class="mw-redirect" title="memory dump v2.ko">memory_dump_v2.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_Q6V5_COMMON" title="Property:CONFIG QCOM Q6V5 COMMON">CONFIG_QCOM_Q6V5_COMMON</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Peripheral Image Loader for Q6V5 (<a href="../../wiki/qcom_q6v5.ko" class="mw-redirect" title="qcom q6v5.ko">qcom_q6v5.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_Q6V5_MPD" title="Property:CONFIG QCOM Q6V5 MPD">CONFIG_QCOM_Q6V5_MPD</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Hexagon based WCSS Peripheral Image Loader for multipd architecture (<a href="../../wiki/qcom_q6v5_mpd.ko" class="mw-redirect" title="qcom q6v5 mpd.ko">qcom_q6v5_mpd.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_Q6V5_WCSS" title="Property:CONFIG QCOM Q6V5 WCSS">CONFIG_QCOM_Q6V5_WCSS</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.29 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Hexagon based WCSS Peripheral Image Loader (<a href="../../wiki/qcom_q6v5_wcss.ko" class="mw-redirect" title="qcom q6v5 wcss.ko">qcom_q6v5_wcss.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_QFPROM" title="Property:CONFIG QCOM QFPROM">CONFIG_QCOM_QFPROM</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QCOM QFPROM Support (<a href="../../wiki/nvmem_qfprom.ko" class="mw-redirect" title="nvmem qfprom.ko">nvmem_qfprom.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_QMI_DFC" title="Property:CONFIG QCOM QMI DFC">CONFIG_QCOM_QMI_DFC</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable burst mode flow control (<a href="../../wiki/dfc_qmap.ko" class="mw-redirect" title="dfc qmap.ko">dfc_qmap.ko</a>, <a href="../../wiki/dfc_qmi.ko" class="mw-redirect" title="dfc qmi.ko">dfc_qmi.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_QMI_HELPERS" title="Property:CONFIG QCOM QMI HELPERS">CONFIG_QCOM_QMI_HELPERS</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MSM QMI Interface (<a href="../../wiki/qmi_helpers.ko" class="mw-redirect" title="qmi helpers.ko">qmi_helpers.ko</a>)
+</td>
+<td>4.4.60 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_QMI_POWER_COLLAPSE" title="Property:CONFIG QCOM QMI POWER COLLAPSE">CONFIG_QCOM_QMI_POWER_COLLAPSE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable power save features (<a href="../../wiki/wda_qmi.ko" class="mw-redirect" title="wda qmi.ko">wda_qmi.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_QMI_RMNET" title="Property:CONFIG QCOM QMI RMNET">CONFIG_QCOM_QMI_RMNET</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QTI QMI Rmnet Helpers (<a href="../../wiki/qmi_rmnet.ko" class="mw-redirect" title="qmi rmnet.ko">qmi_rmnet.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_QTIMER" title="Property:CONFIG QCOM QTIMER">CONFIG_QCOM_QTIMER</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Driver for QTimer (<a href="../../wiki/qcom-qtimer.ko" class="mw-redirect" title="qcom-qtimer.ko">qcom-qtimer.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_RESTART_REASON" title="Property:CONFIG QCOM RESTART REASON">CONFIG_QCOM_RESTART_REASON</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Write restart reason on reboot (<a href="../../wiki/qca_scm_restart_reason.ko" class="mw-redirect" title="qca scm restart reason.ko">qca_scm_restart_reason.ko</a>, <a href="../../wiki/restart_reason.ko" class="mw-redirect" title="restart reason.ko">restart_reason.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_RPM_CLK" title="Property:CONFIG QCOM RPM CLK">CONFIG_QCOM_RPM_CLK</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.19 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>RPM Clock Controller (<a href="../../wiki/clk-rpm.ko" class="mw-redirect" title="clk-rpm.ko">clk-rpm.ko</a>)
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_RPROC_COMMON" title="Property:CONFIG QCOM RPROC COMMON">CONFIG_QCOM_RPROC_COMMON</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Remoteproc helper support (<a href="../../wiki/qcom_common.ko" class="mw-redirect" title="qcom common.ko">qcom_common.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_SCM" title="Property:CONFIG QCOM SCM">CONFIG_QCOM_SCM</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">6.52 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm SCM Firmware support (<a href="../../w/index.php?title=qcom-scm.ko&amp;action=edit&amp;redlink=1" class="new" title="qcom-scm.ko (page does not exist)">qcom-scm.ko</a>, <a href="../../wiki/qcom_scm.ko" class="mw-redirect" title="qcom scm.ko">qcom_scm.ko</a>, <a href="../../wiki/scm-boot.ko" class="mw-redirect" title="scm-boot.ko">scm-boot.ko</a>, <a href="../../wiki/scm.ko" class="mw-redirect" title="scm.ko">scm.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_SCM_32" title="Property:CONFIG QCOM SCM 32">CONFIG_QCOM_SCM_32</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm SCM Firmware support (<a href="../../wiki/qcom_scm-32.ko" class="mw-redirect" title="qcom scm-32.ko">qcom_scm-32.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_SMD_RPM" title="Property:CONFIG QCOM SMD RPM">CONFIG_QCOM_SMD_RPM</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Resource Power Manager (RPM) over SMD (<a href="../../wiki/smd-rpm.ko" class="mw-redirect" title="smd-rpm.ko">smd-rpm.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_SMEM" title="Property:CONFIG QCOM SMEM">CONFIG_QCOM_SMEM</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Shared Memory Manager (SMEM) (<a href="../../wiki/smem.ko" class="mw-redirect" title="smem.ko">smem.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_SMEM_STATE" title="Property:CONFIG QCOM SMEM STATE">CONFIG_QCOM_SMEM_STATE</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm SMEM state support (<a href="../../wiki/smem_state.ko" class="mw-redirect" title="smem state.ko">smem_state.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_SMP2P" title="Property:CONFIG QCOM SMP2P">CONFIG_QCOM_SMP2P</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Shared Memory Point to Point support (<a href="../../wiki/smp2p.ko" class="mw-redirect" title="smp2p.ko">smp2p.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_SOCINFO" title="Property:CONFIG QCOM SOCINFO">CONFIG_QCOM_SOCINFO</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm socinfo driver (<a href="../../wiki/socinfo.ko" class="mw-redirect" title="socinfo.ko">socinfo.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_SYSMON" title="Property:CONFIG QCOM SYSMON">CONFIG_QCOM_SYSMON</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm sysmon driver (<a href="../../wiki/qcom_sysmon.ko" class="mw-redirect" title="qcom sysmon.ko">qcom_sysmon.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_TCSR" title="Property:CONFIG QCOM TCSR">CONFIG_QCOM_TCSR</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QCOM Top Control and Status Registers (<a href="../../wiki/qcom_tcsr.ko" class="mw-redirect" title="qcom tcsr.ko">qcom_tcsr.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_TSENS" title="Property:CONFIG QCOM TSENS">CONFIG_QCOM_TSENS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm TSENS Temperature Alarm (<a href="../../wiki/qcom_tsens.ko" class="mw-redirect" title="qcom tsens.ko">qcom_tsens.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QCOM_TZ_LOG" title="Property:CONFIG QCOM TZ LOG">CONFIG_QCOM_TZ_LOG</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Trust Zone (TZ) Log Driver (<a href="../../wiki/tz_log.ko" class="mw-redirect" title="tz log.ko">tz_log.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QFMT_V2" title="Property:CONFIG QFMT V2">CONFIG_QFMT_V2</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Quota format vfsv0 and vfsv1 support (<a href="../../wiki/quota_v2.ko" class="mw-redirect" title="quota v2.ko">quota_v2.ko</a>)
+</td>
+<td>3.10.12 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QGIC2_MSI" title="Property:CONFIG QGIC2 MSI">CONFIG_QGIC2_MSI</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QTI QGIC2 MSI controller (QGIC2m) (<a href="../../wiki/qgic2m.ko" class="mw-redirect" title="qgic2m.ko">qgic2m.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QMI_ENCDEC" title="Property:CONFIG QMI ENCDEC">CONFIG_QMI_ENCDEC</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QMI Encode/Decode Library (<a href="../../wiki/qmi_encdec.ko" class="mw-redirect" title="qmi encdec.ko">qmi_encdec.ko</a>)
+</td>
+<td>4.4.60 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QOS_MGR" title="Property:CONFIG QOS MGR">CONFIG_QOS_MGR</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QoS Manager
+</td>
+<td>4.9.231
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QRTR" title="Property:CONFIG QRTR">CONFIG_QRTR</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm IPC Router support (<a href="../../wiki/ns.ko" class="mw-redirect" title="ns.ko">ns.ko</a>, <a href="../../wiki/qrtr.ko" class="mw-redirect" title="qrtr.ko">qrtr.ko</a>)
+</td>
+<td>4.4.60 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QRTR_MHI" title="Property:CONFIG QRTR MHI">CONFIG_QRTR_MHI</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.28 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MHI IPC Router channels (<a href="../../wiki/qrtr-mhi.ko" class="mw-redirect" title="qrtr-mhi.ko">qrtr-mhi.ko</a>)
+</td>
+<td>4.4.60 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QRTR_SMD" title="Property:CONFIG QRTR SMD">CONFIG_QRTR_SMD</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>SMD IPC Router channels (<a href="../../wiki/qrtr-smd.ko" class="mw-redirect" title="qrtr-smd.ko">qrtr-smd.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QSEECOM" title="Property:CONFIG QSEECOM">CONFIG_QSEECOM</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>QSEECOM Client Driver (<a href="../../wiki/ipq40xx_qseecom.ko" class="mw-redirect" title="ipq40xx qseecom.ko">ipq40xx_qseecom.ko</a>, <a href="../../wiki/qseecom.ko" class="mw-redirect" title="qseecom.ko">qseecom.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QSEMI_PHY" title="Property:CONFIG QSEMI PHY">CONFIG_QSEMI_PHY</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Quality Semiconductor PHYs (<a href="../../wiki/qsemi.ko" class="mw-redirect" title="qsemi.ko">qsemi.ko</a>)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QTI_CTXT_SAVE" title="Property:CONFIG QTI CTXT SAVE">CONFIG_QTI_CTXT_SAVE</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QTI context save log (<a href="../../wiki/ctx-save.ko" class="mw-redirect" title="ctx-save.ko">ctx-save.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QTI_DCC_V2" title="Property:CONFIG QTI DCC V2">CONFIG_QTI_DCC_V2</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QTI Data Capture and Compare enigne support
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QTI_EUD" title="Property:CONFIG QTI EUD">CONFIG_QTI_EUD</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QTI Embedded USB Debugger (EUD) (<a href="../../wiki/eud.ko" class="mw-redirect" title="eud.ko">eud.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QTI_LICENSE_MANAGER" title="Property:CONFIG QTI LICENSE MANAGER">CONFIG_QTI_LICENSE_MANAGER</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QTI License manager driver (<a href="../../wiki/license_manager.ko" class="mw-redirect" title="license manager.ko">license_manager.ko</a>, <a href="../../wiki/qwes.ko" class="mw-redirect" title="qwes.ko">qwes.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QTI_MEMORY_DUMP_V2" title="Property:CONFIG QTI MEMORY DUMP V2">CONFIG_QTI_MEMORY_DUMP_V2</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QTI Memory Dump V2 Support (<a href="../../wiki/memory_dump_v2.ko" class="mw-redirect" title="memory dump v2.ko">memory_dump_v2.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QTI_Q6V5_ADSP" title="Property:CONFIG QTI Q6V5 ADSP">CONFIG_QTI_Q6V5_ADSP</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.29 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qualcomm Technology Inc ADSP Peripheral Image Loader (<a href="../../wiki/qcom_q6v5_adsp.ko" class="mw-redirect" title="qcom q6v5 adsp.ko">qcom_q6v5_adsp.ko</a>)
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QTI_SCM_RESTART_REASON" title="Property:CONFIG QTI SCM RESTART REASON">CONFIG_QTI_SCM_RESTART_REASON</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Write restart reason on reboot
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QTI_TZ_LOG" title="Property:CONFIG QTI TZ LOG">CONFIG_QTI_TZ_LOG</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Trust Zone (TZ) Log Driver (<a href="../../wiki/tz_log.ko" class="mw-redirect" title="tz log.ko">tz_log.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QUEUED_RWLOCKS" title="Property:CONFIG QUEUED RWLOCKS">CONFIG_QUEUED_RWLOCKS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Queue read/write lock support (<a href="../../wiki/qrwlock.ko" class="mw-redirect" title="qrwlock.ko">qrwlock.ko</a>)
+</td>
+<td>4.9.175 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QUEUED_SPINLOCKS" title="Property:CONFIG QUEUED SPINLOCKS">CONFIG_QUEUED_SPINLOCKS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Queued spinlock support (<a href="../../wiki/qspinlock.ko" class="mw-redirect" title="qspinlock.ko">qspinlock.ko</a>)
+</td>
+<td>4.9.175 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QUOTA" title="Property:CONFIG QUOTA">CONFIG_QUOTA</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Quota support (<a href="../../wiki/dquot.ko" class="mw-redirect" title="dquot.ko">dquot.ko</a>)
+</td>
+<td>3.10.12 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QUOTACTL" title="Property:CONFIG QUOTACTL">CONFIG_QUOTACTL</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Kernel Quota Identifier handling (<a href="../../wiki/kqid.ko" class="mw-redirect" title="kqid.ko">kqid.ko</a>, <a href="../../wiki/quota.ko" class="mw-redirect" title="quota.ko">quota.ko</a>)
+</td>
+<td>3.10.12 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QUOTA_NETLINK_INTERFACE" title="Property:CONFIG QUOTA NETLINK INTERFACE">CONFIG_QUOTA_NETLINK_INTERFACE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Report quota messages through netlink interface (<a href="../../wiki/netlink.ko" class="mw-redirect" title="netlink.ko">netlink.ko</a>)
+</td>
+<td>3.12.59 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_QUOTA_TREE" title="Property:CONFIG QUOTA TREE">CONFIG_QUOTA_TREE</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Quota tree support (<a href="../../wiki/quota_tree.ko" class="mw-redirect" title="quota tree.ko">quota_tree.ko</a>)
+</td>
+<td>3.10.12 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><th scope="row" colspan="7">69 config variables
+</th></tr></tbody></table><p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a href="../../wiki/Kernel-Config-F" title="Kernel-Config-F">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a href="../../wiki/Kernel-Config-L" title="Kernel-Config-L">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a class="mw-selflink selflink">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a href="../../wiki/Kernel-Config-V" title="Kernel-Config-V">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a href="../../wiki/Kernel-Config-X" title="Kernel-Config-X">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p><span class="mw-headline"> <h2><span class="mw-headline" id="References">References</span></h2> </span> <span class="pops"><div class="mw-references-wrap"><ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1" target="_blank">↑</a></span> <span class="reference-text"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html" target="_blank">Linux Kernel: IKCONFIG</a></span>
+</li>
+</ol></div></span>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__qce88899ad399.php">https://boxmatrix.info/w/index.php?title=Kernel-Config-Q&amp;oldid=159162</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DQ" title="Special:Browse/:Kernel-2DConfig-2DQ">Kernel-Config-Q</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Kernel-Config-Q" title="Special:ExportRDF/Kernel-Config-Q">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:KConfig-Variables" title="Property:KConfig-Variables">KConfig-Variables</a></td><td class="smwprops">69  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:KConfig-2DVariables/69" title="Special:SearchByProperty/:KConfig-2DVariables/69">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:Ref-Links" title="Property:Ref-Links">Ref-Links</a></td><td class="smwprops"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html">https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658</a>  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658" title="Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:References" title="Property:References">References</a></td><td class="smwprops">1  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:References/1" title="Special:SearchByProperty/:References/1">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Kernel-Config-Q" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Kernel-Config-Q&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Kernel-Config-Q&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Kernel-Config-Q&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Kernel-Config-Q" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Kernel-Config-Q" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Kernel-Config-Q" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Kernel-Config-Q&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Kernel-Config-Q&amp;oldid=159162" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Kernel-Config-Q&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DQ" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 7 April 2023, at 11:24.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.005},"limitreport":{"cputime":"0.522","walltime":"0.692","ppvisitednodes":{"value":12939,"limit":1000000},"ppgeneratednodes":{"value":15696,"limit":1000000},"postexpandincludesize":{"value":209078,"limit":4194304},"templateargumentsize":{"value":22396,"limit":4194304},"expansiondepth":{"value":8,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":445,"limit":5000000},"timingprofile":["100.00%  528.810      1 -total","100.00%  528.810      1 Template:Kernel-Config-Char"," 70.61%  373.402      1 Template:get_collisions"," 37.88%  200.332    918 Template:collision"," 17.11%   90.484     69 Template:kernel_var","  2.33%   12.318      1 Template:Navi-Environment-Section","  2.24%   11.853      1 Template:Info","  1.76%    9.327      1 Template:smw","  1.65%    8.702      1 Template:ref","  1.47%    7.782      1 Template:Navi"]},"cachereport":{"timestamp":"20250126100559","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1387});});</script></body></html>

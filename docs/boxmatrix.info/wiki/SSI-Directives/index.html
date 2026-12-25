@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>SSI-Directives - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"SSI-Directives","wgTitle":"SSI-Directives","wgCurRevisionId":97715,"wgRevisionId":97715,"wgArticleId":50809,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"SSI-Directives","wgRelevantArticleId":50809,"wgRequestId":"Z7i3FuEx5qoJHOOt0lo7TQAAABA","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@072qqme",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="SSI-Directives" href="../../w/index.php?title=Special:ExportRDF/SSI-Directives&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-SSI-Directives rootpage-SSI-Directives skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">SSI-Directives</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Webinterface" title="Webinterface">Webinterface</a> &gt;&gt; SSI-Directives</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__qde818340a314/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qbf35882d1c70/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__qbb5adc4090bf/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q7542f88dd5a9/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q97da7a0f7b9b/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q650ac98cf36b/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><b><a href="../../wiki/Webinterface" title="Webinterface">Webif</a></b>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/UI-Structure" title="UI-Structure">UI-Structure</a>
+</td>
+<td align="left"><a href="../../wiki/UI-Modules" title="UI-Modules">UI-Modules</a>
+</td>
+<td align="left"><a href="../../wiki/HTML-Files" title="HTML-Files">HTML-Files</a>
+</td>
+<td align="left"><a href="../../wiki/XML-Files" title="XML-Files">XML-Files</a>
+</td>
+<td align="left"><a href="../../wiki/RESTAPI-Scripts" title="RESTAPI-Scripts">REST-API</a>
+</td>
+<td align="left"><a href="../../wiki/Lua-Scripts" title="Lua-Scripts">Lua-Scripts</a>
+</td>
+<td align="left"><a href="../../wiki/Javascript" title="Javascript">Javascript</a>
+</td>
+<td align="left"><a href="../../wiki/Browser-Check" title="Browser-Check">Browser</a>
+</td>
+<td align="left"><a href="../../wiki/SSI-Files" title="SSI-Files">SSI-Files</a>
+</td>
+<td align="left"><a class="mw-selflink selflink">SSI-Directives</a>
+</td>
+<td align="left"><a href="../../wiki/HTML-Text" title="HTML-Text">HTML-Text</a>
+</td>
+<td align="left"><a href="../../wiki/Event-Text" title="Event-Text">Event-Text</a>
+</td>
+<td align="left"><a href="../../wiki/Help-Pages" title="Help-Pages">Help-Pages</a>
+</td>
+<td align="left"><a href="../../wiki/CSS-Files" title="CSS-Files">CSS-Files</a>
+</td>
+<td align="center"><a href="../../wiki/Graphics" title="Graphics">Graphics</a>
+</td>
+<td align="right"><a href="../../wiki/Webif-Research" title="Webif-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>The AVM webserver (<a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a> or <a href="../../wiki/websrv" title="websrv">websrv</a>) supports ServerSide-Includes (SSI) in all textual file formats it serves. This covers <a href="../../wiki/HTML-Files" title="HTML-Files">HTML-Files</a>, <a href="../../wiki/XML-Files" title="XML-Files">XML-Files</a>, <a href="../../wiki/Lua-Scripts" title="Lua-Scripts">Lua-Scripts</a>, <a href="../../wiki/Javascript" title="Javascript">Javascript</a>, <a href="../../wiki/SSI-Files" title="SSI-Files">SSI-Files</a>, etc. An AVM SSI-Directive is a non standard tag using the form <code>&lt;? ... ?&gt;</code>. The ... represents the webserver builtin function to execute, which includes its output at the position of the directive. There's a second type of SSI directives for including translated text which uses the form <code>{? ... ?}</code>. It is explained in the <a href="../../wiki/HTML-Text" title="HTML-Text">HTML-Text</a> section.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="SSI-Directives">SSI-Directives</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=SSI-Directives&amp;action=edit&amp;section=1" title="Edit section: SSI-Directives">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><b>Goto:   <a href="#SSI-Directives">SSI-Directives</a>   -   <a href="#SSI-Typos">SSI-Typos</a>   -   <a href="#Variable-Expansion">Variable-Expansion</a>   -   <a href="#Examples">Examples</a></b></p>
+<p>Daily updated index of all SSI directives found scanning <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> . Last update: 2025-02-21 08:46 GMT.<br>
+The label <code>(ssidir)</code> in the <code>Directive</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective directive. Click the column header to sort by this number.<br>
+While all SSI directives work in every textual filetypes served by the AVM webserver the <code>Filetypes</code> column shows where they are used.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Directive
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Filetypes
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><span id="A"></span><b><a href="../../wiki/Property:and" title="Property:and">and</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">4.85 - 5.57
+</td>
+<td>Include the boolean result of a 2-operand logical AND fubction.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="B"></span><b><a href="../../wiki/Property:base64_(ssidir)" title="Property:base64 (ssidir)">base64</a></b> (ssidir)
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">4.80 - 4.85
+</td>
+<td>Include a base64 encoded string or block
+</td>
+<td>html, js
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="C"></span><b><a href="../../wiki/Property:calc" title="Property:calc">calc</a></b>
+</td>
+<td style="text-align:center;">46
+</td>
+<td style="text-align:center;">4.44 - 5.27
+</td>
+<td>Include the numerical result of a simple 2-operand calculation.
+</td>
+<td>frm, html, js, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="D"></span><b><a href="../../wiki/Property:DowngradeImageURL" title="Property:DowngradeImageURL">DowngradeImageURL</a></b>
+</td>
+<td style="text-align:center;">38
+</td>
+<td style="text-align:center;">7.24 - <b>7.90</b>
+</td>
+<td>Include the URL of the latest release image for downgrading from Labor.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="E"></span><b><a href="../../wiki/Property:echo_(ssidir)" title="Property:echo (ssidir)">echo</a></b> (ssidir)
+</td>
+<td style="text-align:center;">85
+</td>
+<td style="text-align:center;">1.63 - 5.58
+</td>
+<td>Include the value of a <a href="../../wiki/var" title="var">var</a>: session variable.
+</td>
+<td>bin, css, def, frm, html, js, txt, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:eq" title="Property:eq">eq</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">4.74 - 5.57
+</td>
+<td>Include an arbitary block depending on 2 operands being equal.
+</td>
+<td>frm, html, js, lua, txt, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:error" title="Property:error">error</a></b>
+</td>
+<td style="text-align:center;">85
+</td>
+<td style="text-align:center;">1.63 - 5.58
+</td>
+<td>Include the boolean comparison to a given error code.
+</td>
+<td>frm, html, js, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="F"></span><b><a href="../../wiki/Property:FLASH2_PARAM01" title="Property:FLASH2 PARAM01">FLASH2_PARAM01</a></b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">4.30 - 4.99
+</td>
+<td>Include the minutes it takes to update and reboot.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="I"></span><b><a href="../../wiki/Property:if_(ssidir)" title="Property:if (ssidir)">if</a></b> (ssidir)
+</td>
+<td style="text-align:center;">85
+</td>
+<td style="text-align:center;">1.63 - 5.58
+</td>
+<td>Include an arbitary block depending on a condition.
+</td>
+<td>bin, css, csv, def, frm, html, inc, js, txt, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:include" title="Property:include">include</a></b>
+</td>
+<td style="text-align:center;">148
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Include an arbitary textual file.
+</td>
+<td>bak, def, frm, html, inc, js, lua, txt, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="L"></span><b><a href="../../wiki/Property:lua" title="Property:lua">lua</a></b>
+</td>
+<td style="text-align:center;">106
+</td>
+<td style="text-align:center;">4.79 - <b>8.00</b>
+</td>
+<td>Include the output of a Lua-script block or string.
+</td>
+<td>html, js, lua
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="M"></span><b><a href="../../wiki/Property:multiquery" title="Property:multiquery">multiquery</a></b>
+</td>
+<td style="text-align:center;">84
+</td>
+<td style="text-align:center;">1.63 - 5.57
+</td>
+<td>Include an arbitary block multiple times, iterating an array of <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a> keys.
+</td>
+<td>csv, frm, html, js, txt, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:multiquerycount" title="Property:multiquerycount">multiquerycount</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">1.63 - 4.81
+</td>
+<td>Include the amount of objects in an <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a> list / array.
+</td>
+<td>html, inc, js
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:multiqueryjs" title="Property:multiqueryjs">multiqueryjs</a></b>
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">4.74 - 5.27
+</td>
+<td>Include an arbitary block multiple times, iterating an array of <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a> keys.
+</td>
+<td>js
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:multiquerytext" title="Property:multiquerytext">multiquerytext</a></b>
+</td>
+<td style="text-align:center;">69
+</td>
+<td style="text-align:center;">4.06 - 5.54
+</td>
+<td>Include an arbitary block multiple times, iterating an array of <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a> keys.
+</td>
+<td>csv, html, js, txt
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="N"></span><b><a href="../../wiki/Property:neq" title="Property:neq">neq</a></b>
+</td>
+<td style="text-align:center;">19
+</td>
+<td style="text-align:center;">4.74 - 5.54
+</td>
+<td>Include an arbitary block depending on 2 operands not being equal.
+</td>
+<td>frm, html, js
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="O"></span><b><a href="../../wiki/Property:OEM_(ssidir)" title="Property:OEM (ssidir)">OEM</a></b> (ssidir)
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">5.04 - 6.36
+</td>
+<td>Include the current <a href="../../wiki/Branding" class="mw-redirect" title="Branding">Branding</a>.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:or" title="Property:or">or</a></b>
+</td>
+<td style="text-align:center;">22
+</td>
+<td style="text-align:center;">4.85 - 5.54
+</td>
+<td>Include the boolean result of a 2-operand logical OR fubction.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="P"></span><b><a href="../../wiki/Property:print_(ssidir)" title="Property:print (ssidir)">print</a></b> (ssidir)
+</td>
+<td style="text-align:center;">74
+</td>
+<td style="text-align:center;">4.21 - 5.57
+</td>
+<td>Include the value of a <a href="../../wiki/var" title="var">var</a>: session variable.
+</td>
+<td>frm, html, js, lua, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="Q"></span><b><a href="../../wiki/Property:query" title="Property:query">query</a></b>
+</td>
+<td style="text-align:center;">85
+</td>
+<td style="text-align:center;">1.63 - 5.58
+</td>
+<td>Include the value of an <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a> key.
+</td>
+<td>bak, bin, css, csv, frm, html, inc, js, lua, txt, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:queryjs" title="Property:queryjs">queryjs</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">4.76 - 5.54
+</td>
+<td>Include the value of an <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a> key.
+</td>
+<td>js
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:querytext" title="Property:querytext">querytext</a></b>
+</td>
+<td style="text-align:center;">65
+</td>
+<td style="text-align:center;">4.06 - 5.57
+</td>
+<td>Include the value of an <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a> key.
+</td>
+<td>csv, frm, html, js, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="R"></span><b><a href="../../wiki/Property:REASON" title="Property:REASON">REASON</a></b>
+</td>
+<td style="text-align:center;">71
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Include the error text for an <a href="../../wiki/ERR_NOT_ALLOWED" class="mw-redirect" title="ERR NOT ALLOWED">ERR_NOT_ALLOWED</a> error.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:REASON_ID" title="Property:REASON ID">REASON_ID</a></b>
+</td>
+<td style="text-align:center;">70
+</td>
+<td style="text-align:center;">5.01 - <b>8.00</b>
+</td>
+<td>Include the error number for an <a href="../../wiki/ERR_NOT_ALLOWED" class="mw-redirect" title="ERR NOT ALLOWED">ERR_NOT_ALLOWED</a> error.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:repeat" title="Property:repeat">repeat</a></b>
+</td>
+<td style="text-align:center;">82
+</td>
+<td style="text-align:center;">1.63 - 5.57
+</td>
+<td>Include an arbitary block multiple times, iterating a loop counter.
+</td>
+<td>frm, html, js, txt
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="S"></span><b><a href="../../wiki/Property:setvariable" title="Property:setvariable">setvariable</a></b>
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">1.63 - <b>7.31</b>
+</td>
+<td>Set a variable in the <a href="../../wiki/var" title="var">var</a>: session variables <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a>.
+</td>
+<td>, S, bak, bin, def, frm, html, inc, js, lua, sh, txt, xml, xxx
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:setvariableonce" title="Property:setvariableonce">setvariableonce</a></b>
+</td>
+<td style="text-align:center;">62
+</td>
+<td style="text-align:center;">1.63 - 5.27
+</td>
+<td>Set a variable in the <a href="../../wiki/var" title="var">var</a>: session variables <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a> unless it's already set.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:SID" title="Property:SID">SID</a></b>
+</td>
+<td style="text-align:center;">106
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td>Include the current <a href="../../w/index.php?title=Session-ID&amp;action=edit&amp;redlink=1" class="new" title="Session-ID (page does not exist)">Session-ID</a>.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:STATUS" title="Property:STATUS">STATUS</a></b>
+</td>
+<td style="text-align:center;">145
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Include the <a href="../../wiki/firmwarecfg" class="mw-redirect" title="firmwarecfg">firmwarecfg</a> update or import error message.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="U"></span><b><a href="../../wiki/Property:URL_(ssidir)" title="Property:URL (ssidir)">URL</a></b> (ssidir)
+</td>
+<td style="text-align:center;">71
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Include the URL for an <a href="../../wiki/ERR_NOT_ALLOWED" class="mw-redirect" title="ERR NOT ALLOWED">ERR_NOT_ALLOWED</a> error.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="X"></span><b><a href="../../wiki/Property:xml" title="Property:xml">xml</a></b>
+</td>
+<td style="text-align:center;">155
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Standard XML header, not a SSI directive.
+</td>
+<td>bin, config, html, js, lua, svg, tcom, xml
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../w/index.php?title=Property:xml...&amp;action=edit&amp;redlink=1" class="new" title="Property:xml... (page does not exist)">xml...</a></b>
+</td>
+<td style="text-align:center;">20
+</td>
+<td style="text-align:center;">7.90 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>js
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;">
+</td></tr><tr><th scope="row" colspan="7">32 directives
+</th></tr></tbody></table><h2><span class="mw-headline" id="SSI-Typos">SSI-Typos</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=SSI-Directives&amp;action=edit&amp;section=2" title="Edit section: SSI-Typos">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Seems there was an era with some drunk developers having some speling prblems. ;-)<br>
+Daily updated index of all typos in SSI directives found scanning <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> . Last update: 2025-02-21 08:46 GMT.<br>
+The label <code>(ssidir)</code> in the <code>Directive</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective directive. Click the column header to sort by this number.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Directive
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Filetypes
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><span id="I"></span><b><a href="../../wiki/Property:id_(ssidir)" title="Property:id (ssidir)">id</a></b> (ssidir)
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">4.22 - 4.95
+</td>
+<td>Typo for <a href="../../wiki/if" title="if">if</a>.
+</td>
+<td>html
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="S"></span><b><a href="../../wiki/Property:servariable" title="Property:servariable">servariable</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">4.44 - 4.93
+</td>
+<td>Typo for <a href="../../wiki/setvariable" class="mw-redirect" title="setvariable">setvariable</a>.
+</td>
+<td>inc
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:setvaraible" title="Property:setvaraible">setvaraible</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">4.44 - 4.93
+</td>
+<td>Typo for <a href="../../wiki/setvariable" class="mw-redirect" title="setvariable">setvariable</a>.
+</td>
+<td>inc
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:setvraible" title="Property:setvraible">setvraible</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">4.44 - 4.93
+</td>
+<td>Typo for <a href="../../wiki/setvariable" class="mw-redirect" title="setvariable">setvariable</a>.
+</td>
+<td>inc
+</td>
+<td style="text-align:center;">ssidir
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><th scope="row" colspan="7">4 typos in directive names
+</th></tr></tbody></table><h2><span class="mw-headline" id="Variable-Expansion">Variable-Expansion</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=SSI-Directives&amp;action=edit&amp;section=3" title="Edit section: Variable-Expansion">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>All arguments to SSI directives may include values from the <a href="../../wiki/var" title="var">var</a>: session variable <a href="../../wiki/UI-Module" class="mw-redirect" title="UI-Module">UI-Module</a>, in the form <code>$var:name</code>.<br>
+This is the typical usage of the <a href="../../wiki/echo" title="echo">echo</a> and <a href="../../wiki/print" title="print">print</a> SSI directives:
+</p>
+<pre>&lt;? <a href="../../wiki/echo" title="echo">echo</a> $<a href="../../wiki/var" title="var">var</a>:menu ?&gt;
+&lt;? <a href="../../wiki/print" title="print">print</a> $<a href="../../wiki/var" title="var">var</a>:urlWhy ?&gt;
+</pre>
+<p>But it works with all directives, like:
+</p>
+<pre>&lt;? <a href="../../wiki/setvariable" class="mw-redirect" title="setvariable">setvariable</a> <a href="../../wiki/var" title="var">var</a>:MiniUser 1 ?&gt;
+&lt;? <a href="../../wiki/query" class="mw-redirect" title="query">query</a> <a href="../../wiki/telcfg" class="mw-redirect" title="telcfg">telcfg</a>:settings/Foncontrol/$<a href="../../wiki/var" title="var">var</a>:MiniUser/ImagePath ?&gt;
+</pre>
+<p>Note that <a href="../../wiki/setvariable" class="mw-redirect" title="setvariable">setvariable</a> does not use the <code>$</code> sign, unless it wants to get the variable name from another variable.
+</p>
+<h2><span class="mw-headline" id="Examples">Examples</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=SSI-Directives&amp;action=edit&amp;section=4" title="Edit section: Examples">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Samples of some of the SSI-Directives.
+</p>
+<pre>&lt;? include ../html/de/js/jsl.js ?&gt;
+&lt;? include ../html/de/home/mail_config.frm ?&gt;
+</pre>
+<pre>&lt;?lua box.html(box.glob.sid) ?&gt;
+&lt;?lua box.html(box.glob.script); if box.get.mode then box.html('?mode='..box.get.mode) end ?&gt;
+</pre>
+<pre>&lt;? setvariable var:showWhyLink 1 ?&gt;
+&lt;? setvariable var:urlWhy '../../fritzbox_safety' ?&gt;
+</pre>
+<pre>&lt;? setvariableonce var:lanip $2 ?&gt;
+</pre>
+<pre>&lt;? echo $var:sid ?&gt;
+&lt;? echo $var:menu ?&gt;
+</pre>
+<pre>&lt;? print $var:urlWhy ?&gt;
+</pre>
+<pre>&lt;? query connection0:pppoe:status/ip ?&gt;
+&lt;? query box:status/localtime ?&gt;
+</pre>
+<pre>&lt;? if eq &lt;? multiquerycount dhcpd:status/lease/list ?&gt; 0 `` ?&gt;
+</pre>
+<pre>&lt;? SID ?&gt;
+</pre>
+<pre>&lt;? STATUS ?&gt;
+</pre>
+<pre>&lt;? error found ?&gt;
+</pre>
+<pre>&lt;? base64 &lt;? query telcfg:settings/Foncontrol/$var:MiniUser/ImagePath ?&gt; ?&gt;
+</pre>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q261864211863.php">https://boxmatrix.info/w/index.php?title=SSI-Directives&amp;oldid=97715</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:SSI-2DDirectives" title="Special:Browse/:SSI-2DDirectives">SSI-Directives</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/SSI-Directives" title="Special:ExportRDF/SSI-Directives">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:SSI-Directives" title="Property:SSI-Directives">SSI-Directives</a></td><td class="smwprops">32  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:SSI-2DDirectives/32" title="Special:SearchByProperty/:SSI-2DDirectives/32">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:SSI-Typos" title="Property:SSI-Typos">SSI-Typos</a></td><td class="smwprops">4  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:SSI-2DTypos/4" title="Special:SearchByProperty/:SSI-2DTypos/4">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/SSI-Directives" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:SSI-Directives&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=SSI-Directives&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=SSI-Directives&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=SSI-Directives" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/SSI-Directives" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/SSI-Directives" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=SSI-Directives&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=SSI-Directives&amp;oldid=97715" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=SSI-Directives&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:SSI-2DDirectives" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 21 February 2025, at 18:25.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.032},"limitreport":{"cputime":"0.431","walltime":"0.819","ppvisitednodes":{"value":10599,"limit":1000000},"ppgeneratednodes":{"value":13158,"limit":1000000},"postexpandincludesize":{"value":127873,"limit":4194304},"templateargumentsize":{"value":12651,"limit":4194304},"expansiondepth":{"value":6,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":42,"limit":5000000},"timingprofile":["100.00%  598.470      1 -total"," 62.02%  371.153      1 Template:get_collisions"," 27.82%  166.506    918 Template:collision"," 21.46%  128.409     36 Template:ssi_directive","  5.72%   34.261      2 Template:scanned_firmware","  5.32%   31.847      1 Template:Navi-Webif-Section","  1.33%    7.970      1 Template:Navi","  1.03%    6.180      2 Template:updated","  0.57%    3.382      1 Template:translate","  0.51%    3.077      1 Template:smw"]},"cachereport":{"timestamp":"20250221154812","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":501});});</script></body></html>

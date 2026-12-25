@@ -1,0 +1,3435 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libwland_hal.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libwland_hal.so","wgTitle":"libwland hal.so","wgCurRevisionId":125060,"wgRevisionId":125060,"wgArticleId":10692,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libwland_hal.so","wgRelevantArticleId":10692,"wgRequestId":"Y9gmVFacfMFvAFrwCTyZiAAAABE","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["9"],"firmw":["'''7.39'''","6.35 - '''7.51'''","7.08 - '''7.39'''","7.08 - '''7.39'''","7.08 - '''7.39'''","7.19 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.21 - '''7.39'''","7.21 - '''7.39'''","7.21 - '''7.39'''","7.21 - '''7.39'''","6.25 - '''7.51'''","6.25 - '''7.51'''","6.69 - '''7.01'''","7.39 - '''7.51'''","6.10 - '''7.51'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.27 - '''7.51'''","7.27 - '''7.51'''","7.08 - '''7.39'''","7.08 - '''7.39'''","7.20 - '''7.22'''","7.20 - '''7.39'''","7.20 - '''7.39'''","7.24 - '''7.39'''","7.20 - '''7.39'''","7.20 - '''7.39'''","7.20 - '''7.39'''","6.10 - '''7.51'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.54 - '''7.16'''","6.54 - '''7.16'''","6.54 - '''7.16'''","6.69 - '''7.08'''","6.69 - '''7.08'''","7.14 - '''7.27'''","5.09 - 6.55","7.14 - '''7.27'''","7.24 - '''7.39'''","'''7.39'''","6.69 - '''7.08'''","7.19 - '''7.51'''","6.35 - '''7.51'''","7.39 - '''7.51'''","5.24 - '''7.51'''","7.27 - '''7.51'''","6.10 - 6.34","6.10 - 6.34","5.50 - 6.51","7.14 - '''7.27'''","7.14 - '''7.39'''","7.14 - '''7.31'''","7.14 - '''7.39'''","7.14 - '''7.31'''","7.14 - '''7.27'''","6.35 - '''7.08'''","7.39 - '''7.51'''","7.19 - '''7.51'''","6.35 - '''7.08'''","7.20 - '''7.39'''","7.08 - '''7.39'''","6.98 - '''7.16'''","7.20 - '''7.39'''","7.20 - '''7.39'''","6.98 - '''7.16'''","7.20 - '''7.39'''","7.20 - '''7.39'''","7.20 - '''7.39'''","7.20 - '''7.39'''","6.98 - '''7.51'''","6.25 - '''7.51'''","7.19 - '''7.39'''","6.10 - '''7.51'''","7.08 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.39'''","6.54 - '''7.31'''","7.24 - '''7.31'''","6.54 - '''7.31'''","6.54 - '''7.31'''","6.54 - '''7.31'''","6.54 - '''7.31'''","6.54 - '''7.31'''","6.54 - '''7.31'''","7.19 - '''7.51'''","7.14 - '''7.39'''","7.19 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","5.29 - 6.51","6.10 - 6.34","7.19 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.14 - '''7.39'''","'''7.39'''","6.10 - 6.34","'''7.39'''","7.39 - '''7.51'''","7.28 - '''7.51'''","6.30 - 6.34","6.10 - '''7.51'''","7.14 - '''7.27'''","7.27 - '''7.31'''","6.69 - '''7.08'''","7.14 - '''7.31'''","7.27 - '''7.39'''","6.54 - '''7.16'''","7.14 - '''7.27'''","6.10 - 6.34","7.14 - '''7.31'''","7.19 - '''7.31'''","7.19 - '''7.31'''","6.10 - '''7.51'''","7.27 - '''7.31'''","6.10 - 6.34","6.10 - 6.34","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.69 - 6.85","'''7.39'''","6.35 - '''7.51'''","7.39 - '''7.51'''","5.24 - 6.110","5.24 - 6.110","6.88 - 6.98","7.39 - '''7.51'''","7.19 - '''7.51'''","7.39 - '''7.51'''","7.14 - '''7.39'''","6.36 - '''7.51'''","6.10 - 6.55","6.10 - 6.40","6.69 - '''7.08'''","6.35 - 6.110","6.35 - 6.110","6.35 - 6.110","5.09 - 6.110","6.35 - 6.110","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.20 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","6.35 - '''7.51'''","7.14 - '''7.39'''","6.69 - '''7.08'''","'''7.39'''","7.39 - '''7.51'''","7.14 - '''7.39'''","7.39 - '''7.51'''","'''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.31'''","7.14 - '''7.39'''","7.14 - '''7.39'''","'''7.39'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","7.39 - '''7.51'''","7.26 - '''7.51'''","'''7.39'''","7.14 - '''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.19 - '''7.39'''","7.14 - '''7.31'''","7.14 - '''7.39'''","6.35 - '''7.51'''","6.36 - '''7.51'''","6.35 - '''7.39'''","6.35 - '''7.39'''","6.98 - '''7.39'''","7.14 - '''7.31'''","7.14 - '''7.31'''","7.14 - '''7.31'''","6.35 - '''7.51'''","7.12 - '''7.39'''","7.08 - '''7.51'''","6.35 - 6.110","6.35 - '''7.39'''","6.35 - '''7.51'''","7.12 - '''7.39'''","6.35 - 6.110","7.14 - '''7.39'''","6.35 - '''7.08'''","6.35 - '''7.08'''","7.19 - '''7.39'''","6.35 - '''7.51'''","'''7.39'''","7.26 - '''7.51'''","7.27 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","6.10 - 6.110","6.88 - 6.98","5.09 - 6.110","6.69 - 6.110","6.69 - 6.110","'''7.39'''","7.39 - '''7.51'''","6.25 - 6.110","7.39 - '''7.51'''","7.39 - '''7.51'''","6.35 - 6.110","6.25 - 6.110","6.35 - 6.110","6.35 - 6.110","6.25 - 6.110","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","6.25 - 6.110","7.20 - '''7.31'''","'''7.39'''","7.14 - '''7.39'''","6.35 - '''7.51'''","'''7.39'''","6.69 - 6.110","7.39 - '''7.51'''","6.36 - '''7.39'''","7.20 - '''7.39'''","6.25 - 6.110","6.35 - 6.110","7.08 - '''7.51'''","7.12 - '''7.39'''","7.39 - '''7.51'''","7.12 - '''7.39'''","7.20 - '''7.39'''","7.20 - '''7.39'''","7.24 - '''7.39'''","6.54 - 6.110","7.24 - '''7.39'''","7.20 - '''7.39'''","6.25 - 6.110","6.25 - 6.110","7.08 - '''7.22'''","6.98 - '''7.01'''","7.08 - '''7.22'''","6.98 - '''7.22'''","6.69 - 6.110","6.54 - '''7.08'''","6.98 - '''7.31'''","6.35 - 6.110","6.35 - 6.110","6.69 - 6.110","7.14 - '''7.39'''","7.27 - '''7.51'''","7.27 - '''7.51'''","'''7.39'''","'''7.39'''","6.10 - 6.110","6.10 - 6.110","7.27 - '''7.39'''","6.69 - 6.110","6.35 - '''7.31'''","6.35 - '''7.51'''","7.19 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","5.09 - 6.110","5.09 - 6.110","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.27 - '''7.39'''","'''7.39'''","'''7.39'''","7.27 - '''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","'''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.24 - '''7.39'''","7.24 - '''7.39'''","7.24 - '''7.39'''","7.24 - '''7.39'''","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","7.27 - '''7.39'''","'''7.39'''","6.35 - 6.80","7.19 - '''7.39'''","6.36 - '''7.39'''","6.36 - '''7.51'''","6.36 - '''7.39'''","7.19 - '''7.39'''","6.36 - '''7.08'''","6.69 - '''7.51'''","6.36 - '''7.51'''","7.39 - '''7.51'''","7.19 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","6.35 - '''7.31'''","6.98 - '''7.31'''","7.19 - '''7.39'''","6.35 - '''7.31'''","7.14 - '''7.39'''","7.19 - '''7.39'''","6.35 - '''7.39'''","6.35 - '''7.39'''","6.36 - '''7.08'''","6.36 - '''7.39'''","6.36 - '''7.39'''","6.36 - '''7.39'''","6.36 - '''7.39'''","5.09 - 6.110","6.36 - '''7.51'''","5.09 - 6.110","5.09 - 6.110","7.20 - '''7.39'''","6.35 - 6.110","7.19 - '''7.24'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.20 - '''7.39'''","6.36 - '''7.39'''","6.36 - '''7.39'''","6.36 - '''7.39'''","'''7.39'''","6.10 - 6.110","6.10 - 6.110","6.35 - 6.110","6.35 - 6.110","7.27 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","7.20 - '''7.39'''","7.27 - '''7.39'''","7.27 - '''7.39'''","'''7.39'''","'''7.39'''","6.35 - 6.110","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","7.20 - '''7.31'''","5.09 - 6.110","6.36 - 6.110","5.09 - 6.110","6.36 - 6.110","7.20 - '''7.31'''","6.54 - 6.110","7.21 - '''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","6.36 - '''7.51'''","6.25 - '''7.51'''","7.14 - '''7.39'''","7.19 - '''7.39'''","7.14 - '''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.19 - '''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.19 - '''7.39'''","7.19 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.24 - '''7.39'''","7.14 - '''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","'''7.14'''","7.14 - '''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.24 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.24 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","'''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.19 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.19 - '''7.39'''","7.19 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.20 - '''7.31'''","7.20 - '''7.31'''","7.20 - '''7.31'''","7.24 - '''7.31'''","7.20 - '''7.31'''","7.20 - '''7.31'''","7.20 - '''7.31'''","7.14 - '''7.31'''","7.20 - '''7.31'''","7.20 - '''7.31'''","7.14 - '''7.31'''","7.14 - '''7.31'''","7.14 - '''7.31'''","'''7.39'''","7.19 - '''7.39'''","7.14 - '''7.39'''","6.25 - 6.30","6.25 - 6.30","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.19 - '''7.51'''","7.39 - '''7.51'''","7.24 - '''7.39'''","7.24 - '''7.39'''","7.24 - '''7.39'''","7.19 - '''7.39'''","'''7.39'''","7.19 - '''7.51'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.35 - '''7.51'''","6.35 - '''7.39'''","7.08 - '''7.51'''","'''7.39'''","'''7.39'''","6.98 - '''7.51'''","6.10 - '''7.51'''","6.88 - '''7.31'''","6.98 - '''7.39'''","5.09 - '''7.39'''","6.69 - '''7.51'''","6.69 - '''7.51'''","6.25 - '''7.51'''","6.35 - '''7.51'''","6.25 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","7.39 - '''7.51'''","6.25 - '''7.39'''","6.35 - '''7.31'''","6.25 - '''7.51'''","6.69 - '''7.08'''","6.98 - '''7.51'''","7.39 - '''7.51'''","6.36 - '''7.39'''","6.25 - '''7.51'''","7.12 - '''7.16'''","6.35 - '''7.39'''","6.69 - '''7.19'''","7.08 - '''7.51'''","6.54 - '''7.51'''","6.25 - '''7.16'''","6.25 - '''7.39'''","6.69 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","6.69 - '''7.51'''","6.10 - '''7.51'''","6.69 - 6.98","6.10 - '''7.51'''","5.09 - '''7.39'''","7.19 - '''7.51'''","6.69 - '''7.51'''","6.36 - '''7.31'''","7.39 - '''7.51'''","7.39 - '''7.51'''","6.98 - '''7.51'''","'''7.08'''","'''7.08'''","7.08 - '''7.51'''","'''7.08'''","'''7.08'''","'''7.08'''","7.08 - '''7.51'''","7.14 - '''7.39'''","6.35 - 6.80","7.08 - '''7.51'''","7.39 - '''7.51'''","5.09 - '''7.51'''","6.98 - '''7.39'''","6.35 - '''7.51'''","6.98 - '''7.51'''","6.10 - '''7.51'''","6.10 - '''7.51'''","6.36 - '''7.39'''","6.36 - '''7.39'''","6.69 - '''7.51'''","7.14 - '''7.39'''","7.14 - '''7.24'''","'''7.39'''","6.25 - '''7.51'''","6.25 - '''7.51'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","6.25 - '''7.51'''","6.10 - '''7.19'''","7.27 - '''7.51'''","7.19 - '''7.30'''","7.19 - '''7.51'''","7.27 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.26 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","'''7.39'''","7.14 - '''7.39'''","'''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","'''7.39'''","6.10 - '''7.51'''","7.19 - '''7.39'''","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","7.14 - '''7.39'''","7.19 - '''7.39'''","7.14 - '''7.39'''","7.27 - '''7.51'''","7.21 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.08 - '''7.16'''","7.14 - '''7.39'''","6.69 - '''7.51'''","6.35 - 6.110","6.35 - 6.110","6.35 - 6.110","7.27 - '''7.51'''","6.36 - '''7.51'''","'''7.39'''","6.10 - '''7.51'''","7.24 - '''7.39'''","7.08 - '''7.31'''","7.08 - '''7.31'''","7.08 - '''7.31'''","7.19 - '''7.51'''","7.08 - '''7.31'''","6.69 - '''7.08'''","7.19 - '''7.51'''","6.54 - '''7.01'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","6.69 - '''7.08'''","7.14 - '''7.39'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.31'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.39'''","7.14 - '''7.31'''","5.09 - 6.55","5.09 - 6.55","7.27 - '''7.51'''","6.25 - 6.110","6.25 - 6.110","6.25 - 6.110","6.25 - 6.110","6.25 - 6.110","6.25 - 6.110","6.25 - 6.110","7.39 - '''7.51'''","6.69 - '''7.51'''","6.98 - '''7.51'''","6.69 - 6.110","6.69 - '''7.51'''","6.69 - '''7.51'''","6.69 - '''7.51'''","6.69 - '''7.51'''","6.69 - '''7.51'''","6.69 - '''7.31'''","7.19 - '''7.51'''","6.69 - '''7.16'''","6.35 - 6.110","6.25 - 6.110","6.35 - 6.110","6.35 - 6.110","6.25 - 6.110","6.35 - 6.110","6.69 - 6.110","6.35 - 6.110","6.25 - 6.110","6.35 - 6.110","6.35 - 6.110","6.25 - 6.110","6.35 - 6.110","6.35 - 6.110","5.09 - 6.55","5.09 - 6.110","5.09 - 6.110","5.09 - 6.110","6.69 - 6.110","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","5.09 - 6.110","5.09 - 6.110","6.69 - 6.98","7.01 - '''7.16'''","7.20 - '''7.31'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","6.69 - '''7.51'''","'''7.39'''","6.36 - '''7.39'''","7.24 - '''7.39'''","7.24 - '''7.39'''","7.39 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''"],"symbol":["MHz_to_kHz","acfg_phymode2str","acsd_connect_to_server","acsd_sread","acsd_swrite","add_vendor_elements","add_vendor_elements_ap","add_vendor_elements_sta","auto_coc_stats_cleanup","auto_coc_stats_event_put","auto_coc_stats_init","auto_coc_stats_support_data","avm_event_close","avm_event_open","avm_event_send","avm_ioctl_from_iface","band2str","bandwidth_to_csi_channel_width","bcn_mesurement_mode_to_string","bdf_apply_patches","bdf_patch_urlader_regions","brcm_event_close","brcm_event_open","brcm_handle_type_action_frame_rx","brcm_handle_type_avm_rssi_update","brcm_handle_type_avm_sta_idle","brcm_handle_type_bss_trans_query","brcm_handle_type_bss_trans_resp","brcm_handle_type_probe_req_msg_rx","brcm_handle_type_rrm","brmode2str","bsteering_configure","bsteering_end","bsteering_is_enabled","bsteering_start","cfg_hal_bcmwl_get_var_int","cfg_hal_bcmwl_set_var_int","cfg_hal_bcmwl_set_var_str","cfg_hal_bsteering_is_enabled","cfg_hal_configure_bsteering","cfg_hal_connect_hapd_ctrl_sock","cfg_hal_destroy_start_sequence","cfg_hal_disconnect_hapd_ctrl_sock","cfg_hal_driver_apply_acl","cfg_hal_driver_apply_vap_maxassoc","cfg_hal_end_bsteering","cfg_hal_flush_logsinks","cfg_hal_get_acfg_phymode","cfg_hal_get_acfg_vendor_int","cfg_hal_get_hwinfo","cfg_hal_get_station_by_if_index","cfg_hal_get_urlader_mac","cfg_hal_get_wlanmac","cfg_hal_handle_target_crash","cfg_hal_hapd_ctrl_sock_send","cfg_hal_hapd_dispatch_event","cfg_hal_hapd_reply_copy","cfg_hal_hapd_reply_test_dialog_token","cfg_hal_hapd_reply_test_ok","cfg_hal_hostapd_is_running","cfg_hal_ieee2mhz","cfg_hal_invalidate_chanconf","cfg_hal_is_iface_up","cfg_hal_mhz2ieee","cfg_hal_nvram_get_radio","cfg_hal_nvram_get_vap","cfg_hal_nvram_set_radio","cfg_hal_nvram_set_radio_int","cfg_hal_nvram_set_radio_str","cfg_hal_nvram_set_vap","cfg_hal_nvram_set_vap_int","cfg_hal_nvram_set_vap_str","cfg_hal_nvram_unset_radio","cfg_hal_nvram_unset_vap","cfg_hal_print_acfg_errstr","cfg_hal_query_station_if_data","cfg_hal_sanity_chk_hapd_state","cfg_hal_set_acfg_acl","cfg_hal_set_acfg_for_auto_country","cfg_hal_set_acfg_profile","cfg_hal_set_acfg_radio","cfg_hal_set_acfg_sec","cfg_hal_set_acfg_sec_hs20","cfg_hal_set_acfg_sec_radius","cfg_hal_set_acfg_sec_radius_acct_server","cfg_hal_set_acfg_sec_radius_auth_server","cfg_hal_set_acfg_sec_wps","cfg_hal_set_acfg_sta","cfg_hal_set_acfg_vap","cfg_hal_set_acfg_vendor_int","cfg_hal_set_acfg_wds","cfg_hal_set_bcmwl_acl","cfg_hal_set_bcmwl_acs","cfg_hal_set_bcmwl_phymode","cfg_hal_set_bcmwl_radio","cfg_hal_set_bcmwl_sec","cfg_hal_set_bcmwl_sec_wps","cfg_hal_set_bcmwl_vap","cfg_hal_set_bcmwl_vaps","cfg_hal_set_beacon_rate","cfg_hal_set_block_11b_basic_rates","cfg_hal_set_he_capabilities","cfg_hal_set_hostapd_acl","cfg_hal_set_hostapd_config","cfg_hal_set_hostapd_sec","cfg_hal_set_ht_capabilities","cfg_hal_set_led","cfg_hal_set_led_post","cfg_hal_set_owe_trans","cfg_hal_set_sec_hs20","cfg_hal_set_vht_capabilities","cfg_hal_set_wpas_config","cfg_hal_set_wpas_sec","cfg_hal_set_wps","cfg_hal_set_zwdfs_hostapd_config","cfg_hal_setup_avm_pa","cfg_hal_setup_br_features","cfg_hal_setup_br_features_for_rep_sta","cfg_hal_setup_br_features_for_sta","cfg_hal_setup_br_iptv","cfg_hal_setup_vlan","cfg_hal_shutdown_hostapd","cfg_hal_shutdown_wpas","cfg_hal_start_bsteering","cfg_hal_start_hostapd","cfg_hal_start_wpas","cfg_hal_station_get_opmode","cfg_hal_stop_hostapd","cfg_hal_stop_stations","cfg_hal_update_hapd_state","cfg_hal_update_hapd_state_reconf","cfg_hal_update_hapd_state_restart","cfg_hal_update_localconfig","cfg_hal_update_wpas_state","cfg_hal_wait_until_load","cfg_hal_wlan_iface_present","cfg_hal_write_wlanenv","cfg_hal_x490_offload_init","cfg_hal_x490_offload_lifetest","cfg_mgr_get_role_by_ifname","channel_to_freq_MHz","chwidth2str","cleanup_ioctl_req_sock","config_mgr_get_hardware","config_mgr_get_hardware_specifics","config_mgr_get_role_state","configure_steering","convert_wlan_mode_drv2wlancsi","create_ioctl_req_sock","ctrl_sock_handle_ready","dump_and_copy_to_tmpfile","dump_crash_log_to_console","dump_sanity_log_to_console","end_lbd_control","event_mgr_register_ext_event_and_err_handler","event_mgr_register_ext_event_handler","event_mgr_register_ext_event_handler_full","event_mgr_trigger_event","event_mgr_unregister_ext_event_handler","extract_scaninfos_from_fixed_caps","extract_scaninfos_from_ies","for_each_active_hal_role_on_hw","for_each_hal_mlme_daemon","for_each_hal_role","for_each_hw","for_each_role","generate_hw_devname","generate_vap_mac","get_avmcaps","get_band_by_mode","get_bsteering_command_str","get_center_freq_from_primary_freq","get_center_frequency","get_channel_list","get_extension_freq_5g","get_hal_mlme_daemon","get_hal_role_by_id","get_hal_role_by_name","get_ht_caps","get_hw_by_id","get_hw_by_ifname","get_hw_by_wiphy","get_lbd_command_str","get_lbd_config_file_path_str","get_lbd_parameter_str","get_lbd_wlan_interfaces_config_str","get_max_bandwidth_for_freq_5g","get_radio_master_sta","get_role_main_ap","get_role_master","get_role_master_from_radio_id","get_roleinfo","get_rolestats","get_rsn_caps","get_stainfo_by_mac","get_station_by_id","get_station_by_name","get_station_hardware","get_station_master","get_station_subidx","get_vendor_ie_caps","get_vht_caps","get_wpa_caps","hal_acs_acfg2wland_cw","hal_acs_clear_channel_interf_marker","hal_acs_decision_support_data_write_cb","hal_acs_find_bestchannel","hal_acs_icm2wland_cw","hal_acs_init_picm","hal_acs_mark_channel_interf","hal_acs_set_channel","hal_acs_set_channel_weights","hal_acs_set_channelload","hal_acs_set_scanresults","hal_acs_shutdown_channel_interf_marker","hal_acs_wland2icm_cw","hal_ap_mode_config","hal_cal_info_support_data_write_cb","hal_calibration_setup","hal_channel_info_to_chanspec","hal_chanspec_to_channel_info","hal_chanspec_to_primary_frequency","hal_check_configuration","hal_check_role","hal_client_get_status","hal_disable_config_tracing","hal_enable_config_tracing","hal_enable_hapd","hal_env_analyze_nf_for_interference","hal_env_cancel_scan","hal_env_check_cw_interference_channel","hal_env_clear_cw_interference","hal_env_get_channel_list","hal_env_get_nf_scan","hal_env_get_radar_events","hal_env_get_radio_load","hal_env_get_spectral_scan","hal_env_remove_interference_scan_timer","hal_env_schedule_interference_scan_timer","hal_env_set_cw_interference","hal_env_start_scan","hal_env_start_scan_timer_cb","hal_event_netlink_nl80211_close","hal_event_netlink_nl80211_open","hal_freq2channel","hal_frequency_to_20MHz_chanspec","hal_get_MCS_table","hal_get_avm_caps_by_mac","hal_get_channel_width","hal_get_chanspec","hal_get_client_list_by_id","hal_get_ext_channel","hal_get_hw_by_id","hal_get_hw_by_ifname","hal_get_hw_by_name","hal_get_interference_list_head","hal_get_maxrate_singlestream","hal_get_opmode_by_role_id","hal_get_radio_band","hal_get_radio_band_ifname","hal_get_role_by_id","hal_get_role_by_ifname","hal_get_scan_results","hal_get_scan_results_by_id","hal_get_station_by_id","hal_get_station_id_by_band","hal_get_station_id_by_hw_id","hal_get_station_id_by_ifname","hal_get_station_info_by_mac","hal_get_station_radio_band","hal_get_station_radio_hw","hal_get_stats","hal_get_streams","hal_get_vap_capabilities","hal_handle_netlink_events","hal_handle_netlink_steering_ald_message","hal_handle_netlink_steering_message","hal_hapd_event_init","hal_hapd_find_available_channel","hal_hardware_deinit","hal_hardware_init","hal_he_bss_color_generate","hal_is_cac_active","hal_isatherosoui","hal_isavmoui","hal_iswfaoweoui","hal_iswmeoui","hal_iswpaoui","hal_iswpsoui","hal_lib_deinit","hal_lib_init","hal_mesh_report_radio_load","hal_mesh_report_radio_load_on_role","hal_mesh_report_sta_active","hal_mlme_daemon_connect_ctrl_sock","hal_mlme_daemon_ctrl_sock_handle_ready","hal_mlme_daemon_deinit","hal_mlme_daemon_disconnect_ctrl_sock","hal_mlme_daemon_dispatch_event","hal_mlme_daemon_event_connected_step1","hal_mlme_daemon_event_connected_step2","hal_mlme_daemon_event_connected_step3","hal_mlme_daemon_event_disconnected","hal_mlme_daemon_event_print","hal_mlme_daemon_is_running","hal_mlme_daemon_logsink_deinit","hal_mlme_daemon_logsink_handle_error","hal_mlme_daemon_logsink_handle_input","hal_mlme_daemon_logsink_init","hal_mlme_daemon_reply_copy","hal_mlme_daemon_reply_test_ok","hal_mlme_daemon_send","hal_mlme_daemon_shutdown","hal_mlme_daemon_start","hal_mlme_daemon_stop","hal_mlme_daemon_support_data","hal_nvram_get","hal_nvram_set_int","hal_nvram_set_str","hal_nvram_unset","hal_print_err","hal_print_i","hal_print_info","hal_print_wrn","hal_role_is_ap","hal_role_is_enabled","hal_scan_bringup_not_scanned","hal_scan_check_cw_interference_channel","hal_scan_enable_spectralscan","hal_scan_get_all_completed","hal_scan_get_spectral_advanced","hal_scan_get_spectral_caps","hal_scan_get_state","hal_scan_handle_radar_dfs_wait","hal_scan_handle_scan_comp","hal_scan_mark_configuring","hal_scan_nl80211_abort_scan","hal_scan_nl80211_get_scan_results","hal_scan_nl80211_start_scan","hal_scan_prepare_dfsscan","hal_scan_prepare_dfsscan_needs_channel_change","hal_scan_reset_cw_interference","hal_scan_restore_dfsscan","hal_scan_send_scan_finished_event","hal_scan_set_cw_interference","hal_scan_set_icm_active","hal_scan_set_offloadnf","hal_scan_set_state","hal_scan_spectral_netlink_close","hal_scan_spectral_netlink_handle","hal_scan_spectral_netlink_open","hal_scan_spectral_supported","hal_scan_start","hal_scan_start_scan","hal_scan_stop","hal_set_configuration","hal_set_powerlevel","hal_set_station_state","hal_simulate_radar","hal_sm_ap_only_config","hal_sm_sta_config","hal_snprintf","hal_spectral_add_detect","hal_spectral_print_detects","hal_spectral_reset_detects","hal_sta_mode_config","hal_station_get_bssid","hal_station_get_if_name","hal_sysprt_deregister_module","hal_sysprt_register_module","hal_update_hapd_state","hal_update_hapd_state_reconf","hal_update_hapd_state_restart","hal_update_powerlevel","hal_update_wpas_state","hal_update_wpas_state_restart","hal_update_zwdfs_hapd_state","hal_wlan_support_data_write_cb","hal_wlancsi_str_error","hal_wpa_ctrl_close_role","hal_wpa_ctrl_open_role","hal_wpa_ctrl_request","hal_wpas_event_connected","hal_wpas_event_disconnected","hal_wpas_event_init","hal_wps_shutdown_by_role","hal_wps_start","hal_wps_start_by_id","hal_wps_stop","hal_wps_stop_by_id","hal_wps_timer_callback","hal_write_sanity_report","handle_avm_event_auto_coc","handle_avm_event_bum","handle_avm_event_interference","handle_avm_event_sta_active","handle_avm_event_sta_rssi","handle_avm_event_stats","handle_avm_event_wps","handle_siocgiwscan","handle_vendor_event","hapd_deactivate_event_cache","hapd_event_acs_completed","hapd_event_ap_disabled","hapd_event_ap_enabled","hapd_event_ap_interf_chan_switch","hapd_event_ap_interferer","hapd_event_ap_rejected_acl_denied_black","hapd_event_ap_rejected_acl_denied_white","hapd_event_ap_rejected_max_sta","hapd_event_avm_green_ap","hapd_event_bss_tm_query","hapd_event_bss_tm_resp","hapd_event_coexistence_switch","hapd_event_connected","hapd_event_connected_step1","hapd_event_connected_step2","hapd_event_connected_step3","hapd_event_deauth","hapd_event_dfs_end","hapd_event_dfs_new_channel","hapd_event_dfs_start","hapd_event_disconnected","hapd_event_disconnected_step1","hapd_event_ltq_report_event","hapd_event_nop_end","hapd_event_print","hapd_event_probe_req_received","hapd_event_psk_mismatch","hapd_event_reject_max_repeater","hapd_event_rrm_beacon_rep_received","hapd_event_wps_ap_pin_timeout","hapd_event_wps_deauth","hapd_event_wps_overlap","hapd_event_wps_reg_success","hapd_event_wps_timeout","hapd_event_zwdfs_ant_disabled","hapd_event_zwdfs_ant_enabled","hapd_parser_parse","hapd_parser_parse_flags","hapd_parser_parse_key_mgmt","hapd_parser_parse_mac","hapd_parser_parse_modestr","hapd_parser_parse_short","hapd_parser_parse_uchar","hapd_parser_parse_uint","hapd_parser_parse_ulonglong","hapd_status_is_valid_end_state","hex2byte","hex2num","hexstr2bin","hostapd_ctrl_close_connection","hostapd_ctrl_open_connection","hostapd_ctrl_send_command","hostapd_event_terminating","hostapd_event_wps_overlap","hostapd_event_wps_reg_success","hostapd_event_wps_timeout","hostapd_logsink_deinit","hostapd_logsink_disable","hostapd_logsink_enable","hostapd_logsink_handle_error","hostapd_logsink_handle_input","hostapd_logsink_init","hw_mlme_daemon_check_state","ieee11_reason_code_to_csi_connect_reason","insmod","ioctl_close","ioctl_open","is_band_active","is_broadcast_mac","is_etsi_weather_channel_by_freq","is_ol_radio","is_power_of_two","is_role_ap","is_role_master","is_role_repeater","is_zero_mac","kHz_to_MHz","kill_process","lbd_stainfo_activity_status","lbd_stainfo_associated_band","lbd_stainfo_init","lbd_stainfo_is_btm_supported","lbd_stainfo_is_dual_band","lbd_stainfo_is_ready","lbd_stainfo_is_rrm_supported","lbd_stainfo_supported_bands","lib_hal_acs_find_bestchannel","lib_hal_acs_set_channel","lib_hal_auto_country","lib_hal_cac_enable","lib_hal_channel_change_on_radar_enable","lib_hal_check_config_status","lib_hal_check_configuration","lib_hal_check_role","lib_hal_configure_steering_events","lib_hal_deinit","lib_hal_disable_config_tracing","lib_hal_enable_config_tracing","lib_hal_env_cancel_scan","lib_hal_env_get_channel_list","lib_hal_env_get_nf_scan","lib_hal_env_get_radar_events","lib_hal_env_get_radio_load","lib_hal_env_get_scan","lib_hal_env_get_spectral_scan","lib_hal_env_post_scan","lib_hal_env_start_scan","lib_hal_get_MCS_table","lib_hal_get_bit_rate","lib_hal_get_channel","lib_hal_get_channel_width","lib_hal_get_client_list_by_id","lib_hal_get_ctl_channel","lib_hal_get_ext_channel","lib_hal_get_last_scan_time","lib_hal_get_mcs_table","lib_hal_get_radio_band_ifname","lib_hal_get_scan_results","lib_hal_get_scan_results_by_id","lib_hal_get_station_info_by_mac","lib_hal_get_stats","lib_hal_get_streams","lib_hal_get_vap_capabilities","lib_hal_hardware_deinit","lib_hal_hardware_deinit_part2","lib_hal_hardware_init","lib_hal_init","lib_hal_interfere_radio_by_id","lib_hal_is_cac_active","lib_hal_mark_dfs_chan_backup","lib_hal_pbc_start","lib_hal_pbc_stop","lib_hal_recover_radio","lib_hal_request_STA_stats_rm","lib_hal_request_beacon_report_rm","lib_hal_request_bss_transition_wnm","lib_hal_request_channel_load_rm","lib_hal_request_frame_report_rm","lib_hal_request_noise_histogram_rm","lib_hal_request_radio_measurement","lib_hal_request_radio_measurement_beacon","lib_hal_scan_bringup_not_scanned","lib_hal_set_access_control","lib_hal_set_channel","lib_hal_set_configuration","lib_hal_set_iface_enabled","lib_hal_set_station_state","lib_hal_set_wland_runtime","lib_hal_station_get_bssid","lib_hal_station_get_if_name","lib_hal_wps_start_by_id","lib_hal_wps_stop_by_id","lib_hal_write_sanity_report","load_kernel_module","mark_radar_channels","mlme_daemon_check_state","name2index","netlink_close","netlink_disable_sequence_check","netlink_handle_event_nl","netlink_nl80211_listen_events","netlink_open","network2str","nl80211_build_message_command","nl80211_build_message_command_dump","nl80211_build_message_qca_common","nl80211_build_message_qca_generic_command","nl80211_create_socket","nl80211_destroy_socket","nl80211_flush_socket","nl80211_handle_error","nl80211_prepare_send","nl80211_qca_get_vap_param","nl80211_qca_set_radio_param","nl80211_qca_set_vap_param","nl80211_register_steering_socket","nl_get_dev_info","nl_get_multicast_id","nl_get_phy_channel_info","nl_get_wdev","nl_get_wiphy","nl_set_reg","opmode2str","opmode_is_supported_by_hal","paramlist_add_value","paramlist_copy","paramlist_create","paramlist_delta","paramlist_destroy","paramlist_get_param","paramlist_get_param_list","paramlist_iter_init","paramlist_iter_next","paramlist_merge","paramlist_push","paramlist_update","parse_hapd_get_config","parse_hapd_get_vap_stats","phy_lookup","q6_chip_present","radar_event_fix_freq_to_dfs_chan","radio_load_cleanup","radio_load_init","radio_load_put_values_pct","radio_load_render_buffer","radio_load_support_data","request_beacon_report_rm","rmmod","rsnie2caps","sanity_chk_cmd_to_report","sanity_chk_send_crash_report","sanity_chk_send_sanity_report","sanity_dmesg_snapshot","scanstate2str","search_zwdfs_hw","secmode2str","send_power_event","set_acl_list_entry","set_acl_list_entry_in_blacklist","set_acl_list_entry_in_whitelist","set_and_apply_sta_configured","set_probe_list_entry","setup_lbd_control","spawn_child_proc","sread","stainfo_activity_status","stainfo_associated_band","stainfo_is_btm_supported","stainfo_is_dual_band","stainfo_is_ready","stainfo_is_rrm_supported","stainfo_supported_bands","station_disconnect","steering_netlink_deinit","steering_netlink_init","support_data_hw","support_data_role","support_data_write_cb","support_data_write_cb_global","support_data_write_cb_hw","support_data_write_cb_role","supported_rates_include_11b","sysprt_deregister_module","sysprt_register_module","thermal_apply_throttle_settings","tmod_activate_timer","tmod_add_std_timer","tmod_add_std_timer_tval","tmod_add_timer","tmod_add_timer_tval","tmod_deactivate_timer","tmod_remove_timer","trace_cfg_hal_invalidate_chanconf","trace_cfg_hal_setup_avm_pa","trace_cfg_hal_setup_br_features","trace_cfg_hal_setup_br_iptv","trace_cfg_hal_setup_vlan","trace_cfg_hal_start_hostapd","trace_cfg_hal_stop_hostapd","trace_disable_writing","trace_enable_writing","trace_return_cfg_hal","wait_for_process","wlan_node_set_max_rates","wlancsi_create_channel_list","wlancsi_create_clients_list","wlancsi_create_radar_event_table","wlancsi_create_radio_load_table","wlancsi_create_scan_results","wlancsi_create_spectral_table","wlancsi_free_MCS_tables","wlancsi_free_channel_list","wlancsi_free_clients_list","wlancsi_free_radar_event_table","wlancsi_free_radio_load_table","wlancsi_free_scan_results","wlancsi_free_spectral_table","wlancsi_get_acs_best_channel","wlancsi_str_error","wland_alloc","wland_dump_param_list","wland_free","wland_get_runtime","wland_hal_add_radar_block","wland_hal_cleanup_radar_block","wland_hal_handle_nol_end","wland_printv","wland_strdup","wlmngr_async_wait","wlmngr_reconfig_async_wait","wlssk_reconfig_async_wait","wpa_ctrl_event_dpp_config_req_cb","wpa_ctrl_event_dpp_config_sent_cb","wpa_ctrl_event_dpp_fail_cb","wpa_ctrl_event_dpp_start_cb","wpa_ctrl_event_terminating_cb","wpa_ctrl_event_wps_overlap_cb","wpa_ctrl_event_wps_success_cb","wpa_ctrl_event_wps_timeout_cb","wpaie2caps","wpas_status_is_valid_end_state","wps_finished_bring_up","wps_running_in_any_hal_role","wps_successful_in_any_hal_role","write_to_console","zwdfs_5g_ap_hw_set","zwdfs_5g_ap_info_set","zwdfs_channel_info_set","zwdfs_deinit","zwdfs_disable","zwdfs_freq_in_cac_set","zwdfs_freq_in_cac_test","zwdfs_init","zwdfs_precac_request","zwdfs_state_set","zwdfs_state_test","zwdfs_state_unset"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1hww5my",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libwland_hal.so - Hardware abstraction layer (HAL) for wland - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libwland hal.so" href="/w/index.php?title=Special:ExportRDF/Property:libwland_hal.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libwland_hal_so rootpage-Property_libwland_hal_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 20:19, 30 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libwland hal.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libwland_hal.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibwland_hal.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibwland_hal.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibwland_hal.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibwland_hal.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibwland_hal.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibwland_hal.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseo4e01"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libwland_hal.so</b>    -   type <b><a href="/wiki/libwland_hal.so" class="mw-redirect" title="libwland hal.so">Link</a></b>, Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libwland_hal.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libwland_hal.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libwland_hal.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libwland_hal.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libwland_hal.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libwland_hal.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /lib<br>Lab+Rel: /lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 29.7k - 239k, Link   -   Firmware: 5.09 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Hardware abstraction layer (<a href="/w/index.php?title=HAL&amp;action=edit&amp;redlink=1" class="new" title="HAL (page does not exist)">HAL</a>) for <a href="/wiki/wland" title="wland">wland</a>
+</td></tr></tbody></table><p><b>Goto:   <a href="#Events">Events</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p>todo
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Events">Events</span></h2> </span>
+<p>Daily updated index of <a href="/wiki/AVM-Events" title="AVM-Events">AVM-Events</a> and <a href="/wiki/AVMIPC-Datastore" title="AVMIPC-Datastore">AVMIPC-Datastore</a> nodes affecting this library. Last update: 2023-01-30 06:34 GMT.<br>
+The owners of <a href="/wiki/Event-Sinks" title="Event-Sinks">Event-Sinks</a> and <a href="/wiki/Event-Sources" title="Event-Sources">Event-Sources</a> are manual research, which may be incomplete or even wrong.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br>
+A <code>**</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a> probes, which by their nature will stay way more incomplete.<br>
+A <code>-</code> in the <code>Mod</code> column marks manual research, the <code>Firmware</code> then shows where the item occurs, not the <code>Relation</code>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td><b><a href="/wiki/Event-Sink" class="mw-redirect" title="Event-Sink">Sink</a></b>
+</td>
+<td style="text-align:center;">evsink
+</td>
+<td><b><a href="/wiki/Property:wland_hal_(evsink)" title="Property:wland hal (evsink)">wland_hal</a></b> (evsink)
+</td>
+<td style="text-align:center;">62*
+</td>
+<td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><a href="/wiki/Event-Sink" class="mw-redirect" title="Event-Sink">Event-Sink</a> of <a href="/wiki/libwland_hal.so" class="mw-redirect" title="libwland hal.so">libwland_hal.so</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="/wiki/Property:autoprov" title="Property:autoprov">autoprov</a></b>
+</td>
+<td style="text-align:center;">10*
+</td>
+<td style="text-align:center;">6.25 - 6.66
+</td>
+<td><a href="/w/index.php?title=Stick%26Surf&amp;action=edit&amp;redlink=1" class="new" title="Stick&amp;Surf (page does not exist)">Stick&amp;Surf</a> auto provisioning of a <a href="/w/index.php?title=WLAN-Stick&amp;action=edit&amp;redlink=1" class="new" title="WLAN-Stick (page does not exist)">WLAN-Stick</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="/wiki/Property:push_button_(event)" title="Property:push button (event)">push_button</a></b> (event)
+</td>
+<td style="text-align:center;">10*
+</td>
+<td style="text-align:center;">6.25 - 6.66
+</td>
+<td>Button pressed or switch turned
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="/wiki/Property:wlan_client_status" title="Property:wlan client status">wlan_client_status</a></b>
+</td>
+<td style="text-align:center;">62*
+</td>
+<td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="/wiki/Property:wlan_event" title="Property:wlan event">wlan_event</a></b>
+</td>
+<td style="text-align:center;">58*
+</td>
+<td style="text-align:center;">6.80 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> kernel driver status changes
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Receives
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="/wiki/Property:wlan_power" title="Property:wlan power">wlan_power</a></b>
+</td>
+<td style="text-align:center;">52*
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td>Set <a href="/w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> transmit power
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="/wiki/Event-Source" class="mw-redirect" title="Event-Source">Source</a></b>
+</td>
+<td style="text-align:center;">evsrc
+</td>
+<td><b><a href="/wiki/Property:wland_hal_(evsrc)" title="Property:wland hal (evsrc)">wland_hal</a></b> (evsrc)
+</td>
+<td style="text-align:center;">2*
+</td>
+<td style="text-align:center;">6.85 - <b>7.01</b>
+</td>
+<td><a href="/wiki/Event-Source" class="mw-redirect" title="Event-Source">Event-Source</a> of <a href="/wiki/libwland_hal.so" class="mw-redirect" title="libwland hal.so">libwland_hal.so</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Sends
+</td>
+<td style="text-align:center;">event
+</td>
+<td><b><a href="/wiki/Property:wlan_client_status" title="Property:wlan client status">wlan_client_status</a></b>
+</td>
+<td style="text-align:center;">2*
+</td>
+<td style="text-align:center;">6.85 - <b>7.01</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">8 event relations for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2023-01-30 18:58 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">44
+</td>
+<td style="text-align:center;">7.01 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libacfg.so" title="Property:libacfg.so">libacfg.so</a></b>
+</td>
+<td style="text-align:center;">69
+</td>
+<td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=QcaWifi&amp;action=edit&amp;redlink=1" class="new" title="QcaWifi (page does not exist)">QcaWifi</a> acfg <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> library
+</td>
+<td style="text-align:center;">QcaWifi
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavm_event.so" title="Property:libavm event.so">libavm_event.so</a></b>
+</td>
+<td style="text-align:center;">74
+</td>
+<td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><a href="/wiki/AVM-Events" title="AVM-Events">AVM-Events</a> management <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Networking, I/O and helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libbsd.so" title="Property:libbsd.so">libbsd.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td><a href="/w/index.php?title=BSD&amp;action=edit&amp;redlink=1" class="new" title="BSD (page does not exist)">BSD</a> functions lacking on <a href="/w/index.php?title=GNU&amp;action=edit&amp;redlink=1" class="new" title="GNU (page does not exist)">GNU</a> systems
+</td>
+<td style="text-align:center;">BSD
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">91
+</td>
+<td style="text-align:center;">5.07 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcms_core.so" title="Property:libcms core.so">libcms_core.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.54 - 6.98
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libethctl.so" title="Property:libethctl.so">libethctl.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">5.07 - <b>7.39</b>
+</td>
+<td><a href="/w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libhalcommon.so" title="Property:libhalcommon.so">libhalcommon.so</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libicm.so" title="Property:libicm.so">libicm.so</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> Spectral Scan engine
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libnl-3.so" title="Property:libnl-3.so">libnl-3.so</a></b>
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><a href="/wiki/Netlink-Sockets" title="Netlink-Sockets">Netlink-Sockets</a> Core <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libnl-genl-3.so" title="Property:libnl-genl-3.so">libnl-genl-3.so</a></b>
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><a href="/wiki/Netlink-Sockets" title="Netlink-Sockets">Netlink-Sockets</a> Generic Netlink <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libnl-route-3.so" title="Property:libnl-route-3.so">libnl-route-3.so</a></b>
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><a href="/wiki/Netlink-Sockets" title="Netlink-Sockets">Netlink-Sockets</a> Routing Family <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libnvram.so" title="Property:libnvram.so">libnvram.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">6.83 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpthread.so" title="Property:libpthread.so">libpthread.so</a></b>
+</td>
+<td style="text-align:center;">74
+</td>
+<td style="text-align:center;">5.07 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> threading library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libshared.so" title="Property:libshared.so">libshared.so</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlan_cal.so" title="Property:libwlan cal.so">libwlan_cal.so</a></b>
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlancsi.so" title="Property:libwlancsi.so">libwlancsi.so</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlancsi_priv.so" title="Property:libwlancsi priv.so">libwlancsi_priv.so</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlandcommon.so" title="Property:libwlandcommon.so">libwlandcommon.so</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlandxdr.so" title="Property:libwlandxdr.so">libwlandxdr.so</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlbcmcrypto.so" title="Property:libwlbcmcrypto.so">libwlbcmcrypto.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlbcmshared.so" title="Property:libwlbcmshared.so">libwlbcmshared.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlcsm.so" title="Property:libwlcsm.so">libwlcsm.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.83 - <b>7.16</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlctl.so" title="Property:libwlctl.so">libwlctl.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.83 - <b>7.16</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlmngr.so" title="Property:libwlmngr.so">libwlmngr.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.54 - 6.85
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwpa_client.so" title="Property:libwpa client.so">libwpa_client.so</a></b>
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">7.20 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">28 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2023-01-30 16:58 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_3272" title="FRITZ!Box 3272">FRITZ!Box 3272</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.88
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_WLAN_3370" title="FRITZ!Box WLAN 3370">FRITZ!Box WLAN 3370</a></b>
+</td>
+<td style="text-align:center;">5.09 - 6.55
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 92.9k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3390" title="FRITZ!Box 3390">FRITZ!Box 3390</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.55
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">37.1k - 96.9k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3490" title="FRITZ!Box 3490">FRITZ!Box 3490</a></b> (main)
+</td>
+<td style="text-align:center;">6.20 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">54.2k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3490" title="FRITZ!Box 3490">FRITZ!Box 3490</a></b> (scrpn)
+</td>
+<td style="text-align:center;">6.98 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">133k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4020" title="FRITZ!Box 4020">FRITZ!Box 4020</a></b>
+</td>
+<td style="text-align:center;">6.27 - <b>7.02</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">58.5k - 126k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;">6.50 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">98.5k - 165k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;">7.26 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">174k - 214k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5490" title="FRITZ!Box 5490">FRITZ!Box 5490</a></b> (main)
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">97.3k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5490" title="FRITZ!Box 5490">FRITZ!Box 5490</a></b> (scrpn)
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">133k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5491" title="FRITZ!Box 5491">FRITZ!Box 5491</a></b> (main)
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">133k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5491" title="FRITZ!Box 5491">FRITZ!Box 5491</a></b> (scrpn)
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">133k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (main)
+</td>
+<td style="text-align:center;">7.21 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">170k - 197k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (arm)
+</td>
+<td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">182k - 214k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6320_Cable_v1" title="FRITZ!Box 6320 Cable v1">FRITZ!Box 6320 Cable v1</a></b>
+</td>
+<td style="text-align:center;">6.03 - 6.04
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6320_Cable_v2" title="FRITZ!Box 6320 Cable v2">FRITZ!Box 6320 Cable v2</a></b>
+</td>
+<td style="text-align:center;">6.21
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">35.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6340_Cable" title="FRITZ!Box 6340 Cable">FRITZ!Box 6340 Cable</a></b>
+</td>
+<td style="text-align:center;">5.24
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">30.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6360_Cable" title="FRITZ!Box 6360 Cable">FRITZ!Box 6360 Cable</a></b>
+</td>
+<td style="text-align:center;">5.09 - 6.51
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">29.7k - 38.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.84 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 145k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.84 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 145k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">38.4k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">94.7k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.83 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.83 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">131k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">131k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">143k - 213k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">143k - 213k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">174k - 206k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">174k - 206k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6810_LTE" title="FRITZ!Box 6810 LTE">FRITZ!Box 6810 LTE</a></b>
+</td>
+<td style="text-align:center;">5.27 - 6.34
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">33.7k - 37.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v1" title="FRITZ!Box 6820 LTE v1">FRITZ!Box 6820 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.40 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">93.0k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v2" title="FRITZ!Box 6820 LTE v2">FRITZ!Box 6820 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.40 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">93.0k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v3" title="FRITZ!Box 6820 LTE v3">FRITZ!Box 6820 LTE v3</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">145k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6840_LTE" title="FRITZ!Box 6840 LTE">FRITZ!Box 6840 LTE</a></b>
+</td>
+<td style="text-align:center;">5.09 - 6.87
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">33.7k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6842_LTE" title="FRITZ!Box 6842 LTE">FRITZ!Box 6842 LTE</a></b>
+</td>
+<td style="text-align:center;">6.01 - 6.34
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.3k - 37.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">145k - 177k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">145k - 165k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">144k - 177k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">144k - 177k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">144k - 177k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7272" title="FRITZ!Box 7272">FRITZ!Box 7272</a></b>
+</td>
+<td style="text-align:center;">5.55 - 6.88
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7312" title="FRITZ!Box 7312">FRITZ!Box 7312</a></b>
+</td>
+<td style="text-align:center;">5.23 - 6.55
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.3k - 66.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7320" title="FRITZ!Box Fon WLAN 7320">FRITZ!Box Fon WLAN 7320</a></b>
+</td>
+<td style="text-align:center;">5.09 - 6.34
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.3k - 36.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7330" title="FRITZ!Box 7330">FRITZ!Box 7330</a></b>
+</td>
+<td style="text-align:center;">5.20 - 6.55
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 66.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7330_SL" title="FRITZ!Box 7330 SL">FRITZ!Box 7330 SL</a></b>
+</td>
+<td style="text-align:center;">5.20 - 6.55
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 66.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7340" title="FRITZ!Box Fon WLAN 7340">FRITZ!Box Fon WLAN 7340</a></b>
+</td>
+<td style="text-align:center;">5.22 - 6.06
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.3k - 36.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7360_SL" title="FRITZ!Box Fon WLAN 7360 SL">FRITZ!Box Fon WLAN 7360 SL</a></b>
+</td>
+<td style="text-align:center;">5.20 - 6.34
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 36.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7360_v1" title="FRITZ!Box Fon WLAN 7360 v1">FRITZ!Box Fon WLAN 7360 v1</a></b>
+</td>
+<td style="text-align:center;">5.09 - 6.35
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 36.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7360_v2" title="FRITZ!Box Fon WLAN 7360 v2">FRITZ!Box Fon WLAN 7360 v2</a></b>
+</td>
+<td style="text-align:center;">5.22 - 6.87
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7362_SL" title="FRITZ!Box 7362 SL">FRITZ!Box 7362 SL</a></b>
+</td>
+<td style="text-align:center;">5.53 - <b>7.13</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.2k - 136k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7369" title="FRITZ!Box 7369">FRITZ!Box 7369</a></b>
+</td>
+<td style="text-align:center;">6.30 - 6.32
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">35.9k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7390" title="FRITZ!Box Fon WLAN 7390">FRITZ!Box Fon WLAN 7390</a></b>
+</td>
+<td style="text-align:center;">5.20 - 6.87
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">33.7k - 36.8k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7412" title="FRITZ!Box 7412">FRITZ!Box 7412</a></b>
+</td>
+<td style="text-align:center;">6.21 - 6.87
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">50.2k - 120k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7430" title="FRITZ!Box 7430">FRITZ!Box 7430</a></b>
+</td>
+<td style="text-align:center;">6.26 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">58.9k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">5.57 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">37.9k - 165k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (scrpn)
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">125k - 165k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;">7.30 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">182k - 215k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 165k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;">7.30 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">149k - 165k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;">6.93 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">123k - 165k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">101k - 113k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7560" title="FRITZ!Box 7560">FRITZ!Box 7560</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">113k - 173k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7580" title="FRITZ!Box 7580">FRITZ!Box 7580</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">114k - 173k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7581" title="FRITZ!Box 7581">FRITZ!Box 7581</a></b>
+</td>
+<td style="text-align:center;">6.54 - <b>7.16</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">52.5k - 81.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7582" title="FRITZ!Box 7582">FRITZ!Box 7582</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.16</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">63.9k - 81.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583" title="FRITZ!Box 7583">FRITZ!Box 7583</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.31</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">149k - 173k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583_VDSL" title="FRITZ!Box 7583 VDSL">FRITZ!Box 7583 VDSL</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">169k - 173k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">144k - 185k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">165k - 239k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_300E" title="FRITZ!WLAN Repeater 300E">FRITZ!WLAN Repeater 300E</a></b>
+</td>
+<td style="text-align:center;">5.09 - 6.33
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.6k - 51.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_310_A" title="FRITZ!WLAN Repeater 310 A">FRITZ!WLAN Repeater 310 A</a></b>
+</td>
+<td style="text-align:center;">5.24 - <b>7.15</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.3k - 136k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_310_B" title="FRITZ!WLAN Repeater 310 B">FRITZ!WLAN Repeater 310 B</a></b>
+</td>
+<td style="text-align:center;">6.30 - <b>7.15</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">50.6k - 136k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_450E" title="FRITZ!WLAN Repeater 450E">FRITZ!WLAN Repeater 450E</a></b>
+</td>
+<td style="text-align:center;">6.00 - <b>7.14</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">36.0k - 136k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_600" title="FRITZ!Repeater 600">FRITZ!Repeater 600</a></b>
+</td>
+<td style="text-align:center;">7.11 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">137k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_600_v2" title="FRITZ!Repeater 600 v2">FRITZ!Repeater 600 v2</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">145k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_1160" title="FRITZ!WLAN Repeater 1160">FRITZ!WLAN Repeater 1160</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.14</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">98.1k - 136k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_1200" title="FRITZ!Repeater 1200">FRITZ!Repeater 1200</a></b>
+</td>
+<td style="text-align:center;">7.11 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">137k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_1200_AX" title="FRITZ!Repeater 1200 AX">FRITZ!Repeater 1200 AX</a></b>
+</td>
+<td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">174k - 215k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Smart_Gateway" title="FRITZ!Smart Gateway">FRITZ!Smart Gateway</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">207k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_1750E" title="FRITZ!WLAN Repeater 1750E">FRITZ!WLAN Repeater 1750E</a></b>
+</td>
+<td style="text-align:center;">6.12 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">50.2k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_2400" title="FRITZ!Repeater 2400">FRITZ!Repeater 2400</a></b>
+</td>
+<td style="text-align:center;">7.12 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">137k - 157k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_3000" title="FRITZ!Repeater 3000">FRITZ!Repeater 3000</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 165k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_3000_AX" title="FRITZ!Repeater 3000 AX">FRITZ!Repeater 3000 AX</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.41</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">207k - 215k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_6000" title="FRITZ!Repeater 6000">FRITZ!Repeater 6000</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">158k - 214k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_DVB-C" title="FRITZ!WLAN Repeater DVB-C">FRITZ!WLAN Repeater DVB-C</a></b>
+</td>
+<td style="text-align:center;">6.12 - <b>7.02</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">50.2k - 126k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_540E" title="FRITZ!Powerline 540E">FRITZ!Powerline 540E</a></b>
+</td>
+<td style="text-align:center;">5.58 - <b>7.14</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.4k - 136k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_546E" title="FRITZ!Powerline 546E">FRITZ!Powerline 546E</a></b>
+</td>
+<td style="text-align:center;">5.50 - <b>7.10</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">34.4k - 136k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1240E" title="FRITZ!Powerline 1240E">FRITZ!Powerline 1240E</a></b>
+</td>
+<td style="text-align:center;">6.33 - <b>7.14</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">50.6k - 136k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1260E" title="FRITZ!Powerline 1260E">FRITZ!Powerline 1260E</a></b>
+</td>
+<td style="text-align:center;">6.90 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 149k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1260" title="FRITZ!Powerline 1260">FRITZ!Powerline 1260</a></b>
+</td>
+<td style="text-align:center;">7.08 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">129k - 149k, Link
+</td></tr><tr><th scope="row" colspan="4">91 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2023-01-30 18:58 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>MHz_to_kHz</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>acfg_phymode2str</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.39</b>
+</td>
+<td><b>acsd_connect_to_server</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.39</b>
+</td>
+<td><b>acsd_sread</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.39</b>
+</td>
+<td><b>acsd_swrite</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>add_vendor_elements</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>add_vendor_elements_ap</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>add_vendor_elements_sta</b>
+</td></tr><tr><td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td><b>auto_coc_stats_cleanup</b>
+</td></tr><tr><td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td><b>auto_coc_stats_event_put</b>
+</td></tr><tr><td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td><b>auto_coc_stats_init</b>
+</td></tr><tr><td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td><b>auto_coc_stats_support_data</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>avm_event_close</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>avm_event_open</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.01</b>
+</td>
+<td><b>avm_event_send</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>avm_ioctl_from_iface</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>band2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>bandwidth_to_csi_channel_width</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>bcn_mesurement_mode_to_string</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>bdf_apply_patches</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>bdf_patch_urlader_regions</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.39</b>
+</td>
+<td><b>brcm_event_close</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.39</b>
+</td>
+<td><b>brcm_event_open</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.22</b>
+</td>
+<td><b>brcm_handle_type_action_frame_rx</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>brcm_handle_type_avm_rssi_update</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>brcm_handle_type_avm_sta_idle</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>brcm_handle_type_bss_trans_query</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>brcm_handle_type_bss_trans_resp</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>brcm_handle_type_probe_req_msg_rx</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>brcm_handle_type_rrm</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>brmode2str</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>bsteering_configure</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>bsteering_end</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>bsteering_is_enabled</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>bsteering_start</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.16</b>
+</td>
+<td><b>cfg_hal_bcmwl_get_var_int</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.16</b>
+</td>
+<td><b>cfg_hal_bcmwl_set_var_int</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.16</b>
+</td>
+<td><b>cfg_hal_bcmwl_set_var_str</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>cfg_hal_bsteering_is_enabled</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>cfg_hal_configure_bsteering</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.27</b>
+</td>
+<td><b>cfg_hal_connect_hapd_ctrl_sock</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.55
+</td>
+<td><b>cfg_hal_destroy_start_sequence</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.27</b>
+</td>
+<td><b>cfg_hal_disconnect_hapd_ctrl_sock</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_driver_apply_acl</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>cfg_hal_driver_apply_vap_maxassoc</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>cfg_hal_end_bsteering</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_flush_logsinks</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_get_acfg_phymode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_get_acfg_vendor_int</b>
+</td></tr><tr><td style="text-align:center;">5.24 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_get_hwinfo</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_get_station_by_if_index</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.34
+</td>
+<td><b>cfg_hal_get_urlader_mac</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.34
+</td>
+<td><b>cfg_hal_get_wlanmac</b>
+</td></tr><tr><td style="text-align:center;">5.50 - 6.51
+</td>
+<td><b>cfg_hal_handle_target_crash</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.27</b>
+</td>
+<td><b>cfg_hal_hapd_ctrl_sock_send</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_hapd_dispatch_event</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_hapd_reply_copy</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_hapd_reply_test_dialog_token</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_hapd_reply_test_ok</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.27</b>
+</td>
+<td><b>cfg_hal_hostapd_is_running</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.08</b>
+</td>
+<td><b>cfg_hal_ieee2mhz</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_invalidate_chanconf</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_is_iface_up</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.08</b>
+</td>
+<td><b>cfg_hal_mhz2ieee</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_nvram_get_radio</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_nvram_get_vap</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td><b>cfg_hal_nvram_set_radio</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_nvram_set_radio_int</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_nvram_set_radio_str</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td><b>cfg_hal_nvram_set_vap</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_nvram_set_vap_int</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_nvram_set_vap_str</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_nvram_unset_radio</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_nvram_unset_vap</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_print_acfg_errstr</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_query_station_if_data</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_sanity_chk_hapd_state</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_acl</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_for_auto_country</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_profile</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_radio</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_sec</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_sec_hs20</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_sec_radius</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_sec_radius_acct_server</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_sec_radius_auth_server</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_sec_wps</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_sta</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_vap</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_acfg_vendor_int</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_acfg_wds</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_set_bcmwl_acl</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_set_bcmwl_acs</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_set_bcmwl_phymode</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_set_bcmwl_radio</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_set_bcmwl_sec</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_set_bcmwl_sec_wps</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_set_bcmwl_vap</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_set_bcmwl_vaps</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_set_beacon_rate</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_block_11b_basic_rates</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_he_capabilities</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_hostapd_acl</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_hostapd_config</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_hostapd_sec</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_ht_capabilities</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.51
+</td>
+<td><b>cfg_hal_set_led</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.34
+</td>
+<td><b>cfg_hal_set_led_post</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_owe_trans</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_sec_hs20</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_vht_capabilities</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_wpas_config</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_wpas_sec</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_set_wps</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>cfg_hal_set_zwdfs_hostapd_config</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.34
+</td>
+<td><b>cfg_hal_setup_avm_pa</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>cfg_hal_setup_br_features</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_setup_br_features_for_rep_sta</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_setup_br_features_for_sta</b>
+</td></tr><tr><td style="text-align:center;">6.30 - 6.34
+</td>
+<td><b>cfg_hal_setup_br_iptv</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_setup_vlan</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.27</b>
+</td>
+<td><b>cfg_hal_shutdown_hostapd</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_shutdown_wpas</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>cfg_hal_start_bsteering</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_start_hostapd</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>cfg_hal_start_wpas</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.16</b>
+</td>
+<td><b>cfg_hal_station_get_opmode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.27</b>
+</td>
+<td><b>cfg_hal_stop_hostapd</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.34
+</td>
+<td><b>cfg_hal_stop_stations</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_update_hapd_state</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_update_hapd_state_reconf</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_update_hapd_state_restart</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_update_localconfig</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.31</b>
+</td>
+<td><b>cfg_hal_update_wpas_state</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.34
+</td>
+<td><b>cfg_hal_wait_until_load</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.34
+</td>
+<td><b>cfg_hal_wlan_iface_present</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_write_wlanenv</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_x490_offload_init</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>cfg_hal_x490_offload_lifetest</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.85
+</td>
+<td><b>cfg_mgr_get_role_by_ifname</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>channel_to_freq_MHz</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>chwidth2str</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>cleanup_ioctl_req_sock</b>
+</td></tr><tr><td style="text-align:center;">5.24 - 6.110
+</td>
+<td><b>config_mgr_get_hardware</b>
+</td></tr><tr><td style="text-align:center;">5.24 - 6.110
+</td>
+<td><b>config_mgr_get_hardware_specifics</b>
+</td></tr><tr><td style="text-align:center;">6.88 - 6.98
+</td>
+<td><b>config_mgr_get_role_state</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>configure_steering</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>convert_wlan_mode_drv2wlancsi</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>create_ioctl_req_sock</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>ctrl_sock_handle_ready</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>dump_and_copy_to_tmpfile</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.55
+</td>
+<td><b>dump_crash_log_to_console</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.40
+</td>
+<td><b>dump_sanity_log_to_console</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>end_lbd_control</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>event_mgr_register_ext_event_and_err_handler</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>event_mgr_register_ext_event_handler</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>event_mgr_register_ext_event_handler_full</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>event_mgr_trigger_event</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>event_mgr_unregister_ext_event_handler</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>extract_scaninfos_from_fixed_caps</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>extract_scaninfos_from_ies</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>for_each_active_hal_role_on_hw</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>for_each_hal_mlme_daemon</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>for_each_hal_role</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>for_each_hw</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>for_each_role</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>generate_hw_devname</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>generate_vap_mac</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>get_avmcaps</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_band_by_mode</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>get_bsteering_command_str</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>get_center_freq_from_primary_freq</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>get_center_frequency</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_channel_list</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>get_extension_freq_5g</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>get_hal_mlme_daemon</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_hal_role_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_hal_role_by_name</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>get_ht_caps</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_hw_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_hw_by_ifname</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>get_hw_by_wiphy</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>get_lbd_command_str</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>get_lbd_config_file_path_str</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>get_lbd_parameter_str</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>get_lbd_wlan_interfaces_config_str</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>get_max_bandwidth_for_freq_5g</b>
+</td></tr><tr><td style="text-align:center;">7.26 - <b>7.51</b>
+</td>
+<td><b>get_radio_master_sta</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>get_role_main_ap</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_role_master</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>get_role_master_from_radio_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_roleinfo</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>get_rolestats</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>get_rsn_caps</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>get_stainfo_by_mac</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>get_station_by_id</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>get_station_by_name</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.39</b>
+</td>
+<td><b>get_station_hardware</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.39</b>
+</td>
+<td><b>get_station_master</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td><b>get_station_subidx</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>get_vendor_ie_caps</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>get_vht_caps</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>get_wpa_caps</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>hal_acs_acfg2wland_cw</b>
+</td></tr><tr><td style="text-align:center;">7.12 - <b>7.39</b>
+</td>
+<td><b>hal_acs_clear_channel_interf_marker</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>hal_acs_decision_support_data_write_cb</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_acs_find_bestchannel</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.39</b>
+</td>
+<td><b>hal_acs_icm2wland_cw</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>hal_acs_init_picm</b>
+</td></tr><tr><td style="text-align:center;">7.12 - <b>7.39</b>
+</td>
+<td><b>hal_acs_mark_channel_interf</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_acs_set_channel</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_acs_set_channel_weights</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.08</b>
+</td>
+<td><b>hal_acs_set_channelload</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.08</b>
+</td>
+<td><b>hal_acs_set_scanresults</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hal_acs_shutdown_channel_interf_marker</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>hal_acs_wland2icm_cw</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_ap_mode_config</b>
+</td></tr><tr><td style="text-align:center;">7.26 - <b>7.51</b>
+</td>
+<td><b>hal_cal_info_support_data_write_cb</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>hal_calibration_setup</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_channel_info_to_chanspec</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_chanspec_to_channel_info</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_chanspec_to_primary_frequency</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.110
+</td>
+<td><b>hal_check_configuration</b>
+</td></tr><tr><td style="text-align:center;">6.88 - 6.98
+</td>
+<td><b>hal_check_role</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_client_get_status</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>hal_disable_config_tracing</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>hal_enable_config_tracing</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_enable_hapd</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_env_analyze_nf_for_interference</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>hal_env_cancel_scan</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_env_check_cw_interference_channel</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_env_clear_cw_interference</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_env_get_channel_list</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>hal_env_get_nf_scan</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_env_get_radar_events</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_env_get_radio_load</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>hal_env_get_spectral_scan</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_env_remove_interference_scan_timer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_env_schedule_interference_scan_timer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_env_set_cw_interference</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>hal_env_start_scan</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hal_env_start_scan_timer_cb</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_event_netlink_nl80211_close</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_event_netlink_nl80211_open</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>hal_freq2channel</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_frequency_to_20MHz_chanspec</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>hal_get_MCS_table</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_get_avm_caps_by_mac</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_get_channel_width</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>hal_get_chanspec</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>hal_get_client_list_by_id</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_get_ext_channel</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>hal_get_hw_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.12 - <b>7.39</b>
+</td>
+<td><b>hal_get_hw_by_ifname</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_get_hw_by_name</b>
+</td></tr><tr><td style="text-align:center;">7.12 - <b>7.39</b>
+</td>
+<td><b>hal_get_interference_list_head</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>hal_get_maxrate_singlestream</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>hal_get_opmode_by_role_id</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hal_get_radio_band</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.110
+</td>
+<td><b>hal_get_radio_band_ifname</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hal_get_role_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>hal_get_role_by_ifname</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>hal_get_scan_results</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>hal_get_scan_results_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.22</b>
+</td>
+<td><b>hal_get_station_by_id</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.01</b>
+</td>
+<td><b>hal_get_station_id_by_band</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.22</b>
+</td>
+<td><b>hal_get_station_id_by_hw_id</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.22</b>
+</td>
+<td><b>hal_get_station_id_by_ifname</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>hal_get_station_info_by_mac</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.08</b>
+</td>
+<td><b>hal_get_station_radio_band</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>hal_get_station_radio_hw</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_get_stats</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_get_streams</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>hal_get_vap_capabilities</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_handle_netlink_events</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>hal_handle_netlink_steering_ald_message</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>hal_handle_netlink_steering_message</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_hapd_event_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_hapd_find_available_channel</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.110
+</td>
+<td><b>hal_hardware_deinit</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.110
+</td>
+<td><b>hal_hardware_init</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_he_bss_color_generate</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>hal_is_cac_active</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.31</b>
+</td>
+<td><b>hal_isatherosoui</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>hal_isavmoui</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>hal_iswfaoweoui</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>hal_iswmeoui</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>hal_iswpaoui</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>hal_iswpsoui</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_lib_deinit</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_lib_init</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_mesh_report_radio_load</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_mesh_report_radio_load_on_role</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_mesh_report_sta_active</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_connect_ctrl_sock</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_ctrl_sock_handle_ready</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_disconnect_ctrl_sock</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_dispatch_event</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_event_connected_step1</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_event_connected_step2</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_event_connected_step3</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_event_disconnected</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_event_print</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_is_running</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_logsink_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_logsink_handle_error</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_logsink_handle_input</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_logsink_init</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_reply_copy</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_reply_test_ok</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_send</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_shutdown</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_start</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_stop</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_mlme_daemon_support_data</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hal_nvram_get</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hal_nvram_set_int</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hal_nvram_set_str</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hal_nvram_unset</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_print_err</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_print_i</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_print_info</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_print_wrn</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_role_is_ap</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_role_is_enabled</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.80
+</td>
+<td><b>hal_scan_bringup_not_scanned</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hal_scan_check_cw_interference_channel</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_scan_enable_spectralscan</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>hal_scan_get_all_completed</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_scan_get_spectral_advanced</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hal_scan_get_spectral_caps</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.08</b>
+</td>
+<td><b>hal_scan_get_state</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>hal_scan_handle_radar_dfs_wait</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>hal_scan_handle_scan_comp</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_scan_mark_configuring</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hal_scan_nl80211_abort_scan</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_scan_nl80211_get_scan_results</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_scan_nl80211_start_scan</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.31</b>
+</td>
+<td><b>hal_scan_prepare_dfsscan</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>hal_scan_prepare_dfsscan_needs_channel_change</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hal_scan_reset_cw_interference</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.31</b>
+</td>
+<td><b>hal_scan_restore_dfsscan</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hal_scan_send_scan_finished_event</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hal_scan_set_cw_interference</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.39</b>
+</td>
+<td><b>hal_scan_set_icm_active</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.39</b>
+</td>
+<td><b>hal_scan_set_offloadnf</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.08</b>
+</td>
+<td><b>hal_scan_set_state</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_scan_spectral_netlink_close</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_scan_spectral_netlink_handle</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_scan_spectral_netlink_open</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_scan_spectral_supported</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_scan_start</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>hal_scan_start_scan</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_scan_stop</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_set_configuration</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>hal_set_powerlevel</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_set_station_state</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>hal_simulate_radar</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_sm_ap_only_config</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_sm_sta_config</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>hal_snprintf</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_spectral_add_detect</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_spectral_print_detects</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>hal_spectral_reset_detects</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_sta_mode_config</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.110
+</td>
+<td><b>hal_station_get_bssid</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.110
+</td>
+<td><b>hal_station_get_if_name</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_sysprt_deregister_module</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_sysprt_register_module</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_update_hapd_state</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_update_hapd_state_reconf</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_update_hapd_state_restart</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td><b>hal_update_powerlevel</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_update_wpas_state</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td><b>hal_update_wpas_state_restart</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_update_zwdfs_hapd_state</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_wlan_support_data_write_cb</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>hal_wlancsi_str_error</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_wpa_ctrl_close_role</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_wpa_ctrl_open_role</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>hal_wpa_ctrl_request</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_wpas_event_connected</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_wpas_event_disconnected</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hal_wpas_event_init</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hal_wps_shutdown_by_role</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_wps_start</b>
+</td></tr><tr><td style="text-align:center;">6.36 - 6.110
+</td>
+<td><b>hal_wps_start_by_id</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>hal_wps_stop</b>
+</td></tr><tr><td style="text-align:center;">6.36 - 6.110
+</td>
+<td><b>hal_wps_stop_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hal_wps_timer_callback</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.110
+</td>
+<td><b>hal_write_sanity_report</b>
+</td></tr><tr><td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td><b>handle_avm_event_auto_coc</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>handle_avm_event_bum</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>handle_avm_event_interference</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>handle_avm_event_sta_active</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>handle_avm_event_sta_rssi</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>handle_avm_event_stats</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>handle_avm_event_wps</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>handle_siocgiwscan</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>handle_vendor_event</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hapd_deactivate_event_cache</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_acs_completed</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hapd_event_ap_disabled</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_ap_enabled</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hapd_event_ap_interf_chan_switch</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hapd_event_ap_interferer</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_ap_rejected_acl_denied_black</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_ap_rejected_acl_denied_white</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hapd_event_ap_rejected_max_sta</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hapd_event_avm_green_ap</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_bss_tm_query</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_bss_tm_resp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_coexistence_switch</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_connected</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_connected_step1</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_connected_step2</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_connected_step3</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hapd_event_deauth</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_dfs_end</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hapd_event_dfs_new_channel</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_dfs_start</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_disconnected</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>hapd_event_disconnected_step1</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_ltq_report_event</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hapd_event_nop_end</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_print</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_probe_req_received</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_psk_mismatch</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hapd_event_reject_max_repeater</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_rrm_beacon_rep_received</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_wps_ap_pin_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>hapd_event_wps_deauth</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_wps_overlap</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_wps_reg_success</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_event_wps_timeout</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hapd_event_zwdfs_ant_disabled</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hapd_event_zwdfs_ant_enabled</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse_flags</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse_key_mgmt</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse_mac</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse_modestr</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse_short</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse_uchar</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse_uint</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hapd_parser_parse_ulonglong</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>hapd_status_is_valid_end_state</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hex2byte</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hex2num</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>hexstr2bin</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hostapd_ctrl_close_connection</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hostapd_ctrl_open_connection</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hostapd_ctrl_send_command</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.31</b>
+</td>
+<td><b>hostapd_event_terminating</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hostapd_event_wps_overlap</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hostapd_event_wps_reg_success</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hostapd_event_wps_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>hostapd_logsink_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hostapd_logsink_disable</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>hostapd_logsink_enable</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>hostapd_logsink_handle_error</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>hostapd_logsink_handle_input</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>hostapd_logsink_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>hw_mlme_daemon_check_state</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>ieee11_reason_code_to_csi_connect_reason</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>insmod</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.30
+</td>
+<td><b>ioctl_close</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.30
+</td>
+<td><b>ioctl_open</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>is_band_active</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>is_broadcast_mac</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>is_etsi_weather_channel_by_freq</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>is_ol_radio</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>is_power_of_two</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>is_role_ap</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>is_role_master</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>is_role_repeater</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>is_zero_mac</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>kHz_to_MHz</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>kill_process</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lbd_stainfo_activity_status</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lbd_stainfo_associated_band</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lbd_stainfo_init</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lbd_stainfo_is_btm_supported</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lbd_stainfo_is_dual_band</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lbd_stainfo_is_ready</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lbd_stainfo_is_rrm_supported</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lbd_stainfo_supported_bands</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>lib_hal_acs_find_bestchannel</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.39</b>
+</td>
+<td><b>lib_hal_acs_set_channel</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>lib_hal_auto_country</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>lib_hal_cac_enable</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>lib_hal_channel_change_on_radar_enable</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>lib_hal_check_config_status</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>lib_hal_check_configuration</b>
+</td></tr><tr><td style="text-align:center;">6.88 - <b>7.31</b>
+</td>
+<td><b>lib_hal_check_role</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td><b>lib_hal_configure_steering_events</b>
+</td></tr><tr><td style="text-align:center;">5.09 - <b>7.39</b>
+</td>
+<td><b>lib_hal_deinit</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>lib_hal_disable_config_tracing</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>lib_hal_enable_config_tracing</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>lib_hal_env_cancel_scan</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>lib_hal_env_get_channel_list</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>lib_hal_env_get_nf_scan</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>lib_hal_env_get_radar_events</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>lib_hal_env_get_radio_load</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>lib_hal_env_get_scan</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.39</b>
+</td>
+<td><b>lib_hal_env_get_spectral_scan</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.31</b>
+</td>
+<td><b>lib_hal_env_post_scan</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>lib_hal_env_start_scan</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>lib_hal_get_MCS_table</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_bit_rate</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_channel</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>lib_hal_get_channel_width</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_client_list_by_id</b>
+</td></tr><tr><td style="text-align:center;">7.12 - <b>7.16</b>
+</td>
+<td><b>lib_hal_get_ctl_channel</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.39</b>
+</td>
+<td><b>lib_hal_get_ext_channel</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.19</b>
+</td>
+<td><b>lib_hal_get_last_scan_time</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_mcs_table</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_radio_band_ifname</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.16</b>
+</td>
+<td><b>lib_hal_get_scan_results</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.39</b>
+</td>
+<td><b>lib_hal_get_scan_results_by_id</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_station_info_by_mac</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_stats</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_streams</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>lib_hal_get_vap_capabilities</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>lib_hal_hardware_deinit</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.98
+</td>
+<td><b>lib_hal_hardware_deinit_part2</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>lib_hal_hardware_init</b>
+</td></tr><tr><td style="text-align:center;">5.09 - <b>7.39</b>
+</td>
+<td><b>lib_hal_init</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>lib_hal_interfere_radio_by_id</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>lib_hal_is_cac_active</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.31</b>
+</td>
+<td><b>lib_hal_mark_dfs_chan_backup</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>lib_hal_pbc_start</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>lib_hal_pbc_stop</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>lib_hal_recover_radio</b>
+</td></tr><tr><td style="text-align:center;"><b>7.08</b>
+</td>
+<td><b>lib_hal_request_STA_stats_rm</b>
+</td></tr><tr><td style="text-align:center;"><b>7.08</b>
+</td>
+<td><b>lib_hal_request_beacon_report_rm</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>lib_hal_request_bss_transition_wnm</b>
+</td></tr><tr><td style="text-align:center;"><b>7.08</b>
+</td>
+<td><b>lib_hal_request_channel_load_rm</b>
+</td></tr><tr><td style="text-align:center;"><b>7.08</b>
+</td>
+<td><b>lib_hal_request_frame_report_rm</b>
+</td></tr><tr><td style="text-align:center;"><b>7.08</b>
+</td>
+<td><b>lib_hal_request_noise_histogram_rm</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>lib_hal_request_radio_measurement</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>lib_hal_request_radio_measurement_beacon</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.80
+</td>
+<td><b>lib_hal_scan_bringup_not_scanned</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>lib_hal_set_access_control</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>lib_hal_set_channel</b>
+</td></tr><tr><td style="text-align:center;">5.09 - <b>7.51</b>
+</td>
+<td><b>lib_hal_set_configuration</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td><b>lib_hal_set_iface_enabled</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>lib_hal_set_station_state</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>lib_hal_set_wland_runtime</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>lib_hal_station_get_bssid</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>lib_hal_station_get_if_name</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>lib_hal_wps_start_by_id</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>lib_hal_wps_stop_by_id</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>lib_hal_write_sanity_report</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>load_kernel_module</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.24</b>
+</td>
+<td><b>mark_radar_channels</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>mlme_daemon_check_state</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>name2index</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>netlink_close</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>netlink_disable_sequence_check</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>netlink_handle_event_nl</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>netlink_nl80211_listen_events</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.51</b>
+</td>
+<td><b>netlink_open</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.19</b>
+</td>
+<td><b>network2str</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>nl80211_build_message_command</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.30</b>
+</td>
+<td><b>nl80211_build_message_command_dump</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_build_message_qca_common</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>nl80211_build_message_qca_generic_command</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_create_socket</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_destroy_socket</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_flush_socket</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_handle_error</b>
+</td></tr><tr><td style="text-align:center;">7.26 - <b>7.51</b>
+</td>
+<td><b>nl80211_prepare_send</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_qca_get_vap_param</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_qca_set_radio_param</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_qca_set_vap_param</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nl80211_register_steering_socket</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>nl_get_dev_info</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>nl_get_multicast_id</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>nl_get_phy_channel_info</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>nl_get_wdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>nl_get_wiphy</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>nl_set_reg</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>opmode2str</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>opmode_is_supported_by_hal</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_add_value</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_copy</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_create</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_delta</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_destroy</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_get_param</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_get_param_list</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_iter_init</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_iter_next</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_merge</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_push</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>paramlist_update</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>parse_hapd_get_config</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>parse_hapd_get_vap_stats</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>phy_lookup</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>q6_chip_present</b>
+</td></tr><tr><td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td><b>radar_event_fix_freq_to_dfs_chan</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>radio_load_cleanup</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>radio_load_init</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>radio_load_put_values_pct</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>radio_load_render_buffer</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>radio_load_support_data</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.16</b>
+</td>
+<td><b>request_beacon_report_rm</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>rmmod</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>rsnie2caps</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>sanity_chk_cmd_to_report</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>sanity_chk_send_crash_report</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>sanity_chk_send_sanity_report</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>sanity_dmesg_snapshot</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.51</b>
+</td>
+<td><b>scanstate2str</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>search_zwdfs_hw</b>
+</td></tr><tr><td style="text-align:center;">6.10 - <b>7.51</b>
+</td>
+<td><b>secmode2str</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>send_power_event</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.31</b>
+</td>
+<td><b>set_acl_list_entry</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.31</b>
+</td>
+<td><b>set_acl_list_entry_in_blacklist</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.31</b>
+</td>
+<td><b>set_acl_list_entry_in_whitelist</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>set_and_apply_sta_configured</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.31</b>
+</td>
+<td><b>set_probe_list_entry</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>setup_lbd_control</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>spawn_child_proc</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>7.01</b>
+</td>
+<td><b>sread</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>stainfo_activity_status</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>stainfo_associated_band</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>stainfo_is_btm_supported</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>stainfo_is_dual_band</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>stainfo_is_ready</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>stainfo_is_rrm_supported</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.08</b>
+</td>
+<td><b>stainfo_supported_bands</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>station_disconnect</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>steering_netlink_deinit</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>steering_netlink_init</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>support_data_hw</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>support_data_role</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>support_data_write_cb</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>support_data_write_cb_global</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>support_data_write_cb_hw</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td><b>support_data_write_cb_role</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.31</b>
+</td>
+<td><b>supported_rates_include_11b</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.55
+</td>
+<td><b>sysprt_deregister_module</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.55
+</td>
+<td><b>sysprt_register_module</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.51</b>
+</td>
+<td><b>thermal_apply_throttle_settings</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>tmod_activate_timer</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>tmod_add_std_timer</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>tmod_add_std_timer_tval</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>tmod_add_timer</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>tmod_add_timer_tval</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>tmod_deactivate_timer</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>tmod_remove_timer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>trace_cfg_hal_invalidate_chanconf</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>trace_cfg_hal_setup_avm_pa</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>trace_cfg_hal_setup_br_features</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>trace_cfg_hal_setup_br_iptv</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>trace_cfg_hal_setup_vlan</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>trace_cfg_hal_start_hostapd</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>trace_cfg_hal_stop_hostapd</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>trace_disable_writing</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>trace_enable_writing</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.31</b>
+</td>
+<td><b>trace_return_cfg_hal</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>wait_for_process</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.16</b>
+</td>
+<td><b>wlan_node_set_max_rates</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_create_channel_list</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>wlancsi_create_clients_list</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_create_radar_event_table</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_create_radio_load_table</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>wlancsi_create_scan_results</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_create_spectral_table</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>wlancsi_free_MCS_tables</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_free_channel_list</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>wlancsi_free_clients_list</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_free_radar_event_table</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_free_radio_load_table</b>
+</td></tr><tr><td style="text-align:center;">6.25 - 6.110
+</td>
+<td><b>wlancsi_free_scan_results</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_free_spectral_table</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.110
+</td>
+<td><b>wlancsi_get_acs_best_channel</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.55
+</td>
+<td><b>wlancsi_str_error</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>wland_alloc</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>wland_dump_param_list</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>wland_free</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.110
+</td>
+<td><b>wland_get_runtime</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wland_hal_add_radar_block</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wland_hal_cleanup_radar_block</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wland_hal_handle_nol_end</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>wland_printv</b>
+</td></tr><tr><td style="text-align:center;">5.09 - 6.110
+</td>
+<td><b>wland_strdup</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.98
+</td>
+<td><b>wlmngr_async_wait</b>
+</td></tr><tr><td style="text-align:center;">7.01 - <b>7.16</b>
+</td>
+<td><b>wlmngr_reconfig_async_wait</b>
+</td></tr><tr><td style="text-align:center;">7.20 - <b>7.31</b>
+</td>
+<td><b>wlssk_reconfig_async_wait</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wpa_ctrl_event_dpp_config_req_cb</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wpa_ctrl_event_dpp_config_sent_cb</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wpa_ctrl_event_dpp_fail_cb</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wpa_ctrl_event_dpp_start_cb</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wpa_ctrl_event_terminating_cb</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wpa_ctrl_event_wps_overlap_cb</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wpa_ctrl_event_wps_success_cb</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>wpa_ctrl_event_wps_timeout_cb</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.51</b>
+</td>
+<td><b>wpaie2caps</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>wpas_status_is_valid_end_state</b>
+</td></tr><tr><td style="text-align:center;">6.36 - <b>7.39</b>
+</td>
+<td><b>wps_finished_bring_up</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>wps_running_in_any_hal_role</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>wps_successful_in_any_hal_role</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>write_to_console</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_5g_ap_hw_set</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_5g_ap_info_set</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_channel_info_set</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_deinit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_disable</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_freq_in_cac_set</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_freq_in_cac_test</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_precac_request</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_state_set</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_state_test</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>zwdfs_state_unset</b>
+</td></tr><tr><th scope="row" colspan="2">719 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libwland_hal.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libwland_hal.so" title="Property:libwland hal.so">Property:libwland hal.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libwland_hal.so&amp;oldid=125060">https://boxmatrix.info/w/index.php?title=Property:libwland_hal.so&amp;oldid=125060</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libwland_hal.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libwland_hal.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libwland_hal.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libwland_hal.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Alibwland+hal.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:libwland_hal.so" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:libwland_hal.so" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:libwland_hal.so&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:libwland_hal.so&amp;oldid=125060" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:libwland_hal.so&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:libwland-5Fhal.so" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 1 June 2022, at 19:12.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.697","walltime":"0.807","ppvisitednodes":{"value":13315,"limit":1000000},"ppgeneratednodes":{"value":18772,"limit":1000000},"postexpandincludesize":{"value":353866,"limit":4194304},"templateargumentsize":{"value":47173,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1501,"limit":5000000},"timingprofile":["100.00%  520.702      1 -total","100.00%  520.702      1 Template:SharedLibrary"," 99.74%  519.358      1 Template:Command"," 40.38%  210.281    719 Template:command_symbol"," 12.52%   65.205     91 Template:command_model","  4.17%   21.734     36 Template:dependency","  3.16%   16.465      1 Template:events","  1.25%    6.533      4 Template:updated","  1.18%    6.150      1 Template:Navi","  0.86%    4.459      1 Template:seo"]},"cachereport":{"timestamp":"20230130201934","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":2376});});</script></body></html>

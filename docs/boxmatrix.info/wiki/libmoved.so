@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libmoved.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libmoved.so","wgTitle":"libmoved.so","wgCurRevisionId":121481,"wgRevisionId":121481,"wgArticleId":68364,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libmoved.so","wgRelevantArticleId":68364,"wgRequestId":"Y9hkzymYEjmZVVgrvrI46AAAABA","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"libmoved.so","srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["5"],"firmw":["7.39 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","7.39 - '''7.51'''","7.39 - '''7.51'''","'''7.39'''","7.39 - '''7.51'''","7.39 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","7.39 - '''7.51'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''","'''7.39'''"],"symbol":["fCodeLocationString","file_exit","file_init","halt_myself","info_connected","info_exit","info_init","logging_exit","logging_init","message_exit","message_init","message_is_client","minutes_connected","minutes_exit","minutes_init","move_file_cancel_send","move_file_register_receiver","move_file_send","move_file_unregister_receiver","move_files_receiver_cancel","move_files_receiver_start","move_files_sender_cancel","move_files_sender_start","move_helper_build_error_reason_json","move_helper_dest_state_from_string","move_helper_dest_state_to_string","move_helper_get_colon_part","move_helper_get_internal_mem_infos","move_helper_get_source_boxkey","move_helper_is_cancel_error","move_helper_is_older_firmware","move_helper_need_factory_defaults_with_halt","move_helper_need_reboot","move_helper_replace_spaces_and_tabs","move_info_cancel_wait_for_peer_infos_available","move_info_get_peer_nexus_device_address","move_info_get_peer_value","move_info_get_ui_ipstr","move_info_is_master","move_info_self_is_dest","move_info_self_is_source","move_info_set_peer_nexus_device_address","move_info_wait_for_peer_infos_available","move_log","move_log_debug","move_log_debug_dump","move_log_error","move_log_info","move_log_trace","move_message_register_receiver","move_message_send","move_message_unregister_receiver","move_minutes_device_info","move_minutes_failure","move_minutes_get_notes","move_minutes_get_notes_for_user","move_minutes_note_for_developer","move_minutes_note_for_user","move_minutes_parameter","move_minutes_start","move_minutes_state_enter","move_minutes_step_failure","move_minutes_success","move_participant_register","move_participant_step_complete","move_participant_unregister","move_report_trigger","move_result_from_string","move_result_to_string","move_state_from_string","move_state_to_string","move_step_from_string","move_step_get_current_local_step","move_step_to_string","move_syncpoint_cancel","move_syncpoint_wait","move_ui_delete_webvar","move_ui_get_webvar_value","move_ui_set_webvar_value","move_webvar_get","move_webvar_get_cancel","move_webvar_set","moved_exit","moved_get_dh","moved_get_opt_destination_mode","moved_get_opt_state_after_reboot_of_dest","moved_get_reboot","moved_get_set_factory_defaults","moved_get_sid","moved_get_sid_ip","moved_get_term_dest_state","moved_init","moved_init_done","moved_set_dh","moved_set_opt_destination_mode","moved_set_opt_state_after_reboot_of_dest","participant_all_cancel","participant_all_continue_command","participant_all_query_progress","participant_all_step_start","participant_exit","participant_init","participant_is_step_complete","reboot_exit","reboot_myself","set_factory_defaults","set_factory_defaults_and_halt","set_restart_of_moved_after_reboot","statemachine_abort_command_from_ui","statemachine_connected","statemachine_continue_command_from_ui","statemachine_disconnected","statemachine_exit","statemachine_finish_command_from_ui","statemachine_get_current_step","statemachine_init","statemachine_local_step_complete_with_failure","statemachine_local_step_complete_with_success","statemachine_start","syncpoint_exit","syncpoint_init","ui_exit","ui_init","ui_send_error_reason_to_move_uimodule","ui_send_factorydefaults_info","ui_send_notes_for_user_to_move_uimodule","ui_send_peer_productname_to_move_uimodule","ui_send_reboot_info","ui_send_state_progress_to_move_uimodule","ui_send_state_to_move_uimodule","webvar_exit","webvar_init"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false,"wgInternalRedirectTargetUrl":"/wiki/Property:libmoved.so"});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1hww5my",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["mediawiki.action.view.redirect","ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libmoved.so - API to the moved service. - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libmoved.so" href="/w/index.php?title=Special:ExportRDF/Property:libmoved.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<link rel="canonical" href="https://boxmatrix.info/wiki/Property:libmoved.so"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libmoved_so rootpage-Property_libmoved_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 00:46, 31 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libmoved.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"><span class="mw-redirectedfrom">(Redirected from <a href="/w/index.php?title=libmoved.so&amp;redirect=no" class="mw-redirect" title="libmoved.so">libmoved.so</a>)</span></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libmoved.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibmoved.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibmoved.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibmoved.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibmoved.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibmoved.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibmoved.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseo2150"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libmoved.so</b>    -   type Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libmoved.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libmoved.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libmoved.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libmoved.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libmoved.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libmoved.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /lib<br>Lab+Rel: /lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 75.1k - 107k   -   Firmware: 7.39 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> to the <a href="/wiki/moved" title="moved">moved</a> service.
+</td></tr></tbody></table><p><b>Goto:   <a href="#Endpoints">Endpoints</a>  -  <a href="#Listeners">Listeners</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p>todo
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Endpoints">Endpoints</span></h2> </span>
+<p><b><a href="/wiki/aicmd" class="mw-redirect" title="aicmd">aicmd</a> enhanced daemons</b> using libmoved.so inherit these functions:
+</p>
+<pre><b># provided by <a href="/wiki/libmoved.so" class="mw-redirect" title="libmoved.so">libmoved.so</a>:</b> - <b>fw 7.39+</b>
+
+minutes show minutes                     - show minutes
+</pre>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Listeners">Listeners</span></h2> </span>
+<p><b><a href="/wiki/aicmd" class="mw-redirect" title="aicmd">aicmd</a> enhanced daemons</b> inheriting functions from libmoved.so:<br>
+The <code>Firmw</code> column shows the <code>Listener</code>'s <a href="/wiki/aicmd" class="mw-redirect" title="aicmd">aicmd</a> compatiblity, the enhancement by libmoved.so startet with fw 7.39.
+</p>
+<table class="sortable wikitable smwtable"><tbody><tr><th>Listener
+</th>
+<th>Firmw
+</th>
+<th>Libraries
+</th></tr><tr><td><b><a href="/wiki/Property:moved_(avmcmd)" title="Property:moved (avmcmd)">moved</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">7.39
+</td>
+<td><a href="/wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a>, <a href="/wiki/Property:libewnwlinux.so" title="Property:libewnwlinux.so">libewnwlinux.so</a>, <a class="mw-selflink selflink">libmoved.so</a>
+</td></tr><tr><th scope="row" colspan="3">1 listeners inherit libmoved.so functions
+</th></tr></tbody></table><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2023-01-30 18:58 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libar7cfg.so" title="Property:libar7cfg.so">libar7cfg.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/TFFS-Configuration" title="TFFS-Configuration">TFFS-Configuration</a> <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> to <a href="/wiki/ar7.cfg" title="ar7.cfg">ar7.cfg</a> and many more.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmauth.so" title="Property:libavmauth.so">libavmauth.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Fritzbox authentification helpers
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmcipher.so" title="Property:libavmcipher.so">libavmcipher.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=AES&amp;action=edit&amp;redlink=1" class="new" title="AES (page does not exist)">AES</a> / <a href="/w/index.php?title=DES&amp;action=edit&amp;redlink=1" class="new" title="DES (page does not exist)">DES</a> / <a href="/w/index.php?title=Rijndael&amp;action=edit&amp;redlink=1" class="new" title="Rijndael (page does not exist)">Rijndael</a> encryption / decryption.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Networking, I/O and helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmfbconf.so" title="Property:libavmfbconf.so">libavmfbconf.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> to hardcoded <a href="/wiki/fbconf.cfg" class="mw-redirect" title="fbconf.cfg">fbconf.cfg</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmfbstate.so" title="Property:libavmfbstate.so">libavmfbstate.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=IPC&amp;action=edit&amp;redlink=1" class="new" title="IPC (page does not exist)">IPC</a> fritzbox state notification
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmhmac.so" title="Property:libavmhmac.so">libavmhmac.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=HMAC&amp;action=edit&amp;redlink=1" class="new" title="HMAC (page does not exist)">HMAC</a> / <a href="/w/index.php?title=SHA&amp;action=edit&amp;redlink=1" class="new" title="SHA (page does not exist)">SHA</a> / <a href="/w/index.php?title=MD5&amp;action=edit&amp;redlink=1" class="new" title="MD5 (page does not exist)">MD5</a> hashing.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmnexus.so" title="Property:libavmnexus.so">libavmnexus.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/avmnexusd" title="avmnexusd">avmnexusd</a> worker socket <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmnexuscpp.so" title="Property:libavmnexuscpp.so">libavmnexuscpp.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libboxlib.so" title="Property:libboxlib.so">libboxlib.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Box status, logging and statistics functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcm.so" title="Property:libcm.so">libcm.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> / <a href="/wiki/cm_logic" class="mw-redirect" title="cm logic">cm_logic</a> messaging <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcmquery.so" title="Property:libcmquery.so">libcmquery.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Asynchronous <a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> query
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcrypto.so" title="Property:libcrypto.so">libcrypto.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=OpenSSL&amp;action=edit&amp;redlink=1" class="new" title="OpenSSL (page does not exist)">OpenSSL</a> general crypto and X.509 library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdl.so" title="Property:libdl.so">libdl.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>Dynamic linking library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdputil.so" title="Property:libdputil.so">libdputil.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>DataPipe / packet utilities
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libewnwjson.so" title="Property:libewnwjson.so">libewnwjson.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=JSON&amp;action=edit&amp;redlink=1" class="new" title="JSON (page does not exist)">JSON</a> helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libewnwlinux.so" title="Property:libewnwlinux.so">libewnwlinux.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a> networking functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libewnwnet.so" title="Property:libewnwnet.so">libewnwnet.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Internet helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libjuisclient.so" title="Property:libjuisclient.so">libjuisclient.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=Update-Search&amp;action=edit&amp;redlink=1" class="new" title="Update-Search (page does not exist)">Update-Search</a> - second generation - <a href="/w/index.php?title=JUIS&amp;action=edit&amp;redlink=1" class="new" title="JUIS (page does not exist)">JUIS</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libm.so" title="Property:libm.so">libm.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>C math library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmovetrace.so" title="Property:libmovetrace.so">libmovetrace.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:liboauth2.so" title="Property:liboauth2.so">liboauth2.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/OAuth" class="mw-redirect" title="OAuth">OAuth</a> v2.0 authentificator
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpthread.so" title="Property:libpthread.so">libpthread.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> threading library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:librt.so" title="Property:librt.so">librt.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> realtime extensions library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsvctl.so" title="Property:libsvctl.so">libsvctl.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/supervisor" title="supervisor">supervisor</a> control library
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libtiinterpreter.so" title="Property:libtiinterpreter.so">libtiinterpreter.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Preprocessor for <a href="/wiki/SSI-Files" title="SSI-Files">SSI-Files</a> by <a href="/w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwdt.so" title="Property:libwdt.so">libwdt.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/AVM-Watchdogs" title="AVM-Watchdogs">AVM-Watchdogs</a> management <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwebkpiclient.so" title="Property:libwebkpiclient.so">libwebkpiclient.so</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/KPI" class="mw-redirect" title="KPI">KPI</a> sensor for system parts which use <a href="/wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> / <a href="/wiki/HTTPS" title="HTTPS">HTTPS</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwebsrv.so" title="Property:libwebsrv.so">libwebsrv.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> / <a href="/wiki/HTTPS" title="HTTPS">HTTPS</a> webserver and tools.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libyajl.so" title="Property:libyajl.so">libyajl.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>Event-driven <a href="/w/index.php?title=JSON&amp;action=edit&amp;redlink=1" class="new" title="JSON (page does not exist)">JSON</a> parser
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libz.so" title="Property:libz.so">libz.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=Zlib&amp;action=edit&amp;redlink=1" class="new" title="Zlib (page does not exist)">Zlib</a> compressor / decompressor
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcmapi.so" title="Property:libcmapi.so">libcmapi.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> library for <a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> and its plugins.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libfon.so" title="Property:libfon.so">libfon.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library for <a href="/w/index.php?title=Telephony&amp;action=edit&amp;redlink=1" class="new" title="Telephony (page does not exist)">Telephony</a> config
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmailbuilder.so" title="Property:libmailbuilder.so">libmailbuilder.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library and <a href="/w/index.php?title=Lua-Library&amp;action=edit&amp;redlink=1" class="new" title="Lua-Library (page does not exist)">Lua-Library</a> for creating <a href="/w/index.php?title=Push-Mail&amp;action=edit&amp;redlink=1" class="new" title="Push-Mail (page does not exist)">Push-Mail</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmove_dect_d.so" title="Property:libmove dect d.so">libmove_dect_d.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/moved" title="moved">moved</a> plugin library for destination <a href="/w/index.php?title=DECT&amp;action=edit&amp;redlink=1" class="new" title="DECT (page does not exist)">DECT</a> base import
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmove_dect_s.so" title="Property:libmove dect s.so">libmove_dect_s.so</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/moved" title="moved">moved</a> plugin library for source <a href="/w/index.php?title=DECT&amp;action=edit&amp;redlink=1" class="new" title="DECT (page does not exist)">DECT</a> base export
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmove_meshd_d.so" title="Property:libmove meshd d.so">libmove_meshd_d.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library and <a href="/wiki/moved" title="moved">moved</a> plugin library for destination <a href="/wiki/Mesh" title="Mesh">Mesh</a> device import
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmove_meshd_s.so" title="Property:libmove meshd s.so">libmove_meshd_s.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library and <a href="/wiki/moved" title="moved">moved</a> plugin library for source <a href="/wiki/Mesh" title="Mesh">Mesh</a> device export
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmove_nw_d.so" title="Property:libmove nw d.so">libmove_nw_d.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/moved" title="moved">moved</a> plugin library for destination <a href="/w/index.php?title=Network&amp;action=edit&amp;redlink=1" class="new" title="Network (page does not exist)">Network</a> import
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmove_nw_s.so" title="Property:libmove nw s.so">libmove_nw_s.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/moved" title="moved">moved</a> plugin library for source <a href="/w/index.php?title=Network&amp;action=edit&amp;redlink=1" class="new" title="Network (page does not exist)">Network</a> export
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libtr064.so" title="Property:libtr064.so">libtr064.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library for <a href="/w/index.php?title=TR-064&amp;action=edit&amp;redlink=1" class="new" title="TR-064 (page does not exist)">TR-064</a> config
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libtr069.so" title="Property:libtr069.so">libtr069.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library for <a href="/w/index.php?title=TR-069&amp;action=edit&amp;redlink=1" class="new" title="TR-069 (page does not exist)">TR-069</a> config
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libuser.so" title="Property:libuser.so">libuser.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library for <a href="/w/index.php?title=Box-User&amp;action=edit&amp;redlink=1" class="new" title="Box-User (page does not exist)">Box-User</a> config
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libusp.so" title="Property:libusp.so">libusp.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library for <a href="/w/index.php?title=TR-369&amp;action=edit&amp;redlink=1" class="new" title="TR-369 (page does not exist)">TR-369</a> / <a href="/w/index.php?title=USP&amp;action=edit&amp;redlink=1" class="new" title="USP (page does not exist)">USP</a> config
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ctlmgr_(avmcmd)" title="Property:ctlmgr (avmcmd)">ctlmgr</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>System meta daemon also serving the <a href="/wiki/Webinterface" title="Webinterface">Webinterface</a>.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:moved_(avmcmd)" title="Property:moved (avmcmd)">moved</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/Box-Move" class="mw-redirect" title="Box-Move">Box-Move</a> daemon.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">49 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2023-01-30 16:58 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">79.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">79.1k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">79.1k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">91.3k - 99.3k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">91.3k - 99.3k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">91.3k - 99.3k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">91.3k - 99.3k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.3k - 107k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.3k - 107k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.3k - 107k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.3k - 107k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.3k - 107k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">95.3k - 107k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">75.1k - 101k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">79.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">97.1k - 101k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">97.1k - 101k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">97.1k - 101k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">106k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">79.1k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">79.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">79.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">75.1k - 79.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">75.1k - 83.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">96.9k - 106k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">96.9k - 106k
+</td></tr><tr><th scope="row" colspan="4">26 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2023-01-30 18:58 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>fCodeLocationString</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>file_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>file_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>halt_myself</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>info_connected</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>info_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>info_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>logging_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>logging_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>message_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>message_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>message_is_client</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>minutes_connected</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>minutes_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>minutes_init</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_file_cancel_send</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_file_register_receiver</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_file_send</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_file_unregister_receiver</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_files_receiver_cancel</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_files_receiver_start</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_files_sender_cancel</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_files_sender_start</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_build_error_reason_json</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_dest_state_from_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_dest_state_to_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_get_colon_part</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_get_internal_mem_infos</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_get_source_boxkey</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_is_cancel_error</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_is_older_firmware</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_need_factory_defaults_with_halt</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_need_reboot</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_helper_replace_spaces_and_tabs</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_cancel_wait_for_peer_infos_available</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_get_peer_nexus_device_address</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_get_peer_value</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_get_ui_ipstr</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_is_master</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_self_is_dest</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_self_is_source</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_set_peer_nexus_device_address</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_info_wait_for_peer_infos_available</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_log</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_log_debug</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_log_debug_dump</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_log_error</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_log_info</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_log_trace</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_message_register_receiver</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_message_send</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_message_unregister_receiver</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>move_minutes_device_info</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>move_minutes_failure</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>move_minutes_get_notes</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>move_minutes_get_notes_for_user</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_minutes_note_for_developer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_minutes_note_for_user</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_minutes_parameter</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>move_minutes_start</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>move_minutes_state_enter</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>move_minutes_step_failure</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>move_minutes_success</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_participant_register</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_participant_step_complete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_participant_unregister</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_report_trigger</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_result_from_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_result_to_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_state_from_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_state_to_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_step_from_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_step_get_current_local_step</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_step_to_string</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_syncpoint_cancel</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_syncpoint_wait</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_ui_delete_webvar</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_ui_get_webvar_value</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_ui_set_webvar_value</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_webvar_get</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_webvar_get_cancel</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>move_webvar_set</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_exit</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_get_dh</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_get_opt_destination_mode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_get_opt_state_after_reboot_of_dest</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_get_reboot</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_get_set_factory_defaults</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_get_sid</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_get_sid_ip</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_get_term_dest_state</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_init</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_init_done</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_set_dh</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_set_opt_destination_mode</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>moved_set_opt_state_after_reboot_of_dest</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>participant_all_cancel</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>participant_all_continue_command</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>participant_all_query_progress</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>participant_all_step_start</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>participant_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>participant_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>participant_is_step_complete</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>reboot_exit</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>reboot_myself</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>set_factory_defaults</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>set_factory_defaults_and_halt</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>set_restart_of_moved_after_reboot</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_abort_command_from_ui</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_connected</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_continue_command_from_ui</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_disconnected</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_finish_command_from_ui</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_get_current_step</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_local_step_complete_with_failure</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_local_step_complete_with_success</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>statemachine_start</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>syncpoint_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>syncpoint_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>ui_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>ui_init</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>ui_send_error_reason_to_move_uimodule</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>ui_send_factorydefaults_info</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>ui_send_notes_for_user_to_move_uimodule</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ui_send_peer_productname_to_move_uimodule</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>ui_send_reboot_info</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>ui_send_state_progress_to_move_uimodule</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>ui_send_state_to_move_uimodule</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>webvar_exit</b>
+</td></tr><tr><td style="text-align:center;"><b>7.39</b>
+</td>
+<td><b>webvar_init</b>
+</td></tr><tr><th scope="row" colspan="2">132 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libmoved.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libmoved.so" title="Property:libmoved.so">Property:libmoved.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>l</h3>
+<ul><li><a href="/wiki/libmoved.so" class="mw-redirect" title="libmoved.so">libmoved.so</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libmoved.so&amp;oldid=121481">https://boxmatrix.info/w/index.php?title=Property:libmoved.so&amp;oldid=121481</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libmoved.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libmoved.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libmoved.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libmoved.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Alibmoved.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:libmoved.so" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:libmoved.so" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:libmoved.so&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:libmoved.so&amp;oldid=121481" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:libmoved.so&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:libmoved.so" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 3 May 2022, at 20:18.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.262","walltime":"0.289","ppvisitednodes":{"value":4639,"limit":1000000},"ppgeneratednodes":{"value":8552,"limit":1000000},"postexpandincludesize":{"value":135280,"limit":4194304},"templateargumentsize":{"value":15611,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1481,"limit":5000000},"timingprofile":["100.00%  184.611      1 -total","100.00%  184.611      1 Template:SharedLibrary"," 99.28%  183.283      1 Template:Command"," 18.95%   34.977    132 Template:command_symbol"," 15.65%   28.897     49 Template:dependency"," 10.76%   19.868     26 Template:command_model","  6.00%   11.077      1 Template:endpoint-listeners","  3.29%    6.079      1 Template:Navi","  2.76%    5.092      3 Template:updated","  2.37%    4.373      1 Template:seo"]},"cachereport":{"timestamp":"20230131004608","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":977});});</script></body></html>

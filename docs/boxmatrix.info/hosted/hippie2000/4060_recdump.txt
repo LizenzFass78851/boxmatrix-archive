@@ -1,0 +1,120 @@
+4060 recovery transscript
+
+>> = to EVA
+<< = from EVA
+
+>> <connect>
+<< 220 ADAM2 FTP Server ready
+
+### GET env
+>> USER adam2
+<< 331 Password required for adam2
+>> PASS adam2
+<< 230 User adam2 successfully logged in
+>> SYST
+<< 215 AVM EVA Version 1.11714 0x0 0x46409
+>> TYPE I
+<< 200 Type set to BINARY
+>> MEDIA SDRAM
+<< 200 Media set to MEDIA_SDRAM
+>> P@SW
+<< 227 Entering Passive Mode (192,168,178,1,15,166)
+>> RETR env
+<< 150 Opening BINARY data connection
+<< <env-blob>
+<< 226 Transfer complete
+
+### GET count
+>> USER adam2
+<< 331 Password required for adam2
+>> PASS adam2
+<< 230 User adam2 successfully logged in
+>> SYST
+<< 215 AVM EVA Version 1.11714 0x0 0x46409
+>> TYPE I
+<< 200 Type set to BINARY
+>> MEDIA SDRAM
+<< 200 Media set to MEDIA_SDRAM
+>> P@SW
+<< 227 Entering Passive Mode (192,168,178,1,16,87)
+>> RETR count
+<< 150 Opening BINARY data connection
+<< <counter-blob>
+<< 226 Transfer complete
+
+<< 221 Thank you for using the FTP service on ADAM2
+<< 221 Goodbye.
+
+>> <connect>
+<< 220 ADAM2 FTP Server ready
+
+### PUT mtdnand
+>> USER adam2
+<< 331 Password required for adam2
+>> PASS adam2
+<< 230 User adam2 successfully logged in
+>> SYST
+<< 215 AVM EVA Version 1.11714 0x0 0x46409
+>> TYPE I
+<< 200 Type set to BINARY
+>> MEDIA FLSH
+<< 200 Media set to MEDIA_FLASH
+>> P@SW
+<< 227 Entering Passive Mode (192,168,178,1,19,241)
+>> STOR mtdnand
+<< 150 Opening BINARY data connection
+>> <nandtffs-blob>
+<< 226 Transfer complete
+
+<< 221 Thank you for using the FTP service on ADAM2
+<< 221 Goodbye.
+
+>> <connect>
+<< 220 ADAM2 FTP Server ready
+
+### GET env
+>> USER adam2
+<< 331 Password required for adam2
+>> PASS adam2
+<< 230 User adam2 successfully logged in
+>> SYST
+<< 215 AVM EVA Version 1.11714 0x0 0x46409
+>> TYPE I
+<< 200 Type set to BINARY
+>> MEDIA SDRAM
+<< 200 Media set to MEDIA_SDRAM
+>> P@SW
+<< 227 Entering Passive Mode (192,168,178,1,36,102)
+>> RETR env
+<< 150 Opening BINARY data connection
+<< <env-blob>
+<< 226 Transfer complete
+
+<< 221 Thank you for using the FTP service on ADAM2
+<< 221 Goodbye.
+
+>> <connect>
+<< 220 ADAM2 FTP Server ready
+
+### PUT <absolute>
+>> USER adam2
+<< 331 Password required for adam2
+>> PASS adam2
+<< 230 User adam2 successfully logged in
+>> SYST
+<< 215 AVM EVA Version 1.11714 0x0 0x46409
+>> SETENV memsize 0x3e300000
+<< 200 SETENV command successful
+>> SETENV kernel_args_tmp "avm_fwupdate mtdram1=0x7e300000,0x80000000 mtdparts_ext=update-image.0:0x1d00000@0x0(fit-image)"
+<< 200 SETENV command successful
+>> TYPE I
+<< 200 Type set to BINARY
+>> MEDIA SDRAM
+<< 200 Media set to MEDIA_SDRAM
+>> P@SW
+<< 227 Entering Passive Mode (192,168,178,1,21,8)
+>> STOR 0x7e300000 0x80000000
+<< 150 Opening BINARY data connection
+>> <fitimg-blob>
+<< 226 Transfer complete
+

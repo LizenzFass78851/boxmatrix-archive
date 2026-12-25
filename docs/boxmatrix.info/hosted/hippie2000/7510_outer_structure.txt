@@ -1,0 +1,60 @@
+
+00000080  hunk 1 [8] - string = ''
+00000088  hunk 3 #0 [14] - info = 'FIT for HW271'
+000000a4  hunk 3 #12 [4] - timestamp = 0x61eac323 = 1642775331
+000000b4  hunk 3 #22 [4] - avm,gu-version = 0x00016fa8 = 94120
+
+000000c4  hunk 1 [12] - string = 'images'
+
+000000d0  hunk 1 [24] - string = 'maple_HW271_kernel'
+000000e8  hunk 3 #0 [23] - info = 'Kernel for maple_HW271'
+0000010c  hunk 3 #37 [1] - avm,variants = ''
+0000011c  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0000012c  hunk 3 #65 [3580407] - data = <binary blob>
+0036a330  hunk 3 #70 [8] - type = 'avm,fit'
+0036a344  hunk 3 #75 [4] - arch = 'arm'
+0036a354  hunk 3 #80 [6] - os = 'linux'
+0036a368  hunk 3 #83 [5] - compression = 'none'
+0036a37c  hunk 3 #95 [4] - load = 0x41208000
+
+0036a38c  hunk 2 [40] - string = 'maple_HW271_squashFS_filesystem'
+0036a3b4  hunk 3 #0 [25] - info = 'squashFS for maple_HW271'
+0036a3dc  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0036a3ec  hunk 3 #100 [4] - avm,data-align = 0x00001000 = 4096
+0036a3fc  hunk 3 #65 [28626944] - data = <binary blob>
+01eb7408  hunk 3 #70 [11] - type = 'filesystem'
+01eb7420  hunk 3 #83 [5] - compression = 'none'
+01eb7434  hunk 3 #95 [4] - load = 0x43000000
+01eb7444  hunk 3 #115 [97] - avm,kernel-args = 'mtdram=ram-filesystem,0x43000000,0x44c00000 mtdparts_ext=ram-filesystem:28626944@0x0(rootfs_ram)'
+01eb74b4  hunk 1 [12] - string = 'hash_0'
+01eb74c0  hunk 3 #131 [6] - algo = 'crc32'
+01eb74d4  hunk 3 #136 [4] - value = 0x1cfda47b
+
+01eb74e4  hunk 2 [32] - string = 'configurations'
+
+01eb7504  hunk 1 [28] - string = 'maple_HW271_config_1'
+01eb7520  hunk 3 #142 [19] - kernel = 'maple_HW271_kernel'
+01eb7540  hunk 3 #149 [32] - squashFS = 'maple_HW271_squashFS_filesystem'
+
+# Devicetree Blob (DTB) strings
+
+01eb756c  hunk 2 [28] - string = 'description'
+
+01eb7588  hunk -> [9] - array[] = 'timestamp'
+01eb7592  hunk -> [14] - array[] = 'avm,gu-version'
+01eb75a1  hunk -> [12] - array[] = 'avm,variants'
+01eb75ae  hunk -> [14] - array[] = '#address-cells'
+01eb75bd  hunk -> [4] - array[] = 'data'
+01eb75c2  hunk -> [4] - array[] = 'type'
+01eb75c7  hunk -> [4] - array[] = 'arch'
+01eb75cc  hunk -> [2] - array[] = 'os'
+01eb75cf  hunk -> [11] - array[] = 'compression'
+01eb75db  hunk -> [4] - array[] = 'load'
+01eb75e0  hunk -> [14] - array[] = 'avm,data-align'
+01eb75ef  hunk -> [15] - array[] = 'avm,kernel-args'
+01eb75ff  hunk -> [4] - array[] = 'algo'
+01eb7604  hunk -> [5] - array[] = 'value'
+01eb760a  hunk -> [6] - array[] = 'kernel'
+01eb7611  hunk -> [8] - array[] = 'squashFS'
+
+01eb761a  hunk 0 [0] - hunk end

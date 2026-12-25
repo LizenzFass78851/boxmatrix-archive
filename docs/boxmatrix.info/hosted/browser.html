@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>FRITZ!Box Browser-Check</title>
+  </head>
+  <body>
+    <h1>BoxMatrix FRITZ!Box Browser-Check</h1>
+    JavaScript methods supported by your browser:<br>
+    <script  type="application/javascript">
+      var blob=true, anim=true, array=true, proxy=true, promise=true, resolve=true, bigint=true ;
+      try { window.Blob && (typeof(new window.Blob(["<a></a>"],{type:"text/html"}))==="object"); } catch(err) { blob=false; }
+      try { window.requestAnimationFrame && true; } catch(err) { anim=false; }
+      try { ["1"].forEach(function(){}); } catch(err) { array=false; }
+      try { window.Proxy && typeof new window.Proxy({},function(){})==="object"; } catch(err) { proxy=false; }
+      try { window.Promise && typeof new window.Promise(function(){})==="object"; } catch(err) { promise=false; }
+      try { window.Promise.resolve(true).finally(function(){}); } catch(err) { resolve=false; }
+      try { (typeof window.BigInt("1")==="bigint"); } catch(err) { bigint=false; }
+      document.write("<ul>");
+      document.write("<li> 6.35+: <b>window.Blob()</b>: " + blob + "<br>");
+      document.write("<li> 6.36+: <b>window.requestAnimationFrame()</b>: " + anim + "<br>");
+      document.write("<li> 7.19+: <b>array.forEach()</b>: " + array + "<br>");
+      document.write("<li> 7.19+: <b>window.Proxy()</b>: " + proxy + "<br>");
+      document.write("<li> 7.19+: <b>window.Promise()</b>: " + promise + "<br>");
+      document.write("<li> 7.24+: <b>window.Promise.resolve()</b>: " + resolve + "<br>");
+      document.write("<li> 7.39+: <b>window.BigInt()</b>: " + bigint + "<br>");
+      document.write("</ul>");
+    </script>
+    <noscript>
+      You need to enable JavaScript!
+    </noscript>
+    For background information see the <a href="../wiki/Browser-Check/index.html">Browser-Check</a> article at BoxMatrix.
+  </body>
+</html>
+
+

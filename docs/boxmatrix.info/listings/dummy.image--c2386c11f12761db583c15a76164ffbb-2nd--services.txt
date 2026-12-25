@@ -1,0 +1,311 @@
+File: multi-user.target
+
+[Unit]
+Description=The default target
+
+File: svlogd.service
+
+[Unit]
+ExecStart=/bin/svlogd --log-console
+Type=notify
+Restart=always
+RestartSec=0
+ExecStopPost=/bin/msgsend ctlmgr crashreport
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+
+File: environment.target
+
+[Unit]
+DefaultDependencies=no
+[Install]
+WantedBy=basic.target
+
+File: fiber.service
+
+[Service]
+After=network.target
+ExecStart=/etc/init.d/E40-fiber
+ExecStop=/etc/init.d/e40-fiber
+RemainAfterExit=yes
+Type=oneshot
+
+[Install]
+WantedBy=broadband.target
+
+File: network.target
+
+[Unit]
+Description=Network (Post)
+After=network-pre.target
+[Install]
+WantedBy=multi-user.target
+
+File: devnodes.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/devnodes
+Type=oneshot
+After=modules-load.service
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: stop-dmesg-printk.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/stop-dmesg-printk
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: avmipc_remote_link.service
+
+;
+; Prepares and watches network links between FRITZ!OS cores for remote avmipc
+;
+
+[Unit]
+DefaultDependencies=no
+After=environment.target
+Before=avmipcd.service
+
+[Service]
+ExecStart=/bin/avmipc_remote_link
+Type=notify
+
+[Install]
+WantedBy=network-pre.target
+
+File: basic.target
+
+[Unit]
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: rtl9601_init.service
+
+[Service]
+ExecStart=/etc/init.d/rcS
+Type=oneshot
+Before=avmipcd.service
+[Install]
+WantedBy=broadband.target
+
+File: miniavmntpd.service
+
+[Unit]
+After=avmipc_remote_link.service
+[Service]
+ExecStart=/sbin/miniavmntpd
+Type=notify
+[Install]
+WantedBy=network.target
+
+File: rtl9601_gpio_alive.service
+
+[Service]
+ExecStart=/bin/upx-rtl-set-alive-gpio.sh
+Type=oneshot
+[Install]
+WantedBy=broadband.target
+
+File: config.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/config
+Type=oneshot
+After=local-fs.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: kmod.target
+
+[Unit]
+DefaultDependencies=no
+After=basic.target
+Before=stop-dmesg-printk.service
+[Install]
+WantedBy=sysinit.target
+
+File: msoc-comp-mgmtd.service
+
+[Service]
+ExecStart=/bin/msoc-comp-mgmtd.sh
+Restart=always
+After=avmipcd.service
+
+[Install]
+WantedBy=multi-user.target
+
+File: broadband.target
+
+[Unit]
+Description=Broadband (DSL, FIBER, DOCSIS)
+[Install]
+WantedBy=multi-user.target
+
+File: modules-load.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/modules
+Type=oneshot
+After=basic.target
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: glued.service
+
+;
+; Runs on the sidecare soc and provides services to general F!OS daemons
+;
+[Unit]
+After=avmipcd.service
+[Service]
+ExecStart=/sbin/glued
+Type=notify
+[Install]
+WantedBy=network.target
+
+File: capi.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/capi
+Type=oneshot
+DefaultDependencies=no
+Before=stop-dmesg-printk.service
+[Install]
+WantedBy=sysinit.target
+
+File: sysctl.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/sysctl
+Type=oneshot
+After=local-fs.target
+Before=stop-dmesg-printk.service
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: net_basic.service
+
+[Unit]
+After=network-pre.target
+
+[Service]
+ExecStart=/etc/net_basic.sh
+Type=oneshot
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: network-pre.target
+
+[Unit]
+Description=Network (Pre)
+[Install]
+WantedBy=multi-user.target
+
+File: sysinit.target
+
+[Unit]
+
+File: watchdog.service
+
+[Unit]
+ExecStart=/sbin/avm_watchdog init-start 120
+Type=oneshot
+After=environment.target
+DefaultDependencies=no
+[Install]
+WantedBy=basic.target
+
+File: environment.service
+
+[Unit]
+ExecStart=/etc/boot.d/rc.conf
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+
+File: local-fs.target
+
+[Unit]
+DefaultDependencies=no
+After=kmod.target
+[Install]
+WantedBy=sysinit.target
+
+File: dmesg-printk.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/dmesg-printk
+DefaultDependencies=no
+[Install]
+WantedBy=basic.target
+
+File: capi-config.service
+
+[Unit]
+ExecStart=/etc/init.d/rc.capi_config.sh
+Type=oneshot
+After=basic.target
+Before=capi.service
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: ptest_release.service
+
+[Service]
+After=network.target
+ExecStart=/etc/init.d/rc.ptest.release
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: avmipcd.service
+
+;
+; AVM IPC daemon that can also talk to a remote system
+;
+
+[Unit]
+After=net_basic.service
+
+[Service]
+ExecStart=/bin/avmipcd
+Type=notify
+
+[Install]
+WantedBy=network.target
+
+File: disable_ipv6.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/disable_ipv6
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+
+File: apparmor.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/apparmor
+Type=oneshot
+After=kmod.target
+Before=stop-dmesg-printk.service
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+

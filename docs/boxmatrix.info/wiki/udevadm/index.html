@@ -1,0 +1,2111 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>udevadm - Linux-Commands - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:udevadm","wgTitle":"udevadm","wgCurRevisionId":135562,"wgRevisionId":135562,"wgArticleId":9357,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Linux-Commands","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:udevadm","wgRelevantArticleId":9357,"wgRequestId":"Y9Q64VE5U71@9evXpavObgAAAAQ","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"udevadm","srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["5"],"firmw":["7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.35 - '''7.08'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","4.85 - 6.93","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","6.35 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","6.35 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","6.35 - '''7.51'''","6.35 - '''7.51'''","4.85 - 6.93","6.35 - '''7.51'''","4.85 - '''7.08'''","4.85 - 6.93","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","4.85 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.08'''","7.19 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.08'''","6.35 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - 6.93","4.85 - '''7.08'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.08'''","4.85 - 6.93","4.85 - 6.93","4.85 - 6.93","4.85 - 6.93","4.85 - 6.93","4.85 - 6.93","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - 6.93","4.85 - 6.93","4.85 - 6.93","4.85 - 6.93","7.19 - '''7.51'''","4.85 - '''7.08'''","4.85 - 6.93","6.35 - '''7.08'''","4.85 - '''7.51'''","7.19 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","4.85 - '''7.51'''","4.85 - '''7.15'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.15'''","4.85 - 6.93","4.85 - '''7.15'''","4.85 - 6.93","4.85 - '''7.08'''","6.35 - '''7.15'''","4.85 - '''7.15'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.35 - '''7.51'''","4.85 - 6.93","4.85 - '''7.51'''","4.85 - 6.93","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","4.85 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","4.85 - 6.93","4.85 - 6.93","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","4.85 - 6.93","4.85 - '''7.51'''","4.85 - 6.93","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.08'''","4.85 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","4.85 - '''7.15'''","4.85 - '''7.51'''","4.85 - '''7.15'''","4.85 - '''7.15'''","4.85 - '''7.51'''","4.85 - 6.93","4.85 - 6.93","4.85 - 6.93","4.85 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.15'''","4.85 - '''7.15'''","4.85 - '''7.51'''","6.35 - '''7.51'''","4.85 - 6.93","4.85 - '''7.51'''","4.85 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","4.85 - '''7.08'''","6.35 - '''7.08'''","4.85 - '''7.08'''","7.19 - '''7.51'''","4.85 - 6.93","4.85 - 6.93","4.85 - '''7.51'''","4.85 - '''7.08'''","4.85 - '''7.08'''","4.85 - '''7.51'''","4.85 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.51'''","4.85 - 6.93","7.19 - '''7.51'''","4.85 - '''7.51'''","4.85 - '''7.08'''","4.85 - '''7.08'''","4.85 - '''7.08'''","4.85 - '''7.08'''","4.85 - '''7.08'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''"],"symbol":["MurmurHash2","cescape","cescape_char","chmod_and_chown","close_many","close_nointr","cmsg_close_all","conf_files_list_strv","detect_container","dev_urandom","dirent_is_file_with_suffix","dirname_malloc","encode_devnode_name","endswith","fd_inc_sndbuf","fd_is_mount_point","fd_wait_for_event","filename_is_valid","find_device","flush_fd","fopen_temporary","get_group_creds","get_process_cmdline","get_process_comm","get_user_creds","getpeercred","greedy_realloc","hashmap_clear_free_free","hashmap_put","hexchar","in_initrd","initialize_srand","internal_hashmap_clear","internal_hashmap_clear_free","internal_hashmap_free","internal_hashmap_get_strv","internal_hashmap_iterate","internal_hashmap_merge","internal_hashmap_new","internal_hashmap_size","is_dir","is_main_thread","label_fix","log_assert_failed","log_assert_failed_unreachable","log_close","log_close_console","log_close_kmsg","log_close_syslog","log_get_max_level","log_internal","log_internalv","log_level_from_string","log_oom_internal","log_open","log_set_max_level","loop_read","loop_read_exact","mac_selinux_apply","mac_selinux_create_file_clear","mac_selinux_create_file_prepare","mac_selinux_finish","mac_selinux_fix","mac_selinux_init","mac_smack_apply","mac_smack_fix","main","mempool_alloc0_tile","mempool_alloc_tile","mempool_free_tile","mkdir_label","mkdir_p_internal","mkdir_parents","mkdir_parents_internal","mkdir_parents_label","mkdir_safe_internal","mkostemp_safe","now","now_usec","null_or_empty","null_or_empty_fd","nulstr_contains","octchar","open_terminal","page_size","parse_uid","path_compare","path_equal","path_is_absolute","path_kill_slashes","path_startswith","path_strv_resolve","path_strv_resolve_uniq","paths_check_timestamp","proc_cmdline","random_bytes","read_full_file","read_full_stream","read_one_line_file","readlinkat","rmdir_parents","safe_atoi","safe_atou","safe_close","set_consume","set_merge","set_put","set_put_strdup","siphash24","strappend","strbuf_add_string","strbuf_cleanup","strbuf_complete","strbuf_new","streq_ptr","strjoin","strnappend","strpcpy","strpcpyf","strpcpyl","strscpy","strscpyl","strv_clear","strv_consume","strv_copy","strv_extend","strv_free","strv_length","strv_new_ap","strv_push","strv_remove","strv_uniq","sysctl_normalize","sysctl_read","sysctl_write","tempfn_xxxxxx","timespec_load","timespec_store","timeval_store","touch_file","truncate_nl","udev_add_property","udev_build_argv","udev_builtin_add_property","udev_builtin_exit","udev_builtin_hwdb_lookup","udev_builtin_init","udev_builtin_list","udev_builtin_lookup","udev_builtin_name","udev_builtin_run","udev_builtin_run_once","udev_ctrl_connection_ref","udev_ctrl_connection_unref","udev_ctrl_msg_unref","udev_ctrl_new","udev_ctrl_new_from_fd","udev_ctrl_new_from_socket","udev_ctrl_send_exit","udev_ctrl_send_ping","udev_ctrl_send_reload","udev_ctrl_send_reload_rules","udev_ctrl_send_set_children_max","udev_ctrl_send_set_env","udev_ctrl_send_set_log_level","udev_ctrl_send_set_max_childs","udev_ctrl_send_settle","udev_ctrl_send_start_exec_queue","udev_ctrl_send_stop_exec_queue","udev_ctrl_unref","udev_device_add_devlink","udev_device_add_property","udev_device_add_property_from_string","udev_device_add_tag","udev_device_cleanup_devlinks_list","udev_device_cleanup_tags_list","udev_device_clone_with_db","udev_device_copy_properties","udev_device_delete_db","udev_device_ensure_usec_initialized","udev_device_get_action","udev_device_get_db_persist","udev_device_get_devlink_priority","udev_device_get_devlinks_list_entry","udev_device_get_devnode","udev_device_get_devnode_gid","udev_device_get_devnode_mode","udev_device_get_devnode_uid","udev_device_get_devnum","udev_device_get_devpath","udev_device_get_devtype","udev_device_get_driver","udev_device_get_event_timeout","udev_device_get_id_filename","udev_device_get_ifindex","udev_device_get_ignore_remove","udev_device_get_is_initialized","udev_device_get_knodename","udev_device_get_num_fake_partitions","udev_device_get_parent","udev_device_get_parent_with_subsystem_devtype","udev_device_get_properties_envp","udev_device_get_properties_list_entry","udev_device_get_properties_monitor_buf","udev_device_get_property_value","udev_device_get_subsystem","udev_device_get_sysattr_list_entry","udev_device_get_sysattr_value","udev_device_get_sysname","udev_device_get_sysname_old","udev_device_get_sysnum","udev_device_get_syspath","udev_device_get_tags_list_entry","udev_device_get_udev","udev_device_get_usec_initialized","udev_device_get_watch_handle","udev_device_has_tag","udev_device_new","udev_device_new_from_device_id","udev_device_new_from_devnum","udev_device_new_from_id_filename","udev_device_new_from_nulstr","udev_device_new_from_subsystem_sysname","udev_device_new_from_synthetic_event","udev_device_new_from_syspath","udev_device_read_db","udev_device_read_uevent_file","udev_device_ref","udev_device_remove_tag","udev_device_rename","udev_device_rename_db","udev_device_set_action","udev_device_set_db_persist","udev_device_set_devlink_priority","udev_device_set_devnode","udev_device_set_devnum","udev_device_set_devpath_old","udev_device_set_devtype","udev_device_set_driver","udev_device_set_event_timeout","udev_device_set_ignore_remove","udev_device_set_info_loaded","udev_device_set_is_initialized","udev_device_set_knodename","udev_device_set_num_fake_partitions","udev_device_set_seqnum","udev_device_set_subsystem","udev_device_set_sysattr_value","udev_device_set_syspath","udev_device_set_timeout","udev_device_set_usec_initialized","udev_device_set_watch_handle","udev_device_shallow_clone","udev_device_tag_index","udev_device_unref","udev_device_update_db","udev_enumerate_add_match_parent","udev_enumerate_add_match_property","udev_enumerate_add_match_subsystem","udev_enumerate_add_match_sysattr","udev_enumerate_add_match_sysname","udev_enumerate_add_match_tag","udev_enumerate_add_nomatch_subsystem","udev_enumerate_add_nomatch_sysattr","udev_enumerate_add_syspath","udev_enumerate_get_list_entry","udev_enumerate_get_udev","udev_enumerate_new","udev_enumerate_scan_devices","udev_enumerate_scan_subsystems","udev_enumerate_unref","udev_event_apply_format","udev_event_execute_rules","udev_event_new","udev_event_spawn","udev_event_unref","udev_get_dev_path","udev_get_kernel_seqnum","udev_get_log_priority","udev_get_properties_list_entry","udev_get_rules_path","udev_get_run_path","udev_get_sys_path","udev_hwdb_get_properties_list_entry","udev_hwdb_new","udev_hwdb_unref","udev_hwdb_validate","udev_list_cleanup","udev_list_cleanup_entries","udev_list_entry_add","udev_list_entry_append","udev_list_entry_delete","udev_list_entry_get_by_name","udev_list_entry_get_flag","udev_list_entry_get_name","udev_list_entry_get_next","udev_list_entry_get_num","udev_list_entry_get_value","udev_list_entry_insert_before","udev_list_entry_remove","udev_list_entry_set_flag","udev_list_entry_set_num","udev_list_get_entry","udev_list_init","udev_list_is_empty","udev_list_node_init","udev_list_node_is_empty","udev_list_node_remove","udev_log","udev_mkdir_p","udev_monitor_enable_receiving","udev_monitor_filter_add_match_subsystem_devtype","udev_monitor_filter_add_match_tag","udev_monitor_filter_update","udev_monitor_get_fd","udev_monitor_new_from_netlink","udev_monitor_new_from_netlink_fd","udev_monitor_new_from_socket","udev_monitor_receive_device","udev_monitor_send_device","udev_monitor_set_receive_buffer_size","udev_monitor_unref","udev_new","udev_node_add","udev_node_mknod","udev_node_remove","udev_node_update_old_links","udev_queue_flush","udev_queue_get_failed_list_entry","udev_queue_get_fd","udev_queue_get_kernel_seqnum","udev_queue_get_queue_is_empty","udev_queue_get_queued_list_entry","udev_queue_get_seqnum_sequence_is_finished","udev_queue_new","udev_queue_read_devpath","udev_queue_read_seqnum","udev_queue_skip_devpath","udev_queue_unref","udev_rules_apply_to_event","udev_rules_check_timestamp","udev_rules_new","udev_rules_unref","udev_set_log_fn","udev_set_log_priority","udev_unref","udev_util_encode_string","udev_util_replace_chars","udev_watch_begin","udev_watch_end","unhexchar","unichar_is_valid","unlink_noerrno","unlinkat","unoctchar","unquote_first_word","utf8_encode_unichar","utf8_encoded_to_unichar","utf8_encoded_valid_unichar","util_create_path","util_create_path_selinux","util_delete_path","util_get_sys_core_link_value","util_get_sys_driver","util_get_sys_subsystem","util_log_priority","util_lookup_group","util_lookup_user","util_path_encode","util_remove_trailing_chars","util_replace_chars","util_replace_whitespace","util_resolve_subsys_kernel","util_resolve_sys_link","util_run_program","util_string_bloom64","util_string_hash32","util_strpcpy","util_strpcpyl","util_strscpy","util_strscpyl","util_unlink_secure","whitelisted_char_for_devnode","write_string_file","write_string_stream","xbsearch_r","xescape"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false,"wgInternalRedirectTargetUrl":"/wiki/Property:udevadm"});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@19g768u",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["mediawiki.action.view.redirect","ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="udevadm - Send control commands or test udevd. - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:udevadm" href="../../w/index.php?title=Special:ExportRDF/Property:udevadm&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<link rel="canonical" href="../../wiki/Property%3Audevadm/index.html"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_udevadm rootpage-Property_udevadm skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 20:58, 27 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:udevadm</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"><span class="mw-redirectedfrom">(Redirected from <a href="../../w/index.php?title=udevadm&amp;redirect=no" class="mw-redirect" title="udevadm">udevadm</a>)</span></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; udevadm</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q1fe4b30e5d96/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qdafd10ef50f2/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q096cea681734/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__qc59649ad405c/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q4f192081d0ca/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q37daaddf0bbb/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><b><a href="../../wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a></b>
+</td>
+<td align="left"><a href="../../wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="../../wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Linux-Command">Linux-Command</span></h2>
+<p id="wikiseo64ac"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>udevadm</b>    -   type <b><a href="../../wiki/udevadm" class="mw-redirect" title="udevadm">Link</a></b>, Exec</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q3aacea65ef7b/index.html" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__qaa209e7be4cd/index.html" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__qd0525cd64492/index.html" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q04fe9969af32/index.html" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__qfc7137fa99e8/index.html" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q2f7183dd671c/index.html" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="../../wiki/Linux-Commands" title="Linux-Commands">Linux-Commands</a>   -   <a href="../../w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Udev</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /sbin, /usr/bin<br>Lab+Rel: /sbin, /usr/bin
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 87.6k - 382k, Link   -   Firmware: 4.85 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Send control commands or test <a href="../../wiki/udevd" title="udevd">udevd</a>.
+</td></tr></tbody></table><p><b>Goto:   <a href="#Examples">Examples</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>udevadm</b> sends control commands or tests <a href="../../wiki/udevd" title="udevd">udevd</a>. 
+</p><p>See also the <b><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../man/8/udevadm/index.html" target="_blank">udevadm(8)</a></span></b> man page.
+</p><p>fw 7.39 help (same for 7.29):
+</p>
+<pre>fritz0:/var/mod/root $ udevadm --help
+
+udevadm [--help] [--version] [--debug] COMMAND [COMMAND OPTIONS] 
+
+Send control commands or test the device manager.
+
+Commands:
+  info          Query sysfs or the udev database
+  trigger       Request events from the kernel
+  settle        Wait for pending udev events
+  control       Control the udev daemon
+  monitor       Listen to kernel and udev events
+  hwdb          maintain the hardware database index
+  test          Test an event run
+  test-builtin  Test a built-in command
+</pre>
+<p>Fw 6.88 help:
+</p>
+<pre>root@fritz:/var/mod/root# udevadm --help
+
+Usage: udevadm [--help] [--version] [--debug] COMMAND [COMMAND OPTIONS]
+  info         query sysfs or the udev database
+  trigger      request events from the kernel
+  settle       wait for the event queue to finish
+  control      control the udev daemon
+  monitor      listen to kernel and udev events
+  test         simulation run
+</pre>
+<p>Fw 7.29 builtins:
+</p>
+<pre>root@fritz1:/var/mod/root# udevadm test-builtin --help
+calling: test-builtin
+
+udevadm builtin [--help] COMMAND SYSPATH 
+
+Test a built-in command.
+
+  -h --help     Print this message
+     --version  Print version of the program
+
+Commands:
+  <a href="../../wiki/blkid" title="blkid">blkid</a>           Filesystem and partition probing
+  btrfs           btrfs volume management
+  hwdb            Hardware database
+  input_id        Input device properties
+  keyboard        Keyboard scan code to key mapping
+  <a href="../../wiki/kmod" class="mw-redirect" title="kmod">kmod</a>            Kernel module loader
+  net_id          Network device properties
+  <a href="../../wiki/path_id" class="mw-redirect" title="path id">path_id</a>         Compose persistent device path
+  <a href="../../wiki/usb_id" class="mw-redirect" title="usb id">usb_id</a>          USB device properties
+</pre>
+<p>Note that the builtin commands have different options than the linked externals.
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Examples">Examples</span></h2> </span>
+<p>From <a href="../../wiki/udev-mount-sd" class="mw-redirect" title="udev-mount-sd">udev-mount-sd</a> fw 7.39:
+</p>
+<pre>udevadm info -p $USB_SYS_PATH -q property
+udevadm info -q property -n $SDEV_DISK
+</pre>
+<p>From <a href="../../wiki/create_handle.sh" class="mw-redirect" title="create handle.sh">create_handle.sh</a> fw 7.39:
+</p>
+<pre>udevadm info --query=property --path="$DEVPATH/.." --export
+</pre>
+<p>From <a href="../../wiki/E03-flash_update" class="mw-redirect" title="E03-flash update">E03-flash_update</a> fw 7.39:
+</p>
+<pre>udevadm trigger
+</pre>
+<p>From <a href="../../wiki/udev" title="udev">udev</a> init script fw 7.39:
+</p>
+<pre>udevadm trigger --action=add --type=subsystems
+udevadm trigger --action=add --type=devices
+udevadm settle  
+</pre>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this command. Last update: 2023-01-27 07:15 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">52
+</td>
+<td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libblkid.so" title="Property:libblkid.so">libblkid.so</a></b>
+</td>
+<td style="text-align:center;">52
+</td>
+<td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td>Block device identification library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">89
+</td>
+<td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">45
+</td>
+<td style="text-align:center;">4.85 - 6.110
+</td>
+<td><a href="../../w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libkmod.so" title="Property:libkmod.so">libkmod.so</a></b>
+</td>
+<td style="text-align:center;">52
+</td>
+<td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td>Interface to <a href="../../wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a> related operations
+</td>
+<td style="text-align:center;">KMod
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libuuid.so" title="Property:libuuid.so">libuuid.so</a></b>
+</td>
+<td style="text-align:center;">52
+</td>
+<td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td>DCE compatible Universally Unique Identifier (<a href="../../w/index.php?title=UUID&amp;action=edit&amp;redlink=1" class="new" title="UUID (page does not exist)">UUID</a>) library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libz.so" title="Property:libz.so">libz.so</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><a href="../../w/index.php?title=Zlib&amp;action=edit&amp;redlink=1" class="new" title="Zlib (page does not exist)">Zlib</a> compressor / decompressor
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">7 dependencies for this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this command for each model. Last update: 2023-01-27 05:54 GMT.<br><b>Showing all models using this command.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="../../wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="../../wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (prx)
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270" title="FRITZ!Box WLAN 3270">FRITZ!Box WLAN 3270</a></b>
+</td>
+<td style="text-align:center;">5.05 - 5.54
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">136k - 216k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270_v3" title="FRITZ!Box WLAN 3270 v3">FRITZ!Box WLAN 3270 v3</a></b>
+</td>
+<td style="text-align:center;">5.05 - 5.54
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">136k - 216k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270_IT" title="FRITZ!Box WLAN 3270 IT">FRITZ!Box WLAN 3270 IT</a></b>
+</td>
+<td style="text-align:center;">5.23 - 5.52
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">136k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_3272" title="FRITZ!Box 3272">FRITZ!Box 3272</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.88
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3370" title="FRITZ!Box WLAN 3370">FRITZ!Box WLAN 3370</a></b>
+</td>
+<td style="text-align:center;">5.01 - 6.55
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">100k - 381k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_3390" title="FRITZ!Box 3390">FRITZ!Box 3390</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.55
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">100k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_3490" title="FRITZ!Box 3490">FRITZ!Box 3490</a></b> (main)
+</td>
+<td style="text-align:center;">6.20 - <b>7.30</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_4020" title="FRITZ!Box 4020">FRITZ!Box 4020</a></b>
+</td>
+<td style="text-align:center;">6.27 - <b>7.02</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">100k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;">6.50 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">87.6k - 246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;">7.26 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">245k - 246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_5490" title="FRITZ!Box 5490">FRITZ!Box 5490</a></b> (main)
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_5491" title="FRITZ!Box 5491">FRITZ!Box 5491</a></b> (main)
+</td>
+<td style="text-align:center;">7.01 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (main)
+</td>
+<td style="text-align:center;">7.21 - <b>7.30</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (arm)
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">245k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (prx)
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.84 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">103k - 257k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.84 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">103k - 257k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">103k - 257k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">103k - 257k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.83 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">103k - 257k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.83 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">103k - 257k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">104k - 270k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">104k - 270k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">106k - 270k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">106k - 270k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">234k - 270k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">265k - 270k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6810_LTE" title="FRITZ!Box 6810 LTE">FRITZ!Box 6810 LTE</a></b>
+</td>
+<td style="text-align:center;">5.27 - 6.34
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6820_LTE_v1" title="FRITZ!Box 6820 LTE v1">FRITZ!Box 6820 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.40 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6820_LTE_v2" title="FRITZ!Box 6820 LTE v2">FRITZ!Box 6820 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.40 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6820_LTE_v3" title="FRITZ!Box 6820 LTE v3">FRITZ!Box 6820 LTE v3</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6840_LTE" title="FRITZ!Box 6840 LTE">FRITZ!Box 6840 LTE</a></b>
+</td>
+<td style="text-align:center;">5.07 - 6.87
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">100k - 216k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6842_LTE" title="FRITZ!Box 6842 LTE">FRITZ!Box 6842 LTE</a></b>
+</td>
+<td style="text-align:center;">6.01 - 6.34
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">245k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">245k - 246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">121k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">121k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.84 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">121k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7240" title="FRITZ!Box Fon WLAN 7240">FRITZ!Box Fon WLAN 7240</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.06
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">136k - 216k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7270_v2" title="FRITZ!Box Fon WLAN 7270 v2">FRITZ!Box Fon WLAN 7270 v2</a></b>
+</td>
+<td style="text-align:center;">5.01 - 6.06
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">136k - 382k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7270_v3" title="FRITZ!Box Fon WLAN 7270 v3">FRITZ!Box Fon WLAN 7270 v3</a></b>
+</td>
+<td style="text-align:center;">5.01 - 6.06
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">136k - 382k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7272" title="FRITZ!Box 7272">FRITZ!Box 7272</a></b>
+</td>
+<td style="text-align:center;">5.55 - 6.88
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7312" title="FRITZ!Box 7312">FRITZ!Box 7312</a></b>
+</td>
+<td style="text-align:center;">5.23 - 6.55
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 135k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7320" title="FRITZ!Box Fon WLAN 7320">FRITZ!Box Fon WLAN 7320</a></b>
+</td>
+<td style="text-align:center;">4.85 - 6.34
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 381k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7330" title="FRITZ!Box 7330">FRITZ!Box 7330</a></b>
+</td>
+<td style="text-align:center;">5.06 - 6.55
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 137k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7330_SL" title="FRITZ!Box 7330 SL">FRITZ!Box 7330 SL</a></b>
+</td>
+<td style="text-align:center;">5.08 - 6.55
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 137k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7340" title="FRITZ!Box Fon WLAN 7340">FRITZ!Box Fon WLAN 7340</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.06
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 216k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7360_SL" title="FRITZ!Box Fon WLAN 7360 SL">FRITZ!Box Fon WLAN 7360 SL</a></b>
+</td>
+<td style="text-align:center;">5.04 - 6.34
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 216k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7360_v1" title="FRITZ!Box Fon WLAN 7360 v1">FRITZ!Box Fon WLAN 7360 v1</a></b>
+</td>
+<td style="text-align:center;">5.06 - 6.35
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 137k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7360_v2" title="FRITZ!Box Fon WLAN 7360 v2">FRITZ!Box Fon WLAN 7360 v2</a></b>
+</td>
+<td style="text-align:center;">5.22 - 6.87
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">100k - 135k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7362_SL" title="FRITZ!Box 7362 SL">FRITZ!Box 7362 SL</a></b>
+</td>
+<td style="text-align:center;">5.53 - <b>7.13</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">98.7k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7369" title="FRITZ!Box 7369">FRITZ!Box 7369</a></b>
+</td>
+<td style="text-align:center;">6.30 - 6.32
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7390" title="FRITZ!Box Fon WLAN 7390">FRITZ!Box Fon WLAN 7390</a></b>
+</td>
+<td style="text-align:center;">5.01 - 6.87
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">115k - 382k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7412" title="FRITZ!Box 7412">FRITZ!Box 7412</a></b>
+</td>
+<td style="text-align:center;">6.21 - 6.87
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">100k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7430" title="FRITZ!Box 7430">FRITZ!Box 7430</a></b>
+</td>
+<td style="text-align:center;">6.26 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">5.57 - <b>7.51</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.6k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;">7.30 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.50</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">87.6k - 246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;">7.30 - <b>7.50</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">245k - 246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;">6.93 - <b>7.50</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">87.6k - 246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">245k - 254k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7560" title="FRITZ!Box 7560">FRITZ!Box 7560</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">121k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7580" title="FRITZ!Box 7580">FRITZ!Box 7580</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">121k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7581" title="FRITZ!Box 7581">FRITZ!Box 7581</a></b>
+</td>
+<td style="text-align:center;">6.54 - <b>7.16</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">87.9k - 97.5k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7582" title="FRITZ!Box 7582">FRITZ!Box 7582</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.16</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">87.9k - 97.5k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7583" title="FRITZ!Box 7583">FRITZ!Box 7583</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.31</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">121k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7583_VDSL" title="FRITZ!Box 7583 VDSL">FRITZ!Box 7583 VDSL</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.51</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">121k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_300E" title="FRITZ!WLAN Repeater 300E">FRITZ!WLAN Repeater 300E</a></b>
+</td>
+<td style="text-align:center;">5.01 - 6.33
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">116k - 381k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_310_A" title="FRITZ!WLAN Repeater 310 A">FRITZ!WLAN Repeater 310 A</a></b>
+</td>
+<td style="text-align:center;">5.24 - <b>7.15</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">98.7k - 135k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_310_B" title="FRITZ!WLAN Repeater 310 B">FRITZ!WLAN Repeater 310 B</a></b>
+</td>
+<td style="text-align:center;">6.30 - <b>7.15</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">98.7k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_450E" title="FRITZ!WLAN Repeater 450E">FRITZ!WLAN Repeater 450E</a></b>
+</td>
+<td style="text-align:center;">6.00 - <b>7.14</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">98.7k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_600" title="FRITZ!Repeater 600">FRITZ!Repeater 600</a></b>
+</td>
+<td style="text-align:center;">7.11 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_600_v2" title="FRITZ!Repeater 600 v2">FRITZ!Repeater 600 v2</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.30</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_1160" title="FRITZ!WLAN Repeater 1160">FRITZ!WLAN Repeater 1160</a></b>
+</td>
+<td style="text-align:center;">6.51 - <b>7.14</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">98.7k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_1200" title="FRITZ!Repeater 1200">FRITZ!Repeater 1200</a></b>
+</td>
+<td style="text-align:center;">7.11 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">97.4k - 245k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_1200_AX" title="FRITZ!Repeater 1200 AX">FRITZ!Repeater 1200 AX</a></b>
+</td>
+<td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_1750E" title="FRITZ!WLAN Repeater 1750E">FRITZ!WLAN Repeater 1750E</a></b>
+</td>
+<td style="text-align:center;">6.12 - <b>7.30</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_2400" title="FRITZ!Repeater 2400">FRITZ!Repeater 2400</a></b>
+</td>
+<td style="text-align:center;">7.12 - <b>7.50</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">98.7k - 331k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_3000" title="FRITZ!Repeater 3000">FRITZ!Repeater 3000</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">87.6k - 246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_3000_AX" title="FRITZ!Repeater 3000 AX">FRITZ!Repeater 3000 AX</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.41</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_6000" title="FRITZ!Repeater 6000">FRITZ!Repeater 6000</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">245k - 246k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_DVB-C" title="FRITZ!WLAN Repeater DVB-C">FRITZ!WLAN Repeater DVB-C</a></b>
+</td>
+<td style="text-align:center;">6.12 - <b>7.02</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">100k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_540E" title="FRITZ!Powerline 540E">FRITZ!Powerline 540E</a></b>
+</td>
+<td style="text-align:center;">5.58 - <b>7.14</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">98.7k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_546E" title="FRITZ!Powerline 546E">FRITZ!Powerline 546E</a></b>
+</td>
+<td style="text-align:center;">5.50 - <b>7.10</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">98.7k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_1240E" title="FRITZ!Powerline 1240E">FRITZ!Powerline 1240E</a></b>
+</td>
+<td style="text-align:center;">6.33 - <b>7.14</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">98.7k - 116k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_1260E" title="FRITZ!Powerline 1260E">FRITZ!Powerline 1260E</a></b>
+</td>
+<td style="text-align:center;">6.90 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">87.6k - 245k, Link
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_1260" title="FRITZ!Powerline 1260">FRITZ!Powerline 1260</a></b>
+</td>
+<td style="text-align:center;">7.08 - <b>7.29</b>
+</td>
+<td>/sbin, /usr/bin
+</td>
+<td style="text-align:center;">97.4k - 245k, Link
+</td></tr><tr><th scope="row" colspan="4">90 models use this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this command. Last update: 2023-01-27 07:15 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>MurmurHash2</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>cescape</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>cescape_char</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>chmod_and_chown</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>close_many</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>close_nointr</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>cmsg_close_all</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>conf_files_list_strv</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>detect_container</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>dev_urandom</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>dirent_is_file_with_suffix</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>dirname_malloc</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>encode_devnode_name</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>endswith</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>fd_inc_sndbuf</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>fd_is_mount_point</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>fd_wait_for_event</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>filename_is_valid</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>find_device</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>flush_fd</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>fopen_temporary</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>get_group_creds</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>get_process_cmdline</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>get_process_comm</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>get_user_creds</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>getpeercred</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>greedy_realloc</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>hashmap_clear_free_free</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>hashmap_put</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>hexchar</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>in_initrd</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>initialize_srand</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>internal_hashmap_clear</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>internal_hashmap_clear_free</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>internal_hashmap_free</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>internal_hashmap_get_strv</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>internal_hashmap_iterate</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>internal_hashmap_merge</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>internal_hashmap_new</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>internal_hashmap_size</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>is_dir</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>is_main_thread</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>label_fix</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_assert_failed</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_assert_failed_unreachable</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_close</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_close_console</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_close_kmsg</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_close_syslog</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_get_max_level</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_internal</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_internalv</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_level_from_string</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_oom_internal</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_open</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>log_set_max_level</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>loop_read</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>loop_read_exact</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mac_selinux_apply</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mac_selinux_create_file_clear</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mac_selinux_create_file_prepare</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mac_selinux_finish</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mac_selinux_fix</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mac_selinux_init</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mac_smack_apply</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mac_smack_fix</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>main</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mempool_alloc0_tile</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mempool_alloc_tile</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mempool_free_tile</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mkdir_label</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mkdir_p_internal</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mkdir_parents</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mkdir_parents_internal</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mkdir_parents_label</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mkdir_safe_internal</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>mkostemp_safe</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>now</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.08</b>
+</td>
+<td><b>now_usec</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>null_or_empty</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>null_or_empty_fd</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>nulstr_contains</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>octchar</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>open_terminal</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>page_size</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>parse_uid</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>path_compare</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>path_equal</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>path_is_absolute</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>path_kill_slashes</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>path_startswith</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>path_strv_resolve</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>path_strv_resolve_uniq</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>paths_check_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>proc_cmdline</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>random_bytes</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>read_full_file</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>read_full_stream</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>read_one_line_file</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>readlinkat</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>rmdir_parents</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>safe_atoi</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>safe_atou</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>safe_close</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>set_consume</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>set_merge</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>set_put</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>set_put_strdup</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>siphash24</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strappend</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strbuf_add_string</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strbuf_cleanup</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strbuf_complete</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strbuf_new</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>streq_ptr</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strjoin</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strnappend</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strpcpy</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strpcpyf</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strpcpyl</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strscpy</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strscpyl</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_clear</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_consume</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_copy</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_extend</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_free</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_length</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_new_ap</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_push</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_remove</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>strv_uniq</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>sysctl_normalize</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>sysctl_read</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>sysctl_write</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>tempfn_xxxxxx</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>timespec_load</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>timespec_store</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>timeval_store</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>touch_file</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>truncate_nl</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_add_property</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_build_argv</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_add_property</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_exit</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_hwdb_lookup</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_init</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_list</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_lookup</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_name</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_run</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_builtin_run_once</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_connection_ref</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_connection_unref</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_msg_unref</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_new</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_new_from_fd</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_ctrl_new_from_socket</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_send_exit</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_send_ping</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_send_reload</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_ctrl_send_reload_rules</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_send_set_children_max</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_send_set_env</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_send_set_log_level</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_ctrl_send_set_max_childs</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_ctrl_send_settle</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_send_start_exec_queue</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_send_stop_exec_queue</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_ctrl_unref</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_add_devlink</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_add_property</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_add_property_from_string</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_add_tag</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_cleanup_devlinks_list</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_cleanup_tags_list</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_clone_with_db</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_copy_properties</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_delete_db</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_ensure_usec_initialized</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_action</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_db_persist</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devlink_priority</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devlinks_list_entry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devnode</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devnode_gid</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devnode_mode</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devnode_uid</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devnum</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devpath</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_devtype</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_driver</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_get_event_timeout</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_id_filename</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_ifindex</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_get_ignore_remove</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_is_initialized</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>udev_device_get_knodename</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_get_num_fake_partitions</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_parent</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_parent_with_subsystem_devtype</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_properties_envp</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_properties_list_entry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_properties_monitor_buf</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_property_value</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_subsystem</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_sysattr_list_entry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_sysattr_value</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_sysname</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_get_sysname_old</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_sysnum</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_syspath</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_tags_list_entry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_udev</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_usec_initialized</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_get_watch_handle</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_has_tag</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_new</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_new_from_device_id</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_new_from_devnum</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.08</b>
+</td>
+<td><b>udev_device_new_from_id_filename</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_new_from_nulstr</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_new_from_subsystem_sysname</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_new_from_synthetic_event</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_new_from_syspath</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_read_db</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>udev_device_read_uevent_file</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_ref</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_remove_tag</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_rename</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_rename_db</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>udev_device_set_action</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_set_db_persist</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_set_devlink_priority</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>udev_device_set_devnode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_devnum</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_devpath_old</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_devtype</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_driver</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_event_timeout</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_ignore_remove</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_set_info_loaded</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_set_is_initialized</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_knodename</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_num_fake_partitions</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_seqnum</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_subsystem</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_set_sysattr_value</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>udev_device_set_syspath</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_device_set_timeout</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.08</b>
+</td>
+<td><b>udev_device_set_usec_initialized</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_set_watch_handle</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_device_shallow_clone</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_device_tag_index</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_unref</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_device_update_db</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_add_match_parent</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_add_match_property</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_add_match_subsystem</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_add_match_sysattr</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_add_match_sysname</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_add_match_tag</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_add_nomatch_subsystem</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_add_nomatch_sysattr</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_enumerate_add_syspath</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_get_list_entry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_enumerate_get_udev</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_new</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_scan_devices</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_scan_subsystems</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_enumerate_unref</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_event_apply_format</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_event_execute_rules</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_event_new</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_event_spawn</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_event_unref</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_get_dev_path</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_get_kernel_seqnum</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_get_log_priority</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_get_properties_list_entry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>udev_get_rules_path</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.15</b>
+</td>
+<td><b>udev_get_run_path</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_get_sys_path</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_hwdb_get_properties_list_entry</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_hwdb_new</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_hwdb_unref</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_hwdb_validate</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_list_cleanup</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_list_cleanup_entries</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_entry_add</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_list_entry_append</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_entry_delete</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_entry_get_by_name</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_list_entry_get_flag</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_entry_get_name</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_entry_get_next</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_list_entry_get_num</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_entry_get_value</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_list_entry_insert_before</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_list_entry_remove</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_list_entry_set_flag</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_list_entry_set_num</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_get_entry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_list_is_empty</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_list_node_init</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_list_node_is_empty</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_list_node_remove</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_log</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_mkdir_p</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_enable_receiving</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_filter_add_match_subsystem_devtype</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_filter_add_match_tag</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_filter_update</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_get_fd</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_new_from_netlink</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_new_from_netlink_fd</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_monitor_new_from_socket</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_receive_device</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_monitor_send_device</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_set_receive_buffer_size</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_monitor_unref</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_new</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_node_add</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>udev_node_mknod</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_node_remove</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_node_update_old_links</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_queue_flush</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_queue_get_failed_list_entry</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_queue_get_fd</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_queue_get_kernel_seqnum</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_queue_get_queue_is_empty</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_queue_get_queued_list_entry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_queue_get_seqnum_sequence_is_finished</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_queue_new</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_queue_read_devpath</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_queue_read_seqnum</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_queue_skip_devpath</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_queue_unref</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_rules_apply_to_event</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>udev_rules_check_timestamp</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_rules_new</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_rules_unref</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_set_log_fn</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><b>udev_set_log_priority</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_unref</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>udev_util_encode_string</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>udev_util_replace_chars</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_watch_begin</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>udev_watch_end</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>unhexchar</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>unichar_is_valid</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>unlink_noerrno</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>unlinkat</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>unoctchar</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>unquote_first_word</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>utf8_encode_unichar</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>utf8_encoded_to_unichar</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>utf8_encoded_valid_unichar</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_create_path</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.08</b>
+</td>
+<td><b>util_create_path_selinux</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_delete_path</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>util_get_sys_core_link_value</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>util_get_sys_driver</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>util_get_sys_subsystem</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>util_log_priority</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_lookup_group</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_lookup_user</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>util_path_encode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>util_remove_trailing_chars</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>util_replace_chars</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>util_replace_whitespace</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>util_resolve_subsys_kernel</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>util_resolve_sys_link</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.93
+</td>
+<td><b>util_run_program</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>util_string_bloom64</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td><b>util_string_hash32</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_strpcpy</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_strpcpyl</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_strscpy</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_strscpyl</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.08</b>
+</td>
+<td><b>util_unlink_secure</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>whitelisted_char_for_devnode</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>write_string_file</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>write_string_stream</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>xbsearch_r</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>xescape</b>
+</td></tr><tr><th scope="row" colspan="2">387 symbols for this command
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="udevadm#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="../../wiki/Help%3A$smwgBrowseByApi/index.html">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="../../wiki/Property:udevadm" title="Property:udevadm">Property:udevadm</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q615bc38994d4.php">https://boxmatrix.info/w/index.php?title=Property:udevadm&amp;oldid=135562</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../w/index.php?title=Category:Linux-Commands&amp;action=edit&amp;redlink=1" class="new" title="Category:Linux-Commands (page does not exist)">Linux-Commands</a></li><li><a href="../../wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="../../w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="../../w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="../../wiki/Property:udevadm">Property</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Property_talk:udevadm&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Property:udevadm&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Property:udevadm&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Property%3Audevadm" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Property:udevadm" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Property:udevadm" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Property:udevadm&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Property:udevadm&amp;oldid=135562" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Property:udevadm&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Property:udevadm" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="../../wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 1 November 2022, at 01:21.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.426","walltime":"0.579","ppvisitednodes":{"value":8281,"limit":1000000},"ppgeneratednodes":{"value":11816,"limit":1000000},"postexpandincludesize":{"value":212922,"limit":4194304},"templateargumentsize":{"value":29771,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1457,"limit":5000000},"timingprofile":["100.00%  325.491      1 -total","100.00%  325.491      1 Template:LinuxCommand"," 99.58%  324.138      1 Template:Command"," 38.93%  126.699    387 Template:command_symbol"," 21.31%   69.350     90 Template:command_model","  1.88%    6.114      1 Template:Navi","  1.58%    5.132      7 Template:dependency","  1.54%    5.000      3 Template:updated","  1.34%    4.362      1 Template:seo","  0.76%    2.466      1 Template:Navi-Sections"]},"cachereport":{"timestamp":"20230127205810","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1549});});</script></body></html>

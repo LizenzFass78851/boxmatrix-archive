@@ -1,0 +1,3240 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>xhci-hcd.ko - Kernel-Modules - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:xhci-hcd.ko","wgTitle":"xhci-hcd.ko","wgCurRevisionId":146319,"wgRevisionId":146319,"wgArticleId":11611,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["GPL-Browsers","Kernel-Modules","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:xhci-hcd.ko","wgRelevantArticleId":11611,"wgRequestId":"ZzFnRcV7JymVzdXnxAYo3gAAABU","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"xhci-hcd.ko","srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["16"],"firmw":["6.35 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","6.52 - '''8.00'''","7.61 - '''8.00'''","6.84 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","'''7.14'''","7.19 - '''7.57'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''7.90'''","6.52 - '''8.00'''","7.04 - '''8.00'''","7.39 - '''8.00'''","6.98 - '''8.00'''","7.39 - '''8.00'''","6.52 - 6.85","6.35 - '''8.00'''","7.39 - '''8.00'''","7.19 - '''7.31'''","6.52 - 6.83","6.69 - 6.93","6.54 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''7.51'''","6.51 - '''7.15'''","7.39 - '''8.00'''","7.19 - '''7.31'''","7.04 - '''7.13'''","6.35 - 6.83","6.69 - 6.93","'''7.14'''","7.19 - '''7.57'''","7.24 - '''8.00'''","7.61 - '''8.00'''","7.24 - '''7.39'''","7.39 - '''7.57'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.54 - 6.85","6.98 - '''7.51'''","6.51 - '''7.15'''","7.04 - '''7.13'''","6.35 - 6.69","6.69 - 6.93","6.52 - 6.83","7.39 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","'''7.14'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.69 - 6.85","6.54","6.35 - '''8.00'''","7.61 - '''8.00'''","'''7.14'''","7.19 - '''7.57'''","7.19 - '''8.00'''","6.52 - '''8.00'''","7.39 - '''7.50'''","7.19 - '''7.31'''","7.61 - '''7.90'''","6.35 - '''8.00'''","6.98 - '''8.00'''","6.98 - '''8.00'''","6.51 - '''7.15'''","6.35 - 6.69","6.69 - 6.93","6.98 - '''7.51'''","6.52 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.51 - '''7.51'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.52 - '''8.00'''","6.98 - '''8.00'''","7.61 - '''7.90'''","7.39 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","'''7.90'''","7.39 - '''8.00'''","7.19 - '''7.31'''","7.19 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","7.19 - '''8.00'''","6.52 - '''8.00'''","6.52 - '''8.00'''","6.52 - '''8.00'''","6.52 - '''8.00'''","6.52 - '''8.00'''","6.52 - '''8.00'''","6.52 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.52 - '''8.00'''","7.61 - '''8.00'''","7.04 - '''7.13'''","6.35 - '''7.14'''","6.69 - '''7.39'''","7.39 - '''7.57'''","7.39 - '''8.00'''","6.98 - '''7.51'''","7.19 - '''7.31'''","6.51 - '''7.15'''","7.39 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","6.52 - '''8.00'''","7.39 - '''8.00'''","6.35 - 6.93","7.04 - '''7.13'''","'''7.14'''","7.19 - '''7.57'''","6.98 - '''7.51'''","6.51 - '''7.15'''","7.61 - '''7.90'''","6.35 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.52 - '''8.00'''","7.61 - '''8.00'''","6.52 - '''8.00'''","6.98 - '''8.00'''","'''7.14'''","'''7.19'''","7.19 - '''7.39'''","7.39 - '''7.57'''","6.98 - '''8.00'''","'''7.14'''","'''7.19'''","7.19 - '''7.39'''","7.39 - '''7.57'''","6.52 - 6.83","7.04 - '''7.13'''","6.35 - '''7.51'''","6.52 - '''8.00'''","6.35 - '''8.00'''","6.98 - '''7.18'''","7.19 - '''7.31'''","6.52 - 6.83","6.35 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.19 - '''7.31'''","6.98 - '''7.31'''","7.14 - '''7.19'''","7.19 - '''7.39'''","7.39 - '''7.57'''","6.98 - '''7.31'''","7.39 - '''8.00'''","7.61 - '''7.90'''","6.98 - '''8.00'''","6.51 - '''7.51'''","6.54","6.69 - 6.85","6.52 - 6.83","6.35 - 6.93","7.04 - '''7.13'''","6.52 - '''8.00'''","6.98 - '''8.00'''","6.35 - '''8.00'''","6.98 - '''7.51'''","6.69 - '''7.15'''","6.69","6.69 - 6.93","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","7.19 - '''7.31'''","6.52 - 6.83","7.04 - '''7.13'''","'''7.14'''","'''7.19'''","7.19 - '''7.39'''","7.39 - '''7.57'''","7.39 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.52 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''7.51'''","7.39 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.52 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''7.51'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.54 - '''8.00'''","7.19 - '''7.31'''","6.35 - 6.93","7.04 - '''7.13'''","6.52 - '''7.14'''","7.19 - '''7.57'''","6.51 - '''7.15'''","6.98 - '''7.51'''","7.39 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","6.52 - '''8.00'''","6.51 - '''8.00'''","6.35 - '''8.00'''","6.54","7.61 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","7.19 - '''7.31'''","'''7.19'''","7.19 - '''7.57'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''8.00'''","7.61 - '''8.00'''","6.35 - 6.93","6.98 - '''7.51'''","6.52 - 6.83","7.04 - '''7.13'''","'''7.14'''","7.19 - '''7.57'''","7.19 - '''7.31'''","6.51 - '''8.00'''","6.54 - 6.85","6.35 - '''8.00'''","6.51 - '''7.51'''","6.98 - '''7.31'''","6.35 - 6.93","7.04 - '''7.14'''","6.98 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.54 - 6.85","6.52 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","6.51 - '''7.51'''","7.39 - '''8.00'''","7.19 - '''7.31'''","6.98 - '''7.31'''","7.04 - '''7.13'''","7.14 - '''7.19'''","7.19 - '''7.39'''","7.39 - '''7.57'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.54 - 6.85","7.14 - '''8.00'''","6.52 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.52 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''7.51'''","6.51 - '''7.15'''","7.19 - '''8.00'''","6.54","6.69 - 6.85","7.04 - '''7.13'''","6.35 - 6.69","6.69 - 6.93","6.52 - 6.83","'''7.14'''","7.19 - '''7.57'''","6.35 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","6.98 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''7.51'''","6.98 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.98 - '''8.00'''","7.61 - '''8.00'''","7.04 - '''8.00'''","7.61 - '''8.00'''","7.19 - '''7.57'''","7.04 - '''8.00'''","7.39 - '''8.00'''","7.04 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.52 - '''8.00'''","6.35 - '''8.00'''","6.98 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.19 - '''7.31'''","6.51 - '''7.15'''","6.98 - '''7.51'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''8.00'''","7.19 - '''8.00'''","6.51 - '''7.51'''","7.39 - '''8.00'''","6.54 - 6.85","6.35 - '''7.14'''","7.19 - '''7.57'''","7.19 - '''8.00'''","6.98 - '''7.14'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.98 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.51 - '''7.51'''","6.54 - 6.85","7.39 - '''8.00'''","7.19 - '''7.31'''","6.35 - 6.93","7.04 - '''7.13'''","'''7.14'''","'''7.19'''","7.19 - '''7.57'''","6.35 - '''7.51'''","6.35 - '''7.51'''","6.35 - '''7.51'''","6.52 - '''7.13'''","6.35 - '''7.51'''","6.52 - '''7.13'''","7.39 - '''8.00'''","6.51 - '''7.15'''","6.51 - '''7.15'''","6.51 - '''7.15'''","6.52 - 6.83","6.51 - '''7.15'''","6.52 - 6.83","7.04 - '''7.13'''","7.39 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''7.51'''","6.51 - '''7.15'''","7.19 - '''8.00'''","6.83 - '''7.15'''","6.83 - 6.85","6.98 - '''7.18'''","6.98 - '''7.14'''","6.98 - '''8.00'''","7.61 - '''8.00'''","'''7.14'''","7.19 - '''7.57'''","7.39 - '''8.00'''","7.19 - '''7.31'''","7.61 - '''7.90'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.52 - '''8.00'''","7.61 - '''8.00'''","7.19 - '''8.00'''","6.51 - '''7.19'''","6.54","6.69 - 6.85","6.52 - 6.83","6.35 - 6.93","7.04 - '''7.14'''","6.98 - '''7.18'''","6.98 - '''7.14'''","6.35 - '''8.00'''","7.39 - '''8.00'''","6.98 - '''7.51'''","6.51 - '''7.15'''","7.39 - '''8.00'''","7.04 - '''7.13'''","6.35 - 6.69","6.69 - 6.93","6.98 - '''7.31'''","'''7.14'''","7.19 - '''7.57'''","7.39 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","6.54 - '''8.00'''","7.19 - '''7.31'''","6.35 - 6.93","6.52 - 6.83","7.04 - '''7.13'''","'''7.14'''","7.19 - '''7.57'''","6.51 - '''7.15'''","6.98 - '''7.51'''","7.39 - '''8.00'''","6.69 - '''8.00'''","6.35 - 6.93","6.51 - '''7.15'''","7.04 - '''7.13'''","6.52 - '''7.14'''","7.19 - '''7.57'''","6.98 - '''7.51'''","7.39 - '''8.00'''","7.19 - '''7.31'''","6.52 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","6.54 - 6.85","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.52 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.19 - '''7.31'''","7.04 - '''7.13'''","7.14 - '''7.19'''","7.19 - '''7.39'''","7.39 - '''7.57'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","'''7.19'''","7.19 - '''7.24'''","7.24 - '''7.39'''","7.39 - '''7.57'''","7.19 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''7.90'''","'''7.90'''","7.04 - '''7.13'''","6.52 - 6.83","6.35 - 6.93","6.51 - 6.93","6.98 - '''7.19'''","6.54 - 6.85","'''7.14'''","6.35 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.52 - '''8.00'''","7.61 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''8.00'''","7.39 - '''8.00'''","7.19 - '''7.31'''","6.98 - '''7.31'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.51 - '''7.51'''","6.35 - '''8.00'''","7.04 - '''7.13'''","6.98 - '''7.31'''","'''7.14'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","7.14 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''7.51'''","6.51 - '''7.15'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.39 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.98 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","7.61 - '''8.00'''","6.35 - '''8.00'''","6.35 - '''8.00'''","6.35 - 6.69","6.69 - 6.93","6.52 - 6.83","6.98 - '''7.51'''","6.51 - '''7.15'''","6.98 - '''8.00'''","7.61 - '''8.00'''","7.24 - '''7.39'''","7.39 - '''7.57'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.54 - '''8.00'''","7.61 - '''8.00'''","7.61 - '''8.00'''","6.51 - '''7.15'''","6.98 - '''7.51'''","7.39 - '''8.00'''","7.19 - '''7.31'''","6.35 - 6.69","6.69 - 6.93","6.52 - 6.83","7.04 - '''7.13'''","7.14 - '''7.19'''","7.19 - '''7.39'''","7.39 - '''7.57'''"],"symbol":["XHCI_CheckControlWithTimeOut.isra.2","XHCI_FWDownLoad","XHCI_FWDownLoadCheck","XHCI_FWUnLoad","calculate_max_exit_latency","calculate_max_exit_latency.cold","check_bulk2int","check_interval","check_interval.isra.0","check_interval.isra.23","check_interval.isra.38","check_interval.isra.41","check_trb_math","cleanup_module","clear_bit","compliance_mode_recovery","compliance_mode_recovery_timer_init","count_trbs","dbg_rsvd64","dbg_rsvd64.isra.3","find_trb_seg","finish_td","finish_td.isra.35","finish_td.isra.36","finish_td.isra.38","finish_td.isra.39","giveback_first_trb","giveback_first_trb.isra.0","giveback_first_trb.isra.21","giveback_first_trb.isra.22","giveback_first_trb.isra.29","giveback_first_trb.isra.31","giveback_first_trb.isra.33","giveback_first_trb.isra.34","giveback_first_trb.isra.35","giveback_first_trb.isra.43","giveback_first_trb.isra.45","gpio_avm_usb30_power","gpio_avm_usb30_power.cold","gpio_avm_usb30_power.cold.57","gpio_avm_usb30_power.cold.58","handle_cmd_completion","handle_cmd_completion.cold","handle_cmd_in_cmd_wait_list","handle_cmd_in_cmd_wait_list.isra.13","handle_cmd_in_cmd_wait_list.isra.14","handle_cmd_in_cmd_wait_list.isra.24","handle_cmd_in_cmd_wait_list.isra.26","handle_cmd_in_cmd_wait_list.isra.27","handle_cmd_in_cmd_wait_list.isra.28","handle_port_status","handle_port_status.isra.0","handle_port_status.isra.0.cold","handle_port_status.isra.37","handle_tx_event","handle_tx_event.cold","handshake","handshake.isra.19","inc_deq","inc_deq.cold","inc_deq.isra.21","inc_deq.isra.23","inc_deq.isra.5","inc_enq","inc_enq.isra.19","inc_enq.isra.20","inc_td_cnt","init_module","last_trb","last_trb_on_last_seg","last_trb_on_last_seg.isra.10","last_trb_on_last_seg.isra.22","last_trb_on_last_seg.isra.23","last_trb_on_last_seg.isra.9","next_trb","perf_trace_xhci_log_ctx","perf_trace_xhci_log_event","perf_trace_xhci_log_msg","prepare_ring","prepare_ring.cold","prepare_transfer","prepare_transfer.isra.0","queue_command","queue_command.cold","queue_set_tr_deq","queue_trb","queue_trb.cold","ring_doorbell_for_active_rings","scratchpad_alloc","scratchpad_free","set_bit","sum_trb_lengths","sum_trb_lengths.isra.0","td_to_noop","td_to_noop.constprop.0","td_to_noop.isra.25","td_to_noop.isra.26","trace_event_define_fields_xhci_log_ctx","trace_event_define_fields_xhci_log_event","trace_event_define_fields_xhci_log_msg","trace_event_raw_event_xhci_log_ctx","trace_event_raw_event_xhci_log_event","trace_event_raw_event_xhci_log_msg","trace_raw_output_xhci_log_ctx","trace_raw_output_xhci_log_event","trace_raw_output_xhci_log_msg","trace_xhci_dbg_address","trace_xhci_dbg_cancel_urb","trace_xhci_dbg_context_change","trace_xhci_dbg_init","trace_xhci_dbg_quirks","trace_xhci_dbg_reset_ep","trace_xhci_dbg_ring_expansion","trb_in_td","trb_in_td.cold","xhci_add_endpoint","xhci_add_endpoint.cold","xhci_add_ep_to_interval_table","xhci_add_ep_to_interval_table.isra.0","xhci_add_ep_to_interval_table.isra.21","xhci_add_ep_to_interval_table.isra.23","xhci_add_ep_to_interval_table.isra.24","xhci_add_ep_to_interval_table.isra.25","xhci_add_ep_to_interval_table.isra.5","xhci_add_ep_to_interval_table.isra.6","xhci_add_ep_to_interval_table.isra.7","xhci_add_ep_to_interval_table.isra.9","xhci_add_in_port","xhci_address_device","xhci_alloc_command","xhci_alloc_command_with_ctx","xhci_alloc_container_ctx","xhci_alloc_container_ctx.isra.2","xhci_alloc_container_ctx.isra.21","xhci_alloc_container_ctx.isra.25","xhci_alloc_container_ctx.isra.26","xhci_alloc_container_ctx.isra.30.part.31","xhci_alloc_container_ctx.isra.6","xhci_alloc_container_ctx.isra.7","xhci_alloc_container_ctx.part.4","xhci_alloc_dev","xhci_alloc_dev.cold","xhci_alloc_erst","xhci_alloc_segments_for_ring","xhci_alloc_stream_info","xhci_alloc_streams","xhci_alloc_streams.cold","xhci_alloc_tt_info","xhci_alloc_virt_device","xhci_alloc_virt_device.cold","xhci_bus_resume","xhci_bus_resume.cold","xhci_bus_suspend","xhci_calculate_u1_timeout","xhci_calculate_u1_timeout.isra.33","xhci_calculate_u1_timeout.isra.34","xhci_calculate_u1_timeout.isra.35","xhci_calculate_u1_timeout.isra.36","xhci_calculate_u2_timeout","xhci_calculate_u2_timeout.isra.34","xhci_calculate_u2_timeout.isra.35","xhci_calculate_u2_timeout.isra.36","xhci_calculate_u2_timeout.isra.37","xhci_call_host_update_timeout_for_endpoint.isra.29","xhci_call_host_update_timeout_for_endpoint.isra.30","xhci_cancel_cmd","xhci_change_max_exit_latency","xhci_check_args","xhci_check_args.constprop.5","xhci_check_args.isra.1.part.2","xhci_check_args.isra.17","xhci_check_bandwidth","xhci_check_bandwidth.cold","xhci_check_bw_drop_ep_streams.part.0","xhci_check_bw_drop_ep_streams.part.18","xhci_check_bw_drop_ep_streams.part.19","xhci_check_bw_drop_ep_streams.part.4","xhci_check_bw_drop_ep_streams.part.48","xhci_check_bw_drop_ep_streams.part.49","xhci_check_bw_drop_ep_streams.part.50","xhci_check_bw_drop_ep_streams.part.6","xhci_check_bw_drop_ep_streams.part.7","xhci_check_bw_drop_ep_streams.part.8","xhci_check_trb_in_td_math","xhci_check_trb_in_td_math.isra.14","xhci_check_trb_in_td_math.isra.16","xhci_check_trb_in_td_math.isra.17","xhci_check_trb_in_td_math.isra.26","xhci_check_trb_in_td_math.isra.27","xhci_check_trb_in_td_math.isra.29","xhci_check_usb2_port_capability","xhci_cleanup_command_queue","xhci_cleanup_halted_endpoint","xhci_cleanup_halted_endpoint.isra.25","xhci_cleanup_halted_endpoint.isra.26","xhci_cleanup_halted_endpoint.isra.37","xhci_cleanup_halted_endpoint.isra.38","xhci_cleanup_msix","xhci_cleanup_stalled_ring","xhci_clear_endpoint_bw_info","xhci_clear_hub_tt_buffer.isra.0","xhci_clear_tt_buffer_complete","xhci_complete_cmd_in_cmd_wait_list","xhci_compliance_mode_recovery_timer_quirk_check","xhci_configure_endpoint","xhci_configure_endpoint.cold","xhci_context_open","xhci_copy_ep0_dequeue_into_input_ctx","xhci_count_num_dropped_endpoints.isra.0","xhci_count_num_new_endpoints","xhci_count_num_new_endpoints.isra.0","xhci_count_num_new_endpoints.isra.10","xhci_count_num_new_endpoints.isra.27","xhci_count_num_new_endpoints.isra.28","xhci_count_num_new_endpoints.isra.29","xhci_count_num_new_endpoints.isra.30","xhci_count_num_new_endpoints.isra.31","xhci_count_num_new_endpoints.isra.32","xhci_count_num_new_endpoints.isra.9","xhci_create_rhub_port_array","xhci_dbg_cmd_ptrs","xhci_dbg_ctx","xhci_dbg_ep_rings","xhci_dbg_erst","xhci_dbg_regs","xhci_dbg_ring_ptrs","xhci_dbg_trace","xhci_debug_ring","xhci_debug_segment","xhci_debug_trb","xhci_debugfs_create_endpoint","xhci_debugfs_create_ring_dir","xhci_debugfs_create_ring_dir.isra.0","xhci_debugfs_create_root","xhci_debugfs_create_slot","xhci_debugfs_create_stream_files","xhci_debugfs_exit","xhci_debugfs_extcap_regset","xhci_debugfs_init","xhci_debugfs_regset","xhci_debugfs_remove_endpoint","xhci_debugfs_remove_root","xhci_debugfs_remove_slot","xhci_del_comp_mod_timer","xhci_device_name_show","xhci_disable_hub_port_wake","xhci_disable_slot","xhci_disable_slot.cold","xhci_disable_usb3_lpm_timeout","xhci_discover_or_reset_device","xhci_discover_or_reset_device.part.0","xhci_discover_or_reset_device.part.0.cold","xhci_dma_to_transfer_ring","xhci_drop_endpoint","xhci_drop_endpoint.cold","xhci_drop_ep_from_interval_table","xhci_drop_ep_from_interval_table.isra.0","xhci_enable_device","xhci_enable_usb3_lpm_timeout","xhci_enable_usb3_lpm_timeout.cold","xhci_endpoint_context_show","xhci_endpoint_copy","xhci_endpoint_disable","xhci_endpoint_init","xhci_endpoint_reset","xhci_endpoint_reset.cold","xhci_endpoint_zero","xhci_ext_cap_init","xhci_ext_cap_init.cold","xhci_find_new_dequeue_state","xhci_find_next_enqueue","xhci_find_raw_port_number","xhci_find_slot_id_by_port","xhci_free_command","xhci_free_container_ctx","xhci_free_container_ctx.isra.11.part.12","xhci_free_container_ctx.isra.19","xhci_free_container_ctx.isra.21","xhci_free_container_ctx.isra.22","xhci_free_container_ctx.isra.24.part.25","xhci_free_container_ctx.isra.3","xhci_free_container_ctx.isra.4","xhci_free_container_ctx.isra.7.part.8","xhci_free_container_ctx.part.0","xhci_free_dev","xhci_free_device_endpoint_resources","xhci_free_endpoint_ring","xhci_free_erst","xhci_free_host_resources","xhci_free_irq","xhci_free_or_cache_endpoint_ring","xhci_free_segments_for_ring","xhci_free_stream_ctx","xhci_free_stream_info","xhci_free_stream_info.part.0","xhci_free_stream_info.part.19","xhci_free_stream_info.part.20","xhci_free_stream_info.part.36","xhci_free_stream_info.part.37","xhci_free_streams","xhci_free_streams.cold","xhci_free_tt_info","xhci_free_tt_info.isra.0","xhci_free_tt_info.isra.17","xhci_free_tt_info.isra.2","xhci_free_tt_info.isra.20","xhci_free_tt_info.isra.22","xhci_free_tt_info.isra.23","xhci_free_tt_info.isra.26","xhci_free_tt_info.isra.5","xhci_free_tt_info.isra.9","xhci_free_tt_info.part.15","xhci_free_virt_device","xhci_free_virt_device.part.15","xhci_free_virt_device.part.2","xhci_free_virt_device.part.28","xhci_free_virt_device.part.30","xhci_free_virt_devices_depth_first","xhci_gen_setup","xhci_gen_setup.cold","xhci_get_block_size","xhci_get_endpoint_address","xhci_get_endpoint_flag","xhci_get_endpoint_flag_from_index","xhci_get_endpoint_index","xhci_get_endpoint_index.part.0","xhci_get_endpoint_index.part.13","xhci_get_endpoint_index.part.17","xhci_get_endpoint_index.part.18","xhci_get_endpoint_index.part.3","xhci_get_endpoint_index.part.39","xhci_get_endpoint_index.part.47","xhci_get_endpoint_index.part.48","xhci_get_endpoint_index.part.49","xhci_get_ep_ctx","xhci_get_frame","xhci_get_input_control_ctx","xhci_get_largest_overhead","xhci_get_port_status","xhci_get_ports","xhci_get_resuming_ports","xhci_get_rhub","xhci_get_slot_ctx","xhci_get_slot_state","xhci_get_ss_bw_consumed","xhci_get_timeout_no_hub_lpm","xhci_get_timeout_no_hub_lpm.cold","xhci_get_virt_ep","xhci_get_virt_ep.cold","xhci_giveback_invalidated_tds","xhci_giveback_urb_in_irq","xhci_giveback_urb_in_irq.isra.0","xhci_giveback_urb_in_irq.isra.12","xhci_giveback_urb_in_irq.isra.13","xhci_giveback_urb_in_irq.isra.16","xhci_giveback_urb_in_irq.isra.18","xhci_giveback_urb_in_irq.isra.19","xhci_giveback_urb_in_irq.isra.23","xhci_giveback_urb_in_irq.isra.25","xhci_giveback_urb_in_irq.isra.26","xhci_giveback_urb_in_irq.isra.27","xhci_giveback_urb_in_irq.isra.34","xhci_giveback_urb_in_irq.isra.37","xhci_halt","xhci_halt.cold","xhci_handle_cmd_set_deq.isra.0","xhci_handle_cmd_set_deq.isra.0.cold","xhci_handle_cmd_stop_ep","xhci_handle_command_timeout","xhci_handle_command_timeout.cold","xhci_handle_halted_endpoint.isra.0","xhci_handle_halted_endpoint.isra.0.cold","xhci_handle_stopped_cmd_ring","xhci_handshake","xhci_hc_died","xhci_hc_died.cold","xhci_hc_died.part.0","xhci_hcd_cleanup","xhci_hcd_fini","xhci_hcd_init","xhci_hub_control","xhci_hub_control.cold","xhci_hub_status_data","xhci_init","xhci_init_driver","xhci_initialize_ring_info","xhci_intel_phy_mux_switch","xhci_intel_phy_mux_switch.cold","xhci_intel_phy_mux_switch.cold.3","xhci_intel_phy_vbus_valid","xhci_intel_unregister_pdev","xhci_intel_vendor_cap_init","xhci_invalidate_cancelled_tds","xhci_invalidate_cancelled_tds.cold","xhci_irq","xhci_irq.cold","xhci_is_async_ep","xhci_is_vendor_info_code","xhci_kill_ring_urbs","xhci_last_valid_endpoint","xhci_link_segments","xhci_link_segments.isra.12.part.13","xhci_link_segments.isra.13.part.14","xhci_link_segments.isra.5.part.6","xhci_link_segments.isra.7.part.8","xhci_link_segments.part.0","xhci_map_urb_for_dma","xhci_mem_cleanup","xhci_mem_init","xhci_mem_init.cold","xhci_microframes_to_exponent","xhci_microframes_to_exponent.isra.0","xhci_microframes_to_exponent.isra.10","xhci_microframes_to_exponent.isra.11","xhci_microframes_to_exponent.isra.13","xhci_microframes_to_exponent.isra.24","xhci_microframes_to_exponent.isra.28","xhci_mod_cmd_timer","xhci_mod_cmd_timer.constprop.6","xhci_move_dequeue_past_td","xhci_move_dequeue_past_td.cold","xhci_msi_irq","xhci_parse_exponent_interval","xhci_parse_exponent_interval.isra.0","xhci_parse_exponent_interval.isra.0.cold","xhci_parse_exponent_interval.isra.11","xhci_parse_exponent_interval.isra.14","xhci_parse_exponent_interval.isra.16","xhci_parse_exponent_interval.isra.17","xhci_parse_exponent_interval.isra.25","xhci_parse_exponent_interval.isra.27","xhci_parse_exponent_interval.isra.28","xhci_parse_exponent_interval.isra.34","xhci_parse_exponent_interval.isra.35","xhci_pci_probe","xhci_pci_quirks","xhci_pci_remove","xhci_pci_resume","xhci_pci_setup","xhci_pci_suspend","xhci_pending_portevent","xhci_plat_probe","xhci_plat_quirks","xhci_plat_remove","xhci_plat_resume","xhci_plat_setup","xhci_plat_suspend","xhci_pme_quirk","xhci_port_open","xhci_port_state_to_neutral","xhci_port_write","xhci_portsc_show","xhci_print_ir_set","xhci_print_registers","xhci_print_run_regs","xhci_print_trb_offsets","xhci_queue_address_device","xhci_queue_bulk_tx","xhci_queue_bulk_tx.cold","xhci_queue_configure_endpoint","xhci_queue_ctrl_tx","xhci_queue_evaluate_context","xhci_queue_intr_tx","xhci_queue_isoc_tx","xhci_queue_isoc_tx.cold","xhci_queue_isoc_tx_prepare","xhci_queue_new_dequeue_state","xhci_queue_reset_device","xhci_queue_reset_ep","xhci_queue_slot_control","xhci_queue_stop_endpoint","xhci_queue_vendor_command","xhci_quiesce","xhci_register_pci","xhci_register_plat","xhci_reinit_cached_ring","xhci_reinit_cached_ring.constprop.16","xhci_reinit_cached_ring.constprop.20","xhci_reinit_cached_ring.constprop.3","xhci_reinit_cached_ring.constprop.4","xhci_remove_segment_mapping","xhci_remove_segment_mapping.isra.0","xhci_remove_segment_mapping.isra.19","xhci_remove_segment_mapping.isra.21","xhci_remove_segment_mapping.isra.3","xhci_remove_segment_mapping.isra.7","xhci_requires_manual_halt_cleanup","xhci_reserve_bandwidth","xhci_reserve_bandwidth.cold","xhci_reset","xhci_reset.cold","xhci_reset_bandwidth","xhci_resume","xhci_resume.cold","xhci_ring_alloc","xhci_ring_alloc.constprop.17","xhci_ring_alloc.constprop.20","xhci_ring_alloc.constprop.21","xhci_ring_alloc.constprop.29","xhci_ring_alloc.constprop.30","xhci_ring_alloc.constprop.32","xhci_ring_alloc.constprop.4","xhci_ring_alloc.constprop.5","xhci_ring_cmd_db","xhci_ring_cmd_db.part.0","xhci_ring_cmd_db.part.19","xhci_ring_cmd_db.part.20","xhci_ring_cmd_db.part.26","xhci_ring_cmd_db.part.31","xhci_ring_cmd_db.part.32","xhci_ring_cmd_db.part.33","xhci_ring_cmd_db.part.4","xhci_ring_cmd_db.part.40","xhci_ring_cmd_db.part.42","xhci_ring_cycle_show","xhci_ring_dequeue_show","xhci_ring_device","xhci_ring_doorbell_for_active_rings","xhci_ring_dump_segment","xhci_ring_dump_segment.isra.0","xhci_ring_enqueue_show","xhci_ring_ep_doorbell","xhci_ring_expansion","xhci_ring_free","xhci_ring_open","xhci_ring_trb_show","xhci_run","xhci_segment_alloc","xhci_segment_alloc.isra.10","xhci_segment_alloc.isra.20","xhci_segment_alloc.isra.23","xhci_segment_alloc.isra.24","xhci_segment_alloc.isra.25","xhci_segment_alloc.isra.29","xhci_segment_alloc.isra.4","xhci_segment_alloc.isra.5","xhci_segment_alloc.isra.6","xhci_segment_free","xhci_segment_free.isra.18","xhci_segment_free.isra.2","xhci_segment_free.isra.20","xhci_segment_free.isra.21","xhci_segment_free.isra.23","xhci_segment_free.isra.3","xhci_segment_free.isra.5","xhci_segment_free.isra.9","xhci_set_cmd_ring_deq","xhci_set_link_state","xhci_set_port_power","xhci_set_remote_wake_mask","xhci_set_usb2_hardware_lpm","xhci_setup_addressable_virt_dev","xhci_setup_addressable_virt_dev.cold","xhci_setup_device","xhci_setup_device.cold","xhci_setup_input_ctx_for_config_ep","xhci_setup_input_ctx_for_config_ep.isra.22","xhci_setup_input_ctx_for_config_ep.isra.23","xhci_setup_input_ctx_for_config_ep.isra.41","xhci_setup_input_ctx_for_config_ep.isra.52","xhci_setup_input_ctx_for_config_ep.isra.53","xhci_setup_input_ctx_for_config_ep.isra.54","xhci_setup_no_streams_ep_input_ctx","xhci_setup_port_arrays","xhci_setup_port_arrays.cold","xhci_setup_streams_ep_input_ctx","xhci_shutdown","xhci_slot_context_show","xhci_slot_copy","xhci_start","xhci_start.cold","xhci_stop","xhci_stop.cold","xhci_stop.cold.56","xhci_stop.cold.57","xhci_stop.cold.59","xhci_stop.cold.60","xhci_stop_device","xhci_stop_device.cold","xhci_stop_device.constprop.0","xhci_stop_device.constprop.0.cold","xhci_stop_device.constprop.10","xhci_stop_device.constprop.12","xhci_stop_device.constprop.14","xhci_stop_device.constprop.4","xhci_stop_device.constprop.5","xhci_stop_device.constprop.6","xhci_stop_device.constprop.7","xhci_stop_endpoint_command_watchdog","xhci_stop_endpoint_command_watchdog.cold","xhci_stream_context_array_open","xhci_stream_context_array_show","xhci_stream_id_open","xhci_stream_id_show","xhci_stream_id_to_ring","xhci_stream_id_write","xhci_suspend","xhci_suspend.cold","xhci_td_cleanup","xhci_td_cleanup.cold","xhci_td_remainder","xhci_td_remainder.isra.11","xhci_td_remainder.isra.12","xhci_td_remainder.part.0","xhci_test_and_clear_bit","xhci_test_trb_in_td","xhci_test_trb_in_td.cold","xhci_test_trb_in_td.isra.13","xhci_trb_virt_to_dma","xhci_trb_virt_to_dma.part.28","xhci_trb_virt_to_dma.part.3","xhci_trb_virt_to_dma.part.39","xhci_triad_to_transfer_ring","xhci_try_enable_msi","xhci_try_enable_msi.cold","xhci_unmap_td_bounce_buffer","xhci_unmap_td_bounce_buffer.isra.0","xhci_unmap_td_bounce_buffer.isra.0.cold","xhci_unmap_urb_for_dma","xhci_unregister_pci","xhci_unregister_plat","xhci_update_bw_info","xhci_update_device","xhci_update_erst_dequeue","xhci_update_erst_dequeue.cold","xhci_update_hub_device","xhci_update_hub_device.cold","xhci_update_stream_segment_mapping","xhci_update_stream_segment_mapping.part.0","xhci_update_tt_active_eps","xhci_urb_dequeue","xhci_urb_dequeue.cold","xhci_urb_enqueue","xhci_urb_enqueue.cold","xhci_urb_free_priv","xhci_urb_to_transfer_ring","xhci_v1_0_td_remainder.isra.17.part.18","xhci_v1_0_td_remainder.isra.18.part.19","xhci_v1_0_td_remainder.isra.19","xhci_v1_0_td_remainder.isra.4.part.5","xhci_v1_0_td_remainder.isra.5.part.6","xhci_vbus_work_func","xhci_vbus_work_func.cold","xhci_vbus_work_func.cold.58","xhci_vbus_work_func.cold.59","xhci_virt_ep_to_ring","xhci_virt_ep_to_ring.cold","xhci_zero_64b_regs","xhci_zero_64b_regs.cold","xhci_zero_in_ctx","xhci_zero_in_ctx.isra.0","xhci_zero_in_ctx.isra.0.cold","xhci_zero_in_ctx.isra.10","xhci_zero_in_ctx.isra.11","xhci_zero_in_ctx.isra.12","xhci_zero_in_ctx.isra.13","xhci_zero_in_ctx.isra.27","xhci_zero_in_ctx.isra.28","xhci_zero_in_ctx.isra.32","xhci_zero_in_ctx.isra.35","xhci_zero_in_ctx.isra.41","xhci_zero_in_ctx.isra.42","xhci_zero_in_ctx.isra.43"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false,"wgInternalRedirectTargetUrl":"/wiki/Property:xhci-hcd.ko"});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0jqtlgc",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["mediawiki.action.view.redirect","ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="xhci-hcd.ko - &#039;eXtensible&#039; Host Controller (xHC) Driver (GPL) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:xhci-hcd.ko" href="/w/index.php?title=Special:ExportRDF/Property:xhci-hcd.ko&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<link rel="canonical" href="https://boxmatrix.info/wiki/Property:xhci-hcd.ko"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_xhci-hcd_ko rootpage-Property_xhci-hcd_ko skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 02:09, 11 November 2024" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:xhci-hcd.ko</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"><span class="mw-redirectedfrom">(Redirected from <a href="/w/index.php?title=xhci-hcd.ko&amp;redirect=no" class="mw-redirect" title="xhci-hcd.ko">xhci-hcd.ko</a>)</span></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; xhci-hcd.ko</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Axhci-hcd.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Axhci-hcd.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Axhci-hcd.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Axhci-hcd.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Axhci-hcd.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Axhci-hcd.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><b><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a></b>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Module">Kernel-Module</span></h2><p>
+Note that Kernel 2.4 and builtin <code>*.o</code> modules have been renamed to <code>*.ko</code> for an easier comparison.</p><p id="wikiseo3e5c"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>xhci-hcd.ko</b>    -   type Mod</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22xhci-hcd.ko%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22xhci-hcd.ko%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22xhci-hcd.ko%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22xhci-hcd.ko%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22xhci-hcd.ko%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22xhci-hcd.ko%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: ./kernel/drivers/usb/host<br>Lab+Rel: ./kernel/drivers/usb/host
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 93.5k - 261k   -   Firmware: 6.35 - <b>8.00</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">'eXtensible' Host Controller (xHC) Driver (GPL)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Parameters">Parameters</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p>todo
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Parameters">Parameters</span></h2> </span>
+<p>Daily updated index of all parameters for this module found scanning <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a>. Last update: 2024-11-10 07:48 GMT.<br>
+These parameters can be passed while loading the module like: <code><a href="/wiki/modprobe" title="modprobe">modprobe</a> &lt;module&gt; &lt;parameter&gt;=&lt;value&gt; ...</code>.<br>
+Parameters are listed multiple times if different descriptions were found in probes, which can be helpful to see evolution.
+</p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Parameter
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th></tr><tr><td><b>bulk2int</b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">6.84 - <b>8.00</b>
+</td>
+<td>bulk2int (charp)
+</td></tr><tr><td><b>link_quirk</b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td>Don't clear the chain bit on a link TRB (int)
+</td></tr><tr><td><b>link_quirk</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">6.52 - <b>7.08</b>
+</td>
+<td>int
+</td></tr><tr><td><b>quirks</b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td>Bit flags for quirks to be enabled as default (uint)
+</td></tr><tr><td><b>quirks</b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td>Bit flags for quirks to be enabled as default (ullong)
+</td></tr><tr><td><b>quirks</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">6.52 - <b>7.08</b>
+</td>
+<td>uint
+</td></tr><tr><td><b>usb3port_config</b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td>Bitmask of allowed USB3 ports (int)
+</td></tr><tr><td><b>usb3port_config</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">6.52 - <b>7.08</b>
+</td>
+<td>int
+</td></tr><tr><th scope="row" colspan="4">8 parameters for this module
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="GPL-Browser">GPL-Browser</span></h2> </span>
+<p>Daily updated index of all xhci-hcd.ko code findings on the <b><a href="/wiki/GPL-Browser" title="GPL-Browser">GPL-Browser</a></b>. Last update: 2024-11-10 05:06 GMT.<br>
+The <code>Files</code> header attempts to list the files which belong to this module. Useful if a directory contains multiple modules.<br>
+The <code>Browse</code> column points to the <code>Path</code>  of the <code>Makefile</code> referring this code on the <b><span class="plainlinks"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info">gpl.boxmatrix.info</a></span></b> service.<br>
+The <code>SoC</code> column lists the <a href="/wiki/Chip-Codenames" title="Chip-Codenames">Chip-Codenames</a>, the <code>Model</code> column lists the nicks of the <a href="/wiki/Box-Models" title="Box-Models">Box-Models</a>.<br>
+The <code>Diff</code> column links the comparison of the AVM Kernel to the pristine original from Kernel.org.<br>
+The <code>Download</code> column links the full tarball the respective directory content is extracted from.<br>
+The presence of the source does not mean it fits the respective model and architecture. See the <a href="#Model-Matrix">Model-Matrix</a> where it's used.<br>
+Note that this list matches module names with hyphen (<code>-</code>) and underscore (<code>_</code>) exchangeable, same as <a href="/wiki/modprobe" title="modprobe">modprobe</a> does.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th scope="row" colspan="9" style="text-align:left; font-weight: normal;"><b>Files:</b> xhci-dbg.c, xhci-dbgcap.c, xhci-dbgtty.c, xhci-debugfs.c, xhci-ext-caps.c, xhci-fwdload.c, xhci-hcd.c, xhci-hub.c, xhci-ikf75xx.c, xhci-intel-cap.c, xhci-mem.c, xhci-mtk-sch.c, xhci-pci.c, xhci-plat.c, xhci-ring.c, xhci-trace.c, xhci.c
+</th></tr><tr><th>Browse
+</th>
+<th>Path
+</th>
+<th>Makefile
+</th>
+<th>SoC
+</th>
+<th>Arch
+</th>
+<th>Model
+</th>
+<th>Firmw
+</th>
+<th>Diff
+</th>
+<th>Download
+</th></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/alder-5690pro-762/linux-5.4.213/drivers/usb/host">alder-5690pro-762</a></b>
+</td>
+<td>linux-5.4.213/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/alder-5690pro-762/linux-5.4.213/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Alder" class="mw-redirect" title="Alder">Alder</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5690pro" class="mw-redirect" title="5690pro">5690pro</a>
+</td>
+<td style="text-align:center;">7.62
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/alder-5690pro-762/listings/alder-5690pro-762-linux-5.4.213-diff.html">5.4.213</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-alder-07.62.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-731/linux-4.1.52/drivers/usb/host">bcm63-7530ax-731</a></b>
+</td>
+<td>linux-4.1.52/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-731/linux-4.1.52/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/BCM63" class="mw-redirect" title="BCM63">BCM63</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ax" class="mw-redirect" title="7530ax">7530ax</a>
+</td>
+<td style="text-align:center;">7.31
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-731/listings/bcm63-7530ax-731-linux-4.1.52-diff.html">4.1.52</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX-brcma9-07.31.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-756/linux-4.19.183/drivers/usb/host">bcm63-7530ax-756</a></b>
+</td>
+<td>linux-4.19.183/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-756/linux-4.19.183/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/BCM63" class="mw-redirect" title="BCM63">BCM63</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ax" class="mw-redirect" title="7530ax">7530ax</a>
+</td>
+<td style="text-align:center;">7.56
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-756/listings/bcm63-7530ax-756-linux-4.19.183-diff.html">4.19.183</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX-brcma9-07.56.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-800/linux-4.19.183/drivers/usb/host">bcm63-7530ax-800</a></b>
+</td>
+<td>linux-4.19.183/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-800/linux-4.19.183/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/BCM63" class="mw-redirect" title="BCM63">BCM63</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ax" class="mw-redirect" title="7530ax">7530ax</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-800/listings/bcm63-7530ax-800-linux-4.19.183-diff.html">4.19.183</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX-brcma9-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7582-715/linux-4.1.38/drivers/usb/host">bcm63-7582-715</a></b>
+</td>
+<td>linux-4.1.38/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7582-715/linux-4.1.38/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/BCM63" class="mw-redirect" title="BCM63">BCM63</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7582" class="mw-redirect" title="7582">7582</a>
+</td>
+<td style="text-align:center;">7.15
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7582-715/listings/bcm63-7582-715-linux-4.1.38-diff.html">4.1.38</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7582/source-files-FRITZ.Box_7582-brcma9-07.15.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/linux-4.4.271/drivers/usb/host">dakota-7530ac-750</a></b>
+</td>
+<td>linux-4.4.271/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/linux-4.4.271/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Dakota" class="mw-redirect" title="Dakota">Dakota</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ac" class="mw-redirect" title="7530ac">7530ac</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/listings/dakota-7530ac-750-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530/source-files-FRITZ.Box_7530-cortexa9-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/linux-4.4.60/drivers/usb/host">dragonfly-4020-701</a></b>
+</td>
+<td>linux-4.4.60/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/linux-4.4.60/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Dragonfly" class="mw-redirect" title="Dragonfly">Dragonfly</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/4020" class="mw-redirect" title="4020">4020</a>
+</td>
+<td style="text-align:center;">7.01
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/listings/dragonfly-4020-701-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-4020/source-files-FRITZ.Box_4020-07.01.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-730/linux-4.9.231/drivers/usb/host">falcon-5530-730</a></b>
+</td>
+<td>linux-4.9.231/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-730/linux-4.9.231/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Falcon" class="mw-redirect" title="Falcon">Falcon</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5530" class="mw-redirect" title="5530">5530</a>
+</td>
+<td style="text-align:center;">7.30
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-730/listings/falcon-5530-730-linux-4.9.231-diff.html">4.9.231</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5530-fiber/source-files-FRITZ.Box_5530-prxI-07.30.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-750/linux-4.9.276/drivers/usb/host">falcon-5530-750</a></b>
+</td>
+<td>linux-4.9.276/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-750/linux-4.9.276/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Falcon" class="mw-redirect" title="Falcon">Falcon</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5530" class="mw-redirect" title="5530">5530</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-750/listings/falcon-5530-750-linux-4.9.276-diff.html">4.9.276</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5530-fiber/source-files-FRITZ.Box_5530_Fiber-prxI-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-729/linux-4.9.231/drivers/usb/host">falcon-5590-729</a></b>
+</td>
+<td>linux-4.9.231/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-729/linux-4.9.231/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Falcon" class="mw-redirect" title="Falcon">Falcon</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-729/listings/falcon-5590-729-linux-4.9.231-diff.html">4.9.231</a>
+</td>
+<td style="text-align:center;">-
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-750/linux-4.9.276/drivers/usb/host">falcon-5590-750</a></b>
+</td>
+<td>linux-4.9.276/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-750/linux-4.9.276/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Falcon" class="mw-redirect" title="Falcon">Falcon</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-750/listings/falcon-5590-750-linux-4.9.276-diff.html">4.9.276</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5590-fiber/source-files-FRITZ.Box_5590_Fiber-prxI-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/linux-4.4.60/drivers/usb/host">hawkeye-5590-729</a></b>
+</td>
+<td>linux-4.4.60/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/linux-4.4.60/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Hawkeye" class="mw-redirect" title="Hawkeye">Hawkeye</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/listings/hawkeye-5590-729-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;">-
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/linux-4.4.271/drivers/usb/host">hawkeye-5590-750</a></b>
+</td>
+<td>linux-4.4.271/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/linux-4.4.271/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Hawkeye" class="mw-redirect" title="Hawkeye">Hawkeye</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/listings/hawkeye-5590-750-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5590-fiber/source-files-FRITZ.Box_5590_Fiber-qcaarmv8-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/linux-4.4.60/drivers/usb/host">honeybee-1240e-714</a></b>
+</td>
+<td>linux-4.4.60/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/linux-4.4.60/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Honeybee" class="mw-redirect" title="Honeybee">Honeybee</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/1240e" class="mw-redirect" title="1240e">1240e</a>
+</td>
+<td style="text-align:center;">7.14
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/listings/honeybee-1240e-714-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzpowerline/fritzpowerline-1240e/source-files-FRITZ.Powerline_1240E-hbee-07.14.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400-727/linux-4.4.60/drivers/usb/host">jet-2400-727</a></b>
+</td>
+<td>linux-4.4.60/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400-727/linux-4.4.60/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Jet" class="mw-redirect" title="Jet">Jet</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=2400&amp;action=edit&amp;redlink=1" class="new" title="2400 (page does not exist)">2400</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400-727/listings/jet-2400-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;">-
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/linux-4.4.60/drivers/usb/host">maple-7510-730</a></b>
+</td>
+<td>linux-4.4.60/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/linux-4.4.60/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Maple" class="mw-redirect" title="Maple">Maple</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7510" class="mw-redirect" title="7510">7510</a>
+</td>
+<td style="text-align:center;">7.30
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/listings/maple-7510-730-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7510/source-files-FRITZ.Box_7510-maple-07.30.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/linux-4.4.271/drivers/usb/host">maple-fsgw-759</a></b>
+</td>
+<td>linux-4.4.271/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/linux-4.4.271/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Maple" class="mw-redirect" title="Maple">Maple</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/fsgw" class="mw-redirect" title="fsgw">fsgw</a>
+</td>
+<td style="text-align:center;">7.59
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/listings/maple-fsgw-759-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzdect/fritzsmart-gateway/source-files-FRITZ.Smart_Gateway-07.59.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/miami-7690-761/linux-5.4.213/drivers/usb/host">miami-7690-761</a></b>
+</td>
+<td>linux-5.4.213/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/miami-7690-761/linux-5.4.213/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Miami" class="mw-redirect" title="Miami">Miami</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7690" class="mw-redirect" title="7690">7690</a>
+</td>
+<td style="text-align:center;">7.61
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/miami-7690-761/listings/miami-7690-761-linux-5.4.213-diff.html">5.4.213</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7690/source-files-FRITZ.Box_7690-miami-07.61.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-arm-6490-729/linux-2.6.39.4/drivers/usb/host">puma6-arm-6490-729</a></b>
+</td>
+<td>linux-2.6.39.4/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-arm-6490-729/linux-2.6.39.4/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma6" class="mw-redirect" title="Puma6">Puma6</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6490" class="mw-redirect" title="6490">6490</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-arm-6490-729/listings/puma6-arm-6490-729-linux-2.6.39.4-diff.html">2.6.39.4</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6490-cable/source-files-FRITZ.Box_6490_Cable-armp6-07.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/linux-2.6.39.4/drivers/usb/host">puma6-atom-6490-729</a></b>
+</td>
+<td>linux-2.6.39.4/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/linux-2.6.39.4/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma6" class="mw-redirect" title="Puma6">Puma6</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6490" class="mw-redirect" title="6490">6490</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/listings/puma6-atom-6490-729-linux-2.6.39.4-diff.html">2.6.39.4</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6490-cable/source-files-FRITZ.Box_6490_Cable-x86-07.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-750/linux-4.9.279/drivers/usb/host">puma7-arm-6591-750</a></b>
+</td>
+<td>linux-4.9.279/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-750/linux-4.9.279/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-750/listings/puma7-arm-6591-750-linux-4.9.279-diff.html">4.9.279</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-armp7-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-800/linux-5.15.153/drivers/usb/host">puma7-arm-6591-800</a></b>
+</td>
+<td>linux-5.15.153/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-800/linux-5.15.153/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-800/listings/puma7-arm-6591-800-linux-5.15.153-diff.html">5.15.153</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-armp7-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6670-761/linux-5.15.111/drivers/usb/host">puma7-arm-6670-761</a></b>
+</td>
+<td>linux-5.15.111/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6670-761/linux-5.15.111/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6670" class="mw-redirect" title="6670">6670</a>
+</td>
+<td style="text-align:center;">7.61
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6670-761/listings/puma7-arm-6670-761-linux-5.15.111-diff.html">5.15.111</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6670-cable/source-files-FRITZ.Box_6670_Cable-armp7-07.61.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/linux-4.9.279/drivers/usb/host">puma7-atom-6591-750</a></b>
+</td>
+<td>linux-4.9.279/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/linux-4.9.279/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/listings/puma7-atom-6591-750-linux-4.9.279-diff.html">4.9.279</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/linux-5.15.153/drivers/usb/host">puma7-atom-6591-800</a></b>
+</td>
+<td>linux-5.15.153/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/linux-5.15.153/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/listings/puma7-atom-6591-800-linux-5.15.153-diff.html">5.15.153</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/linux-5.15.111/drivers/usb/host">puma7-atom-6670-761</a></b>
+</td>
+<td>linux-5.15.111/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/linux-5.15.111/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6670" class="mw-redirect" title="6670">6670</a>
+</td>
+<td style="text-align:center;">7.61
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/listings/puma7-atom-6670-761-linux-5.15.111-diff.html">5.15.111</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6670-cable/source-files-FRITZ.Box_6670_Cable-atomp7-07.61.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/linux-3.18.24/drivers/usb/host">rtl96-5690pro-762</a></b>
+</td>
+<td>linux-3.18.24/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/linux-3.18.24/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/RTL96" class="mw-redirect" title="RTL96">RTL96</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5690pro" class="mw-redirect" title="5690pro">5690pro</a>
+</td>
+<td style="text-align:center;">7.62
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/listings/rtl96-5690pro-762-linux-3.18.24-diff.html">3.18.24</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-rtl9601-07.62.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/linux-4.4.60/drivers/usb/host">scorpion-1750e-727</a></b>
+</td>
+<td>linux-4.4.60/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/linux-4.4.60/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/1750e" class="mw-redirect" title="1750e">1750e</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/listings/scorpion-1750e-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzwlan/fritzwlan-repeater-1750e/source-files-FRITZ.Repeater_1750E-07.27.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/linux-4.4.60/drivers/usb/host">scorpion-7490-727</a></b>
+</td>
+<td>linux-4.4.60/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/linux-4.4.60/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7490" class="mw-redirect" title="7490">7490</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/listings/scorpion-7490-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7490/source-files-FRITZ.Box_7490-scrpn-07.27.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ac-750/linux-4.9.218/drivers/usb/host">seale-7590ac-750</a></b>
+</td>
+<td>linux-4.9.218/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ac-750/linux-4.9.218/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Seale" class="mw-redirect" title="Seale">Seale</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7590ac" class="mw-redirect" title="7590ac">7590ac</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ac-750/listings/seale-7590ac-750-linux-4.9.218-diff.html">4.9.218</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7590/source-files-FRITZ.Box_7590-grx5-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-750/linux-4.9.218/drivers/usb/host">seale-7590ax-750</a></b>
+</td>
+<td>linux-4.9.218/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-750/linux-4.9.218/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Seale" class="mw-redirect" title="Seale">Seale</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7590ax" class="mw-redirect" title="7590ax">7590ax</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-750/listings/seale-7590ax-750-linux-4.9.218-diff.html">4.9.218</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7590-ax/source-files-FRITZ.Box_7590_AX-grx5-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-800/linux-4.9.325/drivers/usb/host">seale-7590ax-800</a></b>
+</td>
+<td>linux-4.9.325/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-800/linux-4.9.325/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Seale" class="mw-redirect" title="Seale">Seale</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7590ax" class="mw-redirect" title="7590ax">7590ax</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-800/listings/seale-7590ax-800-linux-4.9.325-diff.html">4.9.325</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7590-ax/source-files-FRITZ.Box_7590_AX-grx5-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/linux-3.10.107/drivers/usb/host">vr9-7490-729</a></b>
+</td>
+<td>linux-3.10.107/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/linux-3.10.107/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/VR9" class="mw-redirect" title="VR9">VR9</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7490" class="mw-redirect" title="7490">7490</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/listings/vr9-7490-729-linux-3.10.107-diff.html">3.10.107</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7490/source-files-FRITZ.Box_7490-vr9-07.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/linux-4.4.60/drivers/usb/host">wasp-540e-714</a></b>
+</td>
+<td>linux-4.4.60/drivers/usb/host
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/linux-4.4.60/drivers/usb/host/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Wasp" class="mw-redirect" title="Wasp">Wasp</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/540e" class="mw-redirect" title="540e">540e</a>
+</td>
+<td style="text-align:center;">7.14
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/listings/wasp-540e-714-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzpowerline/fritzpowerline-540e/source-files-FRITZ.Powerline_540E-wasp-07.14.tar.gz">Download</a>
+</td></tr><tr><th scope="row" colspan="9">34 directories containing xhci-hcd.ko source code
+</th></tr></tbody></table><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this module. Last update: 2024-11-10 07:48 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_PCI" title="Property:CONFIG PCI">CONFIG_PCI</a></b>
+</td>
+<td style="text-align:center;">52
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td>PCI support (<a href="/wiki/acpi.ko" class="mw-redirect" title="acpi.ko">acpi.ko</a>, <a href="/wiki/bios32.ko" class="mw-redirect" title="bios32.ko">bios32.ko</a>, <a href="/wiki/early-quirks.ko" class="mw-redirect" title="early-quirks.ko">early-quirks.ko</a>, <a href="/wiki/iomap-pci.ko" class="mw-redirect" title="iomap-pci.ko">iomap-pci.ko</a>, <a href="/wiki/irq.ko" class="mw-redirect" title="irq.ko">irq.ko</a>, <a href="/wiki/isa.ko" class="mw-redirect" title="isa.ko">isa.ko</a>, <a href="/wiki/keyboard.ko" class="mw-redirect" title="keyboard.ko">keyboard.ko</a>, <a href="/wiki/malta-pci.ko" class="mw-redirect" title="malta-pci.ko">malta-pci.ko</a>, <a href="/wiki/mmap.ko" class="mw-redirect" title="mmap.ko">mmap.ko</a>, <a href="/wiki/msi.ko" class="mw-redirect" title="msi.ko">msi.ko</a>, <a href="/wiki/names.ko" class="mw-redirect" title="names.ko">names.ko</a>, <a href="/wiki/pci-dma.ko" class="mw-redirect" title="pci-dma.ko">pci-dma.ko</a>, <a href="/wiki/pci-quirks.ko" class="mw-redirect" title="pci-quirks.ko">pci-quirks.ko</a>, <a href="/wiki/pci-sysfs.ko" class="mw-redirect" title="pci-sysfs.ko">pci-sysfs.ko</a>, <a href="/wiki/pci.ko" class="mw-redirect" title="pci.ko">pci.ko</a>, <a href="/wiki/pcikbd.ko" class="mw-redirect" title="pcikbd.ko">pcikbd.ko</a>, <a href="/wiki/quirks.ko" class="mw-redirect" title="quirks.ko">quirks.ko</a>, <a href="/wiki/serial-8250.ko" class="mw-redirect" title="serial-8250.ko">serial-8250.ko</a>, <a href="/wiki/setup-bus.ko" class="mw-redirect" title="setup-bus.ko">setup-bus.ko</a>, <a href="/wiki/setup-irq.ko" class="mw-redirect" title="setup-irq.ko">setup-irq.ko</a>, <a href="/wiki/setup-res.ko" class="mw-redirect" title="setup-res.ko">setup-res.ko</a>, <a href="/wiki/su.ko" class="mw-redirect" title="su.ko">su.ko</a>, <a href="/wiki/ur8_pci.ko" class="mw-redirect" title="ur8 pci.ko">ur8_pci.ko</a>, <a href="/wiki/ur8_pci_generic.ko" class="mw-redirect" title="ur8 pci generic.ko">ur8_pci_generic.ko</a>, <a href="/wiki/ur8_pci_irq.ko" class="mw-redirect" title="ur8 pci irq.ko">ur8_pci_irq.ko</a>, <a href="/wiki/usbcore.ko" class="mw-redirect" title="usbcore.ko">usbcore.ko</a>, <a href="/wiki/xhci-hcd.ko" class="mw-redirect" title="xhci-hcd.ko">xhci-hcd.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_USB_XHCI_HCD" title="Property:CONFIG USB XHCI HCD">CONFIG_USB_XHCI_HCD</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">6.31 - <b>8.00</b>
+</td>
+<td>xHCI HCD (USB 3.0) support (<a href="/wiki/xhci-hcd.ko" class="mw-redirect" title="xhci-hcd.ko">xhci-hcd.ko</a>, <a href="/wiki/xhci.ko" class="mw-redirect" title="xhci.ko">xhci.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_VR9" title="Property:CONFIG VR9">CONFIG_VR9</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">5.06 - <b>7.29</b>
+</td>
+<td>VR9 Family (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/xhci-hcd.ko" class="mw-redirect" title="xhci-hcd.ko">xhci-hcd.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:usbcore.ko" title="Property:usbcore.ko">usbcore.ko</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td>USB core driver (GPL)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:xhci-pci.ko" title="Property:xhci-pci.ko">xhci-pci.ko</a></b>
+</td>
+<td style="text-align:center;">17
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td>xHCI PCI Host Controller Driver (GPL)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:xhci-plat-hcd.ko" title="Property:xhci-plat-hcd.ko">xhci-plat-hcd.ko</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td>xHCI Platform Host Controller Driver (GPL)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">6 dependencies for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this module for each model. Last update: 2024-11-10 05:54 GMT.<br><b>Showing all models using this module.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom/rtl)</code> label in the <code>Model</code> column shows which <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> is meant for <a href="/wiki/Multi-Linux" class="mw-redirect" title="Multi-Linux">Multi-Linux</a> models.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_WLAN_3370" title="FRITZ!Box WLAN 3370">FRITZ!Box WLAN 3370</a></b> (main)
+</td>
+<td style="text-align:center;">6.36 - 6.56
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3390" title="FRITZ!Box 3390">FRITZ!Box 3390</a></b> (main)
+</td>
+<td style="text-align:center;">6.36 - 6.56
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3490" title="FRITZ!Box 3490">FRITZ!Box 3490</a></b> (main)
+</td>
+<td style="text-align:center;">6.36 - <b>7.30</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">174k - 179k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">110k - 176k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4050" title="FRITZ!Box 4050">FRITZ!Box 4050</a></b>
+</td>
+<td style="text-align:center;">7.58 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">176k - 178k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">172k - 176k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5490" title="FRITZ!Box 5490">FRITZ!Box 5490</a></b> (main)
+</td>
+<td style="text-align:center;">6.51 - <b>7.29</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">174k - 179k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5491" title="FRITZ!Box 5491">FRITZ!Box 5491</a></b> (main)
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">177k - 179k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (main)
+</td>
+<td style="text-align:center;">7.21 - <b>7.30</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (main)
+</td>
+<td style="text-align:center;">7.29 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">172k - 176k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (prx)
+</td>
+<td style="text-align:center;">7.29 - <b>7.30</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5690_Pro" title="FRITZ!Box 5690 Pro">FRITZ!Box 5690 Pro</a></b> (main)
+</td>
+<td style="text-align:center;">7.62 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">187k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.04 - <b>7.08</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">178k - 180k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">178k - 226k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">196k - 226k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6670_Cable" title="FRITZ!Box 6670 Cable">FRITZ!Box 6670 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">226k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">197k - 226k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6840_LTE" title="FRITZ!Box 6840 LTE">FRITZ!Box 6840 LTE</a></b> (main)
+</td>
+<td style="text-align:center;">6.36 - 6.88
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">172k - 248k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;">7.24 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">172k - 176k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b> (main)
+</td>
+<td style="text-align:center;">6.84 - <b>7.57</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">132k - 261k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b> (main)
+</td>
+<td style="text-align:center;">6.84 - <b>7.57</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">132k - 261k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b> (main)
+</td>
+<td style="text-align:center;">6.84 - <b>7.57</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">132k - 261k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7360_v2" title="FRITZ!Box Fon WLAN 7360 v2">FRITZ!Box Fon WLAN 7360 v2</a></b>
+</td>
+<td style="text-align:center;">6.36 - 6.88
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7362_SL" title="FRITZ!Box 7362 SL">FRITZ!Box 7362 SL</a></b> (main)
+</td>
+<td style="text-align:center;">6.36 - <b>7.18</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7412" title="FRITZ!Box 7412">FRITZ!Box 7412</a></b> (main)
+</td>
+<td style="text-align:center;">6.50 - 6.88
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7430" title="FRITZ!Box 7430">FRITZ!Box 7430</a></b> (main)
+</td>
+<td style="text-align:center;">6.36 - <b>7.31</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">174k - 181k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;">7.30 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">172k - 176k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">171k - 176k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (main)
+</td>
+<td style="text-align:center;">7.30 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">172k - 176k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">171k - 176k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;">7.20 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">116k - 190k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7560" title="FRITZ!Box 7560">FRITZ!Box 7560</a></b> (main)
+</td>
+<td style="text-align:center;">6.51 - <b>7.30</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">126k - 175k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7580" title="FRITZ!Box 7580">FRITZ!Box 7580</a></b> (main)
+</td>
+<td style="text-align:center;">6.53 - <b>7.30</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">129k - 175k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7581" title="FRITZ!Box 7581">FRITZ!Box 7581</a></b>
+</td>
+<td style="text-align:center;">6.54 - <b>7.18</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">93.5k - 123k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7582" title="FRITZ!Box 7582">FRITZ!Box 7582</a></b>
+</td>
+<td style="text-align:center;">6.83 - <b>7.18</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">96.7k - 123k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583" title="FRITZ!Box 7583">FRITZ!Box 7583</a></b> (main)
+</td>
+<td style="text-align:center;">7.01 - <b>7.59</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">134k - 261k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583_VDSL" title="FRITZ!Box 7583 VDSL">FRITZ!Box 7583 VDSL</a></b> (main)
+</td>
+<td style="text-align:center;">7.19 - <b>7.59</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">175k - 261k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b> (main)
+</td>
+<td style="text-align:center;">6.83 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">129k - 261k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b> (main)
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">175k - 261k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7690" title="FRITZ!Box 7690">FRITZ!Box 7690</a></b>
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">187k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Smart_Gateway" title="FRITZ!Smart Gateway">FRITZ!Smart Gateway</a></b>
+</td>
+<td style="text-align:center;">7.52 - <b>7.63</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">176k - 177k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_1200" title="FRITZ!Repeater 1200">FRITZ!Repeater 1200</a></b>
+</td>
+<td style="text-align:center;">7.11 - <b>7.29</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_1200_AX" title="FRITZ!Repeater 1200 AX">FRITZ!Repeater 1200 AX</a></b>
+</td>
+<td style="text-align:center;">7.30 - <b>7.31</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_3000" title="FRITZ!Repeater 3000">FRITZ!Repeater 3000</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_6000" title="FRITZ!Repeater 6000">FRITZ!Repeater 6000</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1260E" title="FRITZ!Powerline 1260E">FRITZ!Powerline 1260E</a></b>
+</td>
+<td style="text-align:center;">6.90 - <b>7.29</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1260" title="FRITZ!Powerline 1260">FRITZ!Powerline 1260</a></b>
+</td>
+<td style="text-align:center;">7.27 - <b>7.29</b>
+</td>
+<td>./kernel/drivers/usb/host
+</td>
+<td style="text-align:center;">
+</td></tr><tr><th scope="row" colspan="4">49 models use this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this module. Last update: 2024-11-10 07:48 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>XHCI_CheckControlWithTimeOut.isra.2</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>XHCI_FWDownLoad</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>XHCI_FWDownLoadCheck</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>XHCI_FWUnLoad</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>calculate_max_exit_latency</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>calculate_max_exit_latency.cold</b>
+</td></tr><tr><td style="text-align:center;">6.84 - <b>8.00</b>
+</td>
+<td><b>check_bulk2int</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>check_interval</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>check_interval.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>check_interval.isra.23</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>check_interval.isra.38</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>check_interval.isra.41</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>check_trb_math</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>cleanup_module</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>clear_bit</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>compliance_mode_recovery</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td><b>compliance_mode_recovery_timer_init</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>count_trbs</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>dbg_rsvd64</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>dbg_rsvd64.isra.3</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.85
+</td>
+<td><b>find_trb_seg</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>finish_td</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>finish_td.isra.35</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>finish_td.isra.36</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>finish_td.isra.38</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>finish_td.isra.39</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>8.00</b>
+</td>
+<td><b>giveback_first_trb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>giveback_first_trb.isra.0</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>giveback_first_trb.isra.21</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>giveback_first_trb.isra.22</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>giveback_first_trb.isra.29</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>giveback_first_trb.isra.31</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>giveback_first_trb.isra.33</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.83
+</td>
+<td><b>giveback_first_trb.isra.34</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>giveback_first_trb.isra.35</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>giveback_first_trb.isra.43</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>giveback_first_trb.isra.45</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>8.00</b>
+</td>
+<td><b>gpio_avm_usb30_power</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>gpio_avm_usb30_power.cold</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>gpio_avm_usb30_power.cold.57</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>gpio_avm_usb30_power.cold.58</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>handle_cmd_completion</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>handle_cmd_completion.cold</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.85
+</td>
+<td><b>handle_cmd_in_cmd_wait_list</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>handle_cmd_in_cmd_wait_list.isra.13</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>handle_cmd_in_cmd_wait_list.isra.14</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>handle_cmd_in_cmd_wait_list.isra.24</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.69
+</td>
+<td><b>handle_cmd_in_cmd_wait_list.isra.26</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>handle_cmd_in_cmd_wait_list.isra.27</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>handle_cmd_in_cmd_wait_list.isra.28</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>handle_port_status</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>handle_port_status.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>handle_port_status.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>handle_port_status.isra.37</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>handle_tx_event</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>handle_tx_event.cold</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.85
+</td>
+<td><b>handshake</b>
+</td></tr><tr><td style="text-align:center;">6.54
+</td>
+<td><b>handshake.isra.19</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>inc_deq</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>inc_deq.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>inc_deq.isra.21</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>inc_deq.isra.23</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>inc_deq.isra.5</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>inc_enq</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td><b>inc_enq.isra.19</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>inc_enq.isra.20</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>inc_td_cnt</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>init_module</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>last_trb</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>last_trb_on_last_seg</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>last_trb_on_last_seg.isra.10</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.69
+</td>
+<td><b>last_trb_on_last_seg.isra.22</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>last_trb_on_last_seg.isra.23</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>last_trb_on_last_seg.isra.9</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>next_trb</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>perf_trace_xhci_log_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>perf_trace_xhci_log_event</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>perf_trace_xhci_log_msg</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>prepare_ring</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>prepare_ring.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>prepare_transfer</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>prepare_transfer.isra.0</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>queue_command</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>queue_command.cold</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>queue_set_tr_deq</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>queue_trb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>queue_trb.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>ring_doorbell_for_active_rings</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>scratchpad_alloc</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>scratchpad_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>set_bit</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>sum_trb_lengths</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>sum_trb_lengths.isra.0</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>td_to_noop</b>
+</td></tr><tr><td style="text-align:center;"><b>7.90</b>
+</td>
+<td><b>td_to_noop.constprop.0</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>td_to_noop.isra.25</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>td_to_noop.isra.26</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_event_define_fields_xhci_log_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_event_define_fields_xhci_log_event</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_event_define_fields_xhci_log_msg</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_event_raw_event_xhci_log_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_event_raw_event_xhci_log_event</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_event_raw_event_xhci_log_msg</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_raw_output_xhci_log_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_raw_output_xhci_log_event</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>trace_raw_output_xhci_log_msg</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>trace_xhci_dbg_address</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>trace_xhci_dbg_cancel_urb</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>trace_xhci_dbg_context_change</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>trace_xhci_dbg_init</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>trace_xhci_dbg_quirks</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>trace_xhci_dbg_reset_ep</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>trace_xhci_dbg_ring_expansion</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>trb_in_td</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>trb_in_td.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_add_endpoint</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_add_endpoint.cold</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.21</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.14</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.23</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.39</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.24</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.25</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.5</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.6</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.7</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_add_ep_to_interval_table.isra.9</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_add_in_port</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_address_device</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_command</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_command_with_ctx</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_container_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_container_ctx.isra.2</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_alloc_container_ctx.isra.21</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_alloc_container_ctx.isra.25</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_alloc_container_ctx.isra.26</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_alloc_container_ctx.isra.30.part.31</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_alloc_container_ctx.isra.6</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_alloc_container_ctx.isra.7</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>xhci_alloc_container_ctx.part.4</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_dev.cold</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_erst</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_segments_for_ring</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_stream_info</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_streams</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_streams.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_tt_info</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_virt_device</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_alloc_virt_device.cold</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_bus_resume</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_bus_resume.cold</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_bus_suspend</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_calculate_u1_timeout</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_calculate_u1_timeout.isra.33</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>xhci_calculate_u1_timeout.isra.34</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xhci_calculate_u1_timeout.isra.35</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_calculate_u1_timeout.isra.36</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_calculate_u2_timeout</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_calculate_u2_timeout.isra.34</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>xhci_calculate_u2_timeout.isra.35</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xhci_calculate_u2_timeout.isra.36</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_calculate_u2_timeout.isra.37</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_call_host_update_timeout_for_endpoint.isra.29</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_call_host_update_timeout_for_endpoint.isra.30</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_cancel_cmd</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_change_max_exit_latency</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_check_args</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.18</b>
+</td>
+<td><b>xhci_check_args.constprop.5</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_check_args.isra.1.part.2</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_check_args.isra.17</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_check_bandwidth</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_check_bandwidth.cold</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.18</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.19</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.4</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.48</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.49</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.50</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.6</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.7</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>xhci_check_bw_drop_ep_streams.part.8</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_check_trb_in_td_math</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>xhci_check_trb_in_td_math.isra.14</b>
+</td></tr><tr><td style="text-align:center;">6.54
+</td>
+<td><b>xhci_check_trb_in_td_math.isra.16</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.85
+</td>
+<td><b>xhci_check_trb_in_td_math.isra.17</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_check_trb_in_td_math.isra.26</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_check_trb_in_td_math.isra.27</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_check_trb_in_td_math.isra.29</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_check_usb2_port_capability</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_cleanup_command_queue</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_cleanup_halted_endpoint</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_cleanup_halted_endpoint.isra.25</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>7.15</b>
+</td>
+<td><b>xhci_cleanup_halted_endpoint.isra.26</b>
+</td></tr><tr><td style="text-align:center;">6.69
+</td>
+<td><b>xhci_cleanup_halted_endpoint.isra.37</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>xhci_cleanup_halted_endpoint.isra.38</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_cleanup_msix</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_cleanup_stalled_ring</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_clear_endpoint_bw_info</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_clear_hub_tt_buffer.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_clear_tt_buffer_complete</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_complete_cmd_in_cmd_wait_list</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_compliance_mode_recovery_timer_quirk_check</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_configure_endpoint</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_configure_endpoint.cold</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_context_open</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_copy_ep0_dequeue_into_input_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_count_num_dropped_endpoints.isra.0</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_count_num_new_endpoints</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.10</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.27</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.28</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.29</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.30</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.31</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.32</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_count_num_new_endpoints.isra.9</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_create_rhub_port_array</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_dbg_cmd_ptrs</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_dbg_ctx</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_dbg_ep_rings</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_dbg_erst</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_dbg_regs</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_dbg_ring_ptrs</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_dbg_trace</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_debug_ring</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_debug_segment</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_debug_trb</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_create_endpoint</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_create_ring_dir</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_create_ring_dir.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_create_root</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_create_slot</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_create_stream_files</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_exit</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_extcap_regset</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_init</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_regset</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_remove_endpoint</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_remove_root</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_debugfs_remove_slot</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_del_comp_mod_timer</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_device_name_show</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_disable_hub_port_wake</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_disable_slot</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_disable_slot.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_disable_usb3_lpm_timeout</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_discover_or_reset_device</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_discover_or_reset_device.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_discover_or_reset_device.part.0.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_dma_to_transfer_ring</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_drop_endpoint</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_drop_endpoint.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_drop_ep_from_interval_table</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_drop_ep_from_interval_table.isra.0</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_enable_device</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_enable_usb3_lpm_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_enable_usb3_lpm_timeout.cold</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_endpoint_context_show</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_endpoint_copy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_endpoint_disable</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_endpoint_init</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_endpoint_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_endpoint_reset.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_endpoint_zero</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ext_cap_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_ext_cap_init.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_find_new_dequeue_state</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_find_next_enqueue</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_find_raw_port_number</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_find_slot_id_by_port</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_free_command</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>8.00</b>
+</td>
+<td><b>xhci_free_container_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_free_container_ctx.isra.11.part.12</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_free_container_ctx.isra.19</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_free_container_ctx.isra.21</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>7.14</b>
+</td>
+<td><b>xhci_free_container_ctx.isra.22</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_free_container_ctx.isra.24.part.25</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_free_container_ctx.isra.3</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_free_container_ctx.isra.4</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_free_container_ctx.isra.7.part.8</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_free_container_ctx.part.0</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_free_dev</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_free_device_endpoint_resources</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_free_endpoint_ring</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_free_erst</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_free_host_resources</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td><b>xhci_free_irq</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_free_or_cache_endpoint_ring</b>
+</td></tr><tr><td style="text-align:center;">6.54
+</td>
+<td><b>xhci_free_segments_for_ring</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_free_stream_ctx</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_free_stream_info</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_free_stream_info.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_free_stream_info.part.19</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_free_stream_info.part.20</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>xhci_free_stream_info.part.36</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_free_stream_info.part.37</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_free_streams</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_free_streams.cold</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_free_tt_info</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_free_tt_info.isra.0</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_free_tt_info.isra.17</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_free_tt_info.isra.2</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_free_tt_info.isra.20</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_free_tt_info.isra.22</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_free_tt_info.isra.23</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_free_tt_info.isra.26</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_free_tt_info.isra.5</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td><b>xhci_free_tt_info.isra.9</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.85
+</td>
+<td><b>xhci_free_tt_info.part.15</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_free_virt_device</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>xhci_free_virt_device.part.15</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>xhci_free_virt_device.part.2</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_free_virt_device.part.28</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.14</b>
+</td>
+<td><b>xhci_free_virt_device.part.30</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_free_virt_devices_depth_first</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_gen_setup</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_gen_setup.cold</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.85
+</td>
+<td><b>xhci_get_block_size</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_get_endpoint_address</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_endpoint_flag</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_endpoint_flag_from_index</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_endpoint_index</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.0</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.13</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.17</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.18</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.3</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.39</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.47</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.48</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_get_endpoint_index.part.49</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_ep_ctx</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_frame</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_input_control_ctx</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.85
+</td>
+<td><b>xhci_get_largest_overhead</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td><b>xhci_get_port_status</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_get_ports</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_get_resuming_ports</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_get_rhub</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_slot_ctx</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_slot_state</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_get_ss_bw_consumed</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_get_timeout_no_hub_lpm</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_get_timeout_no_hub_lpm.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_get_virt_ep</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_get_virt_ep.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_giveback_invalidated_tds</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_giveback_urb_in_irq</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.0</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.12</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.13</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.16</b>
+</td></tr><tr><td style="text-align:center;">6.54
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.18</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.85
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.19</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.23</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.69
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.25</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.26</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.27</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.34</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_giveback_urb_in_irq.isra.37</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_halt</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_halt.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_handle_cmd_set_deq.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_handle_cmd_set_deq.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_handle_cmd_stop_ep</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_handle_command_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_handle_command_timeout.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_handle_halted_endpoint.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_handle_halted_endpoint.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_handle_stopped_cmd_ring</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_handshake</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_hc_died</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_hc_died.cold</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_hc_died.part.0</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_hcd_cleanup</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_hcd_fini</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_hcd_init</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_hub_control</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_hub_control.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_hub_status_data</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_init</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_init_driver</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_initialize_ring_info</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td><b>xhci_intel_phy_mux_switch</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_intel_phy_mux_switch.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_intel_phy_mux_switch.cold.3</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td><b>xhci_intel_phy_vbus_valid</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_intel_unregister_pdev</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td><b>xhci_intel_vendor_cap_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_invalidate_cancelled_tds</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_invalidate_cancelled_tds.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_irq</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_irq.cold</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_is_async_ep</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_is_vendor_info_code</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_kill_ring_urbs</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_last_valid_endpoint</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_link_segments</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_link_segments.isra.12.part.13</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_link_segments.isra.13.part.14</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_link_segments.isra.5.part.6</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_link_segments.isra.7.part.8</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_link_segments.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_map_urb_for_dma</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_mem_cleanup</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_mem_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_mem_init.cold</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_microframes_to_exponent</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>xhci_microframes_to_exponent.isra.0</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>xhci_microframes_to_exponent.isra.10</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_microframes_to_exponent.isra.11</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.85
+</td>
+<td><b>xhci_microframes_to_exponent.isra.13</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.14</b>
+</td>
+<td><b>xhci_microframes_to_exponent.isra.24</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_microframes_to_exponent.isra.28</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>xhci_mod_cmd_timer</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.14</b>
+</td>
+<td><b>xhci_mod_cmd_timer.constprop.6</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_move_dequeue_past_td</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_move_dequeue_past_td.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_msi_irq</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_parse_exponent_interval</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.11</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.85
+</td>
+<td><b>xhci_parse_exponent_interval.isra.14</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.16</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.17</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_parse_exponent_interval.isra.25</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.27</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.28</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.34</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_parse_exponent_interval.isra.35</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_pci_probe</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_pci_quirks</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_pci_remove</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>7.13</b>
+</td>
+<td><b>xhci_pci_resume</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_pci_setup</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>7.13</b>
+</td>
+<td><b>xhci_pci_suspend</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_pending_portevent</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_plat_probe</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_plat_quirks</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_plat_remove</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_plat_resume</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_plat_setup</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_plat_suspend</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_pme_quirk</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_port_open</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_port_state_to_neutral</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_port_write</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_portsc_show</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_print_ir_set</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_print_registers</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_print_run_regs</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_print_trb_offsets</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_address_device</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_bulk_tx</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_bulk_tx.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_configure_endpoint</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_ctrl_tx</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_evaluate_context</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_intr_tx</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_isoc_tx</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_isoc_tx.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_isoc_tx_prepare</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_new_dequeue_state</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_reset_device</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_reset_ep</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_slot_control</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_stop_endpoint</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_queue_vendor_command</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_quiesce</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_register_pci</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_register_plat</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>xhci_reinit_cached_ring</b>
+</td></tr><tr><td style="text-align:center;">6.83 - <b>7.15</b>
+</td>
+<td><b>xhci_reinit_cached_ring.constprop.16</b>
+</td></tr><tr><td style="text-align:center;">6.83 - 6.85
+</td>
+<td><b>xhci_reinit_cached_ring.constprop.20</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.18</b>
+</td>
+<td><b>xhci_reinit_cached_ring.constprop.3</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.14</b>
+</td>
+<td><b>xhci_reinit_cached_ring.constprop.4</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_remove_segment_mapping</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_remove_segment_mapping.isra.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_remove_segment_mapping.isra.19</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_remove_segment_mapping.isra.21</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_remove_segment_mapping.isra.3</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_remove_segment_mapping.isra.7</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>xhci_requires_manual_halt_cleanup</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_reserve_bandwidth</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_reserve_bandwidth.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_reset.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_reset_bandwidth</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_resume</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_resume.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_alloc</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.19</b>
+</td>
+<td><b>xhci_ring_alloc.constprop.17</b>
+</td></tr><tr><td style="text-align:center;">6.54
+</td>
+<td><b>xhci_ring_alloc.constprop.20</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.85
+</td>
+<td><b>xhci_ring_alloc.constprop.21</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_ring_alloc.constprop.29</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_ring_alloc.constprop.30</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.14</b>
+</td>
+<td><b>xhci_ring_alloc.constprop.32</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.18</b>
+</td>
+<td><b>xhci_ring_alloc.constprop.4</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.14</b>
+</td>
+<td><b>xhci_ring_alloc.constprop.5</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_cmd_db</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_cmd_db.part.0</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_ring_cmd_db.part.19</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_ring_cmd_db.part.20</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_cmd_db.part.26</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_ring_cmd_db.part.31</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.69
+</td>
+<td><b>xhci_ring_cmd_db.part.32</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>xhci_ring_cmd_db.part.33</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>xhci_ring_cmd_db.part.4</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_ring_cmd_db.part.40</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_ring_cmd_db.part.42</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_cycle_show</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_dequeue_show</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_device</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_doorbell_for_active_rings</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_dump_segment</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_dump_segment.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_enqueue_show</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_ep_doorbell</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_expansion</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_free</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_open</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_ring_trb_show</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_run</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>8.00</b>
+</td>
+<td><b>xhci_segment_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_segment_alloc.isra.10</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_segment_alloc.isra.20</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_segment_alloc.isra.23</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_segment_alloc.isra.24</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_segment_alloc.isra.25</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_segment_alloc.isra.29</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_segment_alloc.isra.4</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_segment_alloc.isra.5</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_segment_alloc.isra.6</b>
+</td></tr><tr><td style="text-align:center;">6.69 - <b>8.00</b>
+</td>
+<td><b>xhci_segment_free</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_segment_free.isra.18</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_segment_free.isra.2</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_segment_free.isra.20</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>7.14</b>
+</td>
+<td><b>xhci_segment_free.isra.21</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>xhci_segment_free.isra.23</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_segment_free.isra.3</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_segment_free.isra.5</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_segment_free.isra.9</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_set_cmd_ring_deq</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_set_link_state</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_set_port_power</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.85
+</td>
+<td><b>xhci_set_remote_wake_mask</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_set_usb2_hardware_lpm</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_addressable_virt_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_addressable_virt_dev.cold</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_device</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_device.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_input_ctx_for_config_ep</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_input_ctx_for_config_ep.isra.22</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_setup_input_ctx_for_config_ep.isra.23</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_setup_input_ctx_for_config_ep.isra.41</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td><b>xhci_setup_input_ctx_for_config_ep.isra.52</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xhci_setup_input_ctx_for_config_ep.isra.53</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_setup_input_ctx_for_config_ep.isra.54</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_no_streams_ep_input_ctx</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_port_arrays</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_port_arrays.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_setup_streams_ep_input_ctx</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_shutdown</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_slot_context_show</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_slot_copy</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_start</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_start.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_stop</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_stop.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>xhci_stop.cold.56</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>xhci_stop.cold.57</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>xhci_stop.cold.59</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_stop.cold.60</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td><b>xhci_stop_device</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_stop_device.cold</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.90</b>
+</td>
+<td><b>xhci_stop_device.constprop.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.90</b>
+</td>
+<td><b>xhci_stop_device.constprop.0.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_stop_device.constprop.10</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_stop_device.constprop.12</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.93
+</td>
+<td><b>xhci_stop_device.constprop.14</b>
+</td></tr><tr><td style="text-align:center;">6.51 - 6.93
+</td>
+<td><b>xhci_stop_device.constprop.4</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.19</b>
+</td>
+<td><b>xhci_stop_device.constprop.5</b>
+</td></tr><tr><td style="text-align:center;">6.54 - 6.85
+</td>
+<td><b>xhci_stop_device.constprop.6</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_stop_device.constprop.7</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_stop_endpoint_command_watchdog</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_stop_endpoint_command_watchdog.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_stream_context_array_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_stream_context_array_show</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_stream_id_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_stream_id_show</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_stream_id_to_ring</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_stream_id_write</b>
+</td></tr><tr><td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td><b>xhci_suspend</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_suspend.cold</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_td_cleanup</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_td_cleanup.cold</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_td_remainder</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_td_remainder.isra.11</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_td_remainder.isra.12</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>xhci_td_remainder.part.0</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_test_and_clear_bit</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_test_trb_in_td</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_test_trb_in_td.cold</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.51</b>
+</td>
+<td><b>xhci_test_trb_in_td.isra.13</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_trb_virt_to_dma</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_trb_virt_to_dma.part.28</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>xhci_trb_virt_to_dma.part.3</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>xhci_trb_virt_to_dma.part.39</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_triad_to_transfer_ring</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_try_enable_msi</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_try_enable_msi.cold</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td><b>xhci_unmap_td_bounce_buffer</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_unmap_td_bounce_buffer.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_unmap_td_bounce_buffer.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_unmap_urb_for_dma</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>7.51</b>
+</td>
+<td><b>xhci_unregister_pci</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_unregister_plat</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_update_bw_info</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_update_device</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_update_erst_dequeue</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_update_erst_dequeue.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_update_hub_device</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_update_hub_device.cold</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_update_stream_segment_mapping</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_update_stream_segment_mapping.part.0</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_update_tt_active_eps</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_urb_dequeue</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_urb_dequeue.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_urb_enqueue</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_urb_enqueue.cold</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_urb_free_priv</b>
+</td></tr><tr><td style="text-align:center;">6.35 - <b>8.00</b>
+</td>
+<td><b>xhci_urb_to_transfer_ring</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.69
+</td>
+<td><b>xhci_v1_0_td_remainder.isra.17.part.18</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>xhci_v1_0_td_remainder.isra.18.part.19</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_v1_0_td_remainder.isra.19</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_v1_0_td_remainder.isra.4.part.5</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_v1_0_td_remainder.isra.5.part.6</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td><b>xhci_vbus_work_func</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_vbus_work_func.cold</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>xhci_vbus_work_func.cold.58</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_vbus_work_func.cold.59</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_virt_ep_to_ring</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_virt_ep_to_ring.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_zero_64b_regs</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_zero_64b_regs.cold</b>
+</td></tr><tr><td style="text-align:center;">6.54 - <b>8.00</b>
+</td>
+<td><b>xhci_zero_in_ctx</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.10</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.11</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.12</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.13</b>
+</td></tr><tr><td style="text-align:center;">6.35 - 6.69
+</td>
+<td><b>xhci_zero_in_ctx.isra.27</b>
+</td></tr><tr><td style="text-align:center;">6.69 - 6.93
+</td>
+<td><b>xhci_zero_in_ctx.isra.28</b>
+</td></tr><tr><td style="text-align:center;">6.52 - 6.83
+</td>
+<td><b>xhci_zero_in_ctx.isra.32</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.35</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.41</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.42</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>xhci_zero_in_ctx.isra.43</b>
+</td></tr><tr><th scope="row" colspan="2">663 symbols for this module
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="xhci-hcd.ko#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:xhci-hcd.ko" title="Property:xhci-hcd.ko">Property:xhci-hcd.ko</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:xhci-hcd.ko&amp;oldid=146319">https://boxmatrix.info/w/index.php?title=Property:xhci-hcd.ko&amp;oldid=146319</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:GPL-Browsers&amp;action=edit&amp;redlink=1" class="new" title="Category:GPL-Browsers (page does not exist)">GPL-Browsers</a></li><li><a href="/w/index.php?title=Category:Kernel-Modules&amp;action=edit&amp;redlink=1" class="new" title="Category:Kernel-Modules (page does not exist)">Kernel-Modules</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:xhci-hcd.ko">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:xhci-hcd.ko&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:xhci-hcd.ko&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:xhci-hcd.ko&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Axhci-hcd.ko" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:xhci-hcd.ko" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:xhci-hcd.ko" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:xhci-hcd.ko&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:xhci-hcd.ko&amp;oldid=146319" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:xhci-hcd.ko&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:xhci-2Dhcd.ko" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="/wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="/wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="/wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 10 March 2023, at 00:54.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.002},"limitreport":{"cputime":"0.673","walltime":"0.766","ppvisitednodes":{"value":12246,"limit":1000000},"ppgeneratednodes":{"value":18504,"limit":1000000},"postexpandincludesize":{"value":444004,"limit":4194304},"templateargumentsize":{"value":125664,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1477,"limit":5000000},"timingprofile":["100.00%  505.689      1 -total","100.00%  505.689      1 Template:KernelModule"," 99.72%  504.273      1 Template:Command"," 36.86%  186.405    663 Template:command_symbol"," 18.82%   95.178      1 Template:gplbrowser","  7.78%   39.357     49 Template:command_model","  6.49%   32.833     34 Template:gpl_module","  2.34%   11.838      1 Template:parameters","  1.61%    8.156      5 Template:updated","  1.22%    6.174      1 Template:Navi"]},"cachereport":{"timestamp":"20241111020911","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":2222});});</script></body></html>

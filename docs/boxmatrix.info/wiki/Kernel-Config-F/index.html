@@ -1,0 +1,2561 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Kernel-Config-F - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Kernel-Config-F","wgTitle":"Kernel-Config-F","wgCurRevisionId":159151,"wgRevisionId":159151,"wgArticleId":81774,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Kernel-Config-F","wgRelevantArticleId":81774,"wgRequestId":"aO7QCcOtvC2uqLM8t1WZywAAABg","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.cite.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1e756bl",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.cite.a11y","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.cite.styles%7Cmediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Kernel-Config-F" href="../../w/index.php?title=Special:ExportRDF/Kernel-Config-F&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Kernel-Config-F rootpage-Kernel-Config-F skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Kernel-Config-F</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Environment" title="Environment">Environment</a> &gt;&gt; Kernel-Config-F</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__qc9310b36f406/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q3872d3465714/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q99e53e9c4c40/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q0a3e21c2f73a/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qe5c5e302a960/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q48dcfaf3a0bd/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><b><a href="../../wiki/Environment" title="Environment">Environment</a></b>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Bootloader-Environment" title="Bootloader-Environment">Bootloader-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Bootloader-Brandings" title="Bootloader-Brandings">Brandings</a>
+</td>
+<td align="left"><a href="../../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Environment" title="Linux-Environment">Linux-Env</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Environment" title="AVM-Environment">AVM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Config-Environment" title="Config-Environment">Config-Env</a>
+</td>
+<td align="left"><a href="../../wiki/CGI-Environment" title="CGI-Environment">CGI-Env</a>
+</td>
+<td align="left"><a href="../../wiki/WebCM-Environment" title="WebCM-Environment">WebCM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Cfg</a>
+</td>
+<td align="right"><a href="../../wiki/Environment-Research" title="Environment-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Similar to the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which stores compile options to build <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> the Kernel-Config stores compile options to build the respective Kernel. Unlike the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which is accessible as shell variables there is no direct way to access the Kernel-Config. However, there's a nice mechanism called <code>IKCONFIG</code> (Included Kernel-Config, <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a>)<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> which permits to embed the compressed Kernel-Config in the kernel binary. <code>IKCONFIG</code> can be located in the decompressed kernel binary by its signatures and can be accessed from the running kernel at <code>/proc/<a href="../../wiki/config.gz" class="mw-redirect" title="config.gz">config.gz</a></code>, if <a href="../../wiki/CONFIG_IKCONFIG_PROC" class="mw-redirect" title="CONFIG IKCONFIG PROC">CONFIG_IKCONFIG_PROC</a> is enabled. Unfortunately AVM only uses this feature for nearly 40 models. Thanks! Enough to create this section, but not representing all current <a href="../../wiki/Box-Models" title="Box-Models">Box-Models</a>.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Config">Kernel-Config</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:Kernel-Config-Char&amp;action=edit&amp;section=T-1" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><b><big><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Config</a> variables starting with 'CONFIG_F'</big></b>
+</p>
+<p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a class="mw-selflink selflink">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a href="../../wiki/Kernel-Config-L" title="Kernel-Config-L">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a href="../../wiki/Kernel-Config-Q" title="Kernel-Config-Q">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a href="../../wiki/Kernel-Config-V" title="Kernel-Config-V">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a href="../../wiki/Kernel-Config-X" title="Kernel-Config-X">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p>
+<p><b>Dear AVM:</b> Please activate <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a> for all kernels and <a href="../../wiki/modules.builtin" class="mw-redirect" title="modules.builtin">modules.builtin</a> (ascii) in rootfs to help developers. Thanks!</p>
+<p>Daily updated index of all kernel config variables found scanning <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> . Last update: 2025-05-26 04:04 GMT.<br>
+The label <code>(kerncfg)</code> in the <code>Variable</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective variable. Click the column header to sort by this number.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Variable
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Value
+</th>
+<th>Description
+</th>
+<th>Kernel
+</th>
+<th>Origin
+</th></tr><tr><td><span id="F"></span><b><a href="../../wiki/Property:CONFIG_FAIR_GROUP_SCHED" title="Property:CONFIG FAIR GROUP SCHED">CONFIG_FAIR_GROUP_SCHED</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Group scheduling for SCHED_OTHER
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FANOTIFY" title="Property:CONFIG FANOTIFY">CONFIG_FANOTIFY</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Filesystem wide access notification (<a href="../../wiki/fanotify.ko" class="mw-redirect" title="fanotify.ko">fanotify.ko</a>, <a href="../../wiki/fanotify_user.ko" class="mw-redirect" title="fanotify user.ko">fanotify_user.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FAT_DEFAULT_CODEPAGE" title="Property:CONFIG FAT DEFAULT CODEPAGE">CONFIG_FAT_DEFAULT_CODEPAGE</a></b>
+</td>
+<td style="text-align:center;">61
+</td>
+<td style="text-align:center;">4.74 - <b>8.00</b>
+</td>
+<td style="text-align:center;">437
+</td>
+<td>Default codepage for FAT
+</td>
+<td>2.6.13.1 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FAT_DEFAULT_IOCHARSET" title="Property:CONFIG FAT DEFAULT IOCHARSET">CONFIG_FAT_DEFAULT_IOCHARSET</a></b>
+</td>
+<td style="text-align:center;">58
+</td>
+<td style="text-align:center;">4.74 - <b>8.00</b>
+</td>
+<td style="text-align:center;">'iso8859-1'
+</td>
+<td>Default iocharset for FAT
+</td>
+<td>2.6.13.1 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FAT_FS" title="Property:CONFIG FAT FS">CONFIG_FAT_FS</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">3.65 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, n, y
+</td>
+<td>DOS FAT filesystem support (<a href="../../wiki/fat.ko" class="mw-redirect" title="fat.ko">fat.ko</a>)
+</td>
+<td>2.6.13.1 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB" title="Property:CONFIG FB">CONFIG_FB</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">4.99 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for frame buffer devices (<a href="../../wiki/fb.ko" class="mw-redirect" title="fb.ko">fb.ko</a>, <a href="../../wiki/fbcmap.ko" class="mw-redirect" title="fbcmap.ko">fbcmap.ko</a>, <a href="../../wiki/fbcon.ko" class="mw-redirect" title="fbcon.ko">fbcon.ko</a>, <a href="../../wiki/fbdev.ko" class="mw-redirect" title="fbdev.ko">fbdev.ko</a>, <a href="../../wiki/fbmem.ko" class="mw-redirect" title="fbmem.ko">fbmem.ko</a>, <a href="../../wiki/fonts.ko" class="mw-redirect" title="fonts.ko">fonts.ko</a>, <a href="../../wiki/modedb.ko" class="mw-redirect" title="modedb.ko">modedb.ko</a>)
+</td>
+<td>2.6.19.2 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_BACKLIGHT" title="Property:CONFIG FB BACKLIGHT">CONFIG_FB_BACKLIGHT</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.52
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Framebuffer backlight support (<a href="../../wiki/msm_fb_bl.ko" class="mw-redirect" title="msm fb bl.ko">msm_fb_bl.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_CFB_COPYAREA" title="Property:CONFIG FB CFB COPYAREA">CONFIG_FB_CFB_COPYAREA</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Generic software accelerated copyarea support (<a href="../../wiki/cfbcopyarea.ko" class="mw-redirect" title="cfbcopyarea.ko">cfbcopyarea.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_CFB_FILLRECT" title="Property:CONFIG FB CFB FILLRECT">CONFIG_FB_CFB_FILLRECT</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Generic software accelerated fill rectangle support (<a href="../../wiki/cfbfillrect.ko" class="mw-redirect" title="cfbfillrect.ko">cfbfillrect.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_CFB_IMAGEBLIT" title="Property:CONFIG FB CFB IMAGEBLIT">CONFIG_FB_CFB_IMAGEBLIT</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Generic software accelerated imaging drawing support (<a href="../../wiki/cfbimgblt.ko" class="mw-redirect" title="cfbimgblt.ko">cfbimgblt.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_CMDLINE" title="Property:CONFIG FB CMDLINE">CONFIG_FB_CMDLINE</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Video setup - process command line options (<a href="../../wiki/fb_cmdline.ko" class="mw-redirect" title="fb cmdline.ko">fb_cmdline.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_DAVINCI" title="Property:CONFIG FB DAVINCI">CONFIG_FB_DAVINCI</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">4.99
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Davinci Framebuffer support (<a href="../../wiki/cfbcopyarea.ko" class="mw-redirect" title="cfbcopyarea.ko">cfbcopyarea.ko</a>, <a href="../../wiki/cfbfillrect.ko" class="mw-redirect" title="cfbfillrect.ko">cfbfillrect.ko</a>, <a href="../../wiki/cfbimgblt.ko" class="mw-redirect" title="cfbimgblt.ko">cfbimgblt.ko</a>, <a href="../../wiki/davincifb.ko" class="mw-redirect" title="davincifb.ko">davincifb.ko</a>, <a href="../../wiki/gc.ko" class="mw-redirect" title="gc.ko">gc.ko</a>, <a href="../../wiki/gdevice.ko" class="mw-redirect" title="gdevice.ko">gdevice.ko</a>, <a href="../../wiki/gfbdev.ko" class="mw-redirect" title="gfbdev.ko">gfbdev.ko</a>, <a href="../../wiki/gfont.ko" class="mw-redirect" title="gfont.ko">gfont.ko</a>, <a href="../../wiki/gutils.ko" class="mw-redirect" title="gutils.ko">gutils.ko</a>, <a href="../../wiki/progbar.ko" class="mw-redirect" title="progbar.ko">progbar.ko</a>)
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_DEFERRED_IO" title="Property:CONFIG FB DEFERRED IO">CONFIG_FB_DEFERRED_IO</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Framebuffer deferred IO support (<a href="../../wiki/fb.ko" class="mw-redirect" title="fb.ko">fb.ko</a>, <a href="../../wiki/fb_defio.ko" class="mw-redirect" title="fb defio.ko">fb_defio.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_MSM" title="Property:CONFIG FB MSM">CONFIG_FB_MSM</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.52
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MSM Framebuffer support
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_MSM_BACKLIGHT" title="Property:CONFIG FB MSM BACKLIGHT">CONFIG_FB_MSM_BACKLIGHT</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.52
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MSM Framebuffer backlight support
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_MSM_MDSS_COMMON" title="Property:CONFIG FB MSM MDSS COMMON">CONFIG_FB_MSM_MDSS_COMMON</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.52
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MSM MDSS frame buffer driver
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_MSM_QPIC" title="Property:CONFIG FB MSM QPIC">CONFIG_FB_MSM_QPIC</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.52
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MSM QPIC Framebuffer support (<a href="../../wiki/mdss-qpic.ko" class="mw-redirect" title="mdss-qpic.ko">mdss-qpic.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_MSM_QPIC_ER_SSD1963_PANEL" title="Property:CONFIG FB MSM QPIC ER SSD1963 PANEL">CONFIG_FB_MSM_QPIC_ER_SSD1963_PANEL</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.52
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Support for SSD1963 TFT LCD Display
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_NOTIFY" title="Property:CONFIG FB NOTIFY">CONFIG_FB_NOTIFY</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>[Frame buffer Devices] (<a href="../../wiki/fb_notify.ko" class="mw-redirect" title="fb notify.ko">fb_notify.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_QCOM_QPIC" title="Property:CONFIG FB QCOM QPIC">CONFIG_FB_QCOM_QPIC</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QPIC Framebuffer support (<a href="../../wiki/mdss-qpic.ko" class="mw-redirect" title="mdss-qpic.ko">mdss-qpic.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_QCOM_QPIC_ER_SSD1963_PANEL" title="Property:CONFIG FB QCOM QPIC ER SSD1963 PANEL">CONFIG_FB_QCOM_QPIC_ER_SSD1963_PANEL</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qpic MIPI ER ssd1963 Panel (<a href="../../wiki/qpic_panel_er_ssd1963.ko" class="mw-redirect" title="qpic panel er ssd1963.ko">qpic_panel_er_ssd1963.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_QTI_QPIC" title="Property:CONFIG FB QTI QPIC">CONFIG_FB_QTI_QPIC</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QPIC Framebuffer support (<a href="../../wiki/mdss-qpic.ko" class="mw-redirect" title="mdss-qpic.ko">mdss-qpic.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_QTI_QPIC_ER_SSD1963_PANEL" title="Property:CONFIG FB QTI QPIC ER SSD1963 PANEL">CONFIG_FB_QTI_QPIC_ER_SSD1963_PANEL</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Qpic MIPI ER ssd1963 Panel (<a href="../../wiki/qpic_panel_er_ssd1963.ko" class="mw-redirect" title="qpic panel er ssd1963.ko">qpic_panel_er_ssd1963.ko</a>)
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FB_SYS_FOPS" title="Property:CONFIG FB SYS FOPS">CONFIG_FB_SYS_FOPS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Generic file read (fb in system RAM) support (<a href="../../wiki/fb_sys_fops.ko" class="mw-redirect" title="fb sys fops.ko">fb_sys_fops.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FCCLASSIC_BLK" title="Property:CONFIG FCCLASSIC BLK">CONFIG_FCCLASSIC_BLK</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">3.23 - 3.87
+</td>
+<td style="text-align:center;">m
+</td>
+<td>AVM ISDN TE driver (hardware interfacing part)
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FCCLASSIC_DTMF" title="Property:CONFIG FCCLASSIC DTMF">CONFIG_FCCLASSIC_DTMF</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">3.23 - 3.87
+</td>
+<td style="text-align:center;">y
+</td>
+<td>AVM ISDN TE driver with DTMF support
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FCCLASSIC_E1" title="Property:CONFIG FCCLASSIC E1">CONFIG_FCCLASSIC_E1</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">3.23 - 3.87
+</td>
+<td style="text-align:center;">m
+</td>
+<td>AVM ISDN TE driver (layer 1 part)
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FCCLASSIC_FRITZX" title="Property:CONFIG FCCLASSIC FRITZX">CONFIG_FCCLASSIC_FRITZX</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">3.23 - 3.87
+</td>
+<td style="text-align:center;">y
+</td>
+<td>AVM ISDN TE driver with FRITZX controller support
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FCCLASSIC_ISDN_AB" title="Property:CONFIG FCCLASSIC ISDN AB">CONFIG_FCCLASSIC_ISDN_AB</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">3.23 - 3.87
+</td>
+<td style="text-align:center;">m
+</td>
+<td>AVM ISDN TE driver (telephony part)
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FCCLASSIC_STACK" title="Property:CONFIG FCCLASSIC STACK">CONFIG_FCCLASSIC_STACK</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">3.23 - 3.87
+</td>
+<td style="text-align:center;">m
+</td>
+<td>AVM ISDN TE driver (protocol stack)
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FCCLASSIC_VCTRLS" title="Property:CONFIG FCCLASSIC VCTRLS">CONFIG_FCCLASSIC_VCTRLS</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">3.23 - 3.87
+</td>
+<td style="text-align:center;">y
+</td>
+<td>AVM ISDN TE driver virtual controller support
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FCCLASSIC_VCTRLS_NUMBER" title="Property:CONFIG FCCLASSIC VCTRLS NUMBER">CONFIG_FCCLASSIC_VCTRLS_NUMBER</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">3.23 - 3.87
+</td>
+<td style="text-align:center;">4
+</td>
+<td>AVM ISDN TE driver, number of virtual controllers
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FHANDLE" title="Property:CONFIG FHANDLE">CONFIG_FHANDLE</a></b>
+</td>
+<td style="text-align:center;">19
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>open by fhandle syscalls (<a href="../../wiki/fhandle.ko" class="mw-redirect" title="fhandle.ko">fhandle.ko</a>)
+</td>
+<td>3.12.14 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIBER_DETECT_SD" title="Property:CONFIG FIBER DETECT SD">CONFIG_FIBER_DETECT_SD</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>SD
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIBER_FEATURE" title="Property:CONFIG FIBER FEATURE">CONFIG_FIBER_FEATURE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support RTK FIBER
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIBER_MODULE_LOSS" title="Property:CONFIG FIBER MODULE LOSS">CONFIG_FIBER_MODULE_LOSS</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Loss
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIBER_SPEED_AUTO" title="Property:CONFIG FIBER SPEED AUTO">CONFIG_FIBER_SPEED_AUTO</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Auto 100M/1G
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIB_RULES" title="Property:CONFIG FIB RULES">CONFIG_FIB_RULES</a></b>
+</td>
+<td style="text-align:center;">41
+</td>
+<td style="text-align:center;">5.25 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>IPv4 Forwarding Information Base: policy rules support (<a href="../../wiki/fib_rules.ko" class="mw-redirect" title="fib rules.ko">fib_rules.ko</a>)
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FILE_LOCKING" title="Property:CONFIG FILE LOCKING">CONFIG_FILE_LOCKING</a></b>
+</td>
+<td style="text-align:center;">58
+</td>
+<td style="text-align:center;">5.05 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable POSIX file locking API (<a href="../../wiki/locks.ko" class="mw-redirect" title="locks.ko">locks.ko</a>)
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FILTER" title="Property:CONFIG FILTER">CONFIG_FILTER</a></b>
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">3.23 - 4.01
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Kernel level socket filtering support (<a href="../../wiki/filter.ko" class="mw-redirect" title="filter.ko">filter.ko</a>)
+</td>
+<td>2.4.17
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIRMWARE_EDID" title="Property:CONFIG FIRMWARE EDID">CONFIG_FIRMWARE_EDID</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">4.76 - 4.87
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable firmware EDID
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIRMWARE_IN_KERNEL" title="Property:CONFIG FIRMWARE IN KERNEL">CONFIG_FIRMWARE_IN_KERNEL</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">5.25 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Include in-kernel firmware blobs in kernel binary
+</td>
+<td>2.6.28.8 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIRMWARE_MEMMAP" title="Property:CONFIG FIRMWARE MEMMAP">CONFIG_FIRMWARE_MEMMAP</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Add firmware-provided memory map to sysfs (<a href="../../wiki/memmap.ko" class="mw-redirect" title="memmap.ko">memmap.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIXED_PHY" title="Property:CONFIG FIXED PHY">CONFIG_FIXED_PHY</a></b>
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MDIO Bus/PHY emulation with fixed speed/link PHYs (<a href="../../wiki/fixed.ko" class="mw-redirect" title="fixed.ko">fixed.ko</a>, <a href="../../wiki/fixed_phy.ko" class="mw-redirect" title="fixed phy.ko">fixed_phy.ko</a>)
+</td>
+<td>4.4.60 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FIX_EARLYCON_MEM" title="Property:CONFIG FIX EARLYCON MEM">CONFIG_FIX_EARLYCON_MEM</a></b>
+</td>
+<td style="text-align:center;">16
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Add memory fixing map to earlycon console driver <a href="../../wiki/earlycon.ko" class="mw-redirect" title="earlycon.ko">earlycon.ko</a>
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FLASH_SIZE" title="Property:CONFIG FLASH SIZE">CONFIG_FLASH_SIZE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">1000000
+</td>
+<td>[System Configuration]
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FLATMEM" title="Property:CONFIG FLATMEM">CONFIG_FLATMEM</a></b>
+</td>
+<td style="text-align:center;">63
+</td>
+<td style="text-align:center;">4.74 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>FLATMEM memory model
+</td>
+<td>2.6.13.1 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FLATMEM_MANUAL" title="Property:CONFIG FLATMEM MANUAL">CONFIG_FLATMEM_MANUAL</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">4.74 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>FLATMEM memory model (manual selection)
+</td>
+<td>2.6.13.1 - 3.4.11
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FLAT_NODE_MEM_MAP" title="Property:CONFIG FLAT NODE MEM MAP">CONFIG_FLAT_NODE_MEM_MAP</a></b>
+</td>
+<td style="text-align:center;">63
+</td>
+<td style="text-align:center;">4.74 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>FLATMEM node memory map support
+</td>
+<td>2.6.13.1 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FLOWMAC" title="Property:CONFIG FLOWMAC">CONFIG_FLOWMAC</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.27</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Atheros Flowcontrol For GigE and Wifi
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FONT_8x16" title="Property:CONFIG FONT 8x16">CONFIG_FONT_8x16</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>VGA 8x16 font (<a href="../../wiki/font.ko" class="mw-redirect" title="font.ko">font.ko</a>, <a href="../../wiki/font_8x16.ko" class="mw-redirect" title="font 8x16.ko">font_8x16.ko</a>)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FONT_AUTOSELECT" title="Property:CONFIG FONT AUTOSELECT">CONFIG_FONT_AUTOSELECT</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FONT_SUPPORT" title="Property:CONFIG FONT SUPPORT">CONFIG_FONT_SUPPORT</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Font handling (<a href="../../wiki/font.ko" class="mw-redirect" title="font.ko">font.ko</a>)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FORCED_INLINING" title="Property:CONFIG FORCED INLINING">CONFIG_FORCED_INLINING</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">4.78 - 4.87
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Force gcc to inline functions marked 'inline'
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FORCE_MAX_ZONEORDER" title="Property:CONFIG FORCE MAX ZONEORDER">CONFIG_FORCE_MAX_ZONEORDER</a></b>
+</td>
+<td style="text-align:center;">44
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">11, 14
+</td>
+<td>Maximum zone order
+</td>
+<td>2.6.39.4 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FORTIFY_SOURCE" title="Property:CONFIG FORTIFY SOURCE">CONFIG_FORTIFY_SOURCE</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Harden common str/mem functions against buffer overflows
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FPE_FASTFPE" title="Property:CONFIG FPE FASTFPE">CONFIG_FPE_FASTFPE</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">5.25 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>FastFPE math emulation (EXPERIMENTAL) (<a href="../../wiki/core.ko" title="core.ko">core.ko</a>)
+</td>
+<td>2.6.28.8 - 4.19.183
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FPE_NWFPE" title="Property:CONFIG FPE NWFPE">CONFIG_FPE_NWFPE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">5.25
+</td>
+<td style="text-align:center;">y
+</td>
+<td>NWFPE math emulation (<a href="../../wiki/core.ko" title="core.ko">core.ko</a>, <a href="../../wiki/nwfpe.ko" class="mw-redirect" title="nwfpe.ko">nwfpe.ko</a>)
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FPE_NWFPE_XP" title="Property:CONFIG FPE NWFPE XP">CONFIG_FPE_NWFPE_XP</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">5.25
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support extended precision (<a href="../../wiki/nwfpe.ko" class="mw-redirect" title="nwfpe.ko">nwfpe.ko</a>)
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FRAME_POINTER" title="Property:CONFIG FRAME POINTER">CONFIG_FRAME_POINTER</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">4.99 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Compile the kernel with frame pointers (<a href="../../wiki/return_address.ko" class="mw-redirect" title="return address.ko">return_address.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FRAME_VECTOR" title="Property:CONFIG FRAME VECTOR">CONFIG_FRAME_VECTOR</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.19 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Virtual address frame vectors support (<a href="../../wiki/frame_vector.ko" class="mw-redirect" title="frame vector.ko">frame_vector.ko</a>)
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FRAME_WARN" title="Property:CONFIG FRAME WARN">CONFIG_FRAME_WARN</a></b>
+</td>
+<td style="text-align:center;">58
+</td>
+<td style="text-align:center;">5.05 - <b>8.00</b>
+</td>
+<td style="text-align:center;">0, 1024, 2048, 256
+</td>
+<td>Warn for stack frames larger than (needs gcc 4.4)
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FREEZER" title="Property:CONFIG FREEZER">CONFIG_FREEZER</a></b>
+</td>
+<td style="text-align:center;">32
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Process Freezing support (<a href="../../wiki/freezer.ko" class="mw-redirect" title="freezer.ko">freezer.ko</a>, <a href="../../wiki/process.ko" class="mw-redirect" title="process.ko">process.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FSNOTIFY" title="Property:CONFIG FSNOTIFY">CONFIG_FSNOTIFY</a></b>
+</td>
+<td style="text-align:center;">55
+</td>
+<td style="text-align:center;">5.05 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Filesystem notifications support (<a href="../../wiki/fdinfo.ko" class="mw-redirect" title="fdinfo.ko">fdinfo.ko</a>, <a href="../../wiki/fsnotify.ko" class="mw-redirect" title="fsnotify.ko">fsnotify.ko</a>, <a href="../../wiki/group.ko" class="mw-redirect" title="group.ko">group.ko</a>, <a href="../../wiki/inode_mark.ko" class="mw-redirect" title="inode mark.ko">inode_mark.ko</a>, <a href="../../wiki/mark.ko" class="mw-redirect" title="mark.ko">mark.ko</a>, <a href="../../wiki/notification.ko" class="mw-redirect" title="notification.ko">notification.ko</a>, <a href="../../wiki/vfsmount_mark.ko" class="mw-redirect" title="vfsmount mark.ko">vfsmount_mark.ko</a>)
+</td>
+<td>2.6.32.21 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FSNOTIFY_RECURSIVE" title="Property:CONFIG FSNOTIFY RECURSIVE">CONFIG_FSNOTIFY_RECURSIVE</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Recursive FSNOTIFY support
+</td>
+<td>2.6.39.4 - 4.19.183
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FS_IOMAP" title="Property:CONFIG FS IOMAP">CONFIG_FS_IOMAP</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Filesystem iomap support (<a href="../../wiki/iomap.ko" class="mw-redirect" title="iomap.ko">iomap.ko</a>)
+</td>
+<td>4.19.183 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FS_MBCACHE" title="Property:CONFIG FS MBCACHE">CONFIG_FS_MBCACHE</a></b>
+</td>
+<td style="text-align:center;">59
+</td>
+<td style="text-align:center;">4.74 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, n, y
+</td>
+<td>Filesystem meta block cache support (<a href="../../wiki/mbcache.ko" class="mw-redirect" title="mbcache.ko">mbcache.ko</a>)
+</td>
+<td>2.6.13.1 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FS_POSIX_ACL" title="Property:CONFIG FS POSIX ACL">CONFIG_FS_POSIX_ACL</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">4.99 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Filesystem POSIX ACLs support (<a href="../../wiki/posix_acl.ko" class="mw-redirect" title="posix acl.ko">posix_acl.ko</a>, <a href="../../wiki/xattr_acl.ko" class="mw-redirect" title="xattr acl.ko">xattr_acl.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FTRACE" title="Property:CONFIG FTRACE">CONFIG_FTRACE</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Tracers
+</td>
+<td>4.9.161 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FULL_PANIC" title="Property:CONFIG FULL PANIC">CONFIG_FULL_PANIC</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Full panic reporting data
+</td>
+<td>3.12.14 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSE_FS" title="Property:CONFIG FUSE FS">CONFIG_FUSE_FS</a></b>
+</td>
+<td style="text-align:center;">48
+</td>
+<td style="text-align:center;">4.76 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>FUSE (Filesystem in Userspace) support (<a href="../../wiki/fuse.ko" class="mw-redirect" title="fuse.ko">fuse.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_BMDRIVER" title="Property:CONFIG FUSIV BMDRIVER">CONFIG_FUSIV_BMDRIVER</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Buffer Manager (<a href="../../wiki/bmdriver_lkm.ko" class="mw-redirect" title="bmdriver lkm.ko">bmdriver_lkm.ko</a>)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_ENABLE_AP_MBUF" title="Property:CONFIG FUSIV ENABLE AP MBUF">CONFIG_FUSIV_ENABLE_AP_MBUF</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>AP-BUFF TO SK-BUF Mapping
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_ENABLE_MBUF_AP" title="Property:CONFIG FUSIV ENABLE MBUF AP">CONFIG_FUSIV_ENABLE_MBUF_AP</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>SK-BUF TO AP-BUFF Mapping
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_ETH0_SWITCH" title="Property:CONFIG FUSIV ETH0 SWITCH">CONFIG_FUSIV_ETH0_SWITCH</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>SWITCH
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_ETH1_PHY" title="Property:CONFIG FUSIV ETH1 PHY">CONFIG_FUSIV_ETH1_PHY</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PHY
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_ACL" title="Property:CONFIG FUSIV KERNEL ACL">CONFIG_FUSIV_KERNEL_ACL</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>ACL Driver
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_ACL_SPA" title="Property:CONFIG FUSIV KERNEL ACL SPA">CONFIG_FUSIV_KERNEL_ACL_SPA</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>ACL Support on SPA
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_APSTATISTICS_PER_INTERFACE" title="Property:CONFIG FUSIV KERNEL APSTATISTICS PER INTERFACE">CONFIG_FUSIV_KERNEL_APSTATISTICS_PER_INTERFACE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Fusiv Acceleration Processor stats per interface
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_AP_2_AP" title="Property:CONFIG FUSIV KERNEL AP 2 AP">CONFIG_FUSIV_KERNEL_AP_2_AP</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>AP to AP Fastpath (<a href="../../wiki/ap2ap_lkm.ko" class="mw-redirect" title="ap2ap lkm.ko">ap2ap_lkm.ko</a>)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_ATM" title="Property:CONFIG FUSIV KERNEL ATM">CONFIG_FUSIV_KERNEL_ATM</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>ATM Driver (<a href="../../wiki/atmdriver_lkm.ko" class="mw-redirect" title="atmdriver lkm.ko">atmdriver_lkm.ko</a>)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_BME_DRIVER_VX180" title="Property:CONFIG FUSIV KERNEL BME DRIVER VX180">CONFIG_FUSIV_KERNEL_BME_DRIVER_VX180</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Fusiv BME Driver (<a href="../../wiki/vdsldriver_lkm.ko" class="mw-redirect" title="vdsldriver lkm.ko">vdsldriver_lkm.ko</a>)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_ETHERNET" title="Property:CONFIG FUSIV KERNEL ETHERNET">CONFIG_FUSIV_KERNEL_ETHERNET</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Ethernet Driver (<a href="../../wiki/ethdriver_lkm.ko" class="mw-redirect" title="ethdriver lkm.ko">ethdriver_lkm.ko</a>, <a href="../../wiki/sysKCode_lkm.ko" class="mw-redirect" title="sysKCode lkm.ko">sysKCode_lkm.ko</a>)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_ETHERNET_MM_GMII2" title="Property:CONFIG FUSIV KERNEL ETHERNET MM GMII2">CONFIG_FUSIV_KERNEL_ETHERNET_MM_GMII2</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable MultipleMac on GMII2 Driver
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_ETH_PORTS" title="Property:CONFIG FUSIV KERNEL ETH PORTS">CONFIG_FUSIV_KERNEL_ETH_PORTS</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">2
+</td>
+<td>Max Ethernet Ports
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_HOST_IPQOS" title="Property:CONFIG FUSIV KERNEL HOST IPQOS">CONFIG_FUSIV_KERNEL_HOST_IPQOS</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Fusiv IPQoS Configurations
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_IGMP_SNOOP" title="Property:CONFIG FUSIV KERNEL IGMP SNOOP">CONFIG_FUSIV_KERNEL_IGMP_SNOOP</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">4.76
+</td>
+<td style="text-align:center;">m
+</td>
+<td>IGMP Snoop (<a href="../../wiki/igmpsnoop_lkm.ko" class="mw-redirect" title="igmpsnoop lkm.ko">igmpsnoop_lkm.ko</a>)
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_IPQOS_APQOS" title="Property:CONFIG FUSIV KERNEL IPQOS APQOS">CONFIG_FUSIV_KERNEL_IPQOS_APQOS</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Fusiv AP based QoS Module
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_IPQOS_DEBUG_LOG" title="Property:CONFIG FUSIV KERNEL IPQOS DEBUG LOG">CONFIG_FUSIV_KERNEL_IPQOS_DEBUG_LOG</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>IPQoS Debugging Support
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_IPQOS_STATISTICS" title="Property:CONFIG FUSIV KERNEL IPQOS STATISTICS">CONFIG_FUSIV_KERNEL_IPQOS_STATISTICS</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>IPQoS Statistics support
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_IPQOS_TC_MAPPING" title="Property:CONFIG FUSIV KERNEL IPQOS TC MAPPING">CONFIG_FUSIV_KERNEL_IPQOS_TC_MAPPING</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TC QoS premptives (TOS/DSCP/COS) to Schedule Q Mapping
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_IPQOS_TC_MARKING" title="Property:CONFIG FUSIV KERNEL IPQOS TC MARKING">CONFIG_FUSIV_KERNEL_IPQOS_TC_MARKING</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TC TOS/COS/DSCP Marking
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_IPQOS_TC_PRIORITY_CONVERSION" title="Property:CONFIG FUSIV KERNEL IPQOS TC PRIORITY CONVERSION">CONFIG_FUSIV_KERNEL_IPQOS_TC_PRIORITY_CONVERSION</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TC Priority Conversion/remarking (TOS/COS/DSCP)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_IPQOS_TRAFFIC_SCHEDULER" title="Property:CONFIG FUSIV KERNEL IPQOS TRAFFIC SCHEDULER">CONFIG_FUSIV_KERNEL_IPQOS_TRAFFIC_SCHEDULER</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Host Based IPQoS Traffic Scheduler
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_L2_VECTOR" title="Property:CONFIG FUSIV KERNEL L2 VECTOR">CONFIG_FUSIV_KERNEL_L2_VECTOR</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Fusiv L2 Vector
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_MONIF" title="Property:CONFIG FUSIV KERNEL MONIF">CONFIG_FUSIV_KERNEL_MONIF</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">4.76
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Link Monitoring Interface device (<a href="../../wiki/monif_lkm.ko" class="mw-redirect" title="monif lkm.ko">monif_lkm.ko</a>)
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_PERI_AP" title="Property:CONFIG FUSIV KERNEL PERI AP">CONFIG_FUSIV_KERNEL_PERI_AP</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>PERI AP Driver (<a href="../../wiki/periap_driver_lkm.ko" class="mw-redirect" title="periap driver lkm.ko">periap_driver_lkm.ko</a>)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_POLICY_VLAN" title="Property:CONFIG FUSIV KERNEL POLICY VLAN">CONFIG_FUSIV_KERNEL_POLICY_VLAN</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">4.76
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Policy based VLAN (<a href="../../wiki/vlan_classifier_lkm.ko" class="mw-redirect" title="vlan classifier lkm.ko">vlan_classifier_lkm.ko</a>)
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_SPI" title="Property:CONFIG FUSIV KERNEL SPI">CONFIG_FUSIV_KERNEL_SPI</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>SPI Driver
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_VX180_AVDSL" title="Property:CONFIG FUSIV KERNEL VX180 AVDSL">CONFIG_FUSIV_KERNEL_VX180_AVDSL</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Fusiv AVDSL
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_WLAN_ATH_11N" title="Property:CONFIG FUSIV KERNEL WLAN ATH 11N">CONFIG_FUSIV_KERNEL_WLAN_ATH_11N</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Atheros WLAN 11g+11n Driver
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_WLAN_ATH_DUAL_BAND_SUPPORT" title="Property:CONFIG FUSIV KERNEL WLAN ATH DUAL BAND SUPPORT">CONFIG_FUSIV_KERNEL_WLAN_ATH_DUAL_BAND_SUPPORT</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Atheros WLAN simultaneous dual band support
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_KERNEL_WLAN_RT_11N" title="Property:CONFIG FUSIV KERNEL WLAN RT 11N">CONFIG_FUSIV_KERNEL_WLAN_RT_11N</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">4.76
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Ralink WLAN 11n Driver
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_LIBRARY" title="Property:CONFIG FUSIV LIBRARY">CONFIG_FUSIV_LIBRARY</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Fusiv library files (<a href="../../wiki/aclap_driver_lkm.ko" class="mw-redirect" title="aclap driver lkm.ko">aclap_driver_lkm.ko</a>, <a href="../../wiki/fusivlib_lkm.ko" class="mw-redirect" title="fusivlib lkm.ko">fusivlib_lkm.ko</a>, <a href="../../wiki/opensrc_lkm.ko" class="mw-redirect" title="opensrc lkm.ko">opensrc_lkm.ko</a>)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_TIMERS" title="Property:CONFIG FUSIV TIMERS">CONFIG_FUSIV_TIMERS</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Timers (<a href="../../wiki/timers_lkm.ko" class="mw-redirect" title="timers lkm.ko">timers_lkm.ko</a>)
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_USB_OPTIMIZATION" title="Property:CONFIG FUSIV USB OPTIMIZATION">CONFIG_FUSIV_USB_OPTIMIZATION</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>USB OPTIMIZATION
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_VX180" title="Property:CONFIG FUSIV VX180">CONFIG_FUSIV_VX180</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Fusiv vox 180
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUSIV_VX180_WRITE_BACK" title="Property:CONFIG FUSIV VX180 WRITE BACK">CONFIG_FUSIV_VX180_WRITE_BACK</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">4.76 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Write-back Cache Policy
+</td>
+<td>2.6.19.2 - 2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUTEX" title="Property:CONFIG FUTEX">CONFIG_FUTEX</a></b>
+</td>
+<td style="text-align:center;">57
+</td>
+<td style="text-align:center;">4.76 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable futex support (<a href="../../wiki/futex.ko" class="mw-redirect" title="futex.ko">futex.ko</a>, <a href="../../wiki/futex_compat.ko" class="mw-redirect" title="futex compat.ko">futex_compat.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FUTEX_PI" title="Property:CONFIG FUTEX PI">CONFIG_FUTEX_PI</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lightweight PI-futex support
+</td>
+<td>4.19.183 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FWNODE_MDIO" title="Property:CONFIG FWNODE MDIO">CONFIG_FWNODE_MDIO</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>fwnode helpers for the MDIO (Ethernet PHY) API (<a href="../../wiki/fwnode_mdio.ko" class="mw-redirect" title="fwnode mdio.ko">fwnode_mdio.ko</a>)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FW_AUTH" title="Property:CONFIG FW AUTH">CONFIG_FW_AUTH</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.19 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Authentication Support for RSA signed binaries (<a href="../../wiki/fw_auth.ko" class="mw-redirect" title="fw auth.ko">fw_auth.ko</a>)
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FW_AUTH_TEST" title="Property:CONFIG FW AUTH TEST">CONFIG_FW_AUTH_TEST</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.19 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Test module for FW authentication API (<a href="../../wiki/fw_auth_test.ko" class="mw-redirect" title="fw auth test.ko">fw_auth_test.ko</a>)
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FW_LOADER" title="Property:CONFIG FW LOADER">CONFIG_FW_LOADER</a></b>
+</td>
+<td style="text-align:center;">44
+</td>
+<td style="text-align:center;">5.25 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Userspace firmware loading support (<a href="../../wiki/firmware_class.ko" class="mw-redirect" title="firmware class.ko">firmware_class.ko</a>)
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FW_LOADER_PAGED_BUF" title="Property:CONFIG FW LOADER PAGED BUF">CONFIG_FW_LOADER_PAGED_BUF</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO
+</td>
+<td>5.4.213 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FW_LOADER_USER_HELPER" title="Property:CONFIG FW LOADER USER HELPER">CONFIG_FW_LOADER_USER_HELPER</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Fallback user-helper invocation for firmware loading (<a href="../../wiki/fallback_table.ko" class="mw-redirect" title="fallback table.ko">fallback_table.ko</a>, <a href="../../wiki/firmware_class.ko" class="mw-redirect" title="firmware class.ko">firmware_class.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_FW_LOADER_USER_HELPER_FALLBACK" title="Property:CONFIG FW LOADER USER HELPER FALLBACK">CONFIG_FW_LOADER_USER_HELPER_FALLBACK</a></b>
+</td>
+<td style="text-align:center;">21
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Fallback user-helper invocation for firmware loading
+</td>
+<td>4.4.60 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><th scope="row" colspan="7">117 config variables
+</th></tr></tbody></table><p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a class="mw-selflink selflink">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a href="../../wiki/Kernel-Config-L" title="Kernel-Config-L">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a href="../../wiki/Kernel-Config-Q" title="Kernel-Config-Q">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a href="../../wiki/Kernel-Config-V" title="Kernel-Config-V">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a href="../../wiki/Kernel-Config-X" title="Kernel-Config-X">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p><span class="mw-headline"> <h2><span class="mw-headline" id="References">References</span></h2> </span> <span class="pops"><div class="mw-references-wrap"><ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1" target="_blank">↑</a></span> <span class="reference-text"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html" target="_blank">Linux Kernel: IKCONFIG</a></span>
+</li>
+</ol></div></span>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q77a2bb5edd66.php">https://boxmatrix.info/w/index.php?title=Kernel-Config-F&amp;oldid=159151</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DF" title="Special:Browse/:Kernel-2DConfig-2DF">Kernel-Config-F</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Kernel-Config-F" title="Special:ExportRDF/Kernel-Config-F">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:KConfig-Variables" title="Property:KConfig-Variables">KConfig-Variables</a></td><td class="smwprops">117  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:KConfig-2DVariables/117" title="Special:SearchByProperty/:KConfig-2DVariables/117">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:Ref-Links" title="Property:Ref-Links">Ref-Links</a></td><td class="smwprops"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html">https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658</a>  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658" title="Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:References" title="Property:References">References</a></td><td class="smwprops">1  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:References/1" title="Special:SearchByProperty/:References/1">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Kernel-Config-F" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Kernel-Config-F&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Kernel-Config-F&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Kernel-Config-F&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Kernel-Config-F" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Kernel-Config-F" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Kernel-Config-F" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Kernel-Config-F&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Kernel-Config-F&amp;oldid=159151" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Kernel-Config-F&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DF" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 15 October 2025, at 00:34.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.016},"limitreport":{"cputime":"0.619","walltime":"0.973","ppvisitednodes":{"value":15963,"limit":1000000},"ppgeneratednodes":{"value":18864,"limit":1000000},"postexpandincludesize":{"value":252560,"limit":4194304},"templateargumentsize":{"value":32008,"limit":4194304},"expansiondepth":{"value":8,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":445,"limit":5000000},"timingprofile":["100.00%  769.358      1 -total","100.00%  769.358      1 Template:Kernel-Config-Char"," 54.56%  419.753      1 Template:get_collisions"," 34.04%  261.892    117 Template:kernel_var"," 30.56%  235.111    918 Template:collision","  1.76%   13.574      1 Template:smw","  1.53%   11.792      1 Template:refs","  1.46%   11.234      1 Template:Navi-Environment-Section","  1.29%    9.888      1 Template:Info","  0.93%    7.144      1 Template:Navi"]},"cachereport":{"timestamp":"20251014050303","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":560});});</script></body></html>

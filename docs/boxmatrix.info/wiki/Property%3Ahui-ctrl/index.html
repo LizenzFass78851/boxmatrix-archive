@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>hui-ctrl - AVM-Commands - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:hui-ctrl","wgTitle":"hui-ctrl","wgCurRevisionId":120701,"wgRevisionId":120701,"wgArticleId":37428,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["AVM-Commands","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:hui-ctrl","wgRelevantArticleId":37428,"wgRequestId":"Yqz-eA9MX3ca44C0R0cd1QAAACQ","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["3"],"firmw":["7.19 - '''7.39'''","7.19 - '''7.39'''","7.19 - '''7.39'''"],"symbol":["main","print_all_events","print_usage"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1f5fan8",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="hui-ctrl - Sends LED events. - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:hui-ctrl" href="../../w/index.php?title=Special:ExportRDF/Property:hui-ctrl&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_hui-ctrl rootpage-Property_hui-ctrl skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 22:26, 17 June 2022" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:hui-ctrl</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; hui-ctrl</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q7af3227e3815/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q6aceaf81c98c/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q166e1f75d0b0/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q3199c3754fe7/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q083fe82a6d60/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q392a505d1439/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><b><a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a></b>
+</td>
+<td align="left"><a href="../../wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="../../wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="AVM-Command">AVM-Command</span></h2>
+<p id="wikiseoaa31"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>hui-ctrl</b>    -   type Exec</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q6796f332d1a1/index.html" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q996ab88f5dc8/index.html" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q3fe488224b90/index.html" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q60aba8aa652c/index.html" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q007c59013469/index.html" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__qe767e5a8a04e/index.html" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Commands</a>   -   <a href="../../w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /bin<br>Lab+Rel: /bin
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 5.3k - 13.4k   -   Firmware: 7.19 - <b>7.39</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Sends <a href="../../w/index.php?title=LED&amp;action=edit&amp;redlink=1" class="new" title="LED (page does not exist)">LED</a> events.
+</td></tr></tbody></table><p><b>Goto:   <a href="#Examples">Examples</a>  -  <a href="#Source">Source</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>hui-ctrl</b> is an improved but backward compatible replacement of <a href="../../wiki/led-ctrl" class="mw-redirect" title="led-ctrl">led-ctrl</a>, which turned a symlink to hui-ctrl.<br>
+Like <a href="../../wiki/led-ctrl" class="mw-redirect" title="led-ctrl">led-ctrl</a> hui-ctrl is designed to send events to the <a href="../../w/index.php?title=LED&amp;action=edit&amp;redlink=1" class="new" title="LED (page does not exist)">LED</a> event manager to notify about states in the system.<br>
+This completely abstracts how many LEDs a model has, how they are labeled and when they do what.
+</p><p>hui-ctrl only requires <a href="../../wiki/libled2.so" class="mw-redirect" title="libled2.so">libled2.so</a>, so it's also backward compatible to <a href="../../wiki/led-ctrl" class="mw-redirect" title="led-ctrl">led-ctrl</a> regarding dependencies.<br><a href="../../wiki/libled2.so" class="mw-redirect" title="libled2.so">libled2.so</a> opens, if present, <a href="../../wiki/libhui.so" class="mw-redirect" title="libhui.so">libhui.so</a>, so it abstracts which <a href="../../w/index.php?title=LED&amp;action=edit&amp;redlink=1" class="new" title="LED (page does not exist)">LED</a> api generation is present and used.
+</p><p>fw 7.39 help:
+</p>
+<pre>root@fritz:/var/mod/root# hui-ctrl
+
+Usage: hui-ctrl [OPTION...] event[=val]...
+
+Options:
+ -h          print this help message
+ -l          list all known events
+</pre>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Examples">Examples</span></h2> </span>
+<p>Makes all 5 LEDs blink (slow, approx. 25% pulse width) on a <a href="../../wiki/7530" class="mw-redirect" title="7530">7530</a> fw 7.39:
+</p>
+<pre>root@fritz:/var/mod/root# hui-ctrl hardware_error=1
+</pre>
+<p>Returns to normal state display:
+</p>
+<pre>root@fritz:/var/mod/root# hui-ctrl hardware_error=0
+</pre>
+<p>Dim the LEDs to 50%:
+</p>
+<pre>root@fritz:/var/mod/root# hui-ctrl dim_brightness=50
+</pre>
+<p>fw 7.39 events - for backward compatiblity event names are a mix of german and english:
+</p>
+<div style="height:20em; overflow:auto"><pre>root@fritz:/var/mod/root# hui-ctrl -l | sort
+
+ab_active
+ab_fehler
+ab_linedown
+ab_lineup
+ab_offhook
+ab_onhook
+access_type_lan_bridge
+access_type_plc_bridge
+access_type_wlan_bridge
+acmeter_ctrl_prog_run
+acmeter_ctrl_prog_start
+acmeter_ctrl_reset
+acmeter_ctrl_run
+afb_aktiv
+afb_inaktiv
+ata_disable
+ata_enable
+budget_notreached
+budget_reached
+button_connect_wlan_repeater_long_done
+button_connect_wlan_repeater_long_press
+button_connect_wlan_repeater_long_start
+button_connect_wlan_repeater_long_timeout
+button_connect_wlan_repeater_medium_done
+button_connect_wlan_repeater_medium_press
+button_connect_wlan_repeater_medium_start
+button_connect_wlan_repeater_medium_timeout
+button_connect_wlan_repeater_short_done
+button_connect_wlan_repeater_short_press
+button_connect_wlan_repeater_short_start
+button_connect_wlan_repeater_short_timeout
+button_events_disable
+button_events_enable
+connect_methode
+connect_pairing_done
+connect_pairing_error
+connect_pairing_start
+connect_pairing_success
+connect_pairing_timeout
+dect_abgeschaltet
+dect_aktiv
+dect_fehler
+dect_led_disable
+dect_led_enable
+dect_stick_and_surf_done
+dect_stick_and_surf_error
+dect_stick_and_surf_start
+dect_stick_and_surf_success
+dect_stick_and_surf_timeout
+device_factory_defaults
+device_init_end
+device_init_start
+device_reset
+dim_brightness
+dim_brightness_high
+dim_brightness_low
+dim_disabled
+dim_enabled
+dim_modus
+dim_refresh_cycle
+display_recover_previous
+display_suspend
+display_suspend_on_idle
+display_wakeup
+dsl_fehler
+dsl_kein_kabel
+dsl_nicht_verbunden
+dsl_training
+dsl_verbunden
+enable_debug
+error__internal__
+error__internal_pppoe__
+error__internal_tr69__
+error__internal_voip__
+error__internal_wps__
+festnetz_abgebaut
+festnetz_aufgebaut
+festnetz_fehler
+festnetz_led_disable
+festnetz_led_enable
+festnetz_mwi_reset
+festnetz_mwi_set
+festnetz_nicht_verfuegbar
+festnetz_verfuegbar
+filesystem_done
+filesystem_mounted
+filesystem_mount_failure
+filesystem_unmounted
+filesystem_unmount_failure
+filesystem_unmounting
+fon_info_fax_reset_mwi
+fon_info_fax_set_mwi
+fon_info_klingelsperre_aktiv
+fon_info_klingelsperre_inaktiv
+fon_info_missed_call_reset
+fon_info_missed_call_set
+fon_info_tam_reset_mwi
+fon_info_tam_set_mwi
+fritz_media_no_scan
+fritz_media_scan_in_progress
+gpon_tx_disable
+gsm_auth_failed
+gsm_isp_error
+gsm_off
+gsm_on
+gsm_sync_failed
+gsm_syncing
+hardware_error
+internal_pwr_led_ctrl_en
+internet_abgebaut
+internet_aufgebaut
+internet_fehler
+internet_nicht_verfuegbar
+internet_verfuegbar
+ipclient_disable
+ipclient_enable
+irda___internal___
+irda_pulse
+isdn_d1_down
+isdn_d1_up
+isdn_fehler
+lan1_active
+lan1_inactive
+lan2_active
+lan2_inactive
+lan3_active
+lan3_inactive
+lan4_active
+lan4_inactive
+lan5_active
+lan5_inactive
+lan_pairing_done
+lan_pairing_error
+lan_pairing_start
+lan_pairing_success
+lan_pairing_timeout
+lrwpan_pairing_done
+lrwpan_pairing_error
+lrwpan_pairing_start
+lrwpan_pairing_success
+lrwpan_pairing_timeout
+lte_antenna_external
+lte_antenna_internal
+lte_disable
+lte_map_info_off
+lte_map_info_on
+lte_map_mode_rssi
+lte_map_mode_rssi_all_leds
+lte_map_mode_type
+lte_nicht_verbunden
+lte_power
+lte_reset
+lte_suchen
+lte_type_2g
+lte_type_3g
+lte_type_4g
+lte_type_no_signal
+lte_vctrl
+lte_verbunden
+message_warning_high_priority
+message_warning_low_priority
+message_warning_medium_priority
+message_warning_off
+nexus_is_master
+nexus_is_slave
+nexus_pairing_done
+nexus_pairing_error
+nexus_pairing_no_trustee_pending
+nexus_pairing_start
+nexus_pairing_success
+nexus_pairing_timeout
+pin_done
+pin_ok
+pin_pppoe_auth_ongoing
+pin_wait_for_authentication
+pin_wait_for_pin
+play_start
+play_stop
+plc_low_phyrate
+plc_not_connect
+plc_off
+plc_on
+plc_pairing_done
+plc_pairing_error
+plc_pairing_external_error
+plc_pairing_start
+plc_pairing_stop
+plc_pairing_success
+plc_pairing_timeout
+plc_standby_start
+plc_standby_stop
+power_off
+power_on
+pppoe_auth_failed
+pppoe_auth_start
+pppoe_isp_error
+pppoe_mac_address_error
+pppoe_off
+pppoe_on
+socket_off
+socket_on
+socket_overcurrent_protection
+standby_start
+standby_stop
+switch_info_to_budget
+switch_info_to_dect
+switch_info_to_fax_mwi
+switch_info_to_klingelsperre_aktiv
+switch_info_to_lan
+switch_info_to_missed_call
+switch_info_to_online
+switch_info_to_silence
+switch_info_to_tam_fax_missed_call
+switch_info_to_tam_mwi
+switch_info_to_usb_client
+switch_info_to_usb_host
+switch_info_to_voip_free
+switch_info_to_voip_srtp
+switch_info_to_wlan_active
+switch_info_to_wlan_guest_active
+switch_info_to_wlan_guest_device
+temperature_ctrl1
+temperature_ctrl2
+temperature_warning_level1
+temperature_warning_level2
+temperature_warning_off
+temperature_warning_reboot
+tr69_acs_not_avail
+tr69_autoconf_runnning
+tr69_connecting
+tr69__internal__
+tr69_no_message
+two_factor_done
+two_factor_error
+two_factor_start
+two_factor_success
+two_factor_timeout
+update_error
+update_fw_available
+update_led1
+update_led2
+update_led3
+update_led4
+update_led5
+update_no_action
+update_running
+uplink_dsl_lte_in_use
+uplink_dslonly_in_use
+uplink_lteonly_in_use
+usb_client_connected
+usb_client_disconnected
+usb_client_error
+usb_host_connected
+usb_host_disconnected
+usb_host_error
+usb_host_stick_and_surf_done
+usb_host_stick_and_surf_error
+usb_host_stick_and_surf_start
+usb_host_stick_and_surf_success
+voip_con_call_finished
+voip_con_call_in_progress
+voip_con_not_registered
+voip_con_registered
+voip_con_register_fail
+voip_con_register_start
+voip_info_freecall_end
+voip_info_freecall_start
+voip_mwi_mail
+voip_mwi_mail_and_speech_msg
+voip_mwi_no_message
+voip_mwi_speech_msg
+voip_srtp_active
+voip_srtp_inactive
+vpn_connected
+vpn_disconnected
+vu_level
+wan_active
+wan_inactive
+wan_training
+wireless_stick_and_surf_done
+wireless_stick_and_surf_error
+wireless_stick_and_surf_start
+wireless_stick_and_surf_success
+wireless_stick_and_surf_timeout
+wlan_configuring
+wlan_device_gone
+wlan_device_init
+wlan_device_max_not_reached
+wlan_device_max_reached
+wlan_device_present
+wlan_dfs_starting
+wlan_error
+wlan_guest_device_allgone
+wlan_guest_device_present
+wlan_guest_disabled
+wlan_guest_enabled
+wlan_macfilter_max_not_reached
+wlan_macfilter_max_reached
+wlan_off
+wlan_on
+wlan_rssi_disconnected
+wlan_rssi_level
+wlan_sta_base_configured
+wlan_sta_base_not_configured
+wlan_sta_base_off
+wlan_sta_iptv_bad
+wlan_sta_iptv_good
+wlan_sta_iptv_medium
+wlan_sta_no_iptv
+wlan_sta_register
+wlan_sta_register_failed
+wlan_starting
+wlan_sta_starting
+wlan_sta_stopping
+wlan_sta_unregister
+wlan_sta_wps_done
+wlan_sta_wps_error
+wlan_sta_wps_no_connect_done
+wlan_sta_wps_no_connect_error
+wlan_sta_wps_no_connect_start
+wlan_sta_wps_no_connect_success
+wlan_sta_wps_no_connect_timeout
+wlan_sta_wps_start
+wlan_sta_wps_success
+wlan_sta_wps_timeout
+wlan_stopping
+wlan_wds_repeater_disable
+wlan_wds_repeater_enable
+wps_done
+wps_error
+wps_start
+wps_success
+wps_timeout
+zigbee_aktiv
+zigbee_error
+zigbee_inaktiv
+</pre></div>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Source">Source</span></h2> </span>
+<p>The names of source files compiled into an executable often help to understand function blocks (and show gaps in the docs).<br>fw 7.39 source files:
+</p>
+<pre>$ <a href="../../wiki/strings" class="mw-redirect" title="strings">strings</a> /bin/hui-ctrl | <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> -e '\.c$' -e '\.cpp$'
+
+&lt;empty&gt;  
+</pre>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this command. Last update: 2022-06-17 06:04 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">20
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libled2.so" title="Property:libled2.so">libled2.so</a></b>
+</td>
+<td style="text-align:center;">20
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><a href="../../w/index.php?title=LED&amp;action=edit&amp;redlink=1" class="new" title="LED (page does not exist)">LED</a> <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> - second+third generation
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">3 dependencies for this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this command for each model. Last update: 2022-06-17 04:42 GMT.<br><b>Showing all models using this command.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="../../wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="../../wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;">7.26 - <b>7.30</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.0k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (arm)
+</td>
+<td style="text-align:center;">7.27 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.0k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">13.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;"><b>7.30</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">5.3k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">5.4k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_600" title="FRITZ!Repeater 600">FRITZ!Repeater 600</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_600_v2" title="FRITZ!Repeater 600 v2">FRITZ!Repeater 600 v2</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_1200" title="FRITZ!Repeater 1200">FRITZ!Repeater 1200</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.0k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_1200_AX" title="FRITZ!Repeater 1200 AX">FRITZ!Repeater 1200 AX</a></b>
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">5.3k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_1750E" title="FRITZ!WLAN Repeater 1750E">FRITZ!WLAN Repeater 1750E</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_2400" title="FRITZ!Repeater 2400">FRITZ!Repeater 2400</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">5.9k - 8.1k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_3000" title="FRITZ!Repeater 3000">FRITZ!Repeater 3000</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.0k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_6000" title="FRITZ!Repeater 6000">FRITZ!Repeater 6000</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.0k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_1260E" title="FRITZ!Powerline 1260E">FRITZ!Powerline 1260E</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.0k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_1260" title="FRITZ!Powerline 1260">FRITZ!Powerline 1260</a></b>
+</td>
+<td style="text-align:center;">7.27 - <b>7.29</b>
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">8.0k
+</td></tr><tr><th scope="row" colspan="4">20 models use this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this command. Last update: 2022-06-17 06:04 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>main</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>print_all_events</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>print_usage</b>
+</td></tr><tr><th scope="row" colspan="2">3 symbols for this command
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="hui-ctrl#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="../../wiki/Help%3A$smwgBrowseByApi/index.html">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="../../wiki/Property:hui-ctrl" title="Property:hui-ctrl">Property:hui-ctrl</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>h</h3>
+<ul><li><a href="../../wiki/hui-ctrl" class="mw-redirect" title="hui-ctrl">hui-ctrl</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q4cd86c650c20.php">https://boxmatrix.info/w/index.php?title=Property:hui-ctrl&amp;oldid=120701</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../w/index.php?title=Category:AVM-Commands&amp;action=edit&amp;redlink=1" class="new" title="Category:AVM-Commands (page does not exist)">AVM-Commands</a></li><li><a href="../../wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="../../w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="../../w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="../../wiki/Property:hui-ctrl">Property</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Property_talk:hui-ctrl&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Property:hui-ctrl&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Property:hui-ctrl&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Property%3Ahui-ctrl" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Property:hui-ctrl" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Property:hui-ctrl" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Property:hui-ctrl&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Property:hui-ctrl&amp;oldid=120701" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Property:hui-ctrl&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Property:hui-2Dctrl" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="../../wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 26 April 2022, at 03:57.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.098","walltime":"0.154","ppvisitednodes":{"value":1298,"limit":1000000},"ppgeneratednodes":{"value":3579,"limit":1000000},"postexpandincludesize":{"value":61436,"limit":4194304},"templateargumentsize":{"value":27277,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1459,"limit":5000000},"timingprofile":["100.00%  119.668      1 -total","100.00%  119.668      1 Template:AVMCommand"," 98.91%  118.366      1 Template:Command"," 13.27%   15.886     20 Template:command_model","  7.98%    9.550      1 Template:seo","  7.81%    9.349      1 Template:source","  6.54%    7.827      1 Template:or","  5.14%    6.152      1 Template:nolink","  5.12%    6.123      1 Template:Navi","  4.31%    5.153      3 Template:updated"]},"cachereport":{"timestamp":"20220617222601","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":875});});</script></body></html>

@@ -1,0 +1,99 @@
+found 3580407 bytes inner fit-image at offset 0x00000138 (312)
+
+000001b8  hunk 1 [8] - string = ''
+000001c0  hunk 3 #0 [14] - info = 'FIT for HW271'
+000001dc  hunk 3 #12 [4] - timestamp = 0x61eac322 = 1642775330
+000001ec  hunk 3 #22 [4] - avm,gu-version = 0x00016fa8 = 94120
+
+000001fc  hunk 1 [12] - string = 'images'
+
+00000208  hunk 1 [24] - string = 'maple_HW271_kernel'
+00000220  hunk 3 #0 [23] - info = 'Kernel for maple_HW271'
+00000244  hunk 3 #37 [1] - avm,variants = ''
+00000254  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00000264  hunk 3 #65 [3553495] - data = <binary blob>
+00363b48  hunk 3 #70 [7] - type = 'kernel'
+00363b5c  hunk 3 #75 [4] - arch = 'arm'
+00363b6c  hunk 3 #80 [6] - os = 'linux'
+00363b80  hunk 3 #83 [5] - compression = 'lzma'
+00363b94  hunk 3 #95 [4] - load = 0x41208000
+00363ba4  hunk 3 #100 [4] - entry = 0x41208000 = 1092648960
+00363bb4  hunk 1 [12] - string = 'hash_0'
+00363bc0  hunk 3 #106 [6] - algo = 'crc32'
+00363bd4  hunk 3 #111 [4] - value = 0xc8b0bf2d
+
+00363be4  hunk 2 [24] - string = 'avm,kallsyms'
+00363bfc  hunk 3 #117 [3] - avm,endianess = 'LE'
+00363c0c  hunk 3 #131 [4] - avm,kernel_text_start = 0x81208000 = 2166390784
+00363c1c  hunk 3 #153 [4] - avm,names = 0x81988f30 = 2174258992
+00363c2c  hunk 3 #163 [4] - avm,token_table = 0x81a25b30 = 2174901040
+00363c3c  hunk 3 #179 [4] - avm,token_index = 0x81a25ed0 = 2174901968
+00363c4c  hunk 3 #195 [4] - avm,num_syms = 0x81988f20 = 2174258976
+00363c5c  hunk 3 #208 [4] - avm,addresses = 0x819541f0 = 2174042608
+00363c6c  hunk 3 #222 [0] - avm,relative_base = <empty>
+00363c78  hunk 3 #240 [0] - avm,offsets = <empty>
+
+00363c84  hunk 2 [36] - string = 'maple_HW271_flat_dt_2'
+00363ca8  hunk 3 #0 [30] - info = 'Device Tree for maple_HW271_2'
+00363cd4  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00363ce4  hunk 3 #65 [12646] - data = <binary blob>
+00366e58  hunk 3 #70 [8] - type = 'flat_dt'
+00366e6c  hunk 3 #75 [4] - arch = 'arm'
+00366e7c  hunk 3 #83 [5] - compression = 'lzma'
+00366e90  hunk 3 #95 [4] - load = 0x41ed5000
+00366ea0  hunk 1 [12] - string = 'hash_0'
+00366eac  hunk 3 #106 [6] - algo = 'crc32'
+00366ec0  hunk 3 #111 [4] - value = 0xbfc0c3ab
+
+00366ed0  hunk 2 [36] - string = 'maple_HW271_flat_dt_0'
+00366ef4  hunk 3 #0 [30] - info = 'Device Tree for maple_HW271_0'
+00366f20  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00366f30  hunk 3 #65 [12661] - data = <binary blob>
+0036a0b4  hunk 3 #70 [8] - type = 'flat_dt'
+0036a0c8  hunk 3 #75 [4] - arch = 'arm'
+0036a0d8  hunk 3 #83 [5] - compression = 'lzma'
+0036a0ec  hunk 3 #95 [4] - load = 0x41ed5000
+0036a0fc  hunk 1 [12] - string = 'hash_0'
+0036a108  hunk 3 #106 [6] - algo = 'crc32'
+0036a11c  hunk 3 #111 [4] - value = 0x696ac3ea
+
+0036a12c  hunk 2 [32] - string = 'configurations'
+
+0036a14c  hunk 1 [28] - string = 'maple_HW271_config_2'
+0036a168  hunk 3 #252 [19] - kernel = 'maple_HW271_kernel'
+0036a188  hunk 3 #259 [22] - fdt = 'maple_HW271_flat_dt_2'
+
+0036a1ac  hunk 2 [32] - string = 'maple_HW271_config_0'
+0036a1cc  hunk 3 #252 [19] - kernel = 'maple_HW271_kernel'
+0036a1ec  hunk 3 #259 [22] - fdt = 'maple_HW271_flat_dt_0'
+
+# Devicetree Blob (DTB) strings
+
+0036a210  hunk 2 [28] - string = 'description'
+
+0036a22c  hunk -> [9] - array[] = 'timestamp'
+0036a236  hunk -> [14] - array[] = 'avm,gu-version'
+0036a245  hunk -> [12] - array[] = 'avm,variants'
+0036a252  hunk -> [14] - array[] = '#address-cells'
+0036a261  hunk -> [4] - array[] = 'data'
+0036a266  hunk -> [4] - array[] = 'type'
+0036a26b  hunk -> [4] - array[] = 'arch'
+0036a270  hunk -> [2] - array[] = 'os'
+0036a273  hunk -> [11] - array[] = 'compression'
+0036a27f  hunk -> [4] - array[] = 'load'
+0036a284  hunk -> [5] - array[] = 'entry'
+0036a28a  hunk -> [4] - array[] = 'algo'
+0036a28f  hunk -> [5] - array[] = 'value'
+0036a295  hunk -> [13] - array[] = 'avm,endianess'
+0036a2a3  hunk -> [21] - array[] = 'avm,kernel_text_start'
+0036a2b9  hunk -> [9] - array[] = 'avm,names'
+0036a2c3  hunk -> [15] - array[] = 'avm,token_table'
+0036a2d3  hunk -> [15] - array[] = 'avm,token_index'
+0036a2e3  hunk -> [12] - array[] = 'avm,num_syms'
+0036a2f0  hunk -> [13] - array[] = 'avm,addresses'
+0036a2fe  hunk -> [17] - array[] = 'avm,relative_base'
+0036a310  hunk -> [11] - array[] = 'avm,offsets'
+0036a31c  hunk -> [6] - array[] = 'kernel'
+0036a323  hunk -> [3] - array[] = 'fdt'
+
+0036a327  hunk 0 [0] - hunk end

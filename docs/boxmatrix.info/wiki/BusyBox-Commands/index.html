@@ -1,0 +1,5400 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>BusyBox-Commands - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"BusyBox-Commands","wgTitle":"BusyBox-Commands","wgCurRevisionId":176401,"wgRevisionId":176401,"wgArticleId":8578,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"BusyBox-Commands","wgRelevantArticleId":8578,"wgRequestId":"aWq0ppB0gT-ycUqFHirC9gAAAA8","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0d8qeiv",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="BusyBox-Commands" href="../../w/index.php?title=Special:ExportRDF/BusyBox-Commands&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-BusyBox-Commands rootpage-BusyBox-Commands skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">BusyBox-Commands</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; BusyBox-Commands</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q45da5eb6eb1e/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q87b5dd48c59a/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q5709cbe07050/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q6e28cdfe8855/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q9030847e1d0a/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q350192078295/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a class="mw-selflink selflink">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="../../wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Besides the <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernel</a> the most important part of an embedded system is <a href="../../w/index.php?title=BusyBox&amp;action=edit&amp;redlink=1" class="new" title="BusyBox (page does not exist)">BusyBox</a>. It is labeled <code>The Swiss Army Knife of Embedded Linux</code> by its developer team. <a href="../../w/index.php?title=BusyBox&amp;action=edit&amp;redlink=1" class="new" title="BusyBox (page does not exist)">BusyBox</a> currently offers 492 commands, modular at compile time, called applets. It consists of the <code><a href="../../wiki/busybox" title="busybox">busybox</a></code> <a href="../../w/index.php?title=Executable&amp;action=edit&amp;redlink=1" class="new" title="Executable (page does not exist)">Executable</a> containing all the code and numerous <a href="../../w/index.php?title=SymLinks&amp;action=edit&amp;redlink=1" class="new" title="SymLinks (page does not exist)">SymLinks</a> for each command which has been compiled in. This is an index of all commands which have been found in <code><a href="../../wiki/busybox" title="busybox">busybox</a></code> source, many of them are used in <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="BusyBox-Commands">BusyBox-Commands</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=BusyBox-Commands&amp;action=edit&amp;section=1" title="Edit section: BusyBox-Commands">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><big>See also the table with <b><a href="#FRITZ.21OS_7.5x">FRITZ!OS 7.50+</a></b> news below and the total <b><a href="../../wiki/Software-Research#FRITZ.21OS_7.5x_News" title="Software-Research">Overview</a></b> of F!OS news!</big>
+</p><p>Daily updated index of all busybox commands found scanning <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> . Last update: 2026-01-16 05:38 GMT.<br>
+The label <code>(bbcmd)</code> in the <code>Command</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective command. Click the column header to sort by this number.<br>
+The path <code>&lt;bb&gt;</code> means the applet could be located in the busybox binary and could be called <code>busybox &lt;command&gt;</code>.<br><code>Dead Link!</code> in the <code>Description</code> column means the link points to an applet which is not compiled into <code><a href="../../wiki/busybox" title="busybox">busybox</a></code>.<br>
+The path <code>&lt;ash&gt;</code> means that this is an <code><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a></code> builtin command, most of these can only be called from within <code><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a></code>.<br>
+Note that some short commands marked <code>Intern</code> in the <code>Type</code> column may well be false positives.<br><b>Due to the traffic of this section and the bad BusyBox docs I decided to also list the 159 commands NOT used in <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>.</b><br><b>If the</b> <code>Mod</code>, <code>Firmware</code>, <code>Path</code> <b>and</b> <code>Type</code> <b>columns are empty these are unused commands, which could be installed using <a href="../../wiki/Freetz" class="mw-redirect" title="Freetz">Freetz</a>.</b>
+</p>
+<p><b>Goto:   <a href="#A">A</a> - <a href="#B">B</a> - <a href="#C">C</a> - <a href="#D">D</a> - <a href="#E">E</a> - <a href="#F">F</a> - <a href="#G">G</a> - <a href="#H">H</a> - <a href="#I">I</a> - <a href="#J">J</a> - <a href="#K">K</a> - <a href="#L">L</a> - <a href="#M">M</a> - <a href="#N">N</a> - <a href="#O">O</a> - <a href="#P">P</a> - <a href="#Q">Q</a> - <a href="#R">R</a> - <a href="#S">S</a> - <a href="#T">T</a> - <a href="#U">U</a> - <a href="#V">V</a> - <a href="#W">W</a> - <a href="#X">X</a> - <a href="#Y">Y</a> - <a href="#Z">Z</a>   -   <a href="../../w/index.php?title=Category:BusyBox-Commands&amp;action=edit&amp;redlink=1" class="new" title="Category:BusyBox-Commands (page does not exist)">Index</a></b>
+
+</p><table class="wikitable sortable plainlinks"><tbody><tr><th>Command
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Path
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><span id="A"></span><b><a href="../../wiki/Property:alias_(bbcmd)" title="Property:alias (bbcmd)">alias</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Create a shell alias or list all defined aliases.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ar" title="Property:ar">ar</a></b>
+</td>
+<td style="text-align:center;">64
+</td>
+<td style="text-align:center;">5.23 - <b>8.00</b>
+</td>
+<td>Extract or list FILES from an ar archive.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:arch" title="Property:arch">arch</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Print system information. Alias for <a href="../../wiki/uname" title="uname">uname</a>.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:arp_(bbcmd)" title="Property:arp (bbcmd)">arp</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Manipulate <a href="../../wiki/ARP" class="mw-redirect" title="ARP">ARP</a> cache.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:arping" title="Property:arping">arping</a></b>
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Send <a href="../../wiki/ARP" class="mw-redirect" title="ARP">ARP</a> requests/replies.
+</td>
+<td>/usr/bin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ash" title="Property:ash">ash</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td><a href="../../w/index.php?title=BusyBox&amp;action=edit&amp;redlink=1" class="new" title="BusyBox (page does not exist)">BusyBox</a> builtin shell.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:awk_(bbcmd)" title="Property:awk (bbcmd)">awk</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.85 - <b>7.62</b>
+</td>
+<td>Pattern scanning and processing language
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="B"></span><b><a href="../../wiki/Property:base64_(bbcmd)" title="Property:base64 (bbcmd)">base64</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">79
+</td>
+<td style="text-align:center;">6.83 - <b>8.00</b>
+</td>
+<td>Base64 encode or decode a file to standard output.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:basename_(bbcmd)" title="Property:basename (bbcmd)">basename</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Strip directory path and .suffix from a filename.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bash_(bbcmd)" title="Property:bash (bbcmd)">bash</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">82
+</td>
+<td style="text-align:center;">5.04 - <b>8.00</b>
+</td>
+<td>Alias name for <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bbconfig" title="Property:bbconfig">bbconfig</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>Print the config file used by the <a href="../../w/index.php?title=BusyBox&amp;action=edit&amp;redlink=1" class="new" title="BusyBox (page does not exist)">BusyBox</a> build.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bc" title="Property:bc">bc</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">4.92 - <b>8.00</b>
+</td>
+<td>Arbitrary precision calculator.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bg_(bbcmd)" title="Property:bg (bbcmd)">bg</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Run jobs in the background.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:blkdiscard_(bbcmd)" title="Property:blkdiscard (bbcmd)">blkdiscard</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Discard sectors on a device.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:blkid_(bbcmd)" title="Property:blkid (bbcmd)">blkid</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">5.01 - 5.09
+</td>
+<td>Print UUIDs of all filesystems
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:brctl_(bbcmd)" title="Property:brctl (bbcmd)">brctl</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Manage ethernet <a href="../../wiki/Network-Bridges" title="Network-Bridges">Network-Bridges</a>.
+</td>
+<td>/sbin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:break_(bbcmd)" title="Property:break (bbcmd)">break</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Exit from a <a href="../../wiki/for" title="for">for</a>, <a href="../../wiki/while" title="while">while</a> or <a href="../../wiki/until" title="until">until</a> loop.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bunzip2_(bbcmd)" title="Property:bunzip2 (bbcmd)">bunzip2</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Uncompress a bzip2 file (or stdin if filename is omitted).
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:busybox_(bbcmd)" title="Property:busybox (bbcmd)">busybox</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>The <a href="../../w/index.php?title=BusyBox&amp;action=edit&amp;redlink=1" class="new" title="BusyBox (page does not exist)">BusyBox</a> executable itself. Contains the code for all applets.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">Exec
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bzcat_(bbcmd)" title="Property:bzcat (bbcmd)">bzcat</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">79
+</td>
+<td style="text-align:center;">4.85 - <b>7.19</b>
+</td>
+<td>Uncompress a bzip2 file to stdout.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bzip2_(bbcmd)" title="Property:bzip2 (bbcmd)">bzip2</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">112
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Compress files using the bzip2 algorithm.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="C"></span><b><a href="../../wiki/Property:case_(bbcmd)" title="Property:case (bbcmd)">case</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Selectively execute commands corrosponding to a list of patterns.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cat" title="Property:cat">cat</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Concatenate files and print them to stdout.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cd_(bbcmd)" title="Property:cd (bbcmd)">cd</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Change the current working directory.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:chattr_(bbcmd)" title="Property:chattr (bbcmd)">chattr</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">4.14 - <b>7.90</b>
+</td>
+<td>Change file attributes on an ext2 filesystem.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:chdir" title="Property:chdir">chdir</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Change the current working directory.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:chgrp" title="Property:chgrp">chgrp</a></b>
+</td>
+<td style="text-align:center;">134
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Change the group membership of files.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:chmod" title="Property:chmod">chmod</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Change file mode bits of files.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:chown" title="Property:chown">chown</a></b>
+</td>
+<td style="text-align:center;">110
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Change the owner and/or group of files.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:chroot" title="Property:chroot">chroot</a></b>
+</td>
+<td style="text-align:center;">113
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Run a program with an alternative root directory.
+</td>
+<td>/sbin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:chrt" title="Property:chrt">chrt</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td>Change scheduling priority and class for a process.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cksum" title="Property:cksum">cksum</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td>Calculate the CRC32 checksums of files.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:clear" title="Property:clear">clear</a></b>
+</td>
+<td style="text-align:center;">60
+</td>
+<td style="text-align:center;">1.120 - 5.09
+</td>
+<td>Clear the console screen.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cmp" title="Property:cmp">cmp</a></b>
+</td>
+<td style="text-align:center;">134
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Compares a file vs stdin or another file.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:command_(bbcmd)" title="Property:command (bbcmd)">command</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Execute a simple command.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:continue_(bbcmd)" title="Property:continue (bbcmd)">continue</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Continue a <a href="../../wiki/for" title="for">for</a>, <a href="../../wiki/while" title="while">while</a> or <a href="../../wiki/until" title="until">until</a> loop.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cp" title="Property:cp">cp</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Copy one file to a destination file or more files to a destination directory.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cpio" title="Property:cpio">cpio</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>Extract or list files from a cpio archive, or create a cpio archive
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cut" title="Property:cut">cut</a></b>
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Print selected fields from each input file to standard output
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="D"></span><b><a href="../../wiki/Property:date" title="Property:date">date</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Display time (using a format), or set time
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dc" title="Property:dc">dc</a></b>
+</td>
+<td style="text-align:center;">69
+</td>
+<td style="text-align:center;">4.57 - <b>8.00</b>
+</td>
+<td>Tiny RPN calculator.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dd" title="Property:dd">dd</a></b>
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Convert and copy a file.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:devmem" title="Property:devmem">devmem</a></b>
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td>Read or write from physical address.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:df" title="Property:df">df</a></b>
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Print filesystem usage statistics.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:diff" title="Property:diff">diff</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td>Compare files line by line and output the differences between them.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dirname_(bbcmd)" title="Property:dirname (bbcmd)">dirname</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Strip non-directory suffix from a filename.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dmesg_(bbcmd)" title="Property:dmesg (bbcmd)">dmesg</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Print or control the kernel ring buffer.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dnsdomainname" title="Property:dnsdomainname">dnsdomainname</a></b>
+</td>
+<td style="text-align:center;">80
+</td>
+<td style="text-align:center;">4.85 - <b>7.62</b>
+</td>
+<td>Show the system's <a href="../../wiki/DNS" class="mw-redirect" title="DNS">DNS</a> domain name.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:do" title="Property:do">do</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Marks the beginning of a <a href="../../wiki/for" title="for">for</a>, <a href="../../wiki/while" title="while">while</a> or <a href="../../wiki/until" title="until">until</a> loop body.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:done" title="Property:done">done</a></b>
+</td>
+<td style="text-align:center;">142
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Marks the end of a <a href="../../wiki/for" title="for">for</a>, <a href="../../wiki/while" title="while">while</a> or <a href="../../wiki/until" title="until">until</a> loop body.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dot" title="Property:dot">dot</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Real name: '.'. Execute the named script in the current shell.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:du" title="Property:du">du</a></b>
+</td>
+<td style="text-align:center;">147
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Summarize disk space used for each file and/or directory.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="E"></span><b><a href="../../wiki/Property:e2fsck_(bbcmd)" title="Property:e2fsck (bbcmd)">e2fsck</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>Check a Linux ext file system.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:e2label_(bbcmd)" title="Property:e2label (bbcmd)">e2label</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>Change the label on an ext filesystem.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:echo_(bbcmd)" title="Property:echo (bbcmd)">echo</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print the specified args to stdout
+</td>
+<td>/bin, &lt;ash&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>, <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ed" title="Property:ed">ed</a></b>
+</td>
+<td style="text-align:center;">82
+</td>
+<td style="text-align:center;">5.27 - <b>8.00</b>
+</td>
+<td>Line-oriented text editor.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:egrep" title="Property:egrep">egrep</a></b>
+</td>
+<td style="text-align:center;">155
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Print lines matching a pattern, <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> using extended regular expression.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:elif" title="Property:elif">elif</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Execute commands if the new condition is true and the previous was false.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:else" title="Property:else">else</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Execute commands if the previous conditions were false.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:env_(bbcmd)" title="Property:env (bbcmd)">env</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Print the current environment or run a program after setting up.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:esac" title="Property:esac">esac</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Marks the end of a <a href="../../wiki/case" title="case">case</a> clause.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ether-wake" title="Property:ether-wake">ether-wake</a></b>
+</td>
+<td style="text-align:center;">148
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Send a magic packet to wake up a machine.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:eval_(bbcmd)" title="Property:eval (bbcmd)">eval</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Construct command by concatenating arguments.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:exec_(bbcmd)" title="Property:exec (bbcmd)">exec</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Execute commands and open, close, or copy file descriptors.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:exit_(bbcmd)" title="Property:exit (bbcmd)">exit</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Cause the shell to exit.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:expand" title="Property:expand">expand</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.14 - 4.26
+</td>
+<td>Convert tabs to spaces, writing to standard output
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:export_(bbcmd)" title="Property:export (bbcmd)">export</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Set the export attribute for variables.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:expr" title="Property:expr">expr</a></b>
+</td>
+<td style="text-align:center;">110
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Print the value of an expression to standard output.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="F"></span><b><a href="../../wiki/Property:factor" title="Property:factor">factor</a></b>
+</td>
+<td style="text-align:center;">67
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td>Print the prime factors of each specified integer number.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fallocate" title="Property:fallocate">fallocate</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Preallocate or deallocate space to a file.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:false_(bbcmd)" title="Property:false (bbcmd)">false</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Return an exit code of FALSE (1).
+</td>
+<td>/bin, &lt;ash&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>, <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fg_(bbcmd)" title="Property:fg (bbcmd)">fg</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Run jobs in the foreground.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fgconsole" title="Property:fgconsole">fgconsole</a></b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.18 - <b>8.00</b>
+</td>
+<td>Print the number of active virtual terminals.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fgrep" title="Property:fgrep">fgrep</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Print lines matching a pattern, <a href="../../wiki/grep" class="mw-redirect" title="grep">grep</a> using fixed stings.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fi" title="Property:fi">fi</a></b>
+</td>
+<td style="text-align:center;">149
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Marks the end of an <a href="../../wiki/if" title="if">if</a> / <a href="../../wiki/elif" class="mw-redirect" title="elif">elif</a> / <a href="../../wiki/else" class="mw-redirect" title="else">else</a> clause body.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:find" title="Property:find">find</a></b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Search for files. The default path is the current directory,
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:findfs_(bbcmd)" title="Property:findfs (bbcmd)">findfs</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>Find a filesystem device based on a label or UUID.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:flash_eraseall" title="Property:flash eraseall">flash_eraseall</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">
+</td>
+<td>Erase an MTD device.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:flock" title="Property:flock">flock</a></b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.18 - <b>8.00</b>
+</td>
+<td>Manage locks from shell scripts.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fold" title="Property:fold">fold</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>Wrap input lines in each file (standard input by default).
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:for_(bbcmd)" title="Property:for (bbcmd)">for</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">157
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Execute commands in the loop for each member of a list or expression.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:free" title="Property:free">free</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Display the amount of free and used system memory
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fsck_(bbcmd)" title="Property:fsck (bbcmd)">fsck</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>Check and repair filesystems.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fsck.ext2_(bbcmd)" title="Property:fsck.ext2 (bbcmd)">fsck.ext2</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.14 - 4.26
+</td>
+<td>Check and repair an ext2 file system
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fsck.ext3_(bbcmd)" title="Property:fsck.ext3 (bbcmd)">fsck.ext3</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.14 - 4.26
+</td>
+<td>Check and repair an ext3 file system
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fsync" title="Property:fsync">fsync</a></b>
+</td>
+<td style="text-align:center;">142
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Write files' buffered blocks to disk.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ftpget" title="Property:ftpget">ftpget</a></b>
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Retrieve a remote file via <a href="../../wiki/FTP" class="mw-redirect" title="FTP">FTP</a>.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ftpput" title="Property:ftpput">ftpput</a></b>
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Store a local file on a remote machine via <a href="../../wiki/FTP" class="mw-redirect" title="FTP">FTP</a>.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:function_(bbcmd)" title="Property:function (bbcmd)">function</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Define shell function
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fuser" title="Property:fuser">fuser</a></b>
+</td>
+<td style="text-align:center;">78
+</td>
+<td style="text-align:center;">7.01 - <b>8.00</b>
+</td>
+<td>Find processes which use the specified files or ports.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="G"></span><b><a href="../../wiki/Property:getopt" title="Property:getopt">getopt</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Parse commandline options.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:getopts_(bbcmd)" title="Property:getopts (bbcmd)">getopts</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Parse commandline options.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:grep" title="Property:grep">grep</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Search for a pattern in each file or standard input.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:groups" title="Property:groups">groups</a></b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.18 - <b>8.00</b>
+</td>
+<td>Print the groups a user is in.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:gunzip" title="Property:gunzip">gunzip</a></b>
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Uncompress gzip files (or standard input)
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:gzip" title="Property:gzip">gzip</a></b>
+</td>
+<td style="text-align:center;">112
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Compress files (or standard input) using gzip algorithm.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="H"></span><b><a href="../../wiki/Property:halt" title="Property:halt">halt</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Halt the a machine.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hash_(bbcmd)" title="Property:hash (bbcmd)">hash</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Remember or report command locations
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hd" title="Property:hd">hd</a></b>
+</td>
+<td style="text-align:center;">107
+</td>
+<td style="text-align:center;">2.76 - <b>8.00</b>
+</td>
+<td>hd is an alias for <a href="../../wiki/hexdump" class="mw-redirect" title="hexdump">hexdump</a> -C.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hdparm" title="Property:hdparm">hdparm</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">3.96 - 4.99
+</td>
+<td>Get/set harddisk device parameters.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:head_(bbcmd)" title="Property:head (bbcmd)">head</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">67
+</td>
+<td style="text-align:center;">4.22 - <b>8.00</b>
+</td>
+<td>Print first 10 lines of each file to standard output.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:help_(bbcmd)" title="Property:help (bbcmd)">help</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">126
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print the <a href="../../w/index.php?title=BusyBox&amp;action=edit&amp;redlink=1" class="new" title="BusyBox (page does not exist)">BusyBox</a> help screen.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hexdump" title="Property:hexdump">hexdump</a></b>
+</td>
+<td style="text-align:center;">46
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td>Display file contents in hexadecimal, decimal, octal, or ascii.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hexedit" title="Property:hexedit">hexedit</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Edit a file in hexadecimal.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:history_(bbcmd)" title="Property:history (bbcmd)">history</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">83
+</td>
+<td style="text-align:center;">6.30 - <b>8.00</b>
+</td>
+<td>List or modify the commandline history.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hostname" title="Property:hostname">hostname</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Get or set hostname or <a href="../../wiki/DNS" class="mw-redirect" title="DNS">DNS</a> domain name
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="I"></span><b><a href="../../wiki/Property:i2ctransfer" title="Property:i2ctransfer">i2ctransfer</a></b>
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td>Read or write I2C data in one transfer.
+</td>
+<td>/sbin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:id_(bbcmd)" title="Property:id (bbcmd)">id</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">135
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print information about specified or current user
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:if_(bbcmd)" title="Property:if (bbcmd)">if</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Execute commands if the test condition is true.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ifconfig" title="Property:ifconfig">ifconfig</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Configure a network interface.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ifdown" title="Property:ifdown">ifdown</a></b>
+</td>
+<td style="text-align:center;">124
+</td>
+<td style="text-align:center;">4.22 - <b>7.19</b>
+</td>
+<td>Bring a network interface down.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ifplugd" title="Property:ifplugd">ifplugd</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">
+</td>
+<td>Network interface plug detection daemon.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ifup" title="Property:ifup">ifup</a></b>
+</td>
+<td style="text-align:center;">124
+</td>
+<td style="text-align:center;">4.22 - <b>7.19</b>
+</td>
+<td>Bring a network interface up.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:in" title="Property:in">in</a></b>
+</td>
+<td style="text-align:center;">148
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Marks the beginning of a list of words in a <a href="../../wiki/for" title="for">for</a> clause.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:inetd_(bbcmd)" title="Property:inetd (bbcmd)">inetd</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">134
+</td>
+<td style="text-align:center;">4.57 - <b>8.00</b>
+</td>
+<td>Listen for network connections and launch programs.
+</td>
+<td>/usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:init_(bbcmd)" title="Property:init (bbcmd)">init</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Init is the parent of all processes.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:insmod_(bbcmd)" title="Property:insmod (bbcmd)">insmod</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">150
+</td>
+<td style="text-align:center;">1.63 - <b>7.32</b>
+</td>
+<td>Load the specified kernel modules into the kernel
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ionice" title="Property:ionice">ionice</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">
+</td>
+<td>Change I/O scheduling class and priority.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:iostat_(bbcmd)" title="Property:iostat (bbcmd)">iostat</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">5.07 - <b>8.00</b>
+</td>
+<td>Report cpu and i/o statistics for devices.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ip_(bbcmd)" title="Property:ip (bbcmd)">ip</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">123
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Show / manipulate routing, devices, policy routing and tunnels.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ipaddr" title="Property:ipaddr">ipaddr</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Alias for '<a href="../../wiki/ip" title="ip">ip</a> address'.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ipcs_(bbcmd)" title="Property:ipcs (bbcmd)">ipcs</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">
+</td>
+<td>Provide information on ipc facilities
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:iplink" title="Property:iplink">iplink</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Alias for '<a href="../../wiki/ip" title="ip">ip</a> link'.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ipneigh" title="Property:ipneigh">ipneigh</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.14 - <b>7.62</b>
+</td>
+<td>Alias for '<a href="../../wiki/ip" title="ip">ip</a> neigh'.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:iproute" title="Property:iproute">iproute</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Alias for '<a href="../../wiki/ip" title="ip">ip</a> route'.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:iprule" title="Property:iprule">iprule</a></b>
+</td>
+<td style="text-align:center;">66
+</td>
+<td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td>Alias for '<a href="../../wiki/ip" title="ip">ip</a> rule'.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:iptunnel" title="Property:iptunnel">iptunnel</a></b>
+</td>
+<td style="text-align:center;">66
+</td>
+<td style="text-align:center;">4.85 - <b>7.51</b>
+</td>
+<td>Alias for '<a href="../../wiki/ip" title="ip">ip</a> tunnel'.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="J"></span><b><a href="../../wiki/Property:jobs_(bbcmd)" title="Property:jobs (bbcmd)">jobs</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Display status of jobs in the current session.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="K"></span><b><a href="../../wiki/Property:kill_(bbcmd)" title="Property:kill (bbcmd)">kill</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Send a signal (default: TERM) to given PIDs
+</td>
+<td>/bin, &lt;ash&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>, <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:killall" title="Property:killall">killall</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Send a signal (default: TERM) to given processes
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:killall5" title="Property:killall5">killall5</a></b>
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Send a signal (default: TERM) to all processes outside current session
+</td>
+<td>/sbin, /usr/bin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:klogd" title="Property:klogd">klogd</a></b>
+</td>
+<td style="text-align:center;">36
+</td>
+<td style="text-align:center;">1.120 - 4.99
+</td>
+<td>Kernel logger daemon.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="L"></span><b><a href="../../wiki/Property:last" title="Property:last">last</a></b>
+</td>
+<td style="text-align:center;">28
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td>Show listing of the last users that logged into the system.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:length" title="Property:length">length</a></b>
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Print a string's length
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:less_(bbcmd)" title="Property:less (bbcmd)">less</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">4.29 - 5.25
+</td>
+<td>View a file or list of files.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:let_(bbcmd)" title="Property:let (bbcmd)">let</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Perform arithmetic on shell variables.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:link" title="Property:link">link</a></b>
+</td>
+<td style="text-align:center;">36
+</td>
+<td style="text-align:center;">4.15 - <b>8.00</b>
+</td>
+<td>Create a hard link to a file.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:linux32" title="Property:linux32">linux32</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>Alias for <a href="../../wiki/setarch" title="setarch">setarch</a> linux32.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:linux64" title="Property:linux64">linux64</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>Alias for <a href="../../wiki/setarch" title="setarch">setarch</a> linux64.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:linuxrc" title="Property:linuxrc">linuxrc</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">1.63 - <b>7.62</b>
+</td>
+<td>Init is the first process started during boot. It never exits.
+</td>
+<td>/, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ln_(bbcmd)" title="Property:ln (bbcmd)">ln</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Create a link to the specified target.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:local_(bbcmd)" title="Property:local (bbcmd)">local</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Create local variables.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:logger_(bbcmd)" title="Property:logger (bbcmd)">logger</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">3.14 - 4.99
+</td>
+<td>Write a message to the system log. If message is omitted, log stdin.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:login_(bbcmd)" title="Property:login (bbcmd)">login</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Begin a new session on the system.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:logname_(bbcmd)" title="Property:logname (bbcmd)">logname</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Print the name of the current user.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:logread" title="Property:logread">logread</a></b>
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">1.120 - 4.99
+</td>
+<td>Show messages in <a href="../../wiki/syslogd" class="mw-redirect" title="syslogd">syslogd</a>'s circular buffer.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:lpr" title="Property:lpr">lpr</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">2.76 - 4.99
+</td>
+<td>Prints files.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ls" title="Property:ls">ls</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>List directory contents
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:lsattr_(bbcmd)" title="Property:lsattr (bbcmd)">lsattr</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>List file attributes on an ext2 fs.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:lsmod_(bbcmd)" title="Property:lsmod (bbcmd)">lsmod</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">150
+</td>
+<td style="text-align:center;">1.63 - <b>7.32</b>
+</td>
+<td>List the currently loaded kernel modules
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:lsof_(bbcmd)" title="Property:lsof (bbcmd)">lsof</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">85
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>List open files.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:lsscsi" title="Property:lsscsi">lsscsi</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>List SCSI devices (or hosts) and their attributes.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:lzcat" title="Property:lzcat">lzcat</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Decompress files (or stdin).
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="M"></span><b><a href="../../wiki/Property:man" title="Property:man">man</a></b>
+</td>
+<td style="text-align:center;">22
+</td>
+<td style="text-align:center;">6.98 - <b>7.04</b>
+</td>
+<td>Format and display a manual page.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:md5sum" title="Property:md5sum">md5sum</a></b>
+</td>
+<td style="text-align:center;">162
+</td>
+<td style="text-align:center;">4.03 - <b>8.00</b>
+</td>
+<td>Print or check <a href="../../w/index.php?title=MD5&amp;action=edit&amp;redlink=1" class="new" title="MD5 (page does not exist)">MD5</a> checksums.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mdev" title="Property:mdev">mdev</a></b>
+</td>
+<td style="text-align:center;">45
+</td>
+<td style="text-align:center;">4.14 - <b>7.62</b>
+</td>
+<td>Handle the creation of device files in /dev.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:microcom" title="Property:microcom">microcom</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.62 - <b>7.90</b>
+</td>
+<td>Copy bytes from stdin to TTY and from TTY to stdout.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mkdir_(bbcmd)" title="Property:mkdir (bbcmd)">mkdir</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Create a directory.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mkdosfs" title="Property:mkdosfs">mkdosfs</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>Make a FAT32 filesystem.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mke2fs_(bbcmd)" title="Property:mke2fs (bbcmd)">mke2fs</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">4.14 - <b>7.19</b>
+</td>
+<td>Create an ext filesystem.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mkfifo" title="Property:mkfifo">mkfifo</a></b>
+</td>
+<td style="text-align:center;">150
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Create a named pipe (identical to '<a href="../../wiki/mknod" class="mw-redirect" title="mknod">mknod</a> name p')
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mkfs.ext2_(bbcmd)" title="Property:mkfs.ext2 (bbcmd)">mkfs.ext2</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.14 - 4.26
+</td>
+<td>Create an ext2 filesystem.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mkfs.ext3_(bbcmd)" title="Property:mkfs.ext3 (bbcmd)">mkfs.ext3</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.14 - 4.26
+</td>
+<td>Create an ext3 filesystem.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mknod" title="Property:mknod">mknod</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Create a special file (block, character, or pipe)
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mkpasswd" title="Property:mkpasswd">mkpasswd</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>Print crypt(3) hashed password.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mkswap_(bbcmd)" title="Property:mkswap (bbcmd)">mkswap</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">122
+</td>
+<td style="text-align:center;">4.44 - <b>8.00</b>
+</td>
+<td>Prepare block device to be used as swap partition
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mktemp" title="Property:mktemp">mktemp</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>Create a temporary file and print its name.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:modprobe_(bbcmd)" title="Property:modprobe (bbcmd)">modprobe</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">150
+</td>
+<td style="text-align:center;">1.63 - <b>7.32</b>
+</td>
+<td>Add and remove modules from the Linux Kernel.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:more_(bbcmd)" title="Property:more (bbcmd)">more</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>View a file or standard input one screenful at a time.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mount_(bbcmd)" title="Property:mount (bbcmd)">mount</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Mount a filesystem.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mountpoint_(bbcmd)" title="Property:mountpoint (bbcmd)">mountpoint</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>Check if the directory is a mountpoint.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mpstat" title="Property:mpstat">mpstat</a></b>
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">5.07 - <b>8.00</b>
+</td>
+<td>Report processors related statistics.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mt" title="Property:mt">mt</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">5.07 - <b>8.00</b>
+</td>
+<td>Control magnetic tape drive operation.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mv" title="Property:mv">mv</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Rename or move source to destination.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="N"></span><b><a href="../../wiki/Property:nanddump_(bbcmd)" title="Property:nanddump (bbcmd)">nanddump</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">79
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td>Dumps the contents of a <a href="../../w/index.php?title=NAND&amp;action=edit&amp;redlink=1" class="new" title="NAND (page does not exist)">NAND</a> chip.
+</td>
+<td>/bin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nandwrite" title="Property:nandwrite">nandwrite</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">
+</td>
+<td>Write to an MTD device.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nc" title="Property:nc">nc</a></b>
+</td>
+<td style="text-align:center;">126
+</td>
+<td style="text-align:center;">4.03 - <b>8.00</b>
+</td>
+<td>Arbitrary <a href="../../wiki/TCP" title="TCP">TCP</a> and <a href="../../wiki/UDP" title="UDP">UDP</a> connections and listens.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:netcat" title="Property:netcat">netcat</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.30 - <b>8.00</b>
+</td>
+<td>Open a pipe to a specified IP and port.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:netstat_(bbcmd)" title="Property:netstat (bbcmd)">netstat</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Display networking information.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nice" title="Property:nice">nice</a></b>
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Run a program with modified scheduling priority.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nl" title="Property:nl">nl</a></b>
+</td>
+<td style="text-align:center;">96
+</td>
+<td style="text-align:center;">4.15 - <b>8.00</b>
+</td>
+<td>Number lines of files.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nohup" title="Property:nohup">nohup</a></b>
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Run a program immune to hangups, with output to a non-tty.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nologin_(bbcmd)" title="Property:nologin (bbcmd)">nologin</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td>Politely refuse a login.
+</td>
+<td>/sbin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nproc" title="Property:nproc">nproc</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Print number of available CPUs.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nsenter" title="Property:nsenter">nsenter</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Run program with namespaces of other processes.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nslookup" title="Property:nslookup">nslookup</a></b>
+</td>
+<td style="text-align:center;">135
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Query the nameserver for the <a href="../../wiki/IP" class="mw-redirect" title="IP">IP</a> address of the given host.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nuke" title="Property:nuke">nuke</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Remove directories.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="O"></span><b><a href="../../wiki/Property:od" title="Property:od">od</a></b>
+</td>
+<td style="text-align:center;">74
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Write an unambiguous representation, octal bytes by default, of a file.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="P"></span><b><a href="../../wiki/Property:passwd_(bbcmd)" title="Property:passwd (bbcmd)">passwd</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Change the own or a user's password.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:paste" title="Property:paste">paste</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Paste lines from each input file, separated with tab.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:pidof" title="Property:pidof">pidof</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>List PIDs of all processes with names that match a pattern
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ping" title="Property:ping">ping</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Send <a href="../../w/index.php?title=ICMP&amp;action=edit&amp;redlink=1" class="new" title="ICMP (page does not exist)">ICMP</a> ECHO_REQUEST packets to network hosts.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ping6" title="Property:ping6">ping6</a></b>
+</td>
+<td style="text-align:center;">111
+</td>
+<td style="text-align:center;">4.80 - <b>8.00</b>
+</td>
+<td>Send <a href="../../w/index.php?title=ICMP&amp;action=edit&amp;redlink=1" class="new" title="ICMP (page does not exist)">ICMP</a> ECHO_REQUEST packets to network hosts.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:pivot_root" title="Property:pivot root">pivot_root</a></b>
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Move the current root file system and make a new one.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:pmap" title="Property:pmap">pmap</a></b>
+</td>
+<td style="text-align:center;">85
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>Report memory map of processes.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:poweroff" title="Property:poweroff">poweroff</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Power-off a machine.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:powertop" title="Property:powertop">powertop</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">
+</td>
+<td>Analyze power consumption on Intel-based laptops.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:printenv_(bbcmd)" title="Property:printenv (bbcmd)">printenv</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">126
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Print all or part of the shell environment.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:printf_(bbcmd)" title="Property:printf (bbcmd)">printf</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">110
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Format and print arguments according to a given format.
+</td>
+<td>/bin, /usr/bin, &lt;ash&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>, <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ps" title="Property:ps">ps</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Report process status.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:pstree" title="Property:pstree">pstree</a></b>
+</td>
+<td style="text-align:center;">84
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>Display a tree of processes.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:pwd_(bbcmd)" title="Property:pwd (bbcmd)">pwd</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print the full filename of the current working directory.
+</td>
+<td>/bin, &lt;ash&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>, <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:pwdx" title="Property:pwdx">pwdx</a></b>
+</td>
+<td style="text-align:center;">84
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>Report the current working directory of a process.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="R"></span><b><a href="../../wiki/Property:rdate" title="Property:rdate">rdate</a></b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">6.10 - <b>8.00</b>
+</td>
+<td>Get and possibly set the system date and time from a remote host
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:read_(bbcmd)" title="Property:read (bbcmd)">read</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Read a line from standard input.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:readlink" title="Property:readlink">readlink</a></b>
+</td>
+<td style="text-align:center;">110
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Display the value of a symlink.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:readonly_(bbcmd)" title="Property:readonly (bbcmd)">readonly</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Set the readonly attribute for variables.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:realpath_(bbcmd)" title="Property:realpath (bbcmd)">realpath</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Return the absolute pathname of given argument
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:reboot_(bbcmd)" title="Property:reboot (bbcmd)">reboot</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Reboot a machine.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:renice_(bbcmd)" title="Property:renice (bbcmd)">renice</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">110
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Change priority of running processes
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:reset_(bbcmd)" title="Property:reset (bbcmd)">reset</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">148
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Reset the console screen.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:resize" title="Property:resize">resize</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.14 - 4.26
+</td>
+<td>Resize the screen
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:resume" title="Property:resume">resume</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Resume from saved 'suspend-to-disk' image.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:return_(bbcmd)" title="Property:return (bbcmd)">return</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Cause a shell function to exit with the given return value.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:rm" title="Property:rm">rm</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Remove (unlink) files.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:rmdir_(bbcmd)" title="Property:rmdir (bbcmd)">rmdir</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Remove a directory, if it is empty.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:rmmod_(bbcmd)" title="Property:rmmod (bbcmd)">rmmod</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">150
+</td>
+<td style="text-align:center;">1.63 - <b>7.32</b>
+</td>
+<td>Unload the specified kernel modules from the kernel
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:route_(bbcmd)" title="Property:route (bbcmd)">route</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Edit kernel routing tables.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:run-init" title="Property:run-init">run-init</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Free initramfs and switch to another root fs.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:run-parts" title="Property:run-parts">run-parts</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">4.22 - 4.99
+</td>
+<td>Run scripts or programs in a directory.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:run_parts" title="Property:run parts">run_parts</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">4.22 - 4.99
+</td>
+<td>Run scripts or programs in a directory.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:rx" title="Property:rx">rx</a></b>
+</td>
+<td style="text-align:center;">60
+</td>
+<td style="text-align:center;">4.61 - <b>8.00</b>
+</td>
+<td>Receive a file using the xmodem protocol.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="S"></span><b><a href="../../wiki/Property:script" title="Property:script">script</a></b>
+</td>
+<td style="text-align:center;">124
+</td>
+<td style="text-align:center;">4.22 - <b>7.19</b>
+</td>
+<td>Make typescript of terminal session.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:scriptreplay" title="Property:scriptreplay">scriptreplay</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">
+</td>
+<td>Play back typescripts, using timing information.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sed_(bbcmd)" title="Property:sed (bbcmd)">sed</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Stream editor for filtering and transforming text.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:seedrng" title="Property:seedrng">seedrng</a></b>
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">7.90 - <b>8.00</b>
+</td>
+<td>Seed the kernel RNG from seed files.
+</td>
+<td>/usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sendarp" title="Property:sendarp">sendarp</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.83 - <b>7.18</b>
+</td>
+<td>Send <a href="../../wiki/ARP" class="mw-redirect" title="ARP">ARP</a> packet with src device's IP and Hardware address to dst device. (AVM)
+</td>
+<td>/usr/bin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:seq" title="Property:seq">seq</a></b>
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Print numbers from first to last, in given steps.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:set_(bbcmd)" title="Property:set (bbcmd)">set</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Set or unset options and positional parameters.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:setconsole" title="Property:setconsole">setconsole</a></b>
+</td>
+<td style="text-align:center;">154
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Redirect system console output to specified device (default: /dev/<a href="../../wiki/tty" title="tty">tty</a>)
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:setfattr" title="Property:setfattr">setfattr</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Set extended attributes.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:setpriv" title="Property:setpriv">setpriv</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Run a program with different privilege setting.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:setserial" title="Property:setserial">setserial</a></b>
+</td>
+<td style="text-align:center;">106
+</td>
+<td style="text-align:center;">5.23 - <b>8.00</b>
+</td>
+<td>Get/set Linux serial port information.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:setsid" title="Property:setsid">setsid</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Run a program in a new session with no controlling terminal.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sh_(bbcmd)" title="Property:sh (bbcmd)">sh</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Alias name for <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:shift_(bbcmd)" title="Property:shift (bbcmd)">shift</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Shift positional parameters.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:shred" title="Property:shred">shred</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Overwrite/delete files.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sleep_(bbcmd)" title="Property:sleep (bbcmd)">sleep</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Pause for a time equal to the total of the args given.
+</td>
+<td>/bin, &lt;ash&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>, <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:smemcap" title="Property:smemcap">smemcap</a></b>
+</td>
+<td style="text-align:center;">84
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>Capture memory usage data for later processing by <a href="../../w/index.php?title=smem&amp;action=edit&amp;redlink=1" class="new" title="smem (page does not exist)">smem</a>.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sort" title="Property:sort">sort</a></b>
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Sort lines of text.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:source_(bbcmd)" title="Property:source (bbcmd)">source</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">134
+</td>
+<td style="text-align:center;">4.57 - <b>8.00</b>
+</td>
+<td>Execute the named script in the current shell.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:split" title="Property:split">split</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">4.85 - <b>7.59</b>
+</td>
+<td>Split a file into pieces
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ssl_client" title="Property:ssl client">ssl_client</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Pipes data to/from a socket, TLS-encrypting it.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:stat_(bbcmd)" title="Property:stat (bbcmd)">stat</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">110
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Display file (default) or filesystem status.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:strings" title="Property:strings">strings</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">4.22 - 4.99
+</td>
+<td>Display printable strings in a binary file.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:stty" title="Property:stty">stty</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Prints baud rate, line discipline and deviations of a <a href="../../wiki/tty" title="tty">tty</a>.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:su" title="Property:su">su</a></b>
+</td>
+<td style="text-align:center;">48
+</td>
+<td style="text-align:center;">4.86 - <b>7.90</b>
+</td>
+<td>Change user id or become root.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sv" title="Property:sv">sv</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Control services monitored by runsv supervisor.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:svc" title="Property:svc">svc</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Control services monitored by runsv supervisor.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:svok" title="Property:svok">svok</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Control services monitored by runsv supervisor.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:swapoff_(bbcmd)" title="Property:swapoff (bbcmd)">swapoff</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">122
+</td>
+<td style="text-align:center;">4.44 - <b>8.00</b>
+</td>
+<td>Stop swapping on specified or all devices.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:swapon_(bbcmd)" title="Property:swapon (bbcmd)">swapon</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">122
+</td>
+<td style="text-align:center;">4.44 - <b>8.00</b>
+</td>
+<td>Start swapping on specified or all devices.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:switch_root" title="Property:switch root">switch_root</a></b>
+</td>
+<td style="text-align:center;">134
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Free initramfs and switch to another root fs:
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sync_(bbcmd)" title="Property:sync (bbcmd)">sync</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Write all buffered blocks to disk.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sysctl_(bbcmd)" title="Property:sysctl (bbcmd)">sysctl</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">109
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Configure kernel parameters at runtime.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:syslogd" title="Property:syslogd">syslogd</a></b>
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">2.76 - 4.99
+</td>
+<td>System logging daemon.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="T"></span><b><a href="../../wiki/Property:tail_(bbcmd)" title="Property:tail (bbcmd)">tail</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">154
+</td>
+<td style="text-align:center;">4.22 - <b>8.00</b>
+</td>
+<td>Print last 10 lines of each file to standard output.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tar" title="Property:tar">tar</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Create, extract, or list files from a tar file
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:taskset" title="Property:taskset">taskset</a></b>
+</td>
+<td style="text-align:center;">59
+</td>
+<td style="text-align:center;">6.69 - <b>8.00</b>
+</td>
+<td>Set or get CPU affinity.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tc_(bbcmd)" title="Property:tc (bbcmd)">tc</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">46
+</td>
+<td style="text-align:center;">5.04 - <b>8.00</b>
+</td>
+<td>Show / manipulate traffic control settings.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tcpsvd" title="Property:tcpsvd">tcpsvd</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.29 - <b>8.00</b>
+</td>
+<td>Create a TCP socket, bind to an IP and port and listen.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tee_(bbcmd)" title="Property:tee (bbcmd)">tee</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Copy standard input to each file, and also to standard output.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:telnetd_(bbcmd)" title="Property:telnetd (bbcmd)">telnetd</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">154
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td><a href="../../wiki/Telnet" class="mw-redirect" title="Telnet">Telnet</a> server. Handle incoming <a href="../../wiki/Telnet" class="mw-redirect" title="Telnet">Telnet</a> connections.
+</td>
+<td>/usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:test_(bbcmd)" title="Property:test (bbcmd)">test</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Check file types, compare values etc.
+</td>
+<td>/bin, /usr/bin, &lt;ash&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>, <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tftp" title="Property:tftp">tftp</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Transfer a file from/to tftp server.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tftpd" title="Property:tftpd">tftpd</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.62 - <b>7.90</b>
+</td>
+<td>Transfer a file on <a href="../../wiki/tftp" class="mw-redirect" title="tftp">tftp</a> client's request.
+</td>
+<td>/usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:then" title="Property:then">then</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Marks the beginning of an if clause body.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:time_(bbcmd)" title="Property:time (bbcmd)">time</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Runs a program. When it finishes, its resource usage is displayed.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:timeout" title="Property:timeout">timeout</a></b>
+</td>
+<td style="text-align:center;">45
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Runs a program, sends a signal to it if it is not gone in given seconds.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:times_(bbcmd)" title="Property:times (bbcmd)">times</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print process times.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:top" title="Property:top">top</a></b>
+</td>
+<td style="text-align:center;">110
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Provide a view of process activity in real time.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:touch" title="Property:touch">touch</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Update the last-modified date on the given files.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tr" title="Property:tr">tr</a></b>
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Translate, squeeze or delete characters from stdin to dtdout.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:traceroute" title="Property:traceroute">traceroute</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Trace the route to HOST.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:traceroute6" title="Property:traceroute6">traceroute6</a></b>
+</td>
+<td style="text-align:center;">79
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td>Trace the route to HOST using IPv6.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:trap_(bbcmd)" title="Property:trap (bbcmd)">trap</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Trap signals.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tree" title="Property:tree">tree</a></b>
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">7.90 - <b>8.00</b>
+</td>
+<td>List files and directories in a tree structure.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:true_(bbcmd)" title="Property:true (bbcmd)">true</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Return an exit code of TRUE (0).
+</td>
+<td>/bin, &lt;ash&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>, <a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ts" title="Property:ts">ts</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">5.04 - <b>8.00</b>
+</td>
+<td>Adds a timestamp to the beginning of each line of input.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tsort" title="Property:tsort">tsort</a></b>
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">7.90 - <b>8.00</b>
+</td>
+<td>Topological sort.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tty_(bbcmd)" title="Property:tty (bbcmd)">tty</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">155
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print file name of standard input's terminal.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tunctl" title="Property:tunctl">tunctl</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">
+</td>
+<td>Create or delete TUN / TAP interfaces.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tune2fs_(bbcmd)" title="Property:tune2fs (bbcmd)">tune2fs</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">4.14 - 4.99
+</td>
+<td>Adjust tunable filesystem parameters on ext filesystems..
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:type_(bbcmd)" title="Property:type (bbcmd)">type</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print a description of command type.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="U"></span><b><a href="../../wiki/Property:ubiattach_(bbcmd)" title="Property:ubiattach (bbcmd)">ubiattach</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">71
+</td>
+<td style="text-align:center;">6.53 - <b>8.00</b>
+</td>
+<td>Attach <a href="../../w/index.php?title=MTD&amp;action=edit&amp;redlink=1" class="new" title="MTD (page does not exist)">MTD</a> devices to <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a>.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ubidetach_(bbcmd)" title="Property:ubidetach (bbcmd)">ubidetach</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">71
+</td>
+<td style="text-align:center;">6.53 - <b>8.00</b>
+</td>
+<td>Delete <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a> devices (detach <a href="../../w/index.php?title=MTD&amp;action=edit&amp;redlink=1" class="new" title="MTD (page does not exist)">MTD</a> devices from <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a>).
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ubimkvol_(bbcmd)" title="Property:ubimkvol (bbcmd)">ubimkvol</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">80
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>Create <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a> volumes.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ubirename_(bbcmd)" title="Property:ubirename (bbcmd)">ubirename</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">7.58 - <b>8.00</b>
+</td>
+<td>Rename <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a> volumes.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ubirmvol_(bbcmd)" title="Property:ubirmvol (bbcmd)">ubirmvol</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">80
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>Remove <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a> volumes.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ubirsvol_(bbcmd)" title="Property:ubirsvol (bbcmd)">ubirsvol</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">80
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>Resize <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a> volumes.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ubiupdatevol_(bbcmd)" title="Property:ubiupdatevol (bbcmd)">ubiupdatevol</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">80
+</td>
+<td style="text-align:center;">6.34 - <b>8.00</b>
+</td>
+<td>Update <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a> volumes.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:udpsvd" title="Property:udpsvd">udpsvd</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.62 - <b>7.90</b>
+</td>
+<td>Create an UDP socket, bind to an IP and port and wait.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ulimit_(bbcmd)" title="Property:ulimit (bbcmd)">ulimit</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Set or report file size limit.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:umask_(bbcmd)" title="Property:umask (bbcmd)">umask</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Get or set the file mode creation mask.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:umount" title="Property:umount">umount</a></b>
+</td>
+<td style="text-align:center;">165
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Unmount file systems.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:unalias_(bbcmd)" title="Property:unalias (bbcmd)">unalias</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Remove shell alias definitions.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:uname_(bbcmd)" title="Property:uname (bbcmd)">uname</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">164
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print system information.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:uniq" title="Property:uniq">uniq</a></b>
+</td>
+<td style="text-align:center;">154
+</td>
+<td style="text-align:center;">4.22 - <b>8.00</b>
+</td>
+<td>Discard duplicate lines.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:unset_(bbcmd)" title="Property:unset (bbcmd)">unset</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Unset values and attributes of variables and functions.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:unshare" title="Property:unshare">unshare</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.14</b>
+</td>
+<td>Run program with some namespaces unshared from parent.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:until_(bbcmd)" title="Property:until (bbcmd)">until</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Execute commands in the loop as long as the test condition is false.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:unzip" title="Property:unzip">unzip</a></b>
+</td>
+<td style="text-align:center;">108
+</td>
+<td style="text-align:center;">4.85 - <b>8.00</b>
+</td>
+<td>Extract files from zip archives
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:uptime_(bbcmd)" title="Property:uptime (bbcmd)">uptime</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">162
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Display the time since the last boot.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:users" title="Property:users">users</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>Print the users currently logged on
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:usleep" title="Property:usleep">usleep</a></b>
+</td>
+<td style="text-align:center;">137
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Pause for given microseconds.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="V"></span><b><a href="../../wiki/Property:vconfig" title="Property:vconfig">vconfig</a></b>
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.57 - <b>8.00</b>
+</td>
+<td>Create and remove virtual ethernet devices.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:vi" title="Property:vi">vi</a></b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Edit a file.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:volname" title="Property:volname">volname</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">
+</td>
+<td>Show CD volume name of a device (default /dev/cdrom)
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="W"></span><b><a href="../../wiki/Property:w" title="Property:w">w</a></b>
+</td>
+<td style="text-align:center;">87
+</td>
+<td style="text-align:center;">4.15 - <b>8.00</b>
+</td>
+<td>Show who is logged on and what they are doing.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wait_(bbcmd)" title="Property:wait (bbcmd)">wait</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Await process completion.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wc" title="Property:wc">wc</a></b>
+</td>
+<td style="text-align:center;">116
+</td>
+<td style="text-align:center;">4.14 - <b>8.00</b>
+</td>
+<td>Print line, word, and byte counts for each file, and a total line.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wget" title="Property:wget">wget</a></b>
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Retrieve files via <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> or <a href="../../wiki/FTP" class="mw-redirect" title="FTP">FTP</a>.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:which" title="Property:which">which</a></b>
+</td>
+<td style="text-align:center;">41
+</td>
+<td style="text-align:center;">1.120 - 5.09
+</td>
+<td>Locate a command.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:while_(bbcmd)" title="Property:while (bbcmd)">while</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">163
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Execute commands in the loop as long as the test condition is true.
+</td>
+<td>&lt;ash&gt;
+</td>
+<td style="text-align:center;"><a href="../../wiki/ash" class="mw-redirect" title="ash">ash</a>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:who" title="Property:who">who</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>Print the users currently logged on
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:whoami_(bbcmd)" title="Property:whoami (bbcmd)">whoami</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Print the user name associated with the current effective user id.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="X"></span><b><a href="../../wiki/Property:xargs" title="Property:xargs">xargs</a></b>
+</td>
+<td style="text-align:center;">144
+</td>
+<td style="text-align:center;">1.120 - <b>8.00</b>
+</td>
+<td>Run a program on every item given by standard input
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:xxd_(bbcmd)" title="Property:xxd (bbcmd)">xxd</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">67
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td>Make a hexdump or do the reverse.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="Y"></span><b><a href="../../wiki/Property:yes" title="Property:yes">yes</a></b>
+</td>
+<td style="text-align:center;">136
+</td>
+<td style="text-align:center;">1.63 - <b>8.00</b>
+</td>
+<td>Repeatedly output a line with given strinf or 'y'.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="Z"></span><b><a href="../../wiki/Property:zcat" title="Property:zcat">zcat</a></b>
+</td>
+<td style="text-align:center;">79
+</td>
+<td style="text-align:center;">4.85 - <b>7.19</b>
+</td>
+<td>Uncompress a zip file to stdout.
+</td>
+<td>/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><th scope="row" colspan="7">320 BusyBox commands, 0 unused in FRITZ!OS
+</th></tr></tbody></table><h2><span id="FRITZ!OS_7.5x"></span><span class="mw-headline" id="FRITZ.21OS_7.5x">FRITZ!OS 7.5x</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=BusyBox-Commands&amp;action=edit&amp;section=2" title="Edit section: FRITZ!OS 7.5x">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>BusyBox-Commands  which are new in FRITZ!OS 7.50+ and its 7.39+ Labors. See also the total <b><a href="../../wiki/Software-Research#FRITZ.21OS_7.5x_News" title="Software-Research">Overview</a></b> of F!OS news!<br>
+Click the <code>Firmware</code> column header twice to list the latest additions first.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Command
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Path
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><span id="C"></span><b><a href="../../wiki/Property:chrt" title="Property:chrt">chrt</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td>Change scheduling priority and class for a process.
+</td>
+<td>/bin, /usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cksum" title="Property:cksum">cksum</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td>Calculate the CRC32 checksums of files.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="D"></span><b><a href="../../wiki/Property:devmem" title="Property:devmem">devmem</a></b>
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td>Read or write from physical address.
+</td>
+<td>/bin, /sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:diff" title="Property:diff">diff</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td>Compare files line by line and output the differences between them.
+</td>
+<td>/bin
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="I"></span><b><a href="../../wiki/Property:i2ctransfer" title="Property:i2ctransfer">i2ctransfer</a></b>
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td>Read or write I2C data in one transfer.
+</td>
+<td>/sbin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="L"></span><b><a href="../../wiki/Property:last" title="Property:last">last</a></b>
+</td>
+<td style="text-align:center;">28
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td>Show listing of the last users that logged into the system.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="M"></span><b><a href="../../wiki/Property:microcom" title="Property:microcom">microcom</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.62 - <b>7.90</b>
+</td>
+<td>Copy bytes from stdin to TTY and from TTY to stdout.
+</td>
+<td>&lt;bb&gt;
+</td>
+<td style="text-align:center;">Intern
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="N"></span><b><a href="../../wiki/Property:nologin_(bbcmd)" title="Property:nologin (bbcmd)">nologin</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td>Politely refuse a login.
+</td>
+<td>/sbin, /usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="S"></span><b><a href="../../wiki/Property:seedrng" title="Property:seedrng">seedrng</a></b>
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">7.90 - <b>8.00</b>
+</td>
+<td>Seed the kernel RNG from seed files.
+</td>
+<td>/usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="T"></span><b><a href="../../wiki/Property:tftpd" title="Property:tftpd">tftpd</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.62 - <b>7.90</b>
+</td>
+<td>Transfer a file on <a href="../../wiki/tftp" class="mw-redirect" title="tftp">tftp</a> client's request.
+</td>
+<td>/usr/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tree" title="Property:tree">tree</a></b>
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">7.90 - <b>8.00</b>
+</td>
+<td>List files and directories in a tree structure.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tsort" title="Property:tsort">tsort</a></b>
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">7.90 - <b>8.00</b>
+</td>
+<td>Topological sort.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><span id="U"></span><b><a href="../../wiki/Property:ubirename_(bbcmd)" title="Property:ubirename (bbcmd)">ubirename</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">7.58 - <b>8.00</b>
+</td>
+<td>Rename <a href="../../w/index.php?title=UBI&amp;action=edit&amp;redlink=1" class="new" title="UBI (page does not exist)">UBI</a> volumes.
+</td>
+<td>/sbin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:udpsvd" title="Property:udpsvd">udpsvd</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.62 - <b>7.90</b>
+</td>
+<td>Create an UDP socket, bind to an IP and port and wait.
+</td>
+<td>/usr/bin, &lt;bb&gt;
+</td>
+<td style="text-align:center;"><b><a href="../../wiki/busybox" title="busybox">Link</a></b>
+</td>
+<td style="text-align:center;"><a href="../../wiki/busybox" title="busybox">busybox</a>
+</td></tr><tr><th scope="row" colspan="7">14 news in 7.5x
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q909ffeb34894.php">https://boxmatrix.info/w/index.php?title=BusyBox-Commands&amp;oldid=176401</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:BusyBox-2DCommands" title="Special:Browse/:BusyBox-2DCommands">BusyBox-Commands</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/BusyBox-Commands" title="Special:ExportRDF/BusyBox-Commands">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:BusyBox-Commands" title="Property:BusyBox-Commands">BusyBox-Commands</a></td><td class="smwprops">320  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:BusyBox-2DCommands/320" title="Special:SearchByProperty/:BusyBox-2DCommands/320">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:FOS75x-News" title="Property:FOS75x-News">FOS75x-News</a></td><td class="smwprops">14  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:FOS75x-2DNews/14" title="Special:SearchByProperty/:FOS75x-2DNews/14">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../w/index.php?title=Property:Unused-Commands&amp;action=edit&amp;redlink=1" class="new" title="Property:Unused-Commands (page does not exist)">Unused-Commands</a></td><td class="smwprops">0  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Unused-2DCommands/0" title="Special:SearchByProperty/:Unused-2DCommands/0">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/BusyBox-Commands" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:BusyBox-Commands&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=BusyBox-Commands&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=BusyBox-Commands&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=BusyBox-Commands" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-What-happened.3F"><a href="../../wiki/Project:What_happened">What happened?</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-Random-property"><a href="../../wiki/Special:Random/Property">Random property</a></li><li id="n-Random-image"><a href="../../wiki/Special:Random/Image">Random image</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Accessibility"><a href="../../wiki/Project:Accessibility">Accessibility</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-Upload-file"><a href="../../wiki/Special:Upload">Upload file</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 16 January 2026, at 22:59.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.004},"limitreport":{"cputime":"1.168","walltime":"1.341","ppvisitednodes":{"value":28697,"limit":1000000},"ppgeneratednodes":{"value":29319,"limit":1000000},"postexpandincludesize":{"value":314052,"limit":4194304},"templateargumentsize":{"value":56798,"limit":4194304},"expansiondepth":{"value":6,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%  957.544      1 -total"," 45.81%  438.603    334 Template:busybox_command"," 37.06%  354.856      1 Template:get_collisions"," 21.14%  202.399    918 Template:collision","  1.48%   14.209      1 Template:Info","  1.20%   11.452      1 Template:Navi-Commands-Section","  0.75%    7.219      1 Template:Navi","  0.73%    7.037      1 Template:Jump","  0.52%    5.012      1 Template:scanned_firmware","  0.35%    3.335     16 Template:c"]},"cachereport":{"timestamp":"20260116075845","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":334});});</script></body></html>

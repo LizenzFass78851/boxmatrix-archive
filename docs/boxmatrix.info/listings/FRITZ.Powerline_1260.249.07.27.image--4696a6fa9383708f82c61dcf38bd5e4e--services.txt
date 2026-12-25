@@ -1,0 +1,391 @@
+File: tffs.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/tffs
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+
+File: multi-user.target
+
+[Unit]
+Description=The default target
+
+File: plcd.service
+
+[Service]
+After=net.service
+ExecStart=/bin/unless_reboot4update plcd
+[Install]
+WantedBy=multi-user.target
+
+File: environment.target
+
+[Unit]
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: meshd.service
+
+[Service]
+After=net.service
+ExecStart=/bin/unless_reboot4update meshd
+ExecStop=/bin/unless_reboot4update meshd -s
+RemainAfterExit=yes
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: rekey.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/rekey
+Type=oneshot
+DefaultDependencies=no
+After=tffs.service
+[Install]
+WantedBy=environment.target
+
+File: devnodes.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/devnodes
+Type=oneshot
+After=modules-load.service
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: update.target
+
+[Unit]
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: psetd.service
+
+[Service]
+After=avmipcd.service
+ExecStart=/sbin/psetd /etc/psetd.cfg
+[Install]
+WantedBy=multi-user.target
+
+File: flash-update.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/flash-update
+Type=oneshot
+DefaultDependencies=no
+After=environment.target
+[Install]
+WantedBy=update.target
+
+File: piglet.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/piglet
+Type=oneshot
+After=update.target
+Before=modules-load.service
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: cortexa9.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/cortexa9
+Type=oneshot
+Before=flash-update.service
+After=environment.target
+DefaultDependencies=no
+[Install]
+WantedBy=update.target
+
+File: config.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/config
+Type=oneshot
+After=local-fs.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: net.service
+
+[Service]
+ExecStart=/etc/init.d/rc.net start
+ExecStop=/etc/init.d/rc.net stop
+EnvironmentFile=/var/tmp/psupport.data
+RemainAfterExit=yes
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: debug.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/tail
+Type=oneshot
+After=local-fs.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: kmod.target
+
+[Unit]
+DefaultDependencies=no
+After=update.target
+[Install]
+WantedBy=sysinit.target
+
+File: udevadm.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/udev
+After=udev.service
+Before=piglet.service
+DefaultDependencies=no
+Type=oneshot
+[Install]
+WantedBy=kmod.target
+
+File: modules-load.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/modules
+Type=oneshot
+After=update.target udevadm.service
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: capi.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/capi
+Type=oneshot
+After=piglet.service
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: avmnexusd.service
+
+[Service]
+ExecStart=/bin/unless_reboot4update avmnexusd
+ExecStop=/bin/unless_reboot4update avmnexusd -s
+RemainAfterExit=yes
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: inetd.service
+
+[Service]
+ExecStart=/usr/sbin/inetd
+ExecStop=/usr/sbin/inetd -s
+RemainAfterExit=yes
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: kpid.service
+
+[Service]
+After=avmipcd.service psetd.service net.service
+ExecStart=/sbin/kpid -d
+[Install]
+WantedBy=multi-user.target
+
+File: sysctl.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/sysctl
+Type=oneshot
+After=local-fs.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: run_clock.service
+
+[Service]
+ExecStart=/bin/run_clock -c /dev/tffs -d
+[Install]
+WantedBy=multi-user.target
+
+File: default-files.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/files
+Type=oneshot
+After=kmod.target
+DefaultDependencies=no
+[Install]
+WantedBy=local-fs.target
+
+File: sysinit.target
+
+[Unit]
+
+File: filesystem.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/filesystems
+Type=oneshot
+After=kmod.target
+Before=default-files.service
+DefaultDependencies=no
+[Install]
+WantedBy=local-fs.target
+
+File: watchdog.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/watchdog
+Type=oneshot
+After=oemcheck.service
+DefaultDependencies=no
+[Install]
+WantedBy=update.target
+
+File: psupport-init-prenet.service
+
+[Service]
+Before=net.service
+ExecStart=/etc/init.d/rc.ptest.release.prenet
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+
+File: environment.service
+
+[Unit]
+ExecStart=/etc/boot.d/rc.conf
+Type=oneshot
+DefaultDependencies=no
+After=rekey.service
+[Install]
+WantedBy=environment.target
+
+File: local-fs.target
+
+[Unit]
+DefaultDependencies=no
+After=kmod.target
+[Install]
+WantedBy=sysinit.target
+
+File: capi-config.service
+
+[Unit]
+ExecStart=/etc/init.d/rc.capi_config.sh
+Type=oneshot
+After=update.target
+Before=capi.service
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: bootplc.service
+
+[Service]
+After=net.service ptest_release.service
+ExecStart=/etc/init.d/E80-bootplc
+ExecStop=/etc/init.d/E80-bootplc --killandexit
+EnvironmentFile=/var/tmp/psupport.data
+RemainAfterExit=yes
+Type=oneshot
+
+[Install]
+WantedBy=multi-user.target
+
+File: oemcheck.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/oemcheck
+Type=oneshot
+After=flash-update.service environment.target
+DefaultDependencies=no
+[Install]
+WantedBy=update.target
+
+File: meshd_config.service
+
+[Service]
+After=meshd.service
+Type=oneshot
+ExecStart=/bin/unless_reboot4update sh -c 'aicmd meshd steering steering enabled `[ $(echo wlancfg.band_steering | wlancfgctl -s) == "yes" ] && echo 1 || echo 0`'
+[Install]
+WantedBy=multi-user.target
+
+File: udev.service
+
+[Unit]
+ExecStart=/sbin/udevd
+After=update.target
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: ptest_release.service
+
+[Service]
+Before=configd.service voip.service
+After=net.service inetd.service
+ExecStart=/etc/init.d/rc.ptest.release
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: avmipcd.service
+
+[Service]
+ExecStart=/bin/avmipcd
+ExecStop=/bin/avmipcd -s
+RemainAfterExit=yes
+Type=oneshot
+Before=net.service avmnexusd.service
+[Install]
+WantedBy=multi-user.target
+
+File: boxnotify.service
+
+[Service]
+ExecStart=/usr/bin/boxnotifyd
+[Install]
+WantedBy=multi-user.target
+
+File: disable_ipv6.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/disable_ipv6
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+
+File: apparmor.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/apparmor
+Type=oneshot
+After=kmod.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: configd.service
+
+[Service]
+ExecStart=/bin/configd
+[Install]
+WantedBy=multi-user.target
+

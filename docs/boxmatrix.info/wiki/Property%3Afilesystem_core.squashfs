@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>filesystem_core.squashfs - Binary-Files - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:filesystem_core.squashfs","wgTitle":"filesystem core.squashfs","wgCurRevisionId":134810,"wgRevisionId":134810,"wgArticleId":36778,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Binary-Files","Configuration","Config-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:filesystem_core.squashfs","wgRelevantArticleId":36778,"wgRequestId":"Y9NR5nJ1nHeTNgakF96hKQAAAAQ","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"wmodel":["FRITZ!Box 3272","FRITZ!Box WLAN 3370","FRITZ!Box 3390","FRITZ!Box 3490 (main)","FRITZ!Box 5490 (main)","FRITZ!Box 5491 (main)","FRITZ!Box 6820 LTE v1","FRITZ!Box 6820 LTE v2","FRITZ!Box 6820 LTE v3","FRITZ!Box 6840 LTE","FRITZ!Box 7272","FRITZ!Box 7362 SL","FRITZ!Box 7369","FRITZ!Box 7412","FRITZ!Box 7430","FRITZ!Box 7490 (main)"],"path":["/","/","/","/","/","/","/","/","/","/","/","/","/","/","/","/"],"size":["14.1M - 19.7M","14.1M - 17.5M","17.2M - 19.6M","17.9M - 27.1M","28.3M","31.2M - 31.3M","21.8M - 28.1M","21.8M - 28.1M","16.0M - 16.4M","15.8M - 20.1M","15.6M - 21.9M","16.3M - 18.0M","18.5M","14.9M","18.1M - 24.1M","19.5M - 33.2M"],"firmw":["5.50 - 6.88","5.01 - 6.30","5.50 - 6.30","6.20 - '''7.30'''","7.27 - '''7.29'''","7.27 - '''7.29'''","6.40 - '''7.29'''","6.40 - '''7.29'''","7.19 - '''7.29'''","5.07 - 6.30","5.55 - 6.88","5.53 - 6.30","6.30 - 6.32","6.21 - 6.30","6.26 - '''7.29'''","5.57 - '''7.51'''"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1gkucoz",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="filesystem_core.squashfs - Rootfs image on models with nested squashfs - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:filesystem core.squashfs" href="/w/index.php?title=Special:ExportRDF/Property:filesystem_core.squashfs&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_filesystem_core_squashfs rootpage-Property_filesystem_core_squashfs skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 04:24, 27 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:filesystem core.squashfs</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Configuration" title="Configuration">Configuration</a> &gt;&gt; filesystem_core.squashfs</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Afilesystem_core.squashfs&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Afilesystem_core.squashfs&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Afilesystem_core.squashfs&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Afilesystem_core.squashfs&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Afilesystem_core.squashfs&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Afilesystem_core.squashfs&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><b><a href="/wiki/Configuration" title="Configuration">Config</a></b>
+</td>
+<td align="left"><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Static-Configuration" title="Static-Configuration">Static-Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Binary-Files" title="Binary-Files">Bin-Files</a></b>
+</td>
+<td align="left"><a href="/wiki/Audio-Files" title="Audio-Files">Audio-Files</a>
+</td>
+<td align="left"><a href="/wiki/Crypto-Files" title="Crypto-Files">Crypto-Files</a>
+</td>
+<td align="left"><a href="/wiki/Vartar-Items" title="Vartar-Items">Vartar-Items</a>
+</td>
+<td align="left"><a href="/wiki/TFFS-Configuration" title="TFFS-Configuration">TFFS-Config</a>
+</td>
+<td align="left"><a href="/wiki/Temp-Files" title="Temp-Files">Temp-Files</a>
+</td>
+<td align="left"><a href="/wiki/Data-Directories" title="Data-Directories">Data-Dirs</a>
+</td>
+<td align="left"><a href="/wiki/Internet-Providers" title="Internet-Providers">Inet-Providers</a>
+</td>
+<td align="left"><a href="/wiki/VoIP-Providers" title="VoIP-Providers">VoIP-Providers</a>
+</td>
+<td align="left"><a href="/wiki/Firmware-Files" title="Firmware-Files">Firmware</a>
+</td>
+<td align="right"><a href="/w/index.php?title=Config-Research&amp;action=edit&amp;redlink=1" class="new" title="Config-Research (page does not exist)">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Binary-File">Binary-File</span></h2>
+<p id="wikiseo70e6"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Binary:</b></td>
+<td style="border-color:#F0F5FF;"><b>filesystem_core.squashfs</b>    -   type Blob</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22filesystem_core.squashfs%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22filesystem_core.squashfs%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22filesystem_core.squashfs%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22filesystem_core.squashfs%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22filesystem_core.squashfs%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22filesystem_core.squashfs%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Configuration" title="Configuration">Configuration</a> &gt;&gt; <a href="/wiki/Binary-Files" title="Binary-Files">Binary-Files</a>   -   <a href="/w/index.php?title=Property:Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /<br>Lab+Rel: /
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 14.1M - 33.2M   -   Firmware: 5.01 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Rootfs image on models with nested squashfs
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b>  <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>filesystem_core.squashfs</b> is the rootfs image on models with nested squashfs.
+</p><p><b>This file is only present in the wrapper system of models with nested squashfs.</b>
+</p><p>It is part of a minimalistic xz compressed squashfs wrapper <a href="/wiki/filesystem.image" class="mw-redirect" title="filesystem.image">filesystem.image</a> which looks like this - <a href="/wiki/7490" class="mw-redirect" title="7490">7490</a> fw 7.29:
+</p>
+<div style="height:20em; overflow:auto"><pre>drwxr-xr-x root/root      149 2021-11-05 11:16 /
+drwxr-xr-x root/root      800 2021-11-05 11:16 /bin
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/ash -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/base64 -&gt; busybox
+-rwxr-xr-x root/root   631572 2021-11-05 11:16 /bin/busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/cat -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/chgrp -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/chmod -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/chown -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/cp -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/date -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/dd -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/df -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/echo -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/egrep -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/false -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/fgrep -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/getopt -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/grep -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/gunzip -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/gzip -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/hostname -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/iostat -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/kill -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/ln -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/login -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/ls -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/mkdir -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/mknod -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/mkswap -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/more -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/mount -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/mpstat -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/mv -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/netstat -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/nice -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/pidof -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/ping -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/ping6 -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/printenv -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/ps -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/pwd -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/rm -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/rmdir -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/sed -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/setserial -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/sh -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/sleep -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/stat -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/stty -&gt; busybox
+lrwxrwxrwx root/root       20 2021-11-05 11:16 /bin/supportdata_argo.dpm -&gt; /bin/supportdata.dpm
+lrwxrwxrwx root/root       20 2021-11-05 11:16 /bin/supportdata_argo.dsl -&gt; /bin/supportdata.dsl
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/swapoff -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/swapon -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/sync -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/tar -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/touch -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/true -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/umount -&gt; busybox
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/uname -&gt; busybox
+lrwxrwxrwx root/root        9 2021-11-05 11:16 /bin/usermand -&gt; usermand2
+lrwxrwxrwx root/root        7 2021-11-05 11:16 /bin/vi -&gt; busybox
+drwxr-xr-x root/root        3 2021-11-05 11:16 /core
+drwxr-xr-x root/root       26 2021-11-05 11:16 /dev
+crw-rw-rw- root/root  247,  0 2021-11-05 11:16 /dev/led
+drwxr-xr-x root/root       42 2021-11-05 11:16 /etc
+-rw-r--r-- root/root      385 2021-11-05 11:16 /etc/inittab
+lrwxrwxrwx root/root        9 2021-11-05 11:16 /etc/mtab -&gt; /tmp/mtab
+<b>-rw-r--r-- root/root 31014912 2021-11-05 11:16 /filesystem_core.squashfs</b>
+drwxr-xr-x root/root      130 2021-11-05 11:16 /lib
+-rwxrwxrwx root/root    31788 2021-11-05 11:15 /lib/ld-uClibc-1.0.31.so
+lrwxrwxrwx root/root       14 2021-11-05 11:15 /lib/ld-uClibc.so.0 -&gt; ld-uClibc.so.1
+lrwxrwxrwx root/root       19 2021-11-05 11:15 /lib/ld-uClibc.so.1 -&gt; ld-uClibc-1.0.31.so
+lrwxrwxrwx root/root       19 2021-11-05 11:15 /lib/libc.so.0 -&gt; libuClibc-1.0.31.so
+-rwxrwxrwx root/root   952992 2021-11-05 11:15 /lib/libuClibc-1.0.31.so
+drwxr-xr-x root/root        3 2021-11-05 11:16 /proc
+drwxr-xr-x root/root      412 2021-11-05 11:16 /sbin
+lrwxrwxrwx root/root        8 2021-11-05 11:16 /sbin/ar7login_frominternet -&gt; ar7login
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/arp -&gt; ../bin/busybox
+lrwxrwxrwx root/root        4 2021-11-05 11:16 /sbin/dsltest -&gt; dsld
+-rwxr-xr-x root/root    12617 2021-11-05 11:16 /sbin/flash_update
+lrwxrwxrwx root/root        6 2021-11-05 11:16 /sbin/fsck.ext2 -&gt; e2fsck
+lrwxrwxrwx root/root        6 2021-11-05 11:16 /sbin/fsck.ext3 -&gt; e2fsck
+lrwxrwxrwx root/root        6 2021-11-05 11:16 /sbin/fsck.ext4 -&gt; e2fsck
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/halt -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/ifconfig -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/init -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/insmod -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/localize -&gt; /sbin/eventadd
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/lsmod -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/modprobe -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/pivot_root -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/poweroff -&gt; ../bin/busybox
+-rwxr-xr-x root/root       54 2021-11-05 11:16 /sbin/reboot
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/rmmod -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/route -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/setconsole -&gt; ../bin/busybox
+lrwxrwxrwx root/root       18 2021-11-05 11:16 /sbin/showaddrs -&gt; /./sbin/showroutes
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/switch_root -&gt; ../bin/busybox
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/sysctl -&gt; ../bin/busybox
+lrwxrwxrwx root/root       16 2021-11-05 11:16 /sbin/udevadm -&gt; /usr/bin/udevadm
+lrwxrwxrwx root/root       14 2021-11-05 11:16 /sbin/vconfig -&gt; ../bin/busybox
+drwxr-xr-x root/root       27 2021-11-05 11:16 /tmp
+-rw-r--r-- root/root        0 2021-11-05 11:16 /tmp/mtab
+drwxr-xr-x root/root        3 2021-11-05 11:16 /var
+</pre></div>
+<p>The image mainly consists of <a href="/wiki/busybox" title="busybox">busybox</a>, <a href="/wiki/uClibc" class="mw-redirect" title="uClibc">uClibc</a> and filesystem_core.squashfs.
+</p><p>The magic is performed in <a href="/wiki/inittab" class="mw-redirect" title="inittab">inittab</a> and <a href="/wiki/flash_update" class="mw-redirect" title="flash update">flash_update</a>:
+</p>
+<pre>me@fake:$ <a href="/wiki/cat" class="mw-redirect" title="cat">cat</a> /etc/<a href="/wiki/inittab" class="mw-redirect" title="inittab">inittab</a> 
+
+null::sysinit:/bin/<a href="/wiki/mount" class="mw-redirect" title="mount">mount</a> -t <a href="/wiki/squashfs" class="mw-redirect" title="squashfs">squashfs</a> /filesystem_core.squashfs /core -o <a href="/w/index.php?title=loop&amp;action=edit&amp;redlink=1" class="new" title="loop (page does not exist)">loop</a>
+null::sysinit:/bin/<a href="/wiki/mount" class="mw-redirect" title="mount">mount</a> /dev /core/dev -o bind
+null::sysinit:/sbin/<a href="/wiki/pivot_root" class="mw-redirect" title="pivot root">pivot_root</a> /core/ /core/wrapper/
+null::sysinit:/wrapper/sbin/<a href="/wiki/flash_update" class="mw-redirect" title="flash update">flash_update</a>
+
+/dev/ttyS0::sysinit:/etc/boot.d/<a href="/wiki/1" class="mw-redirect" title="1">1</a>                  # does not exist
+/dev/ttyS0::askfirst:-/bin/<a href="/wiki/sh" title="sh">sh</a>
+/dev/ttyS0::shutdown:/bin/<a href="/wiki/sh" title="sh">sh</a> -c /var/<a href="/wiki/post_install" title="post install">post_install</a>  # does not exist
+::shutdown:/bin/<a href="/wiki/kill" title="kill">kill</a> -- -1
+::shutdown:/bin/<a href="/wiki/sleep" title="sleep">sleep</a> 5
+</pre>
+<p>The <code>sysinit</code> part consists of 4 actions:
+</p>
+<ul><li>The <code>filesystem_core.squashfs</code> image is mounted as a squashfs loop device to <code>/core</code></li>
+<li>The current <code>/dev</code> devices are bind mounted to <code>/core/dev</code></li>
+<li>The current rootfs is moved to <code>/core/wrapper</code> and switched to <code>/core</code></li>
+<li><a href="/wiki/flash_update" class="mw-redirect" title="flash update">flash_update</a> is called from the wrapper rootfs</li></ul><p>Inside the booted <a href="/wiki/7490" class="mw-redirect" title="7490">7490</a> it looks like this:
+</p>
+<pre>fritz3:/var/mod/root $ <a href="/wiki/mount" class="mw-redirect" title="mount">mount</a>
+
+rootfs on / type rootfs (rw)
+/dev/root on <b>/wrapper</b> type yaffs (ro,relatime)
+devtmpfs on <b>/wrapper/dev</b> type devtmpfs (rw,relatime,size=119696k,nr_inodes=29924,mode=755)
+/dev/loop0 on / type squashfs (ro,relatime)
+devtmpfs on /dev type devtmpfs (rw,relatime,size=119696k,nr_inodes=29924,mode=755)
+proc on /proc type proc (rw,relatime)
+tmpfs on /var type tmpfs (rw,relatime)
+sysfs on /sys type sysfs (rw,relatime)
+devpts on /dev/pts type devpts (rw,relatime,mode=600,ptmxmode=000)
+securityfs on /sys/kernel/security type securityfs (rw,relatime)
+none on /sys/kernel/debug type debugfs (rw,relatime)
+/dev/mtdblock4 on /var/flash type yaffs2 (rw,sync,relatime)
+/dev/mtdblock5 on /var/media/ftp type yaffs2 (rw,sync,relatime)
+</pre>
+<p>As you can see <code>/wrapper</code> is a <a href="/wiki/yaffs" title="yaffs">yaffs</a> filesystem.
+</p><p>It is a decompressed copy of the complete <a href="/wiki/filesystem.image" class="mw-redirect" title="filesystem.image">filesystem.image</a> content made by <a href="/wiki/flash_update" class="mw-redirect" title="flash update">flash_update</a>.  
+</p>
+<h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this binary for each model. Last update: 2023-01-26 05:52 GMT.<br><b>Showing all models using this binary.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmw
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_3272" title="FRITZ!Box 3272">FRITZ!Box 3272</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.88
+</td>
+<td>/
+</td>
+<td style="text-align:center;">14.1M - 19.7M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_WLAN_3370" title="FRITZ!Box WLAN 3370">FRITZ!Box WLAN 3370</a></b>
+</td>
+<td style="text-align:center;">5.01 - 6.30
+</td>
+<td>/
+</td>
+<td style="text-align:center;">14.1M - 17.5M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3390" title="FRITZ!Box 3390">FRITZ!Box 3390</a></b>
+</td>
+<td style="text-align:center;">5.50 - 6.30
+</td>
+<td>/
+</td>
+<td style="text-align:center;">17.2M - 19.6M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_3490" title="FRITZ!Box 3490">FRITZ!Box 3490</a></b> (main)
+</td>
+<td style="text-align:center;">6.20 - <b>7.30</b>
+</td>
+<td>/
+</td>
+<td style="text-align:center;">17.9M - 27.1M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5490" title="FRITZ!Box 5490">FRITZ!Box 5490</a></b> (main)
+</td>
+<td style="text-align:center;">7.27 - <b>7.29</b>
+</td>
+<td>/
+</td>
+<td style="text-align:center;">28.3M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5491" title="FRITZ!Box 5491">FRITZ!Box 5491</a></b> (main)
+</td>
+<td style="text-align:center;">7.27 - <b>7.29</b>
+</td>
+<td>/
+</td>
+<td style="text-align:center;">31.2M - 31.3M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v1" title="FRITZ!Box 6820 LTE v1">FRITZ!Box 6820 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.40 - <b>7.29</b>
+</td>
+<td>/
+</td>
+<td style="text-align:center;">21.8M - 28.1M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v2" title="FRITZ!Box 6820 LTE v2">FRITZ!Box 6820 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.40 - <b>7.29</b>
+</td>
+<td>/
+</td>
+<td style="text-align:center;">21.8M - 28.1M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v3" title="FRITZ!Box 6820 LTE v3">FRITZ!Box 6820 LTE v3</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/
+</td>
+<td style="text-align:center;">16.0M - 16.4M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6840_LTE" title="FRITZ!Box 6840 LTE">FRITZ!Box 6840 LTE</a></b>
+</td>
+<td style="text-align:center;">5.07 - 6.30
+</td>
+<td>/
+</td>
+<td style="text-align:center;">15.8M - 20.1M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7272" title="FRITZ!Box 7272">FRITZ!Box 7272</a></b>
+</td>
+<td style="text-align:center;">5.55 - 6.88
+</td>
+<td>/
+</td>
+<td style="text-align:center;">15.6M - 21.9M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7362_SL" title="FRITZ!Box 7362 SL">FRITZ!Box 7362 SL</a></b>
+</td>
+<td style="text-align:center;">5.53 - 6.30
+</td>
+<td>/
+</td>
+<td style="text-align:center;">16.3M - 18.0M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7369" title="FRITZ!Box 7369">FRITZ!Box 7369</a></b>
+</td>
+<td style="text-align:center;">6.30 - 6.32
+</td>
+<td>/
+</td>
+<td style="text-align:center;">18.5M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7412" title="FRITZ!Box 7412">FRITZ!Box 7412</a></b>
+</td>
+<td style="text-align:center;">6.21 - 6.30
+</td>
+<td>/
+</td>
+<td style="text-align:center;">14.9M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7430" title="FRITZ!Box 7430">FRITZ!Box 7430</a></b>
+</td>
+<td style="text-align:center;">6.26 - <b>7.29</b>
+</td>
+<td>/
+</td>
+<td style="text-align:center;">18.1M - 24.1M
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">5.57 - <b>7.51</b>
+</td>
+<td>/
+</td>
+<td style="text-align:center;">19.5M - 33.2M
+</td></tr><tr><th scope="row" colspan="4">16 models use this binary
+</th></tr></tbody></table><h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="filesystem_core.squashfs#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:filesystem_core.squashfs" title="Property:filesystem core.squashfs">Property:filesystem core.squashfs</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>f</h3>
+<ul><li><a href="/wiki/filesystem_core.squashfs" class="mw-redirect" title="filesystem core.squashfs">filesystem core.squashfs</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:filesystem_core.squashfs&amp;oldid=134810">https://boxmatrix.info/w/index.php?title=Property:filesystem_core.squashfs&amp;oldid=134810</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Binary-Files&amp;action=edit&amp;redlink=1" class="new" title="Category:Binary-Files (page does not exist)">Binary-Files</a></li><li><a href="/wiki/Category:Configuration" title="Category:Configuration">Configuration</a></li><li><a href="/w/index.php?title=Category:Config-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Config-Index (page does not exist)">Config-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:filesystem_core.squashfs">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:filesystem_core.squashfs&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:filesystem_core.squashfs&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:filesystem_core.squashfs&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Afilesystem+core.squashfs" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:filesystem_core.squashfs" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:filesystem_core.squashfs" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:filesystem_core.squashfs&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:filesystem_core.squashfs&amp;oldid=134810" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:filesystem_core.squashfs&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:filesystem-5Fcore.squashfs" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 22 October 2022, at 22:28.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0},"limitreport":{"cputime":"0.073","walltime":"0.084","ppvisitednodes":{"value":920,"limit":1000000},"ppgeneratednodes":{"value":2705,"limit":1000000},"postexpandincludesize":{"value":59013,"limit":4194304},"templateargumentsize":{"value":30921,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1545,"limit":5000000},"timingprofile":["100.00%   55.865      1 -total","100.00%   55.865      1 Template:BinaryFile"," 97.70%   54.581      1 Template:Config"," 21.86%   12.215     16 Template:configuration_model"," 11.07%    6.187      1 Template:Navi","  7.85%    4.385      1 Template:seo","  4.48%    2.501      1 Template:Navi-Sections","  4.16%    2.324      1 Template:updated","  4.05%    2.263      1 Template:sb","  3.94%    2.202      1 Template:translate"]},"cachereport":{"timestamp":"20230127042407","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":573});});</script></body></html>

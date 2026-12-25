@@ -1,0 +1,117 @@
+### listing structure of outer image ###
+
+00000080  hunk 1 [8] - string = ''
+00000088  hunk 3 #0 [14] - info = 'FIT for HW279'
+000000a4  hunk 3 #12 [4] - timestamp = 0x65fc1580 = 1711019392
+000000b4  hunk 3 #22 [4] - avm,gu-version = 0x0001b583 = 112003
+
+000000c4  hunk 1 [12] - string = 'images'
+
+000000d0  hunk 1 [24] - string = 'alder_HW279_kernel'
+000000e8  hunk 3 #0 [23] - info = 'Kernel for alder_HW279'
+0000010c  hunk 3 #37 [1] - avm,variants = ''
+0000011c  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0000012c  hunk 3 #65 [4309940] - data = <binary blob>
+0041c4ec  hunk 3 #70 [7] - type = 'kernel'
+0041c500  hunk 3 #75 [4] - arch = 'arm'
+0041c510  hunk 3 #80 [6] - os = 'linux'
+0041c524  hunk 3 #83 [5] - compression = 'lzma'
+0041c538  hunk 3 #95 [4] - load = 0x42008000
+0041c548  hunk 3 #100 [4] - entry = 0x42008000 = 1107329024
+0041c558  hunk 1 [12] - string = 'hash_0'
+0041c564  hunk 3 #106 [6] - algo = 'crc32'
+0041c578  hunk 3 #111 [4] - value = 0x77c10285
+
+0041c588  hunk 2 [24] - string = 'avm,kallsyms'
+0041c5a0  hunk 3 #117 [3] - avm,endianess = 'LE'
+0041c5b0  hunk 3 #131 [4] - avm,kernel_text_start = 0x42008000 = 1107329024
+0041c5c0  hunk 3 #153 [4] - avm,names = 0x42923a80 = 1116879488
+0041c5d0  hunk 3 #163 [4] - avm,token_table = 0x4298cba0 = 1117309856
+0041c5e0  hunk 3 #179 [4] - avm,token_index = 0x4298ced4 = 1117310676
+0041c5f0  hunk 3 #195 [4] - avm,num_syms = 0x42923a7c = 1116879484
+0041c600  hunk 3 #208 [4] - avm,relative_base = 0x42923a78 = 1116879480
+0041c610  hunk 3 #226 [4] - avm,offsets = 0x428ffe44 = 1116732996
+
+0041c620  hunk 2 [36] - string = 'alder_HW279_flat_dt_0'
+0041c644  hunk 3 #0 [30] - info = 'Device Tree for alder_HW279_0'
+0041c670  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0041c680  hunk 3 #65 [15453] - data = <binary blob>
+004202ec  hunk 3 #70 [8] - type = 'flat_dt'
+00420300  hunk 3 #75 [4] - arch = 'arm'
+00420310  hunk 3 #83 [5] - compression = 'lzma'
+00420324  hunk 3 #95 [4] - load = 0x43636000
+00420334  hunk 1 [12] - string = 'hash_0'
+00420340  hunk 3 #106 [6] - algo = 'crc32'
+00420354  hunk 3 #111 [4] - value = 0xfb1935a7
+
+00420364  hunk 2 [36] - string = 'alder_HW279_flat_dt_2'
+00420388  hunk 3 #0 [30] - info = 'Device Tree for alder_HW279_2'
+004203b4  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+004203c4  hunk 3 #65 [15488] - data = <binary blob>
+00424050  hunk 3 #70 [8] - type = 'flat_dt'
+00424064  hunk 3 #75 [4] - arch = 'arm'
+00424074  hunk 3 #83 [5] - compression = 'lzma'
+00424088  hunk 3 #95 [4] - load = 0x43636000
+00424098  hunk 1 [12] - string = 'hash_0'
+004240a4  hunk 3 #106 [6] - algo = 'crc32'
+004240b8  hunk 3 #111 [4] - value = 0x67a91c23
+
+004240c8  hunk 2 [44] - string = 'alder_HW279_squashFS_filesystem'
+004240f4  hunk 3 #0 [25] - info = 'squashFS for alder_HW279'
+0042411c  hunk 3 #238 [4] - avm,image-version = 0x00000001 = 1
+0042412c  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0042413c  hunk 3 #256 [4] - avm,data-align = 0x00001000 = 4096
+0042414c  hunk 3 #65 [47898624] - data = <binary blob>
+031d2158  hunk 3 #70 [11] - type = 'filesystem'
+031d2170  hunk 3 #83 [5] - compression = 'none'
+031d2184  hunk 3 #95 [4] - load = 0x44000000
+031d2194  hunk 3 #271 [40] - avm,kernel-args = 'mtdram=rootfs_ram,0x44000000,0x46e00000'
+031d21c8  hunk 1 [12] - string = 'hash_0'
+031d21d4  hunk 3 #106 [6] - algo = 'crc32'
+031d21e8  hunk 3 #111 [4] - value = 0x84182657
+
+031d21f8  hunk 2 [32] - string = 'configurations'
+031d2218  hunk 3 #287 [21] - todo
+
+031d223c  hunk 1 [28] - string = 'alder_HW279_config_0'
+031d2258  hunk 3 #295 [19] - kernel = 'alder_HW279_kernel'
+031d2278  hunk 3 #302 [22] - fdt = 'alder_HW279_flat_dt_0'
+031d229c  hunk 3 #306 [32] - squashFS = 'alder_HW279_squashFS_filesystem'
+
+031d22c8  hunk 2 [32] - string = 'alder_HW279_config_2'
+031d22e8  hunk 3 #295 [19] - kernel = 'alder_HW279_kernel'
+031d2308  hunk 3 #302 [22] - fdt = 'alder_HW279_flat_dt_2'
+031d232c  hunk 3 #306 [32] - squashFS = 'alder_HW279_squashFS_filesystem'
+
+031d2358  hunk 2 [28] - string = 'description'
+
+031d2374  hunk -> [9] - array[] = 'timestamp'
+031d237e  hunk -> [14] - array[] = 'avm,gu-version'
+031d238d  hunk -> [12] - array[] = 'avm,variants'
+031d239a  hunk -> [14] - array[] = '#address-cells'
+031d23a9  hunk -> [4] - array[] = 'data'
+031d23ae  hunk -> [4] - array[] = 'type'
+031d23b3  hunk -> [4] - array[] = 'arch'
+031d23b8  hunk -> [2] - array[] = 'os'
+031d23bb  hunk -> [11] - array[] = 'compression'
+031d23c7  hunk -> [4] - array[] = 'load'
+031d23cc  hunk -> [5] - array[] = 'entry'
+031d23d2  hunk -> [4] - array[] = 'algo'
+031d23d7  hunk -> [5] - array[] = 'value'
+031d23dd  hunk -> [13] - array[] = 'avm,endianess'
+031d23eb  hunk -> [21] - array[] = 'avm,kernel_text_start'
+031d2401  hunk -> [9] - array[] = 'avm,names'
+031d240b  hunk -> [15] - array[] = 'avm,token_table'
+031d241b  hunk -> [15] - array[] = 'avm,token_index'
+031d242b  hunk -> [12] - array[] = 'avm,num_syms'
+031d2438  hunk -> [17] - array[] = 'avm,relative_base'
+031d244a  hunk -> [11] - array[] = 'avm,offsets'
+031d2456  hunk -> [17] - array[] = 'avm,image-version'
+031d2468  hunk -> [14] - array[] = 'avm,data-align'
+031d2477  hunk -> [15] - array[] = 'avm,kernel-args'
+031d2487  hunk -> [7] - array[] = 'default'
+031d248f  hunk -> [6] - array[] = 'kernel'
+031d2496  hunk -> [3] - array[] = 'fdt'
+031d249a  hunk -> [8] - array[] = 'squashFS'
+
+031d24a3  hunk 0 [0] - hunk end
