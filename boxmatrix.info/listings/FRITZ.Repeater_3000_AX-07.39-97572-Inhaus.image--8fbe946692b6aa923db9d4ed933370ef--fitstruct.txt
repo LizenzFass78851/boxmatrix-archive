@@ -1,0 +1,155 @@
+### listing structure of outer image ###
+
+00000080  hunk 1 [8] - string = ''
+00000088  hunk 3 #0 [14] - info = 'FIT for HW270'
+000000a4  hunk 3 #12 [4] - timestamp = 0x62b3438c = 1655915404
+000000b4  hunk 3 #22 [4] - avm,gu-version = 0x00017d24 = 97572
+
+000000c4  hunk 1 [12] - string = 'images'
+
+000000d0  hunk 1 [24] - string = 'maple_HW270_kernel'
+000000e8  hunk 3 #0 [23] - info = 'Kernel for maple_HW270'
+0000010c  hunk 3 #37 [1] - avm,variants = ''
+0000011c  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0000012c  hunk 3 #65 [3614216] - data = <binary blob>
+00372740  hunk 3 #70 [8] - type = 'avm,fit'
+00372754  hunk 3 #75 [4] - arch = 'arm'
+00372764  hunk 3 #80 [6] - os = 'linux'
+00372778  hunk 3 #83 [5] - compression = 'none'
+0037278c  hunk 3 #95 [4] - load = 0x41208000
+
+0037279c  hunk 2 [40] - string = 'maple_HW270_squashFS_filesystem'
+003727c4  hunk 3 #0 [25] - info = 'squashFS for maple_HW270'
+003727ec  hunk 3 #100 [4] - avm,image-version = 0x00000001 = 1
+003727fc  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0037280c  hunk 3 #118 [4] - avm,data-align = 0x00001000 = 4096
+0037281c  hunk 3 #65 [20905984] - data = <binary blob>
+01762828  hunk 3 #70 [11] - type = 'filesystem'
+01762840  hunk 3 #83 [5] - compression = 'none'
+01762854  hunk 3 #95 [4] - load = 0x43000000
+01762864  hunk 3 #133 [40] - avm,kernel-args = 'mtdram=rootfs_ram,0x43000000,0x44400000'
+01762898  hunk 1 [12] - string = 'hash_0'
+017628a4  hunk 3 #149 [6] - algo = 'crc32'
+017628b8  hunk 3 #154 [4] - value = 0xbb7c519a
+
+017628c8  hunk 2 [32] - string = 'configurations'
+
+017628e8  hunk 1 [28] - string = 'maple_HW270_config_1'
+01762904  hunk 3 #160 [19] - kernel = 'maple_HW270_kernel'
+01762924  hunk 3 #167 [32] - squashFS = 'maple_HW270_squashFS_filesystem'
+
+01762950  hunk 2 [28] - string = 'description'
+
+0176296c  hunk -> [9] - array[] = 'timestamp'
+01762976  hunk -> [14] - array[] = 'avm,gu-version'
+01762985  hunk -> [12] - array[] = 'avm,variants'
+01762992  hunk -> [14] - array[] = '#address-cells'
+017629a1  hunk -> [4] - array[] = 'data'
+017629a6  hunk -> [4] - array[] = 'type'
+017629ab  hunk -> [4] - array[] = 'arch'
+017629b0  hunk -> [2] - array[] = 'os'
+017629b3  hunk -> [11] - array[] = 'compression'
+017629bf  hunk -> [4] - array[] = 'load'
+017629c4  hunk -> [17] - array[] = 'avm,image-version'
+017629d6  hunk -> [14] - array[] = 'avm,data-align'
+017629e5  hunk -> [15] - array[] = 'avm,kernel-args'
+017629f5  hunk -> [4] - array[] = 'algo'
+017629fa  hunk -> [5] - array[] = 'value'
+01762a00  hunk -> [6] - array[] = 'kernel'
+01762a07  hunk -> [8] - array[] = 'squashFS'
+
+01762a10  hunk 0 [0] - hunk end
+
+### listing structure of inner image ###
+
+000001b8  hunk 1 [8] - string = ''
+000001c0  hunk 3 #0 [14] - info = 'FIT for HW270'
+000001dc  hunk 3 #12 [4] - timestamp = 0x62b3438b = 1655915403
+000001ec  hunk 3 #22 [4] - avm,gu-version = 0x00017d24 = 97572
+
+000001fc  hunk 1 [12] - string = 'images'
+
+00000208  hunk 1 [24] - string = 'maple_HW270_kernel'
+00000220  hunk 3 #0 [23] - info = 'Kernel for maple_HW270'
+00000244  hunk 3 #37 [1] - avm,variants = ''
+00000254  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00000264  hunk 3 #65 [3590264] - data = <binary blob>
+0036cae8  hunk 3 #70 [7] - type = 'kernel'
+0036cafc  hunk 3 #75 [4] - arch = 'arm'
+0036cb0c  hunk 3 #80 [6] - os = 'linux'
+0036cb20  hunk 3 #83 [5] - compression = 'lzma'
+0036cb34  hunk 3 #95 [4] - load = 0x41208000
+0036cb44  hunk 3 #100 [4] - entry = 0x41208000 = 1092648960
+0036cb54  hunk 1 [12] - string = 'hash_0'
+0036cb60  hunk 3 #106 [6] - algo = 'crc32'
+0036cb74  hunk 3 #111 [4] - value = 0x0576132e
+
+0036cb84  hunk 2 [24] - string = 'avm,kallsyms'
+0036cb9c  hunk 3 #117 [3] - avm,endianess = 'LE'
+0036cbac  hunk 3 #131 [4] - avm,kernel_text_start = 0x81208000 = 2166390784
+0036cbbc  hunk 3 #153 [4] - avm,names = 0x819a6210 = 2174378512
+0036cbcc  hunk 3 #163 [4] - avm,token_table = 0x81a42e80 = 2175020672
+0036cbdc  hunk 3 #179 [4] - avm,token_index = 0x81a43210 = 2175021584
+0036cbec  hunk 3 #195 [4] - avm,num_syms = 0x819a6200 = 2174378496
+0036cbfc  hunk 3 #208 [4] - avm,addresses = 0x81971200 = 2174161408
+
+0036cc0c  hunk 2 [36] - string = 'maple_HW270_flat_dt_2'
+0036cc30  hunk 3 #0 [30] - info = 'Device Tree for maple_HW270_2'
+0036cc5c  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0036cc6c  hunk 3 #65 [11044] - data = <binary blob>
+0036f79c  hunk 3 #70 [8] - type = 'flat_dt'
+0036f7b0  hunk 3 #75 [4] - arch = 'arm'
+0036f7c0  hunk 3 #83 [5] - compression = 'lzma'
+0036f7d4  hunk 3 #95 [4] - load = 0x42271000
+0036f7e4  hunk 1 [12] - string = 'hash_0'
+0036f7f0  hunk 3 #106 [6] - algo = 'crc32'
+0036f804  hunk 3 #111 [4] - value = 0x78126d77
+
+0036f814  hunk 2 [36] - string = 'maple_HW270_flat_dt_0'
+0036f838  hunk 3 #0 [30] - info = 'Device Tree for maple_HW270_0'
+0036f864  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0036f874  hunk 3 #65 [10988] - data = <binary blob>
+0037236c  hunk 3 #70 [8] - type = 'flat_dt'
+00372380  hunk 3 #75 [4] - arch = 'arm'
+00372390  hunk 3 #83 [5] - compression = 'lzma'
+003723a4  hunk 3 #95 [4] - load = 0x42271000
+003723b4  hunk 1 [12] - string = 'hash_0'
+003723c0  hunk 3 #106 [6] - algo = 'crc32'
+003723d4  hunk 3 #111 [4] - value = 0xccf99188
+
+003723e4  hunk 2 [32] - string = 'configurations'
+
+00372404  hunk 1 [28] - string = 'maple_HW270_config_2'
+00372420  hunk 3 #222 [19] - kernel = 'maple_HW270_kernel'
+00372440  hunk 3 #229 [22] - fdt = 'maple_HW270_flat_dt_2'
+
+00372464  hunk 2 [32] - string = 'maple_HW270_config_0'
+00372484  hunk 3 #222 [19] - kernel = 'maple_HW270_kernel'
+003724a4  hunk 3 #229 [22] - fdt = 'maple_HW270_flat_dt_0'
+
+003724c8  hunk 2 [28] - string = 'description'
+
+003724e4  hunk -> [9] - array[] = 'timestamp'
+003724ee  hunk -> [14] - array[] = 'avm,gu-version'
+003724fd  hunk -> [12] - array[] = 'avm,variants'
+0037250a  hunk -> [14] - array[] = '#address-cells'
+00372519  hunk -> [4] - array[] = 'data'
+0037251e  hunk -> [4] - array[] = 'type'
+00372523  hunk -> [4] - array[] = 'arch'
+00372528  hunk -> [2] - array[] = 'os'
+0037252b  hunk -> [11] - array[] = 'compression'
+00372537  hunk -> [4] - array[] = 'load'
+0037253c  hunk -> [5] - array[] = 'entry'
+00372542  hunk -> [4] - array[] = 'algo'
+00372547  hunk -> [5] - array[] = 'value'
+0037254d  hunk -> [13] - array[] = 'avm,endianess'
+0037255b  hunk -> [21] - array[] = 'avm,kernel_text_start'
+00372571  hunk -> [9] - array[] = 'avm,names'
+0037257b  hunk -> [15] - array[] = 'avm,token_table'
+0037258b  hunk -> [15] - array[] = 'avm,token_index'
+0037259b  hunk -> [12] - array[] = 'avm,num_syms'
+003725a8  hunk -> [13] - array[] = 'avm,addresses'
+003725b6  hunk -> [6] - array[] = 'kernel'
+003725bd  hunk -> [3] - array[] = 'fdt'
+
+003725c1  hunk 0 [0] - hunk end

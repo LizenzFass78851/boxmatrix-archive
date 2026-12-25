@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>dtbsuffix - Bootloader-Environment - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"dtbsuffix","wgTitle":"dtbsuffix","wgCurRevisionId":176824,"wgRevisionId":176824,"wgArticleId":89363,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Bootloader-Environment","Environment","Environment-Index","Supportdata-Objects","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"dtbsuffix","wgRelevantArticleId":89363,"wgRequestId":"ZwR9s1YRlCcbSCVrUVqtHAAAAAE","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0azudnw",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="robots" content="noindex,nofollow"/>
+<meta name="description" content="dtbsuffix - Routing mode of the 5690pro (wan / fiber) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="dtbsuffix" href="../w/index.php?title=Special:ExportRDF/dtbsuffix&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-dtbsuffix rootpage-dtbsuffix skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">dtbsuffix</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"><div class="mw-revision"><div id="mw-revision-info">Revision as of 22:23, 7 October 2024 by <a href="../wiki/User:Hippie2000" class="mw-userlink" title="User:Hippie2000"><bdi>Hippie2000</bdi></a> <span class="mw-usertoollinks">(<a href="../w/index.php?title=User_talk:Hippie2000&amp;action=edit&amp;redlink=1" class="new mw-usertoollinks-talk" title="User talk:Hippie2000 (page does not exist)">talk</a> | <a href="../wiki/Special:Contributions/Hippie2000" class="mw-usertoollinks-contribs" title="Special:Contributions/Hippie2000">contribs</a>)</span></div><div id="mw-revision-nav">(<a href="../w/index.php?title=dtbsuffix&amp;diff=prev&amp;oldid=176824" title="dtbsuffix">diff</a>) <a href="../w/index.php?title=dtbsuffix&amp;direction=prev&amp;oldid=176824" title="dtbsuffix">← Older revision</a> | Latest revision (diff) | Newer revision → (diff)</div></div></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../wiki/Environment" title="Environment">Environment</a> &gt;&gt; dtbsuffix</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../translate_c__q0e63f8dca583/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../translate_c__q298a6f625fbf/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../translate_c__q16638b3084be/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../translate_c__q9d700572e7d6/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../translate_c__q071b853c40ed/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../translate_c__q2688244828c4/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><b><a href="../wiki/Environment" title="Environment">Environment</a></b>
+</td>
+<td align="left"><a href="../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><b><a href="../wiki/Bootloader-Environment" title="Bootloader-Environment">Bootloader-Env</a></b>
+</td>
+<td align="left"><a href="../wiki/Bootloader-Brandings" title="Bootloader-Brandings">Brandings</a>
+</td>
+<td align="left"><a href="../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Env</a>
+</td>
+<td align="left"><a href="../wiki/Linux-Environment" title="Linux-Environment">Linux-Env</a>
+</td>
+<td align="left"><a href="../wiki/AVM-Environment" title="AVM-Environment">AVM-Env</a>
+</td>
+<td align="left"><a href="../wiki/Config-Environment" title="Config-Environment">Config-Env</a>
+</td>
+<td align="left"><a href="../wiki/CGI-Environment" title="CGI-Environment">CGI-Env</a>
+</td>
+<td align="left"><a href="../wiki/WebCM-Environment" title="WebCM-Environment">WebCM-Env</a>
+</td>
+<td align="left"><a href="../wiki/Kernel-Config" title="Kernel-Config">Kernel-Cfg</a>
+</td>
+<td align="right"><a href="../wiki/Environment-Research" title="Environment-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Bootloader-Variable">Bootloader-Variable</span></h2>
+<p id="wikiseo3876"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Variable:</b></td>
+<td style="border-color:#F0F5FF;"><b>dtbsuffix</b>    -   type</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../search__qe69fbbbdcada/index.html" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../search__qb19299fd3038/index.html" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../search__q657a468131ee/index.html" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../search__q399a4874df32/index.html" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../search__qcf5dd53e5eaa/index.html" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../search__q201cf5fd2c71/index.html" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="../wiki/Environment" title="Environment">Environment</a> &gt;&gt; <a href="../wiki/Bootloader-Environment" title="Bootloader-Environment">Bootloader-Environment</a>   -   <a href="../w/index.php?title=Property:Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Value:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Firmware:
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Routing mode of the <a href="../wiki/5690pro" class="mw-redirect" title="5690pro">5690pro</a> (wan / fiber)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Missing_Supportdata">Missing Supportdata</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>dtbsuffix</b> stores the device mode for fiber models, like the <a href="../wiki/FRITZ!Box_5690_Pro" title="FRITZ!Box 5690 Pro">FRITZ!Box 5690 Pro</a>. It is either <code>wan</code> or <code>fiber</code>.
+</p><p>It switches the <a href="../wiki/device-tree" class="mw-redirect" title="device-tree">device-tree</a> to use, see:
+</p>
+<ul><li><span class="plainlinks"><a rel="nofollow" class="external text" href="../alder-5690pro-762/linux-5.4.213/arch/arm64/boot/dts/qcom/Fritz_Box_HW298-wan.dts">Fritz_Box_HW298-wan.dts</a></span></li>
+<li><span class="plainlinks"><a rel="nofollow" class="external text" href="../alder-5690pro-762/linux-5.4.213/arch/arm64/boot/dts/qcom/Fritz_Box_HW298-fiber.dts">Fritz_Box_HW298-fiber.dts</a></span></li></ul><p>A comment in the <code>fiber.dts</code> shows that the <a href="../wiki/5690pro" class="mw-redirect" title="5690pro">5690pro</a> LAN4 port is disabled in <code>fiber</code> mode in fw 7.62:
+</p>
+<pre>/* Disable 4th LAN Port for now as it creates issues */
+</pre>
+<p>Maybe this is not honored any more or gets fixed in a future update.
+</p>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this variable. Last update:  GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br>
+A <code>**</code> in the <code>Mod</code> column marks info from <a href="../wiki/Supportdata2" title="Supportdata2">Supportdata2</a> probes, which by their nature will stay way more incomplete.<br>
+A <code>-</code> in the <code>Mod</code> column marks manual research, the <code>Firmware</code> then shows where the item occurs, not the <code>Relation</code>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><th scope="row" colspan="7">0 dependencies for this variable
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this variable for each model. Last update: 2024-10-07 06:02 GMT.<br><b>Showing all models using this variable.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom/rtl)</code> label in the <code>Model</code> column shows which <a href="../w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> is meant for <a href="../wiki/Multi-Linux" class="mw-redirect" title="Multi-Linux">Multi-Linux</a> models.<br>
+Note that this list comes from <b><a href="../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a></b>, which can have arbitrary settings and come from different firmware versions.<br>
+It doesn't say much if a model is not listed here. It may be a missing supportdata file or just a disabled feature.<br></p>
+<table class="wikitable smwtable sortable plainlinks"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Value
+</th>
+<th>Todo
+</th></tr><tr><th scope="row" colspan="4">0 models use this variable
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="Missing_Supportdata">Missing Supportdata</span></h2> </span>  
+<p>The data in this article is incomplete due to missing <b><a href="../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a></b> for the models listed below.<br> 
+If you own any of these models and would like to help then please <a href="../wiki/Special:Contact" title="Special:Contact">get in touch</a>.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Model
+</th>
+<th>Method
+</th>
+<th>Info
+</th></tr><tr><td><b><a href="../wiki/FRITZ!Box_WLAN_3270_IT" title="FRITZ!Box WLAN 3270 IT">FRITZ!Box WLAN 3270 IT</a></b>
+</td>
+<td style="text-align:center;">lua
+</td>
+<td><a rel="nofollow" class="external free" href="../support.lua">http://fritz.box/support.lua</a>
+</td></tr><tr><td><b><a href="../wiki/FRITZ!Box_Fon_ata" title="FRITZ!Box Fon ata">FRITZ!Box Fon ata</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../wiki/FRITZ!Box_Fon_ata_1020" title="FRITZ!Box Fon ata 1020">FRITZ!Box Fon ata 1020</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../wiki/FRITZ!Box_Fon_5010" title="FRITZ!Box Fon 5010">FRITZ!Box Fon 5010</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../wiki/FRITZ!Box_Fon_5012" title="FRITZ!Box Fon 5012">FRITZ!Box Fon 5012</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../wiki/FRITZ!Box_Fon_5113" title="FRITZ!Box Fon 5113">FRITZ!Box Fon 5113</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../wiki/FRITZ!Box_Fon_WLAN_7113_INT" title="FRITZ!Box Fon WLAN 7113 INT">FRITZ!Box Fon WLAN 7113 INT</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../wiki/Speedport_W_501V" title="Speedport W 501V">Speedport W 501V</a></b>
+</td>
+<td style="text-align:center;">telnet
+</td>
+<td>
+</td></tr><tr><td><b><a href="../wiki/Speedport_W_722V" title="Speedport W 722V">Speedport W 722V</a></b>
+</td>
+<td style="text-align:center;">console
+</td>
+<td>
+</td></tr><tr><td><b><a href="../wiki/Eumex_300_IP" title="Eumex 300 IP">Eumex 300 IP</a></b>
+</td>
+<td style="text-align:center;">telnet
+</td>
+<td>
+</td></tr><tr><th scope="row" colspan="3">10 models without supportdata probes
+</th></tr></tbody></table><h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="dtbsuffix#0#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="../wiki/Help%3A$smwgBrowseByApi/index.html">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="../wiki/dtbsuffix" title="dtbsuffix">dtbsuffix</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../w/index__q15658672b594.php">https://boxmatrix.info/w/index.php?title=dtbsuffix&amp;oldid=176824</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../w/index.php?title=Category:Bootloader-Environment&amp;action=edit&amp;redlink=1" class="new" title="Category:Bootloader-Environment (page does not exist)">Bootloader-Environment</a></li><li><a href="../wiki/Category:Environment" title="Category:Environment">Environment</a></li><li><a href="../w/index.php?title=Category:Environment-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Environment-Index (page does not exist)">Environment-Index</a></li><li><a href="../w/index.php?title=Category:Supportdata-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:Supportdata-Objects (page does not exist)">Supportdata-Objects</a></li><li><a href="../w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../wiki/dtbsuffix" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../w/index.php?title=Talk:dtbsuffix&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../w/index.php?title=dtbsuffix&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../w/index.php?title=dtbsuffix&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../w/index.php?title=Special:UserLogin&amp;returnto=dtbsuffix&amp;returntoquery=curid%3D89363%26oldid%3D176824" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../wiki/Special:WhatLinksHere/dtbsuffix" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../wiki/Special:RecentChangesLinked/dtbsuffix" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../w/index.php?title=dtbsuffix&amp;curid=89363&amp;oldid=176824&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../w/index.php?title=dtbsuffix&amp;oldid=176824" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../w/index.php?title=dtbsuffix&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../wiki/Special:Browse/:dtbsuffix" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../licenses/by-sa/3.0/index.html"><img src="../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../index.html"><img src="../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../wiki/Semantic_MediaWiki/index.html"><img src="../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 7 October 2024, at 22:23.</li><li id="copyright">Content is available under <a href="../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.002},"limitreport":{"cputime":"0.084","walltime":"0.128","ppvisitednodes":{"value":650,"limit":1000000},"ppgeneratednodes":{"value":2725,"limit":1000000},"postexpandincludesize":{"value":30225,"limit":4194304},"templateargumentsize":{"value":3968,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1448,"limit":5000000},"timingprofile":["100.00%  100.657      1 -total","100.00%  100.657      1 Template:BootloaderVar"," 80.53%   81.064      1 Template:SupportData"," 10.90%   10.975      1 Template:seo"," 10.89%   10.966      1 Template:missing_supportdata","  8.13%    8.187      1 Template:Navi","  5.74%    5.780      1 Template:sb","  4.80%    4.833      2 Template:updated","  4.41%    4.438     10 Template:missing_suppdata","  4.12%    4.142      1 Special:Browse/dtbsuffix"]},"cachereport":{"timestamp":"20241008003251","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":499});});</script></body></html>

@@ -1,0 +1,2635 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>isdn_fbox_fon.ko - Kernel-Modules - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:isdn_fbox_fon.ko","wgTitle":"isdn fbox fon.ko","wgCurRevisionId":159742,"wgRevisionId":159742,"wgArticleId":11396,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Kernel-Modules","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:isdn_fbox_fon.ko","wgRelevantArticleId":11396,"wgRequestId":"ZuX0iWvZZxUDg7rg59S-eQAAABI","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"isdn_fbox_fon.ko","srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["4"],"firmw":["4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49","4.44 - 4.49"],"symbol":["ADDR_BuildAddress","ADDR_BuildPartyNumber","ADDR_BuildPartySubaddress","ADDR_BuildPresentedAddressScreened","ADDR_BuildPresentedAddressUnscreened","ADDR_BuildPresentedNumberScreened","ADDR_BuildPresentedNumberUnscreened","ADDR_ConvertAddress","ADDR_ConvertAddressScreened","ADDR_ConvertCalledPartySubaddress","ADDR_ConvertFacilityPartyNumber","ADDR_ConvertFacilityPartyNumberAndSubaddress","ADDR_ConvertPartyNumber","ADDR_ConvertPartySubaddress","ADDR_ConvertPresentedAddressScreened","ADDR_ConvertPresentedNumberUnscreened","ADDR_GeneratePresentedAddressScreened","ADDR_GeneratePresentedNumberUnscreened","AOC_HandleInv","ASN1_CodeInteger","ASN1_CodeLength","ASN1_DecodeInteger","ASN1_GetSizeOfLength","ASN1_Len","ASN1_Next","ASN1_SetBoundaries","ASN1_Value","ActivateLocalQueue","AllocD3Info","AllocSIPInfo","Alloc_D3CAPIParam","AnalogCodecInd","AnalogCodecReq","Analog_Activated","Analog_AnklopfTone","Analog_CLIPSlot","Analog_CPU_Activate","Analog_CPU_Deinit","Analog_CPU_Init","Analog_CPU_InitXSC","Analog_CPU_XSC_Off","Analog_CPU_XSC_Write","Analog_Deactivated","Analog_Frei","Analog_Levelmeter","Analog_MOH_Tone","Analog_Timer_Handler","Analog_Timer_Init","Analog_Timer_Start","Analog_Timer_Stop","Analog_TogleTone","AppendCAU","AppendCHI","AppendData","AppendIE","AppendSTATUS","B1_Dequeue32","B1_Enqueue32","B1_Handler","B1_MsgAvail","B2Bu_Adresse","B2Bu_Command","B2Bu_PollFinal","B2Bu_Q921SapiTeiHeader","B2Bu_SFrame","B2Bu_SFrameSpecialNr","B2Bu_SFrameWithNr","B2Bu_UFrame","B2Co_ChangeTEI","B2Co_Configure","B2Co_CreateKanalMachinen","B2Co_GetDAnker","B2Co_ProtocolActivate","B2Co_ResetAllRessourcen","B2Co_SelectChanInfo","B2Co_SetProtocol","B2Qu_ToLayer1","B2Qu_ToLayerDl","B2Re_DestroyListe","B2Re_IfReestablishSendPendingData","B2Re_InitRxTxMachine","B2Re_InvalDataToB3OrV42Bis","B2Re_MallocOrConfListe","B2Re_ReestablishEinleiten","B2Re_RejectOneHandle","B2Re_ResetMachineFreeListen","B2Rx_CheckResponseAndFinal","B2Rx_DataInd","B2Rx_FreeBufferToIrqAccess","B2Rx_InvalDataInd","B2Rx_IrqGetFreeHandle","B2Rx_IrqHandler","B2Rx_IsUsedHandle","B2Rx_ReadyReq","B2Rx_SendDmIfPoll","B2Rx_SendReject","B2Rx_SframeHandler","B2Rx_UframeHandler","B2Sc_CalculateHeaderLength","B2Sc_IrqGetFrameLen","B2Sc_X75ScanFrame","B2Sd_DiscStartTimerSwitchState","B2Sd_DmUaTest","B2Sd_FrmrSwitchState","B2Sd_RrFrame","B2Sd_SabmAndXidIfNecessary","B2Sd_SabmDiscXid","B2Sd_SabmStartTimerSwitchState","B2Sd_SwitchCrPfBits","B2Sd_UiTei","B2Te_DlCheckTeiReq","B2Te_DlCheckTeiReqInternal","B2Te_DlTeiAssignReq","B2Te_DlTeiAssignReqInternal","B2Te_DlTeiDeniedReq","B2Te_DlTeiRemoveReq","B2Te_RemoveTei","B2Te_RequestTeiFromNet","B2Te_TeiHandler","B2Ti_ChannelToTimerHandle","B2Ti_D1FlushTx","B2Ti_Release","B2Ti_SetTimer","B2Ti_StartTimerT203","B2Ti_StopTimer","B2Ti_TimerInd","B2Ti_TimerRecovering","B2Tx_AcknowledgeFrames","B2Tx_AppendToSendQueueAndSendWindowSize","B2Tx_CheckResetCondition","B2Tx_DataReq","B2Tx_GetNextSendingNs_Vs","B2Tx_IframeToSend","B2Tx_IrqHandler","B2Tx_IsValidNr","B2Tx_RejectAll","B2Tx_SendNextIFrame","B2Tx_StartResetCondition","B2_Dequeue32","B2_Enqueue32","B2_Handler","B2_HandlerCurrentMachine","B2_MessageHandler","B2_MsgAvail","B2_TransparentCheckPendingCrFreeReq","B2_TransparentDestroyListen","B2_TransparentDlAktReq","B2_TransparentDlCrFreeReq","B2_TransparentDlDataConf","B2_TransparentDlDataReq","B2_TransparentDlDeaktReq","B2_TransparentDlEstablishReq","B2_TransparentDlInvalDataInd","B2_TransparentDlReadyReq","B2_TransparentDlReleaseReq","B2_TransparentDlResetReq","B2_TransparentDtfmInd","B2_TransparentFinishPendingReleaseInd","B2_TransparentPhAktInd","B2_TransparentPhDataInd","B2_TransparentPhDeaktInd","B2_TransparentSetPendingReleaseIndInfo","B2_X75DlAktReq","B2_X75DlDeaktReq","B2_X75DlEstablishReq","B2_X75DlReleaseReq","B2_X75DlResetReq","B2_X75PhAktInd","B2_X75PhDataConf","B2_X75PhDeaktInd","B3Qu_ToCapi","B3Qu_ToLayerB2","B3_Activate","B3_Dequeue32","B3_Enqueue32","B3_GetProtocol","B3_Handler","B3_Init","B3_MgtAllocEntry","B3_MgtFreeEntries","B3_MgtFreeEntry","B3_MsgAvail","B3_NCCIAlloc","B3_NCCIFree","B3_NCCIGet","B3_NCCISetInRelease","B3_NCCISetInUse","B3_ProtocolActivate","B3_RxIrqHandler","B3_SendFrame","B3_TxIrqHandler","B3_Verteiler","BChanToChan","BDATA_Alloc","BDATA_AllocTx","BDATA_EnqueueFromBuffer","BDATA_Free","BDATA_FreeHandle","BDATA_FreeTx","BDATA_GetActLength","BDATA_GetB3Handle","BDATA_GetBlockTx","BDATA_GetDataB3ConfParams","BDATA_GetDataB3IndParams","BDATA_GetFlagsTx","BDATA_Init","BDATA_InitNCCI","BDATA_InitResetAllRessourcen","BDATA_SetFlags","BIrqHandler","BLK_Activate","BLK_Deactivate","BLK_Deinit","BLK_DisableTimer","BLK_EepromReadBuffer","BLK_EnableTimer","BLK_Flush","BLK_HandleTimer","BLK_HardwareLoopback","BLK_IC_Deinit","BLK_IC_Init","BLK_Init","BLK_Poll","BLK_PowerDown","BLK_PowerUp","BLK_Start","BLK_TestForFreeHWChannel","BLK_TxStart","Block_Activate","Block_BRx","Block_BTx","Block_DRx","Block_DTx","Block_Deactivate","Block_EventHandler","Block_ISACActivate","Block_ISACDeactivate","Block_ISACState","Block_InitCLIP","Block_InitDTMF","Block_PCM16to8","Block_PCM8to16","Block_PCM8to16OneBuffer","Block_ReadISACSX","Block_RxCLIP","Block_RxDTMF","Block_SwitchEC","Block_Wait","Block_WriteISACSX","BuildCLIPmsg","BuildVersionString","Build_DUSLIC_CRAM_Chksum","CAPI_AppHandler","CAPI_BActiv","CAPI_BEnqueue32","CAPI_BFinitNCCI","CAPI_CMSG_2_MESSAGE_INTERNAL","CAPI_CMSG_ANSWER_INTERNAL","CAPI_CMSG_HEADER_INTERNAL","CAPI_DEnqueue32","CAPI_Dequeue32","CAPI_GetProfile","CAPI_GetProfileResetAllRessourcen","CAPI_Handler","CAPI_Init","CAPI_InitResetAllRessourcen","CAPI_MESSAGE_2_CMSG_INTERNAL","CAPI_MsgAvail","CAPI_PUT_CMSG_INTERNAL","CAPI_ProtocolActivate","CAPI_ProtocolSetParameter","CAPI_RebuildD3Mask","CAP_BDeactivateBChan","CAP_BDoDisconnectB3Resp","CAP_BGetNCPI","CAP_BSendMessageWithNCPI","CAP_DAddApplId","CAP_DCheckPLCI","CAP_DDoDisconnectResponse","CAP_DFinitPLCI","CAP_DGetPLCI","CAP_DHandler","CAP_DInitPLCI","CAP_DIsAnyPLCIInUse","CAP_DREQHandler","CAP_DRESPHandler","CAP_IgnoreDataCrc","CAP_MInit","CAP_MInitResetAllRessourcen","CAP_MInit_TRACE","CAP_MInit_TROJA","CAP_MInit_VCOMM","CAP_MRelease","CAP_MRelease_TRACE","CAP_MRelease_TROJA","CAP_MTraceInd","CAP_MVCommCtrlInd","CAP_MgtFinitPLCI","CA_MAP_FREE_NCCI","CA_MAP_GET_CMSG","CA_MAP_NEW_DATA_B3_IND","CA_MAP_NEW_NCCI","CA_MAP_PUT_CMSG","CA_MAP_REGISTER","CA_MAP_RELEASE","CCBS_HandleError","CCBS_HandleInv","CCBS_HandleRR","CCBS_SendCall_Inv","CCBS_SendDeactivate_Inv","CCBS_SendInterrogate_Inv","CCBS_SendRequest_Inv","CCBS_SendStatusRequest_RR","CCNR_HandleError","CCNR_HandleInv","CCNR_HandleRR","CCNR_SendInterrogate_Inv","CCNR_SendRequest_Inv","CF_HandleError","CF_HandleInv","CF_HandleRR","CF_SendActivate_Inv","CF_SendCD_Inv","CF_SendDeactivate_Inv","CF_SendInterrogateServedUserNumbers_Inv","CF_SendInterrogationDiversion_Inv","CIP2Message","CIP_Init","CM_Activate","CM_BufSize","CM_CheckedTriggerTimerIrq","CM_Exit","CM_HandleEvents","CM_Init","CM_PowerControl","CM_RegisterDynamicCAFunctions","CM_Schedule","CM_Start","CM_TimerIrqControl","CM_TriggerTimerIrq","CM_WakeupSupportable","CfActivateNotificationInd","CfDiversionInformationInd","ChanToBChan","ChangeState_DUSLIC","ChargeSlotAnalog","CheckADSub","CheckBC","CheckCALLID","CheckCAU","CheckCHI","CheckController","CheckDAD","CheckDATE","CheckFAC","CheckForHeldPLCI","CheckForSip","CheckIntegrity_SPLCState","CheckKEYPAD","CheckNCCIState","CheckNCCIStateIntern","CheckNOTIFY","CheckOAD","CheckPLCI","CheckPRO","CheckPendingStatus","CheckSTATUS","CheckUU","CopyAdditionalInformations","CopyElems","CopyIfNotEqual","D1_GetState","D1_Handler","D1_MsgAvail","D2_BootloaderGetFrameInfo","D2_BootloaderSaveFrameInfo","D2_GetState","D2_Handler","D2_Init","D2_MsgAvail","D2_PowerUp","D2_SingleHandler","D3MsgType","D3Te_Handler","D3_BAlloc","D3_BClose","D3_BFree","D3_BGetBChFromCHI","D3_BGetCHIFromBCh","D3_BGetState","D3_BIncommingEarlyB3","D3_BOpen","D3_CRAlloc","D3_CRAllocFromCapi","D3_CRFree","D3_CRFreeD3FromCapi","D3_CRFreeFromCapi","D3_CRGet","D3_CheckReleaseD2","D3_ForceLocalReleaseInd","D3_FrameOK","D3_GetNewCallReference","D3_GetTransAction","D3_HandleFacilities","D3_Handler","D3_ICAlloc","D3_Init","D3_InitTransAction","D3_LocalMsgAvail","D3_MsgAvail","D3_MsgScan","D3_NextInvokeID","D3_ProtocolInit","D3_SETTIMER","D3_SETTIMER_EXPLICIT","D3_STOPTIMER","D3_ScanInit","D3_Send_Alert","D3_Send_CallSent","D3_Send_Conn","D3_Send_ConnAck","D3_Send_Disc","D3_Send_Fac","D3_Send_GlobalStatus","D3_Send_Hold","D3_Send_Hold_Ack","D3_Send_Info","D3_Send_Notify","D3_Send_Progress","D3_Send_Rel","D3_Send_RelAck","D3_Send_RestartAck","D3_Send_Resume","D3_Send_Retrieve","D3_Send_Retrieve_Ack","D3_Send_Setup","D3_Send_SetupAck","D3_Send_Status","D3_Send_SuppServ","D3_Send_Suspend","D3_Send_UserInformation","D3_SetCIPMask","D3_SetErrorLayer","D3_SetHoldActiveTimer","D3_SetIdleTimer","D3_SetTransAction","D3_TmpMsgAvail","DATA_B3_CONF","DATA_B3_IND","DDATA_Free","DDATA_GetActLength","DDATA_GetBlock","DDATA_Init","DDATA_RxAlloc","DDATA_TxAlloc","DECODE_RecordedCurrency","DECODE_RecordedUnitsList","DTMF_Close","DTMF_DeInit","DTMF_InbandDTMFbehandlung","DTMF_Indication","DTMF_Init","DTMF_Listen","DTMF_Open","DTMF_RxHandler","DTMF_SendDigits","DTMF_TxHandler","DataToUpperLayer","Decision","Dial_POTS","DigitReverse","DlAktReq","DoConnect","E1B_Deactivate","E1B_FlushTxRx","E1B_ProtocolTest","E1D_FlushTx","E1_Activate","E1_Close","E1_CloseReady","E1_DisableTimer","E1_EnableTimer","E1_ErrorHandler","E1_Exit","E1_Flush","E1_FlushRx","E1_FlushTx","E1_Handler","E1_Init","E1_ManuIndication","E1_Open","E1_OpenReady","E1_PowerDown","E1_PowerUp","E1_RxData","E1_SetTimer","E1_SetTxBlockSize","E1_StopTimer","E1_TxData","ECT_HandleError","ECT_HandleInv","ECT_HandleRR","ECT_SendExecute_Inv","ECT_SendExplicitExecute_Inv","ECT_SendExplicitExecute_RE","ECT_SendLinkIDRequest_Inv","ECT_SendLinkIDRequest_RR","EC_Init","EC_Reset","EC_RxFromAnalog","EC_TxToAnalog","Echo_DataFromAnalog","Echo_DataToAnalog","Echo_Init","Echo_RestartChannel","EvaluateProgressIndicator","ExitAnalog","FAXisHardWorking","FLMSadaptor","FLMSfilter","FLMSreset","FRadix2Fft","FacilityCCBS","FacilityIndByController","FacilitySuppServ","FftDeinit","FftInit","FilterNumberString","FindNumberInList","ForwardFft","ForwardRFft","FreeCAPIParams","FreeXSC_Slot1","FreeXSC_Slot2","Free_BlockRxBuffer","GetD3Interface","GetDTMF_DUSLIC","GetEEPROMData","GetElement","GetLM","GetLMR_DUSLIC","GetLMR_POTS_DUSLIC","GetNextXSC","GetSlicErrorAnalog","GetSlicError_DUSLIC","Get_POTS_LineState_DUSLIC","HandleAnalog","HandleDataInd","HandleNewCR","HandlePOTS","HandlePots","Handle_Ints_DUSLIC","History_GiveData","History_MakeSpace","IRadix2Fft","ISACSX_DisableLevelDetect","ISACSX_EnableLevelDetect","ISACSX_FrameValid","ISACSX_GetCIIndication","ISACSX_HandleTrStatus","ISACSX_IRStatus","ISACSX_Init","ISACSX_ReleaseRFifo","ISACSX_ResetReceiver","ISACSX_ResetTransmitter","ISACSX_RxCount","ISACSX_SelectSlot","ISACSX_SendCICommand","ISACSX_SendFifo","ISACSX_SendFifoFrameEnd","ISACSX_Setmode","IdentifyClassAndValue","InitAdapter_ResetAllRessourcen","InitAnalog","InitMessage","Init_DUSLIC","Init_POTS_DUSLIC","Init_PatchValue","InverseFft","InverseRFft","MANUFACTURER_IND","MANU_Ind","MCIDRequestInd","MCID_HandleError","MCID_HandleRR","MCID_Request_Inv","MEM_SubAlloc","MEM_SubCheck","MEM_SubFree","MEM_SubGlobalInit","MEM_SubInit","MEM_SubResetAllRessourcen","MESSAGE_2_PARS","MWIActivateInd","MWIDeactivateInd","MWIIndicateInd","MWI_Activate_Inv","MWI_Deactivate_Inv","MWI_HandleError","MWI_HandleInv","MWI_HandleRR","Make_ISDN2SIP_Number","Make_SIP2ISDN_Number","ManuINDCodec","ManuINDHandler","ManuREQHandler","ManuREQHandler_FRITZX","ManuREQHandler_HARDWARE","ManuRESPHandler","ManuRESPHandler_HARDWARE","ManuRESPHandler_TROJA","Manu_RestoreData","Manu_RestoreData_TRACE","Manu_RestoreData_TROJA","Manu_SaveData","Manu_SaveData_TRACE","Manu_SaveData_TROJA","Message2CIP","NCCI_Init","NEXT","NOCHECK","Name__manu_function","Nop","NotifyInd","PARS_2_MESSAGE","PCMgen","PLCDoFe_Flexible","PLCGetFeSpeech","PLCInit","PLCProcessReceivedSamples","PLCSynthesizeSamples","POTS_EstablishConf","POTS_IncomingCLID","POTS_IncomingInd","PTY3_HandleError","PTY3_HandleInv","PTY3_HandleRR","PTY3_SendBegin3PTY_Inv","PTY3_SendEnd3PTY_Inv","Patch_ResetAllRessourcen","PhiMult","Plci_Alloc","Plci_Free","Plci_GetInterface","PowerDown","PowerUp","QUEUE_Init","QUEUE_ResetAllRessourcen","Read_DUSLIC","ReadyForPowerDown","Register","Release","Reset","ResetAnalog","Reset_DUSLIC","RingSlotAnalog","SCopy","ScanElements","Scheduler_InitResetAllRessourcen","Scheduler_PollStart","Scheduler_PollStop","SelectChan","SendDTraceMessage","SendDisconnectToAppls","SendMessage","SetDTMF_TGS_DUSLIC","SetDTMF_TGS_POTS_DUSLIC","SetFLASHTimeAnalog","SetSlotTonAnalog","SetStatusLED_DUSLIC","SetStructLen","SetToneOnBuffer","Set_ExternalTone_Dummy","Set_POTS_Line_DUSLIC","Set_POTS_OHState","Set_POTS_Timeslot","Set_POTS_Timeslot_DUSLIC","Set_TimeslotAnalog","Set_Timeslot_DUSLIC","SetupPatchValues","SimulateDChanConnect","SizeOfLength","SkiptoNextParameter","StartAnalog","Start_DUSLIC","State_0","State_1","State_10","State_10_MCID","State_11","State_12","State_15","State_17","State_19","State_2","State_3","State_4","State_6_9","State_7","State_8","StructLen","StructSize","SuppServCheck","SuppServInit","SupplServiceInd","SwitchIPAC_toV23","TIMER_Exit","TIMER_Init","TIMER_NotActive","TIMER_Reset","TIMER_Set","TIMER_SetD3","TIMER_SetFBOX","TIMER_SetTics","TROJA_Dequeue32","TROJA_Enqueue32","TROJA_MsgAvail","TimerFkt","Timer_B1","Timer_B2","Timer_B3","Timer_D1","Timer_D2","Timer_D3","Timer_D3I","Trace","TraceD3Rx","TraceD3Tx","TraceInit","TraceLayer2","TraceRxIRQ","TraceTxIRQ","Trace_Init","Trace_ResetAllRessourcen","TrojaCheckApplIDisMaster","TrojaCheckCall","TrojaLogCall","TrojaReqDispatcher","TrojaReset","TrojaResetAll","TrojaResetParam","TrojaRespDispatcher","UnpackQ931InfoElement","V23Deinit","V23Init","V23Sendrunning","V23Sendrunning_DUSLIC","V23Sendstart","V23Sendstart_DUSLIC","V23Sendstop","V23Sendstop_DUSLIC","V23sendFSK","VCommCtrl","VCommCtrlApplCleanup","VCommInit","Write_DUSLIC","Write_DUSLIC_Command","Write_V23Byte","XYtoPHI","bitraus","c2v","cleanup_module","command_2_index","convertis","decode","dtmfENQUEUE1","i_overlapadd","i_scalespeech","iabs","init_module","inline_OutpByteBlock","isdn_fbox_exit","isdn_fbox_init","jumpcstruct","rxDTMFinit","rxDTMFinitALL","strcat_p","txDTMF","txDTMFinit","txDTMFinitALL"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false,"wgInternalRedirectTargetUrl":"/wiki/Property:isdn_fbox_fon.ko"});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1yw1o0h",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["mediawiki.action.view.redirect","ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="isdn_fbox_fon.ko - ISDN-Driver for the Fon1 telephony stack (Proprietary) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:isdn fbox fon.ko" href="/w/index.php?title=Special:ExportRDF/Property:isdn_fbox_fon.ko&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<link rel="canonical" href="https://boxmatrix.info/wiki/Property:isdn_fbox_fon.ko"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_isdn_fbox_fon_ko rootpage-Property_isdn_fbox_fon_ko skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 20:39, 14 September 2024" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:isdn fbox fon.ko</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"><span class="mw-redirectedfrom">(Redirected from <a href="/w/index.php?title=isdn_fbox_fon.ko&amp;redirect=no" class="mw-redirect" title="isdn fbox fon.ko">isdn fbox fon.ko</a>)</span></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; isdn_fbox_fon.ko</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aisdn_fbox_fon.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aisdn_fbox_fon.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aisdn_fbox_fon.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aisdn_fbox_fon.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aisdn_fbox_fon.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aisdn_fbox_fon.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><b><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a></b>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Module">Kernel-Module</span></h2><p>
+Note that Kernel 2.4 and builtin <code>*.o</code> modules have been renamed to <code>*.ko</code> for an easier comparison.</p><p id="wikiseoa97a"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>isdn_fbox_fon.ko</b>    -   type Mod</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22isdn_fbox_fon.ko%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22isdn_fbox_fon.ko%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22isdn_fbox_fon.ko%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22isdn_fbox_fon.ko%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22isdn_fbox_fon.ko%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22isdn_fbox_fon.ko%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: ./kernel/drivers/isdn/isdn_fon/zzz<br>Lab+Rel: ./kernel/drivers/isdn/isdn_fon/zzz
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 532k - 533k   -   Firmware: 4.44 - 4.49
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">ISDN-Driver for the Fon1 telephony stack (Proprietary)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Hardware">Hardware</a>  -  <a href="#Software">Software</a>  -  <a href="#Parameters">Parameters</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>isdn_fbox_fon.ko</b> is the new name of the first <a href="/w/index.php?title=ISDN&amp;action=edit&amp;redlink=1" class="new" title="ISDN (page does not exist)">ISDN</a> telephony stack in <a href="/wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> ever, today called the <code>Fon1</code> stack.<br>
+In its very early stage it was named <a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, later <a href="/wiki/isdn_fbox.ko" class="mw-redirect" title="isdn fbox.ko">isdn_fbox.ko</a>, like most telephony stack variants.
+</p><p>It was only used in the first 5 <a href="/wiki/AR7" class="mw-redirect" title="AR7">AR7</a> <a href="/wiki/Sangam" class="mw-redirect" title="Sangam">Sangam</a> driven telephony models:
+</p>
+<ul><li><a href="/wiki/FRITZ!Box_Fon_ata" title="FRITZ!Box Fon ata">FRITZ!Box Fon ata</a> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, <a href="/wiki/isdn_fbox.ko" class="mw-redirect" title="isdn fbox.ko">isdn_fbox.ko</a>)</li>
+<li><a href="/wiki/FRITZ!Box_Fon_ata_1020" title="FRITZ!Box Fon ata 1020">FRITZ!Box Fon ata 1020</a> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, <a href="/wiki/isdn_fbox.ko" class="mw-redirect" title="isdn fbox.ko">isdn_fbox.ko</a>)</li>
+<li><a href="/wiki/FRITZ!Box_Fon" title="FRITZ!Box Fon">FRITZ!Box Fon</a> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, <a href="/wiki/isdn_fbox.ko" class="mw-redirect" title="isdn fbox.ko">isdn_fbox.ko</a>, isdn_fbox_fon.ko)</li>
+<li><a href="/wiki/FRITZ!Box_Fon_WLAN" title="FRITZ!Box Fon WLAN">FRITZ!Box Fon WLAN</a> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, <a href="/wiki/isdn_fbox.ko" class="mw-redirect" title="isdn fbox.ko">isdn_fbox.ko</a>, isdn_fbox_fon.ko)</li>
+<li><a href="/wiki/Eumex_300_IP" title="Eumex 300 IP">Eumex 300 IP</a> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, isdn_fbox_fon.ko)</li>
+<li><s><a href="/wiki/FRITZ!Box" title="FRITZ!Box">FRITZ!Box</a></s> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>) - due to multi-model firmware - no telephony</li>
+<li><s><a href="/wiki/FRITZ!Box_SL_WLAN" title="FRITZ!Box SL WLAN">FRITZ!Box SL WLAN</a></s> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, <a href="/wiki/isdn_fbox.ko" class="mw-redirect" title="isdn fbox.ko">isdn_fbox.ko</a>) - due to multi-model firmware - no telephony</li>
+<li><s><a href="/wiki/FRITZ!Box_WLAN_3020" title="FRITZ!Box WLAN 3020">FRITZ!Box WLAN 3020</a></s> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, <a href="/wiki/isdn_fbox.ko" class="mw-redirect" title="isdn fbox.ko">isdn_fbox.ko</a>) - due to multi-model firmware - no telephony</li>
+<li><s><a href="/wiki/FRITZ!Box_Fon_5050" title="FRITZ!Box Fon 5050">FRITZ!Box Fon 5050</a></s> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>) - due to multi-model firmware - requires <a href="/wiki/Property:isdn_fbox_fon2.ko" title="Property:isdn fbox fon2.ko">Fon2</a> stack</li>
+<li><s><a href="/wiki/FRITZ!Box_Fon_WLAN_7050" title="FRITZ!Box Fon WLAN 7050">FRITZ!Box Fon WLAN 7050</a></s> (<a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>) - due to multi-model firmware - requires <a href="/wiki/Property:isdn_fbox_fon2.ko" title="Property:isdn fbox fon2.ko">Fon2</a> stack</li></ul><p><b>AVM <a href="/w/index.php?title=Telephony&amp;action=edit&amp;redlink=1" class="new" title="Telephony (page does not exist)">Telephony</a> stacks:</b>
+</p>
+<ul><li>Fon1: <a class="mw-selflink selflink">isdn_fbox_fon.ko</a>
+<ul><li><a href="/wiki/Property:capi.ko" title="Property:capi.ko">capi.ko</a>, <a href="/wiki/Property:capidrv.ko" title="Property:capidrv.ko">capidrv.ko</a>, <a href="/wiki/Property:capifs.ko" title="Property:capifs.ko">capifs.ko</a>, <a href="/wiki/Property:capiutil.ko" title="Property:capiutil.ko">capiutil.ko</a>, <a href="/wiki/Property:kernelcapi.ko" title="Property:kernelcapi.ko">kernelcapi.ko</a></li></ul></li>
+<li>Fon2: <a href="/wiki/Property:isdn_fbox_fon2.ko" title="Property:isdn fbox fon2.ko">isdn_fbox_fon2.ko</a>, <a href="/wiki/Property:ubik2.ko" title="Property:ubik2.ko">ubik2.ko</a>
+<ul><li><a href="/wiki/Property:rc.ubik" title="Property:rc.ubik">rc.ubik</a>, <a href="/wiki/Property:ubik2_boot" title="Property:ubik2 boot">ubik2_boot</a>, <a href="/wiki/Property:boot-ubik2-sport.lod" title="Property:boot-ubik2-sport.lod">boot-ubik2-sport.lod</a>, <a href="/wiki/Property:ubik2-firmware.lod" title="Property:ubik2-firmware.lod">ubik2-firmware.lod</a></li></ul></li>
+<li>Fon3: <a href="/wiki/Property:isdn_fbox_fon3.ko" title="Property:isdn fbox fon3.ko">isdn_fbox_fon3.ko</a>, <a href="/wiki/Property:ubik2.ko" title="Property:ubik2.ko">ubik2.ko</a>
+<ul><li><a href="/wiki/Property:microvoip_top.bit" title="Property:microvoip top.bit">microvoip_top.bit</a>, <a href="/wiki/Property:microvoip-dsl.bin" title="Property:microvoip-dsl.bin">microvoip-dsl.bin</a></li></ul></li>
+<li>Fon4: <a href="/wiki/Property:isdn_fbox_fon4.ko" title="Property:isdn fbox fon4.ko">isdn_fbox_fon4.ko</a>, <a href="/wiki/Property:ubik2.ko" title="Property:ubik2.ko">ubik2.ko</a></li>
+<li>Fon5: <a href="/wiki/Property:isdn_fbox_fon5.ko" title="Property:isdn fbox fon5.ko">isdn_fbox_fon5.ko</a>, <a href="/wiki/Property:pcmlink.ko" title="Property:pcmlink.ko">pcmlink.ko</a></li>
+<li>Fon6: <a href="/wiki/Property:isdn_fbox_fon6.ko" title="Property:isdn fbox fon6.ko">isdn_fbox_fon6.ko</a>, <a href="/wiki/Property:ubik2.ko" title="Property:ubik2.ko">ubik2.ko</a></li>
+<li>Old: <a href="/wiki/Property:fcclassic.ko" title="Property:fcclassic.ko">fcclassic.ko</a>, <a href="/wiki/Property:isdn_fbox.ko" title="Property:isdn fbox.ko">isdn_fbox.ko</a></li></ul><span class="mw-headline"> <h2><span class="mw-headline" id="Hardware">Hardware</span></h2> </span>
+<p>The <code>Fon1</code> stack is driving dedicated <a href="/wiki/FON-Chips" title="FON-Chips">FON-Chips</a> by <a href="/w/index.php?title=Infineon&amp;action=edit&amp;redlink=1" class="new" title="Infineon (page does not exist)">Infineon</a> and <a href="/w/index.php?title=Clare&amp;action=edit&amp;redlink=1" class="new" title="Clare (page does not exist)">Clare</a>.
+</p><p>The analog telephony part uses the <code>DuSLIC</code> chipset (Dual Subscriber Line Interface Concept), which consists of 3 chips:
+</p>
+<ul><li>2x single channel line drivers <code>SLIC</code> (Subscriber Line Interface Circuit) chips</li>
+<li>1x 2-channel <code>SLICOFI</code> (Subscriber Line Interface Codec Filter) <a href="/wiki/Codec" class="mw-redirect" title="Codec">Codec</a> chip</li></ul><p><a href="/wiki/AVM" class="mw-redirect" title="AVM">AVM</a> uses one <code>SLIC</code> <a href="/wiki/Property:PEB4264V_V1.2" title="Property:PEB4264V V1.2">PEB4264V V1.2</a> per internal FON port and the ,<a href="/wiki/Property:CPC5621A" title="Property:CPC5621A">CPC5621A</a> to interface with the <a href="/w/index.php?title=POTS&amp;action=edit&amp;redlink=1" class="new" title="POTS (page does not exist)">POTS</a> line.<br>
+These connect 2 <code>SLICOFI</code> chips <a href="/wiki/Property:PEB3264F_V1.4" title="Property:PEB3264F V1.4">PEB3264F V1.4</a> and <a href="/wiki/Property:PEB3265F_V1.5" title="Property:PEB3265F V1.5">PEB3265F V1.5</a>, the latter has an own <a href="/w/index.php?title=DSP&amp;action=edit&amp;redlink=1" class="new" title="DSP (page does not exist)">DSP</a>.
+</p><p>The external <a href="/w/index.php?title=ISDN&amp;action=edit&amp;redlink=1" class="new" title="ISDN (page does not exist)">ISDN</a> part is a single chip interface:
+</p>
+<ul><li>1x <code>IPAC</code> (ISDN PC Adapter Circuit) <a href="/wiki/Property:PSB21150F_V1.4" title="Property:PSB21150F V1.4">PSB21150F V1.4</a></li></ul><p>These models did not provide an internal FONS0 port.
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Software">Software</span></h2> </span>
+<p>The first incarnation of the <code>Fon1</code> stack was called <a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a>, which fortunately has a <span class="plainlinks"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info//sangam-fbf-322/linux-2.4.17/drivers/isdn/fcclassic/Makefile">Makefile</a></span> in the fw 3.22 source.<br>
+It was used in the oldest known telephony capable firmware 1.120 up to fw 3.37 (Kernel 2.4).
+</p><p>It is enabled by <a href="/wiki/CONFIG_ISDN_CAPI_FCCLASSIC" class="mw-redirect" title="CONFIG ISDN CAPI FCCLASSIC">CONFIG_ISDN_CAPI_FCCLASSIC</a> and consists of these parts:
+</p>
+<ul><li><code>os</code> (oslib)   -   Linux <a href="/w/index.php?title=OS&amp;action=edit&amp;redlink=1" class="new" title="OS (page does not exist)">OS</a> glue (later <a href="/wiki/capi_oslib.ko" class="mw-redirect" title="capi oslib.ko">capi_oslib.ko</a>?)</li>
+<li><code>stack</code> (stack-dss1)   -   <a href="/w/index.php?title=ISDN&amp;action=edit&amp;redlink=1" class="new" title="ISDN (page does not exist)">ISDN</a> <a href="/w/index.php?title=DSS1&amp;action=edit&amp;redlink=1" class="new" title="DSS1 (page does not exist)">DSS1</a> stack - enabled by <a href="/wiki/CONFIG_FCCLASSIC_STACK" class="mw-redirect" title="CONFIG FCCLASSIC STACK">CONFIG_FCCLASSIC_STACK</a></li>
+<li><code>ebene1</code> (e1r-4)   -   <a href="/w/index.php?title=ISDN&amp;action=edit&amp;redlink=1" class="new" title="ISDN (page does not exist)">ISDN</a> layer 1 driver - enabled by <a href="/wiki/CONFIG_FCCLASSIC_E1" class="mw-redirect" title="CONFIG FCCLASSIC E1">CONFIG_FCCLASSIC_E1</a></li>
+<li><code>isdn_ab</code> (isdn_ab)   -   analog telephony driver - enabled by <a href="/wiki/CONFIG_FCCLASSIC_FRITZX" class="mw-redirect" title="CONFIG FCCLASSIC FRITZX">CONFIG_FCCLASSIC_FRITZX</a> / <a href="/wiki/CONFIG_FCCLASSIC_ISDN_AB" class="mw-redirect" title="CONFIG FCCLASSIC ISDN AB">CONFIG_FCCLASSIC_ISDN_AB</a></li>
+<li><code>blk_ipac</code> (blk_ipac)   -   <code>IPAC</code> external <a href="/w/index.php?title=ISDN&amp;action=edit&amp;redlink=1" class="new" title="ISDN (page does not exist)">ISDN</a> driver - enabled by <a href="/wiki/CONFIG_FCCLASSIC_BLK" class="mw-redirect" title="CONFIG FCCLASSIC BLK">CONFIG_FCCLASSIC_BLK</a></li></ul><p>Besides this a set of statical linked <code>analoglibs</code> are created:
+</p>
+<ul><li><code>dtmf</code> (a1dtmf)   -   <a href="/w/index.php?title=DTMF&amp;action=edit&amp;redlink=1" class="new" title="DTMF (page does not exist)">DTMF</a> <a href="/wiki/Codec" class="mw-redirect" title="Codec">Codec</a> - enabled by <a href="/wiki/CONFIG_FCCLASSIC_DTMF" class="mw-redirect" title="CONFIG FCCLASSIC DTMF">CONFIG_FCCLASSIC_DTMF</a></li>
+<li><code>fax3</code> (a1fax3)   -   analog <a href="/wiki/Fax" class="mw-redirect" title="Fax">Fax</a> driver - enabled by <a href="/w/index.php?title=CONFIG_FCCLASSIC_FAX&amp;action=edit&amp;redlink=1" class="new" title="CONFIG FCCLASSIC FAX (page does not exist)">CONFIG_FCCLASSIC_FAX</a></li>
+<li><code>v34</code> (a1v34)   -   <a href="/w/index.php?title=V.34&amp;action=edit&amp;redlink=1" class="new" title="V.34 (page does not exist)">V.34</a> trellis modulation - enabled by <a href="/w/index.php?title=CONFIG_FCCLASSIC_FAX&amp;action=edit&amp;redlink=1" class="new" title="CONFIG FCCLASSIC FAX (page does not exist)">CONFIG_FCCLASSIC_FAX</a></li>
+<li><code>modem</code> (a1modem)   -   analog <a href="/w/index.php?title=Modem&amp;action=edit&amp;redlink=1" class="new" title="Modem (page does not exist)">Modem</a> driver - enabled by <a href="/w/index.php?title=CONFIG_FCCLASSIC_MODEM&amp;action=edit&amp;redlink=1" class="new" title="CONFIG FCCLASSIC MODEM (page does not exist)">CONFIG_FCCLASSIC_MODEM</a></li>
+<li><code>uti</code> (a1uti)   -   analog <a href="/wiki/Codec" class="mw-redirect" title="Codec">Codec</a> utility functions</li>
+<li><code>v110</code> (a1v110)   -   <a href="/w/index.php?title=V.110&amp;action=edit&amp;redlink=1" class="new" title="V.110 (page does not exist)">V.110</a> bitrate adaption driver</li>
+<li><code>v42bis</code> (a1v42bis)   -   <a href="/w/index.php?title=V.42bis&amp;action=edit&amp;redlink=1" class="new" title="V.42bis (page does not exist)">V.42bis</a> data compression driver</li></ul><p>The <code>analoglibs</code> are named <code>a1*</code> since the first passive <a href="/wiki/ISDN%2BDSL-Cards" title="ISDN+DSL-Cards">ISDN+DSL-Cards</a> by <a href="/wiki/AVM" class="mw-redirect" title="AVM">AVM</a> were the <code>ISDN-Controller A1</code> series,<br>
+the predecessors of the <code>FRITZ!Card [Classic]</code>. Passive cards do not have an own <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> and have to use the host <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a>.<br>
+The active <code>ISDN-Controller B1</code> series ran the same drivers on their own <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> or <a href="/w/index.php?title=Transputer&amp;action=edit&amp;redlink=1" class="new" title="Transputer (page does not exist)">Transputer</a>.
+</p><p>Starting with fw 3.42 <a href="/wiki/fcclassic.ko" class="mw-redirect" title="fcclassic.ko">fcclassic.ko</a> was renamed to <a href="/wiki/isdn_fbox.ko" class="mw-redirect" title="isdn fbox.ko">isdn_fbox.ko</a> (still Kernel 2.4), a name which also was used for other<br>
+variants of the Fon stack. Since fw 4.44 it finally got the dedicated name <b>isdn_fbox_fon.ko</b> (Kernel 2.6).
+</p><p>In most recent fw 4.49, which is only available for the international variants of the <a href="/wiki/FRITZ!Box_Fon" title="FRITZ!Box Fon">FRITZ!Box Fon</a> and <a href="/wiki/FRITZ!Box_Fon_WLAN" title="FRITZ!Box Fon WLAN">FRITZ!Box Fon WLAN</a>,<br><a href="/wiki/AVM" class="mw-redirect" title="AVM">AVM</a> already used <a href="/wiki/microvoip-dsl.bin" class="mw-redirect" title="microvoip-dsl.bin">microvoip-dsl.bin</a>, a <a href="/w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> firmware which may offload <a href="/wiki/Codec" class="mw-redirect" title="Codec">Codec</a> tasks to the C62x <a href="/w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> <a href="/w/index.php?title=DSP&amp;action=edit&amp;redlink=1" class="new" title="DSP (page does not exist)">DSP</a> of the <a href="/wiki/AR7" class="mw-redirect" title="AR7">AR7</a>.<br>
+This offloading is likely not used by the <code>Fon1</code> stack, since there's a dedicated <a href="/w/index.php?title=DSP&amp;action=edit&amp;redlink=1" class="new" title="DSP (page does not exist)">DSP</a> in the <code>SLICOFI</code> of the <code>DuSLIC</code> chipset.
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Parameters">Parameters</span></h2> </span>
+<p>Daily updated index of all parameters for this module found scanning <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a>. Last update: 2024-09-14 07:31 GMT.<br>
+These parameters can be passed while loading the module like: <code><a href="/wiki/modprobe" title="modprobe">modprobe</a> &lt;module&gt; &lt;parameter&gt;=&lt;value&gt; ...</code>.<br>
+Parameters are listed multiple times if different descriptions were found in probes, which can be helpful to see evolution.
+</p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Parameter
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th></tr><tr><td><b>debug_mode</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.44 - 4.49
+</td>
+<td>debug mode (int)
+</td></tr><tr><td><b>dect_hw</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.44 - 4.49
+</td>
+<td>dect_hw: DECT_HW_Version (int)
+</td></tr><tr><td><b>dect_on</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.44 - 4.49
+</td>
+<td>dect_on: DECT activation (int)
+</td></tr><tr><td><b>io_addr</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.44 - 4.49
+</td>
+<td>io_addr: I/O address (int)
+</td></tr><tr><td><b>irq_num</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.44 - 4.49
+</td>
+<td>irq_num: IRQ number (int)
+</td></tr><tr><td><b>local_ec</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.44 - 4.49
+</td>
+<td>local_ec: 1: echo-canceler 2: dtmf-scanner 3: all (int)
+</td></tr><tr><td><b>trace_mode</b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.44 - 4.49
+</td>
+<td>trace mode (int)
+</td></tr><tr><th scope="row" colspan="4">7 parameters for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this module. Last update: 2024-09-14 07:32 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><th scope="row" colspan="7">0 dependencies for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this module for each model. Last update: 2024-09-14 05:03 GMT.<br><b>Showing all models using this module.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon" title="FRITZ!Box Fon">FRITZ!Box Fon</a></b>
+</td>
+<td style="text-align:center;">4.49
+</td>
+<td>./kernel/drivers/isdn/isdn_fon/zzz
+</td>
+<td style="text-align:center;">533k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN" title="FRITZ!Box Fon WLAN">FRITZ!Box Fon WLAN</a></b>
+</td>
+<td style="text-align:center;">4.49
+</td>
+<td>./kernel/drivers/isdn/isdn_fon/zzz
+</td>
+<td style="text-align:center;">533k
+</td></tr><tr><td><b><a href="/wiki/Eumex_300_IP" title="Eumex 300 IP">Eumex 300 IP</a></b>
+</td>
+<td style="text-align:center;">4.44
+</td>
+<td>./kernel/drivers/isdn/isdn_fon/zzz
+</td>
+<td style="text-align:center;">532k
+</td></tr><tr><th scope="row" colspan="4">3 models use this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this module. Last update: 2024-09-14 07:32 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_BuildAddress</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_BuildPartyNumber</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_BuildPartySubaddress</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_BuildPresentedAddressScreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_BuildPresentedAddressUnscreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_BuildPresentedNumberScreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_BuildPresentedNumberUnscreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertAddress</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertAddressScreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertCalledPartySubaddress</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertFacilityPartyNumber</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertFacilityPartyNumberAndSubaddress</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertPartyNumber</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertPartySubaddress</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertPresentedAddressScreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_ConvertPresentedNumberUnscreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_GeneratePresentedAddressScreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ADDR_GeneratePresentedNumberUnscreened</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AOC_HandleInv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ASN1_CodeInteger</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ASN1_CodeLength</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ASN1_DecodeInteger</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ASN1_GetSizeOfLength</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ASN1_Len</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ASN1_Next</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ASN1_SetBoundaries</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ASN1_Value</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ActivateLocalQueue</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AllocD3Info</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AllocSIPInfo</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Alloc_D3CAPIParam</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AnalogCodecInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AnalogCodecReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_Activated</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_AnklopfTone</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_CLIPSlot</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_CPU_Activate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_CPU_Deinit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_CPU_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_CPU_InitXSC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_CPU_XSC_Off</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_CPU_XSC_Write</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_Deactivated</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_Frei</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_Levelmeter</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_MOH_Tone</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_Timer_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_Timer_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_Timer_Start</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_Timer_Stop</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Analog_TogleTone</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AppendCAU</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AppendCHI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AppendData</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AppendIE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>AppendSTATUS</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B1_Dequeue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B1_Enqueue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B1_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B1_MsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Bu_Adresse</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Bu_Command</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Bu_PollFinal</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Bu_Q921SapiTeiHeader</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Bu_SFrame</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Bu_SFrameSpecialNr</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Bu_SFrameWithNr</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Bu_UFrame</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Co_ChangeTEI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Co_Configure</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Co_CreateKanalMachinen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Co_GetDAnker</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Co_ProtocolActivate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Co_ResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Co_SelectChanInfo</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Co_SetProtocol</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Qu_ToLayer1</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Qu_ToLayerDl</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Re_DestroyListe</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Re_IfReestablishSendPendingData</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Re_InitRxTxMachine</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Re_InvalDataToB3OrV42Bis</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Re_MallocOrConfListe</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Re_ReestablishEinleiten</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Re_RejectOneHandle</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Re_ResetMachineFreeListen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_CheckResponseAndFinal</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_DataInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_FreeBufferToIrqAccess</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_InvalDataInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_IrqGetFreeHandle</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_IrqHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_IsUsedHandle</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_ReadyReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_SendDmIfPoll</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_SendReject</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_SframeHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Rx_UframeHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sc_CalculateHeaderLength</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sc_IrqGetFrameLen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sc_X75ScanFrame</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_DiscStartTimerSwitchState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_DmUaTest</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_FrmrSwitchState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_RrFrame</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_SabmAndXidIfNecessary</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_SabmDiscXid</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_SabmStartTimerSwitchState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_SwitchCrPfBits</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Sd_UiTei</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_DlCheckTeiReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_DlCheckTeiReqInternal</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_DlTeiAssignReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_DlTeiAssignReqInternal</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_DlTeiDeniedReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_DlTeiRemoveReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_RemoveTei</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_RequestTeiFromNet</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Te_TeiHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Ti_ChannelToTimerHandle</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Ti_D1FlushTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Ti_Release</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Ti_SetTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Ti_StartTimerT203</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Ti_StopTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Ti_TimerInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Ti_TimerRecovering</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_AcknowledgeFrames</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_AppendToSendQueueAndSendWindowSize</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_CheckResetCondition</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_DataReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_GetNextSendingNs_Vs</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_IframeToSend</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_IrqHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_IsValidNr</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_RejectAll</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_SendNextIFrame</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2Tx_StartResetCondition</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_Dequeue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_Enqueue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_HandlerCurrentMachine</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_MessageHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_MsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentCheckPendingCrFreeReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDestroyListen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlAktReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlCrFreeReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlDataConf</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlDataReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlDeaktReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlEstablishReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlInvalDataInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlReadyReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlReleaseReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDlResetReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentDtfmInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentFinishPendingReleaseInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentPhAktInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentPhDataInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentPhDeaktInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_TransparentSetPendingReleaseIndInfo</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_X75DlAktReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_X75DlDeaktReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_X75DlEstablishReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_X75DlReleaseReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_X75DlResetReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_X75PhAktInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_X75PhDataConf</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B2_X75PhDeaktInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3Qu_ToCapi</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3Qu_ToLayerB2</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_Activate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_Dequeue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_Enqueue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_GetProtocol</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_MgtAllocEntry</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_MgtFreeEntries</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_MgtFreeEntry</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_MsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_NCCIAlloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_NCCIFree</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_NCCIGet</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_NCCISetInRelease</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_NCCISetInUse</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_ProtocolActivate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_RxIrqHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_SendFrame</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_TxIrqHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>B3_Verteiler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BChanToChan</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_Alloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_AllocTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_EnqueueFromBuffer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_Free</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_FreeHandle</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_FreeTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_GetActLength</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_GetB3Handle</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_GetBlockTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_GetDataB3ConfParams</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_GetDataB3IndParams</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_GetFlagsTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_InitNCCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_InitResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BDATA_SetFlags</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BIrqHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_Activate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_Deactivate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_Deinit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_DisableTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_EepromReadBuffer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_EnableTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_Flush</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_HandleTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_HardwareLoopback</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_IC_Deinit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_IC_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_Poll</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_PowerDown</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_PowerUp</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_Start</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_TestForFreeHWChannel</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BLK_TxStart</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_Activate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_BRx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_BTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_DRx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_DTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_Deactivate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_EventHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_ISACActivate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_ISACDeactivate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_ISACState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_InitCLIP</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_InitDTMF</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_PCM16to8</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_PCM8to16</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_PCM8to16OneBuffer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_ReadISACSX</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_RxCLIP</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_RxDTMF</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_SwitchEC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_Wait</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Block_WriteISACSX</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BuildCLIPmsg</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>BuildVersionString</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Build_DUSLIC_CRAM_Chksum</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_AppHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_BActiv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_BEnqueue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_BFinitNCCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_CMSG_2_MESSAGE_INTERNAL</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_CMSG_ANSWER_INTERNAL</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_CMSG_HEADER_INTERNAL</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_DEnqueue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_Dequeue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_GetProfile</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_GetProfileResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_InitResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_MESSAGE_2_CMSG_INTERNAL</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_MsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_PUT_CMSG_INTERNAL</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_ProtocolActivate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_ProtocolSetParameter</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAPI_RebuildD3Mask</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_BDeactivateBChan</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_BDoDisconnectB3Resp</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_BGetNCPI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_BSendMessageWithNCPI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DAddApplId</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DCheckPLCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DDoDisconnectResponse</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DFinitPLCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DGetPLCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DInitPLCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DIsAnyPLCIInUse</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DREQHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_DRESPHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_IgnoreDataCrc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MInitResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MInit_TRACE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MInit_TROJA</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MInit_VCOMM</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MRelease</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MRelease_TRACE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MRelease_TROJA</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MTraceInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MVCommCtrlInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CAP_MgtFinitPLCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CA_MAP_FREE_NCCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CA_MAP_GET_CMSG</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CA_MAP_NEW_DATA_B3_IND</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CA_MAP_NEW_NCCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CA_MAP_PUT_CMSG</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CA_MAP_REGISTER</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CA_MAP_RELEASE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCBS_HandleError</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCBS_HandleInv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCBS_HandleRR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCBS_SendCall_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCBS_SendDeactivate_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCBS_SendInterrogate_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCBS_SendRequest_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCBS_SendStatusRequest_RR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCNR_HandleError</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCNR_HandleInv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCNR_HandleRR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCNR_SendInterrogate_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CCNR_SendRequest_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CF_HandleError</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CF_HandleInv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CF_HandleRR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CF_SendActivate_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CF_SendCD_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CF_SendDeactivate_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CF_SendInterrogateServedUserNumbers_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CF_SendInterrogationDiversion_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CIP2Message</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CIP_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_Activate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_BufSize</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_CheckedTriggerTimerIrq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_Exit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_HandleEvents</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_PowerControl</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_RegisterDynamicCAFunctions</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_Schedule</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_Start</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_TimerIrqControl</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_TriggerTimerIrq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CM_WakeupSupportable</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CfActivateNotificationInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CfDiversionInformationInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ChanToBChan</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ChangeState_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ChargeSlotAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckADSub</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckBC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckCALLID</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckCAU</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckCHI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckController</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckDAD</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckDATE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckFAC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckForHeldPLCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckForSip</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckIntegrity_SPLCState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckKEYPAD</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckNCCIState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckNCCIStateIntern</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckNOTIFY</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckOAD</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckPLCI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckPRO</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckPendingStatus</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckSTATUS</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CheckUU</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CopyAdditionalInformations</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CopyElems</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>CopyIfNotEqual</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D1_GetState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D1_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D1_MsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D2_BootloaderGetFrameInfo</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D2_BootloaderSaveFrameInfo</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D2_GetState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D2_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D2_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D2_MsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D2_PowerUp</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D2_SingleHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3MsgType</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3Te_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_BAlloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_BClose</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_BFree</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_BGetBChFromCHI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_BGetCHIFromBCh</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_BGetState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_BIncommingEarlyB3</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_BOpen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_CRAlloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_CRAllocFromCapi</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_CRFree</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_CRFreeD3FromCapi</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_CRFreeFromCapi</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_CRGet</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_CheckReleaseD2</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_ForceLocalReleaseInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_FrameOK</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_GetNewCallReference</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_GetTransAction</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_HandleFacilities</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_ICAlloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_InitTransAction</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_LocalMsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_MsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_MsgScan</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_NextInvokeID</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_ProtocolInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_SETTIMER</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_SETTIMER_EXPLICIT</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_STOPTIMER</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_ScanInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Alert</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_CallSent</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Conn</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_ConnAck</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Disc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Fac</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_GlobalStatus</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Hold</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Hold_Ack</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Info</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Notify</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Progress</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Rel</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_RelAck</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_RestartAck</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Resume</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Retrieve</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Retrieve_Ack</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Setup</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_SetupAck</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Status</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_SuppServ</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_Suspend</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_Send_UserInformation</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_SetCIPMask</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_SetErrorLayer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_SetHoldActiveTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_SetIdleTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_SetTransAction</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>D3_TmpMsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DATA_B3_CONF</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DATA_B3_IND</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DDATA_Free</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DDATA_GetActLength</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DDATA_GetBlock</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DDATA_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DDATA_RxAlloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DDATA_TxAlloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DECODE_RecordedCurrency</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DECODE_RecordedUnitsList</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_Close</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_DeInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_InbandDTMFbehandlung</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_Indication</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_Listen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_Open</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_RxHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_SendDigits</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DTMF_TxHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DataToUpperLayer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Decision</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Dial_POTS</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DigitReverse</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DlAktReq</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>DoConnect</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1B_Deactivate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1B_FlushTxRx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1B_ProtocolTest</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1D_FlushTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_Activate</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_Close</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_CloseReady</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_DisableTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_EnableTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_ErrorHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_Exit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_Flush</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_FlushRx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_FlushTx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_Handler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_ManuIndication</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_Open</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_OpenReady</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_PowerDown</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_PowerUp</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_RxData</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_SetTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_SetTxBlockSize</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_StopTimer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>E1_TxData</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ECT_HandleError</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ECT_HandleInv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ECT_HandleRR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ECT_SendExecute_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ECT_SendExplicitExecute_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ECT_SendExplicitExecute_RE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ECT_SendLinkIDRequest_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ECT_SendLinkIDRequest_RR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>EC_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>EC_Reset</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>EC_RxFromAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>EC_TxToAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Echo_DataFromAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Echo_DataToAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Echo_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Echo_RestartChannel</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>EvaluateProgressIndicator</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ExitAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FAXisHardWorking</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FLMSadaptor</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FLMSfilter</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FLMSreset</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FRadix2Fft</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FacilityCCBS</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FacilityIndByController</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FacilitySuppServ</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FftDeinit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FftInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FilterNumberString</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FindNumberInList</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ForwardFft</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ForwardRFft</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FreeCAPIParams</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FreeXSC_Slot1</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>FreeXSC_Slot2</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Free_BlockRxBuffer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetD3Interface</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetDTMF_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetEEPROMData</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetElement</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetLM</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetLMR_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetLMR_POTS_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetNextXSC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetSlicErrorAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>GetSlicError_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Get_POTS_LineState_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>HandleAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>HandleDataInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>HandleNewCR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>HandlePOTS</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>HandlePots</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Handle_Ints_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>History_GiveData</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>History_MakeSpace</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>IRadix2Fft</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_DisableLevelDetect</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_EnableLevelDetect</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_FrameValid</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_GetCIIndication</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_HandleTrStatus</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_IRStatus</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_ReleaseRFifo</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_ResetReceiver</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_ResetTransmitter</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_RxCount</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_SelectSlot</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_SendCICommand</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_SendFifo</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_SendFifoFrameEnd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ISACSX_Setmode</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>IdentifyClassAndValue</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>InitAdapter_ResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>InitAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>InitMessage</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Init_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Init_POTS_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Init_PatchValue</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>InverseFft</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>InverseRFft</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MANUFACTURER_IND</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MANU_Ind</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MCIDRequestInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MCID_HandleError</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MCID_HandleRR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MCID_Request_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MEM_SubAlloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MEM_SubCheck</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MEM_SubFree</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MEM_SubGlobalInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MEM_SubInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MEM_SubResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MESSAGE_2_PARS</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MWIActivateInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MWIDeactivateInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MWIIndicateInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MWI_Activate_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MWI_Deactivate_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MWI_HandleError</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MWI_HandleInv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>MWI_HandleRR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Make_ISDN2SIP_Number</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Make_SIP2ISDN_Number</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ManuINDCodec</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ManuINDHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ManuREQHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ManuREQHandler_FRITZX</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ManuREQHandler_HARDWARE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ManuRESPHandler</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ManuRESPHandler_HARDWARE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ManuRESPHandler_TROJA</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Manu_RestoreData</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Manu_RestoreData_TRACE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Manu_RestoreData_TROJA</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Manu_SaveData</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Manu_SaveData_TRACE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Manu_SaveData_TROJA</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Message2CIP</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>NCCI_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>NEXT</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>NOCHECK</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Name__manu_function</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Nop</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>NotifyInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PARS_2_MESSAGE</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PCMgen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PLCDoFe_Flexible</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PLCGetFeSpeech</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PLCInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PLCProcessReceivedSamples</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PLCSynthesizeSamples</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>POTS_EstablishConf</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>POTS_IncomingCLID</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>POTS_IncomingInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PTY3_HandleError</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PTY3_HandleInv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PTY3_HandleRR</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PTY3_SendBegin3PTY_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PTY3_SendEnd3PTY_Inv</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Patch_ResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PhiMult</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Plci_Alloc</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Plci_Free</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Plci_GetInterface</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PowerDown</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>PowerUp</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>QUEUE_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>QUEUE_ResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Read_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ReadyForPowerDown</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Register</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Release</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Reset</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ResetAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Reset_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>RingSlotAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SCopy</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>ScanElements</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Scheduler_InitResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Scheduler_PollStart</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Scheduler_PollStop</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SelectChan</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SendDTraceMessage</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SendDisconnectToAppls</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SendMessage</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SetDTMF_TGS_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SetDTMF_TGS_POTS_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SetFLASHTimeAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SetSlotTonAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SetStatusLED_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SetStructLen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SetToneOnBuffer</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Set_ExternalTone_Dummy</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Set_POTS_Line_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Set_POTS_OHState</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Set_POTS_Timeslot</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Set_POTS_Timeslot_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Set_TimeslotAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Set_Timeslot_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SetupPatchValues</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SimulateDChanConnect</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SizeOfLength</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SkiptoNextParameter</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>StartAnalog</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Start_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_0</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_1</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_10</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_10_MCID</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_11</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_12</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_15</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_17</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_19</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_2</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_3</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_4</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_6_9</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_7</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>State_8</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>StructLen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>StructSize</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SuppServCheck</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SuppServInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SupplServiceInd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>SwitchIPAC_toV23</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TIMER_Exit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TIMER_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TIMER_NotActive</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TIMER_Reset</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TIMER_Set</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TIMER_SetD3</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TIMER_SetFBOX</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TIMER_SetTics</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TROJA_Dequeue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TROJA_Enqueue32</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TROJA_MsgAvail</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TimerFkt</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Timer_B1</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Timer_B2</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Timer_B3</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Timer_D1</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Timer_D2</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Timer_D3</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Timer_D3I</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Trace</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TraceD3Rx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TraceD3Tx</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TraceInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TraceLayer2</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TraceRxIRQ</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TraceTxIRQ</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Trace_Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Trace_ResetAllRessourcen</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TrojaCheckApplIDisMaster</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TrojaCheckCall</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TrojaLogCall</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TrojaReqDispatcher</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TrojaReset</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TrojaResetAll</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TrojaResetParam</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>TrojaRespDispatcher</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>UnpackQ931InfoElement</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23Deinit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23Init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23Sendrunning</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23Sendrunning_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23Sendstart</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23Sendstart_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23Sendstop</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23Sendstop_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>V23sendFSK</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>VCommCtrl</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>VCommCtrlApplCleanup</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>VCommInit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Write_DUSLIC</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Write_DUSLIC_Command</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>Write_V23Byte</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>XYtoPHI</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>bitraus</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>c2v</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>cleanup_module</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>command_2_index</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>convertis</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>decode</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>dtmfENQUEUE1</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>i_overlapadd</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>i_scalespeech</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>iabs</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>init_module</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>inline_OutpByteBlock</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>isdn_fbox_exit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>isdn_fbox_init</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>jumpcstruct</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>rxDTMFinit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>rxDTMFinitALL</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>strcat_p</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>txDTMF</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>txDTMFinit</b>
+</td></tr><tr><td style="text-align:center;">4.44 - 4.49
+</td>
+<td><b>txDTMFinitALL</b>
+</td></tr><tr><th scope="row" colspan="2">780 symbols for this module
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="isdn_fbox_fon.ko#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:isdn_fbox_fon.ko" title="Property:isdn fbox fon.ko">Property:isdn fbox fon.ko</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:isdn_fbox_fon.ko&amp;oldid=159742">https://boxmatrix.info/w/index.php?title=Property:isdn_fbox_fon.ko&amp;oldid=159742</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Kernel-Modules&amp;action=edit&amp;redlink=1" class="new" title="Category:Kernel-Modules (page does not exist)">Kernel-Modules</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:isdn_fbox_fon.ko">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:isdn_fbox_fon.ko&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:isdn_fbox_fon.ko&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:isdn_fbox_fon.ko&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Aisdn+fbox+fon.ko" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:isdn_fbox_fon.ko" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:isdn_fbox_fon.ko" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:isdn_fbox_fon.ko&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:isdn_fbox_fon.ko&amp;oldid=159742" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:isdn_fbox_fon.ko&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:isdn-5Ffbox-5Ffon.ko" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="/wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="/wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="/wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 1 May 2023, at 12:57.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.580","walltime":"0.612","ppvisitednodes":{"value":10469,"limit":1000000},"ppgeneratednodes":{"value":16663,"limit":1000000},"postexpandincludesize":{"value":271841,"limit":4194304},"templateargumentsize":{"value":46721,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1505,"limit":5000000},"timingprofile":["100.00%  415.635      1 -total","100.00%  415.635      1 Template:KernelModule"," 99.67%  414.271      1 Template:Command"," 48.95%  203.450    780 Template:command_symbol","  2.45%   10.178      1 Template:parameters","  1.57%    6.531      1 Template:Navi","  1.50%    6.245      4 Template:updated","  1.41%    5.842      1 Template:fon-stacks","  1.18%    4.904     32 Template:pl","  1.07%    4.433      1 Template:seo"]},"cachereport":{"timestamp":"20240914203939","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1972});});</script></body></html>

@@ -1,0 +1,1943 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Named-Pipes - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Named-Pipes","wgTitle":"Named-Pipes","wgCurRevisionId":162384,"wgRevisionId":162384,"wgArticleId":69077,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","Missing-Supportdata","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Named-Pipes","wgRelevantArticleId":69077,"wgRequestId":"aQgA2BZHC5LWvOYfMIOYhwAAADs","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1am651v",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Named-Pipes" href="../../w/index.php?title=Special:ExportRDF/Named-Pipes&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Named-Pipes rootpage-Named-Pipes skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Named-Pipes</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/System" title="System">System</a> &gt;&gt; Named-Pipes</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q3aa329442c28/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qe8d7cc650416/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q625447afe1a4/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q71fbf9c64c2c/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q15106ac77268/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q7d9990dd5ef9/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><b><a href="../../wiki/System" title="System">System</a></b>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Linux-Devices" title="Linux-Devices">Devices</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Filesystems" title="Linux-Filesystems">Filesystems</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Partitions" title="Linux-Partitions">Partitions</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Sockets" title="Linux-Sockets">Sockets</a>
+</td>
+<td align="left"><a href="../../wiki/Netlink-Sockets" title="Netlink-Sockets">Netlink</a>
+</td>
+<td align="left"><a class="mw-selflink selflink">Pipes</a>
+</td>
+<td align="left"><a href="../../wiki/Network-Interfaces" title="Network-Interfaces">Interfaces</a>
+</td>
+<td align="left"><a href="../../wiki/Network-Bridges" title="Network-Bridges">Bridges</a>
+</td>
+<td align="left"><a href="../../wiki/Network-Ports" title="Network-Ports">Ports</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Events" title="AVM-Events">Events</a>
+</td>
+<td align="left"><a href="../../wiki/Event-Sources" title="Event-Sources">Sources</a>
+</td>
+<td align="left"><a href="../../wiki/Event-Sinks" title="Event-Sinks">Sinks</a>
+</td>
+<td align="left"><a href="../../wiki/AVMIPC-Datastore" title="AVMIPC-Datastore">AVMIPC</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Processes" title="Linux-Processes">Processes</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Watchdogs" title="AVM-Watchdogs">Watchdogs</a>
+</td>
+<td align="left"><a href="../../wiki/Memory-Info" title="Memory-Info">Memory</a>
+</td>
+<td align="left"><a href="../../wiki/Slab-Info" title="Slab-Info">Slab</a>
+</td>
+<td align="left"><a href="../../wiki/Vmalloc-Info" title="Vmalloc-Info">Vmalloc</a>
+</td>
+<td align="left"><a href="../../wiki/Proc-Filesystem" title="Proc-Filesystem">ProcFS</a>
+</td>
+<td align="left"><a href="../../wiki/Sys-Filesystem" title="Sys-Filesystem">SysFS</a>
+</td>
+<td align="right"><a href="../../wiki/System-Research" title="System-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Named pipes, also called <a href="../../w/index.php?title=FIFO&amp;action=edit&amp;redlink=1" class="new" title="FIFO (page does not exist)">FIFOs</a> (First In First Out) work like anonymous pipes you use in a shell with the <code>|</code> pipe sign, like in <code><a href="../../wiki/dmesg" title="dmesg">dmesg</a> | <a href="../../wiki/less" title="less">less</a></code>. The difference is named pipes are special files in the filesystem, which can have permissions and could be shared with arbitary processes. <a href="../../w/index.php?title=FIFO&amp;action=edit&amp;redlink=1" class="new" title="FIFO (page does not exist)">FIFO</a> are created with the <a href="../../wiki/mkfifo" class="mw-redirect" title="mkfifo">mkfifo</a> command. While <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> mainly uses <a href="../../wiki/Linux-Sockets" title="Linux-Sockets">Linux-Sockets</a> for filessystem based inter process communication some few daemons also use named pipes.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Named-Pipes">Named-Pipes</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Named-Pipes&amp;action=edit&amp;section=1" title="Edit section: Named-Pipes">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><big>See also the table with <b><a href="#FRITZ.21OS_7.5x">FRITZ!OS 7.50+</a></b> news below and the total <b><a href="../../wiki/Software-Research#FRITZ.21OS_7.5x_News" title="Software-Research">Overview</a></b> of F!OS news!</big>
+</p><p>Daily updated index of all Named Pipes found scanning <b><a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a></b>. Last update: 2025-05-26 05:39 GMT.<br>
+The label <code>(pipe)</code> in the <code>Pipe</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective pipe. Click the column header to sort by this number.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Pipe
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Path
+</th>
+<th>Server
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><b><a href="../../wiki/Property:acfg.trace_(pipe)" title="Property:acfg.trace (pipe)">acfg.trace</a></b> (pipe)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td><a href="../../wiki/log_sink" title="log sink">log_sink</a> <a href="../../wiki/Inter-CPU" title="Inter-CPU">Inter-CPU</a> log pipe on <a href="../../wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a> (x490).
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bbpd_ack_pipe" title="Property:bbpd ack pipe">bbpd_ack_pipe</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bbpd_cmd_pipe" title="Property:bbpd cmd pipe">bbpd_cmd_pipe</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:crash.log_(pipe)" title="Property:crash.log (pipe)">crash.log</a></b> (pipe)
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.01 - <b>7.59</b>
+</td>
+<td><a href="../../wiki/log_sink" title="log sink">log_sink</a> <a href="../../wiki/Inter-CPU" title="Inter-CPU">Inter-CPU</a> log pipe on <a href="../../wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a> (x490).
+</td>
+<td>/var/flash
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dms_0_ack" title="Property:dms 0 ack">dms_0_ack</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.08 - <b>7.61</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dms_0_cmd" title="Property:dms 0 cmd">dms_0_cmd</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.08 - <b>7.61</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dms_0_dump" title="Property:dms 0 dump">dms_0_dump</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.08 - <b>7.61</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dms_0_event" title="Property:dms 0 event">dms_0_event</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.08 - <b>7.61</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dpm_ack" title="Property:dpm ack">dpm_ack</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.59 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dpm_cmd" title="Property:dpm cmd">dpm_cmd</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.59 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dslmanager.ack" title="Property:dslmanager.ack">dslmanager.ack</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.59 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dslmanager.cmd" title="Property:dslmanager.cmd">dslmanager.cmd</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.59 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dsl_cpe0_ack" title="Property:dsl cpe0 ack">dsl_cpe0_ack</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dsl_cpe0_cmd" title="Property:dsl cpe0 cmd">dsl_cpe0_cmd</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dsl_cpe0_event" title="Property:dsl cpe0 event">dsl_cpe0_event</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fibermanager.ack" title="Property:fibermanager.ack">fibermanager.ack</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fibermanager.cmd" title="Property:fibermanager.cmd">fibermanager.cmd</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fifo.SmCpefAeRd" title="Property:fifo.SmCpefAeRd">fifo.SmCpefAeRd</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.31
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fifo.SmCpefAeWr" title="Property:fifo.SmCpefAeWr">fifo.SmCpefAeWr</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.31
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fifo.SmCpefRd" title="Property:fifo.SmCpefRd">fifo.SmCpefRd</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.31
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fifo.SmCpefWr" title="Property:fifo.SmCpefWr">fifo.SmCpefWr</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.31
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fifo.vdsl" title="Property:fifo.vdsl">fifo.vdsl</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">5.05 - 6.86
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fifo.vdsld" title="Property:fifo.vdsld">fifo.vdsld</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">5.05 - 6.86
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hapd-2g.debug" title="Property:hapd-2g.debug">hapd-2g.debug</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.13 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hapd-5g.debug" title="Property:hapd-5g.debug">hapd-5g.debug</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.13 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hapd-zwdfs.debug" title="Property:hapd-zwdfs.debug">hapd-zwdfs.debug</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hostapd.log_(pipe)" title="Property:hostapd.log (pipe)">hostapd.log</a></b> (pipe)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td><a href="../../wiki/log_sink" title="log sink">log_sink</a> <a href="../../wiki/Inter-CPU" title="Inter-CPU">Inter-CPU</a> log pipe on <a href="../../wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a> (x490).
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:log_(pipe)" title="Property:log (pipe)">log</a></b> (pipe)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.81 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/run/hostapd, /var/run/wpa_supplicant
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mount_(pipe)" title="Property:mount (pipe)">mount</a></b> (pipe)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.59 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tam
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:omci_0_ack" title="Property:omci 0 ack">omci_0_ack</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.24 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:omci_0_cmd" title="Property:omci 0 cmd">omci_0_cmd</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.24 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:omci_0_dump" title="Property:omci 0 dump">omci_0_dump</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.24 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:omci_0_event" title="Property:omci 0 event">omci_0_event</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.24 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:pcd_except" title="Property:pcd except">pcd_except</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">5.24 - <b>7.61</b>
+</td>
+<td>TODO
+</td>
+<td>/var, /var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:rcmd_scrpn" title="Property:rcmd scrpn">rcmd_scrpn</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><a href="../../wiki/log_sink" title="log sink">log_sink</a> <a href="../../wiki/Inter-CPU" title="Inter-CPU">Inter-CPU</a> command pipe on <a href="../../wiki/VR9" class="mw-redirect" title="VR9">VR9</a> (x490).
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:supportdata_scrpn" title="Property:supportdata scrpn">supportdata_scrpn</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.01 - <b>7.59</b>
+</td>
+<td><a href="../../wiki/log_sink" title="log sink">log_sink</a> <a href="../../wiki/Inter-CPU" title="Inter-CPU">Inter-CPU</a> <a href="../../wiki/supportdata" class="mw-redirect" title="supportdata">supportdata</a> pipe on <a href="../../wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a> (x490).
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wl0_hapd.conf.debug" title="Property:wl0 hapd.conf.debug">wl0_hapd.conf.debug</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wl1_hapd.conf.debug" title="Property:wl1 hapd.conf.debug">wl1_hapd.conf.debug</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wland_hal_remoted.log_(pipe)" title="Property:wland hal remoted.log (pipe)">wland_hal_remoted.log</a></b> (pipe)
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.01 - <b>7.59</b>
+</td>
+<td><a href="../../wiki/log_sink" title="log sink">log_sink</a> <a href="../../wiki/Inter-CPU" title="Inter-CPU">Inter-CPU</a> log pipe on <a href="../../wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a> (x490).
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wpa_supplicant.log_(pipe)" title="Property:wpa supplicant.log (pipe)">wpa_supplicant.log</a></b> (pipe)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td><a href="../../wiki/log_sink" title="log sink">log_sink</a> <a href="../../wiki/Inter-CPU" title="Inter-CPU">Inter-CPU</a> log pipe on <a href="../../wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a> (x490).
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><th scope="row" colspan="8">40 pipes
+</th></tr></tbody></table><h2><span id="FRITZ!OS_7.5x"></span><span class="mw-headline" id="FRITZ.21OS_7.5x">FRITZ!OS 7.5x</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Named-Pipes&amp;action=edit&amp;section=2" title="Edit section: FRITZ!OS 7.5x">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Named-Pipes  which are new in FRITZ!OS 7.50+ and its 7.39+ Labors. See also the total <b><a href="../../wiki/Software-Research#FRITZ.21OS_7.5x_News" title="Software-Research">Overview</a></b> of F!OS news!<br>
+Click the <code>Firmware</code> column header twice to list the latest additions first.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Pipe
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Path
+</th>
+<th>Server
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><b><a href="../../wiki/Property:bbpd_ack_pipe" title="Property:bbpd ack pipe">bbpd_ack_pipe</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bbpd_cmd_pipe" title="Property:bbpd cmd pipe">bbpd_cmd_pipe</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dpm_ack" title="Property:dpm ack">dpm_ack</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.59 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dpm_cmd" title="Property:dpm cmd">dpm_cmd</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.59 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dslmanager.ack" title="Property:dslmanager.ack">dslmanager.ack</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.59 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dslmanager.cmd" title="Property:dslmanager.cmd">dslmanager.cmd</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.59 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dsl_cpe0_ack" title="Property:dsl cpe0 ack">dsl_cpe0_ack</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dsl_cpe0_cmd" title="Property:dsl cpe0 cmd">dsl_cpe0_cmd</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dsl_cpe0_event" title="Property:dsl cpe0 event">dsl_cpe0_event</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fibermanager.ack" title="Property:fibermanager.ack">fibermanager.ack</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:fibermanager.cmd" title="Property:fibermanager.cmd">fibermanager.cmd</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td>/var/dsl/pipe
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:hapd-zwdfs.debug" title="Property:hapd-zwdfs.debug">hapd-zwdfs.debug</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tmp
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:log_(pipe)" title="Property:log (pipe)">log</a></b> (pipe)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.81 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>/var/run/hostapd, /var/run/wpa_supplicant
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mount_(pipe)" title="Property:mount (pipe)">mount</a></b> (pipe)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.59 - <b>8.00</b>
+</td>
+<td>TODO
+</td>
+<td>/var/tam
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">FIFO
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><th scope="row" colspan="8">14 news in 7.5x
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="Missing_Supportdata">Missing Supportdata</span></h2> </span>  
+<p>The data in this article is incomplete due to missing <b><a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a></b> for the models listed below.<br> 
+If you own any of these models and would like to help then please <a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Model
+</th>
+<th>Method
+</th>
+<th>Info
+</th></tr><tr><td><b><a href="../../wiki/Eumex_300_IP" title="Eumex 300 IP">Eumex 300 IP</a></b>
+</td>
+<td style="text-align:center;">telnet
+</td>
+<td>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_5010" title="FRITZ!Box Fon 5010">FRITZ!Box Fon 5010</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_5012" title="FRITZ!Box Fon 5012">FRITZ!Box Fon 5012</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_ata" title="FRITZ!Box Fon ata">FRITZ!Box Fon ata</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_ata_1020" title="FRITZ!Box Fon ata 1020">FRITZ!Box Fon ata 1020</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7113_INT" title="FRITZ!Box Fon WLAN 7113 INT">FRITZ!Box Fon WLAN 7113 INT</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270_IT" title="FRITZ!Box WLAN 3270 IT">FRITZ!Box WLAN 3270 IT</a></b>
+</td>
+<td style="text-align:center;">lua
+</td>
+<td><a rel="nofollow" class="external free" href="../../support.lua">http://fritz.box/support.lua</a>
+</td></tr><tr><td><b><a href="../../wiki/Speedport_W_501V" title="Speedport W 501V">Speedport W 501V</a></b>
+</td>
+<td style="text-align:center;">telnet
+</td>
+<td>
+</td></tr><tr><td><b><a href="../../wiki/Speedport_W_722V" title="Speedport W 722V">Speedport W 722V</a></b>
+</td>
+<td style="text-align:center;">console
+</td>
+<td>
+</td></tr><tr><th scope="row" colspan="3">9 models without supportdata probes
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q7f95acd2d761.php">https://boxmatrix.info/w/index.php?title=Named-Pipes&amp;oldid=162384</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:Missing-Supportdata&amp;action=edit&amp;redlink=1" class="new" title="Category:Missing-Supportdata (page does not exist)">Missing-Supportdata</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Named-2DPipes" title="Special:Browse/:Named-2DPipes">Named-Pipes</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Named-Pipes" title="Special:ExportRDF/Named-Pipes">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:FOS75x-News" title="Property:FOS75x-News">FOS75x-News</a></td><td class="smwprops">14  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:FOS75x-2DNews/14" title="Special:SearchByProperty/:FOS75x-2DNews/14">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../w/index.php?title=Property:Named-Pipes&amp;action=edit&amp;redlink=1" class="new" title="Property:Named-Pipes (page does not exist)">Named-Pipes</a></td><td class="smwprops">40  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Named-2DPipes/40" title="Special:SearchByProperty/:Named-2DPipes/40">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Named-Pipes" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Named-Pipes&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Named-Pipes&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Named-Pipes&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Named-Pipes" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Named-Pipes" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Named-Pipes" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Named-Pipes&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Named-Pipes&amp;oldid=162384" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Named-Pipes&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Named-2DPipes" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 3 November 2025, at 02:09.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.026},"limitreport":{"cputime":"0.473","walltime":"1.167","ppvisitednodes":{"value":10948,"limit":1000000},"ppgeneratednodes":{"value":14491,"limit":1000000},"postexpandincludesize":{"value":139553,"limit":4194304},"templateargumentsize":{"value":12969,"limit":4194304},"expansiondepth":{"value":6,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":2,"limit":5000000},"timingprofile":["100.00%  980.423      1 -total"," 70.48%  690.976      1 Template:get_collisions"," 37.72%  369.769    918 Template:collision"," 13.93%  136.620      1 Template:Navi-System-Section","  6.24%   61.134     54 Template:named_pipe","  1.77%   17.348      1 Template:Navi","  1.62%   15.910      1 Template:missing_supportdata","  0.78%    7.679      1 Template:translate","  0.58%    5.651      9 Template:missing_suppdata","  0.57%    5.584      1 Template:contact"]},"cachereport":{"timestamp":"20251102115921","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":254});});</script></body></html>

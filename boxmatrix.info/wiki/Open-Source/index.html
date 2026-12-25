@@ -1,0 +1,2619 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Open-Source - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Open-Source","wgTitle":"Open-Source","wgCurRevisionId":159598,"wgRevisionId":159598,"wgArticleId":35582,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Software","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Open-Source","wgRelevantArticleId":35582,"wgRequestId":"as6EsVZvr53T0efhfIByXwAAABk","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1m9vqtu",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Open-Source" href="../../w/index.php?title=Special:ExportRDF/Open-Source&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Open-Source rootpage-Open-Source skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Open-Source</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Software" title="Software">Software</a> &gt;&gt; Open-Source</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__qafce0178f181/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q5d82b77e7a01/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__qeb7693f1b3d3/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__qbbaa7b1530a7/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q73784684afdf/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q4ab798713f25/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><b><a href="../../wiki/Software" title="Software">Software</a></b>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Smartphone-Apps" title="Smartphone-Apps">Smartphone</a>
+</td>
+<td align="left"><a class="mw-selflink selflink">Open-Source</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Drivers" title="AVM-Drivers">AVM-Drivers</a>
+</td>
+<td align="left"><a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery</a>
+</td>
+<td align="left"><a href="../../wiki/Windows-Software" title="Windows-Software">Windows</a>
+</td>
+<td align="left"><a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>
+</td>
+<td align="left">TODO
+</td>
+<td align="center">TODO
+</td>
+<td align="right"><a href="../../wiki/Software-Research" title="Software-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>This section is a sorted directory of currently <b>1,181</b> FRITZ!Box related open source projects and <b>1,868</b> forks on the code hosting platforms <code>Github</code>, <code>Gitlab</code>, <code>Bitbucket</code>, <code>SourceForge</code>, <code>NonGNU</code> (<code>GNU Savannah</code>), the language specific repositories <code>CPAN</code>, <code>PyPI</code>, <code>NPM</code>, <code>Maven</code>, <code>Packagist</code> and <code>RubyGems</code>, as well as the frozen archives <code>Google Code</code> and <code>CodePlex</code> (<a href="../../wiki/Special:Contact" title="Special:Contact">recommend another repo</a>). <br><p><b>For the recent changes to all monitored projects see the <a href="../../wiki/OSS-News" title="OSS-News">OSS-News</a>.</b>
+</p>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Open-Source">Open-Source</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Open-Source&amp;action=edit&amp;section=1" title="Edit section: Open-Source">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>3-hourly updated index of all topics, languages, formats and hosters used by the monitored open source projects. Last update: 2026-02-05 05:17 GMT.<br>
+The <code>Added</code> column shows when the last project for the respective category was added to the database. <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> highlights additions during the last 2 weeks.<br>
+The <code>Updated</code> column shows what the respective hoster considers an update. This is not necessarily a visible commit or change.<br>
+The <code>Wikipedia</code> links may help you to understand what the respective topic, language, format or hoster means.<br>
+Click any column header to sort the respective list. To return to normal sorting reload the page.<br></p><p><b>Goto OSS by:   <a href="#OSS_by_Topic">Topic</a>   -   <a href="#OSS_by_Language">Language</a>   -   <a href="#OSS_by_Format">Format</a>   -   <a href="#OSS_by_Hoster">Hoster</a>   -   <a href="#OSS_by_Special">Special</a>   -   <a href="../../wiki/OSS-News" title="OSS-News">OSS-News</a></b>
+</p>
+<h3><span class="mw-headline" id="OSS_by_Topic">OSS by Topic</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Open-Source&amp;action=edit&amp;section=2" title="Edit section: OSS by Topic">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Projects sorted by topic. The <b>bold</b> topics are parent topics which inherit all their (non bold) sub topics.<br>
+The topics are filtered by hundreds of opt-in / opt-out regular expressions, which need further tuning forever.<br>
+If you have an idea for further topics or sub topics to implement don't hesitate to <a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Topic
+</th>
+<th>Projects
+</th>
+<th>Forks
+</th>
+<th>Added
+</th>
+<th>Updated
+</th>
+<th>Wikipedia / URL
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Browser-Projects" title="Browser-Projects">Browser</a></b>
+</td>
+<td align="center">2
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-10-25 13:33
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Web_browser/index.html" target="_blank">Web browser</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Firefox-Projects" title="Firefox-Projects">- Firefox</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-10-25 13:33
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Firefox/index.html" target="_blank">Firefox</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Database-Projects" title="Database-Projects">Database</a></b>
+</td>
+<td align="center">26
+</td>
+<td align="center">7
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-01 21:26
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Database/index.html" target="_blank">Database</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/CSV-Projects" title="CSV-Projects">- CSV</a>
+</td>
+<td align="center">9
+</td>
+<td align="center">3
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-03 12:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Comma-separated_values/index.html" target="_blank">Comma-separated values</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/DBase-Projects" title="DBase-Projects">- DBase</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2024-12-18 13:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/DBase/index.html" target="_blank">DBase</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JSONdb-Projects" title="JSONdb-Projects">- JSONdb</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">2
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-01 21:26
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/JSON/index.html" target="_blank">JSON</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/SQL-Projects" title="SQL-Projects">- SQL</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2024-08-20 14:19
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/SQL/index.html" target="_blank">SQL</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/XMLdb-Projects" title="XMLdb-Projects">- XMLdb</a>
+</td>
+<td align="center">14
+</td>
+<td align="center">5
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-01 12:18
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/XML/index.html" target="_blank">XML</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Desktop-Projects" title="Desktop-Projects">Desktop</a></b>
+</td>
+<td align="center">47
+</td>
+<td align="center">17
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 14:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Desktop_computer/index.html" target="_blank">Desktop computer</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Linux-Projects" title="Linux-Projects">- Linux</a>
+</td>
+<td align="center">20
+</td>
+<td align="center">9
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-12 12:44
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Linux/index.html" target="_blank">Linux</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/MacOS-Projects" title="MacOS-Projects">- MacOS</a>
+</td>
+<td align="center">6
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-24 13:33
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/MacOS/index.html" target="_blank">MacOS</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Windows-Projects" title="Windows-Projects">- Windows</a>
+</td>
+<td align="center">27
+</td>
+<td align="center">12
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 14:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Microsoft_Windows/index.html" target="_blank">Microsoft Windows</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a></b>
+</td>
+<td align="center">43
+</td>
+<td align="center">36
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-23 21:12
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Embedded_system/index.html" target="_blank">Embedded system</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Arduino-Projects" title="Arduino-Projects">- Arduino</a>
+</td>
+<td align="center">5
+</td>
+<td align="center">20
+</td>
+<td>2026-01-04
+</td>
+<td>2025-10-18 10:28
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Arduino/index.html" target="_blank">Arduino</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/BoxModding-Projects" title="BoxModding-Projects">- BoxModding</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2024-01-19 23:44
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/ESP32-Projects" title="ESP32-Projects">- ESP32</a>
+</td>
+<td align="center">18
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-23 21:12
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/ESP32/index.html" target="_blank">ESP32</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/ESP8266-Projects" title="ESP8266-Projects">- ESP8266</a>
+</td>
+<td align="center">10
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-22 15:49
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/ESP8266/index.html" target="_blank">ESP8266</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/RasPi-Projects" title="RasPi-Projects">- RasPi</a>
+</td>
+<td align="center">13
+</td>
+<td align="center">11
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-13 11:19
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Raspberry_pi/index.html" target="_blank">Raspberry pi</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Hardware-Projects" title="Hardware-Projects">Hardware</a></b>
+</td>
+<td align="center">8
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-12 12:44
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Computer_hardware/index.html" target="_blank">Computer hardware</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Driver-Projects" title="Driver-Projects">- Driver</a>
+</td>
+<td align="center">4
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-07-14 21:31
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Device_driver/index.html" target="_blank">Device driver</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/USB-Projects" title="USB-Projects">- USB</a>
+</td>
+<td align="center">5
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-12 12:44
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/USB/index.html" target="_blank">USB</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Mobile-Projects" title="Mobile-Projects">Mobile</a></b>
+</td>
+<td align="center">11
+</td>
+<td align="center">9
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-03 17:29
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Mobile_phone/index.html" target="_blank">Mobile phone</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Android-Projects" title="Android-Projects">- Android</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-03 17:29
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Android_(operating_system)/index.html" target="_blank">Android</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/iOS-Projects" title="iOS-Projects">- iOS</a>
+</td>
+<td align="center">5
+</td>
+<td align="center">6
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-16 15:33
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/IOS/index.html" target="_blank">IOS</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a></b>
+</td>
+<td align="center">46
+</td>
+<td align="center">243
+</td>
+<td>2026-02-02
+</td>
+<td>2026-02-04 22:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Custom_firmware/index.html" target="_blank">Custom firmware</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/FFritz-Projects" title="FFritz-Projects">- FFritz</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2022-01-04 20:57
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Freetz-Projects" title="Freetz-Projects">- Freetz</a>
+</td>
+<td align="center">27
+</td>
+<td align="center">175
+</td>
+<td>2026-02-02
+</td>
+<td>2026-02-04 22:00
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/ModFS-Projects" title="ModFS-Projects">- ModFS</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">8
+</td>
+<td>2026-01-04
+</td>
+<td>2025-09-27 18:43
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/OpenWRT-Projects" title="OpenWRT-Projects">- OpenWRT</a>
+</td>
+<td align="center">15
+</td>
+<td align="center">60
+</td>
+<td>2026-02-01
+</td>
+<td>2026-02-03 09:28
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/OpenWRT/index.html" target="_blank">OpenWRT</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Speed2Fritz-Projects" title="Speed2Fritz-Projects">- Speed2Fritz</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2022-12-20 15:31
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Monitoring-Projects" title="Monitoring-Projects">Monitoring</a></b>
+</td>
+<td align="center">113
+</td>
+<td align="center">331
+</td>
+<td>2026-01-18
+</td>
+<td>2026-02-03 09:47
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/System_monitoring/index.html" target="_blank">System monitoring</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Bandwidth-Projects" title="Bandwidth-Projects">- Bandwidth</a>
+</td>
+<td align="center">34
+</td>
+<td align="center">8
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-18 20:43
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Bandwidth_(computing)/index.html" target="_blank">Bandwidth</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Cacti-Projects" title="Cacti-Projects">- Cacti</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2024-11-10 13:04
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Cacti_(software)/index.html" target="_blank">Cacti</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/CheckMK-Projects" title="CheckMK-Projects">- CheckMK</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2025-08-18 12:52
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Check_MK/index.html" target="_blank">Check MK</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Collectd-Projects" title="Collectd-Projects">- Collectd</a>
+</td>
+<td align="center">4
+</td>
+<td align="center">39
+</td>
+<td>2026-01-16
+</td>
+<td>2025-12-27 18:40
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Collectd/index.html" target="_blank">Collectd</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Graphite-Projects" title="Graphite-Projects">- Graphite</a>
+</td>
+<td align="center">14
+</td>
+<td align="center">35
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-31 17:23
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Graphite_(software)/index.html" target="_blank">Graphite</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HighAvailability-Projects" title="HighAvailability-Projects">- HighAvailability</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">2
+</td>
+<td>2026-01-04
+</td>
+<td>2025-08-04 12:13
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/High_availability/index.html" target="_blank">High availability</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Icinga-Projects" title="Icinga-Projects">- Icinga</a>
+</td>
+<td align="center">6
+</td>
+<td align="center">11
+</td>
+<td>2026-01-16
+</td>
+<td>2026-01-30 02:49
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Icinga/index.html" target="_blank">Icinga</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/InfluxDB-Projects" title="InfluxDB-Projects">- InfluxDB</a>
+</td>
+<td align="center">16
+</td>
+<td align="center">74
+</td>
+<td>2026-01-18
+</td>
+<td>2026-01-18 14:21
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/InfluxDB/index.html" target="_blank">InfluxDB</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/MRTG-Projects" title="MRTG-Projects">- MRTG</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">15
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-04 20:10
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Multi_Router_Traffic_Grapher/index.html" target="_blank">Multi Router Traffic Grapher</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Munin-Projects" title="Munin-Projects">- Munin</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">22
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-01 10:48
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Munin_(software)/index.html" target="_blank">Munin</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Nagios-Projects" title="Nagios-Projects">- Nagios</a>
+</td>
+<td align="center">5
+</td>
+<td align="center">0
+</td>
+<td>2026-01-16
+</td>
+<td>2025-09-05 09:38
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Nagios/index.html" target="_blank">Nagios</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Prometheus-Projects" title="Prometheus-Projects">- Prometheus</a>
+</td>
+<td align="center">35
+</td>
+<td align="center">162
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-03 09:47
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Prometheus_(software)/index.html" target="_blank">Prometheus</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/PRTG-Projects" title="PRTG-Projects">- PRTG</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2023-02-23 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Paessler_PRTG/index.html" target="_blank">Paessler PRTG</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/SNMP-Projects" title="SNMP-Projects">- SNMP</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">3
+</td>
+<td>2026-01-04
+</td>
+<td>2025-11-26 10:27
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Simple_Network_Management_Protocol/index.html" target="_blank">Simple Network Management Protocol</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Splunk-Projects" title="Splunk-Projects">- Splunk</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-10-26 16:51
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Splunk/index.html" target="_blank">Splunk</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Telegraf-Projects" title="Telegraf-Projects">- Telegraf</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">38
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-26 22:04
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Zabbix-Projects" title="Zabbix-Projects">- Zabbix</a>
+</td>
+<td align="center">4
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-13 15:54
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Zabbix/index.html" target="_blank">Zabbix</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Multimedia-Projects" title="Multimedia-Projects">Multimedia</a></b>
+</td>
+<td align="center">23
+</td>
+<td align="center">8
+</td>
+<td>2026-01-08
+</td>
+<td>2026-02-03 17:29
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Multimedia/index.html" target="_blank">Multimedia</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Audio-Projects" title="Audio-Projects">- Audio</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-02 20:10
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Audio/index.html" target="_blank">Audio</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/DVB-Projects" title="DVB-Projects">- DVB</a>
+</td>
+<td align="center">16
+</td>
+<td align="center">6
+</td>
+<td>2026-01-08
+</td>
+<td>2026-02-03 17:29
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Digital_Video_Broadcasting/index.html" target="_blank">Digital Video Broadcasting</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/DVR-Projects" title="DVR-Projects">- DVR</a>
+</td>
+<td align="center">6
+</td>
+<td align="center">1
+</td>
+<td>2026-01-08
+</td>
+<td>2026-01-15 07:56
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Digital_video_recorder/index.html" target="_blank">Digital video recorder</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Network-Projects" title="Network-Projects">Network</a></b>
+</td>
+<td align="center">245
+</td>
+<td align="center">212
+</td>
+<td>2026-02-01
+</td>
+<td>2026-02-04 14:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Computer_network/index.html" target="_blank">Computer network</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Capture-Projects" title="Capture-Projects">- Capture</a>
+</td>
+<td align="center">11
+</td>
+<td align="center">18
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-19 08:51
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Packet_capture/index.html" target="_blank">Packet capture</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/DNS-Projects" title="DNS-Projects">- DNS</a>
+</td>
+<td align="center">97
+</td>
+<td align="center">99
+</td>
+<td>2026-02-01
+</td>
+<td>2026-02-01 00:57
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Domain_Name_System/index.html" target="_blank">Domain Name System</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Download-Projects" title="Download-Projects">- Download</a>
+</td>
+<td align="center">4
+</td>
+<td align="center">3
+</td>
+<td>2026-01-19
+</td>
+<td>2026-02-01 04:17
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Download/index.html" target="_blank">Download</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Email-Projects" title="Email-Projects">- Email</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">1
+</td>
+<td>2026-01-10
+</td>
+<td>2026-01-10 16:07
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Email/index.html" target="_blank">Email</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Messenger-Projects" title="Messenger-Projects">- Messenger</a>
+</td>
+<td align="center">22
+</td>
+<td align="center">9
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-13 06:49
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Instant_messenger/index.html" target="_blank">Instant messenger</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/ParentalControls-Projects" title="ParentalControls-Projects">- ParentalControls</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">5
+</td>
+<td>2026-01-04
+</td>
+<td>2025-10-12 08:55
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Parental_controls/index.html" target="_blank">Parental controls</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/PenTest-Projects" title="PenTest-Projects">- PenTest</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">2
+</td>
+<td>2026-01-04
+</td>
+<td>2025-06-23 14:37
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Penetration_test/index.html" target="_blank">Penetration test</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/PortForwarding-Projects" title="PortForwarding-Projects">- PortForwarding</a>
+</td>
+<td align="center">5
+</td>
+<td align="center">11
+</td>
+<td>2026-01-17
+</td>
+<td>2026-01-17 16:18
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Port_forwarding/index.html" target="_blank">Port forwarding</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Reconnect-Projects" title="Reconnect-Projects">- Reconnect</a>
+</td>
+<td align="center">28
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-11 15:33
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Route-Projects" title="Route-Projects">- Route</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-08-14 15:48
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Static_routing/index.html" target="_blank">Static routing</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/TLS-Projects" title="TLS-Projects">- TLS</a>
+</td>
+<td align="center">9
+</td>
+<td align="center">10
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-02 23:21
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Transport_Layer_Security/index.html" target="_blank">Transport Layer Security</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/UrlBlocklist-Projects" title="UrlBlocklist-Projects">- UrlBlocklist</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">17
+</td>
+<td>2026-01-09
+</td>
+<td>2026-01-10 21:11
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Blacklist_(computing)/index.html" target="_blank">Blacklist</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/VPN-Projects" title="VPN-Projects">- VPN</a>
+</td>
+<td align="center">20
+</td>
+<td align="center">11
+</td>
+<td>2026-01-30
+</td>
+<td>2026-02-04 14:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Virtual_private_network/index.html" target="_blank">Virtual private network</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Wireless-Projects" title="Wireless-Projects">- Wireless</a>
+</td>
+<td align="center">49
+</td>
+<td align="center">39
+</td>
+<td>2026-01-20
+</td>
+<td>2026-02-03 09:28
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Wireless_LAN/index.html" target="_blank">Wireless LAN</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/WOL-Projects" title="WOL-Projects">- WOL</a>
+</td>
+<td align="center">4
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-14 17:03
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Wake-on-LAN/index.html" target="_blank">Wake-on-LAN</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a></b>
+</td>
+<td align="center">197
+</td>
+<td align="center">335
+</td>
+<td>2026-01-31
+</td>
+<td>2026-02-05 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Computer_programming/index.html" target="_blank">Computer programming</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/API-Projects" title="API-Projects">- API</a>
+</td>
+<td align="center">93
+</td>
+<td align="center">169
+</td>
+<td>2026-01-14
+</td>
+<td>2026-02-01 21:26
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Application_programming_interface/index.html" target="_blank">Application programming interface</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/AVM-Projects" title="AVM-Projects">- AVM</a>
+</td>
+<td align="center">9
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2018-12-07 12:08
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/AVM_GmbH/index.html" target="_blank">AVM GmbH</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Library-Projects" title="Library-Projects">- Library</a>
+</td>
+<td align="center">42
+</td>
+<td align="center">85
+</td>
+<td>2026-01-31
+</td>
+<td>2026-02-05 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Library_(computing)/index.html" target="_blank">Library</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/TR064-Projects" title="TR064-Projects">- TR064</a>
+</td>
+<td align="center">92
+</td>
+<td align="center">174
+</td>
+<td>2026-01-28
+</td>
+<td>2026-02-03 16:47
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a></b>
+</td>
+<td align="center">246
+</td>
+<td align="center">438
+</td>
+<td>2026-01-31
+</td>
+<td>2026-02-05 00:00
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/AHA-Projects" title="AHA-Projects">- AHA</a>
+</td>
+<td align="center">64
+</td>
+<td align="center">122
+</td>
+<td>2026-01-14
+</td>
+<td>2026-02-03 22:24
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Domoticz-Projects" title="Domoticz-Projects">- Domoticz</a>
+</td>
+<td align="center">5
+</td>
+<td align="center">6
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-26 12:19
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/FHEM-Projects" title="FHEM-Projects">- FHEM</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2023-01-10 07:28
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">- GenericSmart</a>
+</td>
+<td align="center">146
+</td>
+<td align="center">268
+</td>
+<td>2026-01-31
+</td>
+<td>2026-02-05 00:00
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Gira-Projects" title="Gira-Projects">- Gira</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-04-06 09:38
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HomeAssistant-Projects" title="HomeAssistant-Projects">- HomeAssistant</a>
+</td>
+<td align="center">18
+</td>
+<td align="center">14
+</td>
+<td>2026-01-28
+</td>
+<td>2026-02-04 06:04
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HomeKit-Projects" title="HomeKit-Projects">- HomeKit</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">49
+</td>
+<td>2026-01-11
+</td>
+<td>2026-02-02 12:30
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/HomeKit/index.html" target="_blank">HomeKit</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HomeMatic-Projects" title="HomeMatic-Projects">- HomeMatic</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">5
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-16 15:33
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Ikea-Projects" title="Ikea-Projects">- Ikea</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-02-27 20:18
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/IKEA/index.html" target="_blank">IKEA</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/IoBroker-Projects" title="IoBroker-Projects">- IoBroker</a>
+</td>
+<td align="center">10
+</td>
+<td align="center">31
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-31 20:34
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/IpCamera-Projects" title="IpCamera-Projects">- IpCamera</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2022-01-02 01:12
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/IP_camera/index.html" target="_blank">IP camera</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/IpSymcon-Projects" title="IpSymcon-Projects">- IpSymcon</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">2
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-14 18:03
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Loupedeck-Projects" title="Loupedeck-Projects">- Loupedeck</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2024-09-18 16:52
+</td>
+<td><span class="pops"><a rel="nofollow" class="external autonumber" href="../../index.html" target="_blank">[1]</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/MagicMirror-Projects" title="MagicMirror-Projects">- MagicMirror</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">8
+</td>
+<td>2026-01-04
+</td>
+<td>2025-03-20 10:29
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Virtual_mirror/index.html" target="_blank">Virtual mirror</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/MiLight-Projects" title="MiLight-Projects">- MiLight</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-02-21 12:32
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Motion-Projects" title="Motion-Projects">- Motion</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2021-10-02 00:18
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Motion_(software)/index.html" target="_blank">Motion</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/MQTT-Projects" title="MQTT-Projects">- MQTT</a>
+</td>
+<td align="center">12
+</td>
+<td align="center">9
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-13 06:49
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/MQTT/index.html" target="_blank">MQTT</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/NodeRed-Projects" title="NodeRed-Projects">- NodeRed</a>
+</td>
+<td align="center">8
+</td>
+<td align="center">36
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-25 17:53
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Node-RED/index.html" target="_blank">Node-RED</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/OpenHAB-Projects" title="OpenHAB-Projects">- OpenHAB</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-09-23 19:14
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/OpenHAB/index.html" target="_blank">OpenHAB</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/PiMatic-Projects" title="PiMatic-Projects">- PiMatic</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-09-05 09:41
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Presence-Projects" title="Presence-Projects">- Presence</a>
+</td>
+<td align="center">12
+</td>
+<td align="center">20
+</td>
+<td>2026-01-26
+</td>
+<td>2026-01-28 15:57
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Human_presence_detection/index.html" target="_blank">Human presence detection</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Sinric-Projects" title="Sinric-Projects">- Sinric</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2022-01-03 23:35
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/SmartThings-Projects" title="SmartThings-Projects">- SmartThings</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">5
+</td>
+<td>2026-01-04
+</td>
+<td>2025-09-05 09:41
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Temperature-Projects" title="Temperature-Projects">- Temperature</a>
+</td>
+<td align="center">14
+</td>
+<td align="center">2
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 19:29
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Temperature/index.html" target="_blank">Temperature</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Venus-Projects" title="Venus-Projects">- Venus</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">11
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-31 07:22
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../victronenergy/venus/index.html" target="_blank">venus</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/VoiceControl-Projects" title="VoiceControl-Projects">- VoiceControl</a>
+</td>
+<td align="center">9
+</td>
+<td align="center">1
+</td>
+<td>2026-01-10
+</td>
+<td>2026-01-16 08:31
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Speech_recognition/index.html" target="_blank">Speech recognition</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/System-Projects" title="System-Projects">System</a></b>
+</td>
+<td align="center">63
+</td>
+<td align="center">49
+</td>
+<td>2026-01-23
+</td>
+<td>2026-02-04 14:15
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Administration-Projects" title="Administration-Projects">- Administration</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-03-30 00:11
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/System_administration/index.html" target="_blank">System administration</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Ansible-Projects" title="Ansible-Projects">- Ansible</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-03-30 00:11
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Ansible_(software)/index.html" target="_blank">Ansible</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Backup-Projects" title="Backup-Projects">- Backup</a>
+</td>
+<td align="center">6
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-23 14:30
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Backup/index.html" target="_blank">Backup</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/BoxConfig-Projects" title="BoxConfig-Projects">- BoxConfig</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">13
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-13 17:48
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/EventLog-Projects" title="EventLog-Projects">- EventLog</a>
+</td>
+<td align="center">5
+</td>
+<td align="center">1
+</td>
+<td>2026-01-23
+</td>
+<td>2026-01-28 21:17
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Firmware-Projects" title="Firmware-Projects">- Firmware</a>
+</td>
+<td align="center">6
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-15 18:21
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Firmware/index.html" target="_blank">Firmware</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/LEDs-Projects" title="LEDs-Projects">- LEDs</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-30 17:28
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/LED/index.html" target="_blank">LED</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Password-Projects" title="Password-Projects">- Password</a>
+</td>
+<td align="center">9
+</td>
+<td align="center">13
+</td>
+<td>2026-01-20
+</td>
+<td>2026-01-18 11:05
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Password/index.html" target="_blank">Password</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Reboot-Projects" title="Reboot-Projects">- Reboot</a>
+</td>
+<td align="center">21
+</td>
+<td align="center">15
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 14:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Reboot/index.html" target="_blank">Reboot</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Security-Projects" title="Security-Projects">- Security</a>
+</td>
+<td align="center">5
+</td>
+<td align="center">13
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-12 08:37
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Computer_security/index.html" target="_blank">Computer security</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a></b>
+</td>
+<td align="center">129
+</td>
+<td align="center">103
+</td>
+<td>2026-01-28
+</td>
+<td>2070-01-01 12:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Telephony/index.html" target="_blank">Telephony</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/CallMonitor-Projects" title="CallMonitor-Projects">- CallMonitor</a>
+</td>
+<td align="center">56
+</td>
+<td align="center">38
+</td>
+<td>2026-01-28
+</td>
+<td>2070-01-01 12:00
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Dialing-Projects" title="Dialing-Projects">- Dialing</a>
+</td>
+<td align="center">9
+</td>
+<td align="center">5
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-26 14:59
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Dialling_(telephony)/index.html" target="_blank">Dialling</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/DoorPhone-Projects" title="DoorPhone-Projects">- DoorPhone</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-23 12:45
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Door_phone/index.html" target="_blank">Door phone</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Fax-Projects" title="Fax-Projects">- Fax</a>
+</td>
+<td align="center">6
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-11-15 20:55
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Fax/index.html" target="_blank">Fax</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/FonBlocklist-Projects" title="FonBlocklist-Projects">- FonBlocklist</a>
+</td>
+<td align="center">6
+</td>
+<td align="center">21
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 11:39
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Blacklist_(computing)/index.html" target="_blank">Blacklist</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/ISDN-Projects" title="ISDN-Projects">- ISDN</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-07-14 21:31
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Integrated_Services_Digital_Network/index.html" target="_blank">Integrated Services Digital Network</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/LCR-Projects" title="LCR-Projects">- LCR</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2013-04-19 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Least-cost_routing/index.html" target="_blank">Least-cost routing</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Muter-Projects" title="Muter-Projects">- Muter</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-02 20:10
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/PBX-Projects" title="PBX-Projects">- PBX</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-06-09 17:37
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Private_branch_exchange/index.html" target="_blank">Private branch exchange</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Phonebook-Projects" title="Phonebook-Projects">- Phonebook</a>
+</td>
+<td align="center">35
+</td>
+<td align="center">32
+</td>
+<td>2026-01-28
+</td>
+<td>2026-02-01 21:26
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/SMS-Projects" title="SMS-Projects">- SMS</a>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-10-08 18:53
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/SMS/index.html" target="_blank">SMS</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/TAM-Projects" title="TAM-Projects">- TAM</a>
+</td>
+<td align="center">7
+</td>
+<td align="center">2
+</td>
+<td>2026-01-10
+</td>
+<td>2026-01-10 16:07
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Telephone_answering_machine/index.html" target="_blank">Telephone answering machine</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/VoIP-Projects" title="VoIP-Projects">- VoIP</a>
+</td>
+<td align="center">21
+</td>
+<td align="center">19
+</td>
+<td>2026-01-28
+</td>
+<td>2026-01-28 07:41
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Voice_over_IP/index.html" target="_blank">Voice over IP</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Virtualisation-Projects" title="Virtualisation-Projects">Virtualisation</a></b>
+</td>
+<td align="center">41
+</td>
+<td align="center">52
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 22:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Virtualisation/index.html" target="_blank">Virtualisation</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/CoLinux-Projects" title="CoLinux-Projects">- CoLinux</a>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2014-03-24 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Cooperative_Linux/index.html" target="_blank">Cooperative Linux</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Docker-Projects" title="Docker-Projects">- Docker</a>
+</td>
+<td align="center">38
+</td>
+<td align="center">52
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 22:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Docker_(software)/index.html" target="_blank">Docker</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/VirtualBox-Projects" title="VirtualBox-Projects">- VirtualBox</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2023-12-15 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/VirtualBox/index.html" target="_blank">VirtualBox</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/VMware-Projects" title="VMware-Projects">- VMware</a>
+</td>
+<td align="center">2
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2023-12-15 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/VMware/index.html" target="_blank">VMware</a></span>
+</td></tr><tr><th scope="row" colspan="7">15 main topics + 115 sub topics = 130 topics
+</th></tr></tbody></table><h3><span class="mw-headline" id="OSS_by_Language">OSS by Language</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Open-Source&amp;action=edit&amp;section=3" title="Edit section: OSS by Language">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Programming languages used by the monitored projects.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Language
+</th>
+<th>Projects
+</th>
+<th>Forks
+</th>
+<th>Added
+</th>
+<th>Updated
+</th>
+<th>Wikipedia / URL
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/C-Projects" title="C-Projects">C</a></b>
+</td>
+<td align="center">28
+</td>
+<td align="center">8
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-03 09:28
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/C_(programming_language)/index.html" target="_blank">C</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Csharp-Projects" title="Csharp-Projects">C#</a></b>
+</td>
+<td align="center">40
+</td>
+<td align="center">5
+</td>
+<td>2026-02-01
+</td>
+<td>2026-01-31 11:50
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/C_Sharp_(programming_language)/index.html" target="_blank">C Sharp</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a></b>
+</td>
+<td align="center">48
+</td>
+<td align="center">10
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-23 21:12
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/C++/index.html" target="_blank">C++</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/CoffeeScript-Projects" title="CoffeeScript-Projects">CoffeeScript</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-09-05 09:41
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/CoffeeScript/index.html" target="_blank">CoffeeScript</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Dart-Projects" title="Dart-Projects">Dart</a></b>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-27
+</td>
+<td>2026-02-03 16:47
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Dart_(programming_language)/index.html" target="_blank">Dart</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Elixir-Projects" title="Elixir-Projects">Elixir</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-30 00:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Elixir_(programming_language)/index.html" target="_blank">Elixir</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Flux-Projects" title="Flux-Projects">Flux</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2023-07-18 09:24
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../flux/v0.x/get-started/index.html" target="_blank">get-started</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/FreePascal-Projects" title="FreePascal-Projects">FreePascal</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2021-09-21 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Free_Pascal/index.html" target="_blank">Free Pascal</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Go-Projects" title="Go-Projects">Go</a></b>
+</td>
+<td align="center">72
+</td>
+<td align="center">93
+</td>
+<td>2026-01-23
+</td>
+<td>2026-02-03 09:47
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Go_(programming_language)/index.html" target="_blank">Go</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Groovy-Projects" title="Groovy-Projects">Groovy</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-09-05 09:41
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Groovy_(programming_language)/index.html" target="_blank">Groovy</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Haskell-Projects" title="Haskell-Projects">Haskell</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2021-04-17 15:32
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Haskell_(programming_language)/index.html" target="_blank">Haskell</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Java-Projects" title="Java-Projects">Java</a></b>
+</td>
+<td align="center">48
+</td>
+<td align="center">32
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-03 18:56
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Java_(programming_language)/index.html" target="_blank">Java</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a></b>
+</td>
+<td align="center">66
+</td>
+<td align="center">83
+</td>
+<td>2026-01-12
+</td>
+<td>2026-02-01 00:52
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/JavaScript/index.html" target="_blank">JavaScript</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Kotlin-Projects" title="Kotlin-Projects">Kotlin</a></b>
+</td>
+<td align="center">4
+</td>
+<td align="center">2
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-31 04:56
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Kotlin_(programming_language)/index.html" target="_blank">Kotlin</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Logos-Projects" title="Logos-Projects">Logos</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2020-04-03 11:55
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Lua-Projects" title="Lua-Projects">Lua</a></b>
+</td>
+<td align="center">2
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-10-05 09:01
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Lua_(programming_language)/index.html" target="_blank">Lua</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Objective-C-Projects" title="Objective-C-Projects">Objective-C</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2018-12-01
+</td>
+<td>2008-12-23 12:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Objective-C/index.html" target="_blank">Objective-C</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Perl-Projects" title="Perl-Projects">Perl</a></b>
+</td>
+<td align="center">13
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2025-11-21 08:42
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Perl/index.html" target="_blank">Perl</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/PHP-Projects" title="PHP-Projects">PHP</a></b>
+</td>
+<td align="center">65
+</td>
+<td align="center">52
+</td>
+<td>2026-01-07
+</td>
+<td>2070-01-01 12:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/PHP/index.html" target="_blank">PHP</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/PowerShell-Projects" title="PowerShell-Projects">PowerShell</a></b>
+</td>
+<td align="center">10
+</td>
+<td align="center">2
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 14:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/PowerShell/index.html" target="_blank">PowerShell</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Python-Projects" title="Python-Projects">Python</a></b>
+</td>
+<td align="center">267
+</td>
+<td align="center">142
+</td>
+<td>2026-01-30
+</td>
+<td>2026-02-04 19:29
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Python_(programming_language)/index.html" target="_blank">Python</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/R-Projects" title="R-Projects">R</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2022-06-27 17:58
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/R_(programming_language)/index.html" target="_blank">R</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Ruby-Projects" title="Ruby-Projects">Ruby</a></b>
+</td>
+<td align="center">8
+</td>
+<td align="center">3
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-05 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Ruby_(programming_language)/index.html" target="_blank">Ruby</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Rust-Projects" title="Rust-Projects">Rust</a></b>
+</td>
+<td align="center">12
+</td>
+<td align="center">1
+</td>
+<td>2026-01-24
+</td>
+<td>2026-02-01 00:57
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Rust_(programming_language)/index.html" target="_blank">Rust</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a></b>
+</td>
+<td align="center">105
+</td>
+<td align="center">124
+</td>
+<td>2026-01-21
+</td>
+<td>2026-02-04 22:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Bash_(Unix_shell)/index.html" target="_blank">Bash</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Swift-Projects" title="Swift-Projects">Swift</a></b>
+</td>
+<td align="center">5
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-12-24 13:33
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Swift_(programming_language)/index.html" target="_blank">Swift</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Tcl-Projects" title="Tcl-Projects">Tcl</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-16 15:33
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Tcl/index.html" target="_blank">Tcl</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/TypeScript-Projects" title="TypeScript-Projects">TypeScript</a></b>
+</td>
+<td align="center">30
+</td>
+<td align="center">6
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-01 13:56
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/TypeScript/index.html" target="_blank">TypeScript</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/VB.net-Projects" title="VB.net-Projects">VB.net</a></b>
+</td>
+<td align="center">5
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-10-15 12:10
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Visual_Basic_.NET" target="_blank">Visual Basic .NET</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/VBScript-Projects" title="VBScript-Projects">VBScript</a></b>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2023-04-04 18:39
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/VBScript/index.html" target="_blank">VBScript</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Visual_Basic-Projects" title="Visual Basic-Projects">Visual Basic</a></b>
+</td>
+<td align="center">4
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-11-16 12:36
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Visual_Basic/index.html" target="_blank">Visual Basic</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/XSLT-Projects" title="XSLT-Projects">XSLT</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2025-05-30 07:30
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/XSLT/index.html" target="_blank">XSLT</a></span>
+</td></tr><tr><th scope="row" colspan="7">32 programming languages
+</th></tr></tbody></table><h3><span class="mw-headline" id="OSS_by_Format">OSS by Format</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Open-Source&amp;action=edit&amp;section=4" title="Edit section: OSS by Format">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>File formats used by documentation, configuration and data projects.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Format
+</th>
+<th>Projects
+</th>
+<th>Forks
+</th>
+<th>Added
+</th>
+<th>Updated
+</th>
+<th>Wikipedia / URL
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Binary-Projects" title="Binary-Projects">Binary</a></b>
+</td>
+<td align="center">8
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-03 18:55
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Binary_file/index.html" target="_blank">Binary file</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/CardDAV-Projects" title="CardDAV-Projects">CardDAV</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2022-03-01 11:48
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/CardDAV/index.html" target="_blank">CardDAV</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/CSS-Projects" title="CSS-Projects">CSS</a></b>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2023-10-15 21:47
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Cascading_Style_Sheets/index.html" target="_blank">Cascading Style Sheets</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a></b>
+</td>
+<td align="center">27
+</td>
+<td align="center">9
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-04 14:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/HTML/index.html" target="_blank">HTML</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/JSON-Projects" title="JSON-Projects">JSON</a></b>
+</td>
+<td align="center">2
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-15 10:44
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/JSON/index.html" target="_blank">JSON</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/OpenSCAD-Projects" title="OpenSCAD-Projects">OpenSCAD</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-05
+</td>
+<td>2026-01-13 18:15
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/OpenSCAD/index.html" target="_blank">OpenSCAD</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/PDF-Projects" title="PDF-Projects">PDF</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2021-12-13 19:22
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/PDF/index.html" target="_blank">PDF</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Source-Projects" title="Source-Projects">Source</a></b>
+</td>
+<td align="center">9
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2020-02-07 19:13
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Source_code/index.html" target="_blank">Source code</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Text-Projects" title="Text-Projects">Text</a></b>
+</td>
+<td align="center">20
+</td>
+<td align="center">1
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-10 21:11
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Text_file/index.html" target="_blank">Text file</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/VM-Projects" title="VM-Projects">VM</a></b>
+</td>
+<td align="center">22
+</td>
+<td align="center">4
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-31 17:23
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Virtual_machine/index.html" target="_blank">Virtual machine</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/XML-Projects" title="XML-Projects">XML</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-06-17 15:04
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/XML/index.html" target="_blank">XML</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/YAML-Projects" title="YAML-Projects">YAML</a></b>
+</td>
+<td align="center">6
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2026-01-27 21:45
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/YAML/index.html" target="_blank">YAML</a></span>
+</td></tr><tr><th scope="row" colspan="7">12 file formats
+</th></tr></tbody></table><h3><span class="mw-headline" id="OSS_by_Hoster">OSS by Hoster</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Open-Source&amp;action=edit&amp;section=5" title="Edit section: OSS by Hoster">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Code hosting platforms and repositories used by the monitored projects. Repositories:<br>
+CPAN (Perl), Maven (Java), NPM (JavaScript), Packagist (PHP), PyPI (Python), RubyGems (Ruby).<br>
+If a host is marked archived here this means it was not reachable during the last poll.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Hoster
+</th>
+<th>Projects
+</th>
+<th>Forks
+</th>
+<th>Added
+</th>
+<th>Updated
+</th>
+<th>Wikipedia / URL
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/CodePlex-Projects" title="CodePlex-Projects">CodePlex</a></b>
+</td>
+<td align="center">4
+</td>
+<td align="center">0
+</td>
+<td>2018-12-02
+</td>
+<td>2015-10-07 15:27
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/CodePlex/index.html" target="_blank">CodePlex</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a></b>
+</td>
+<td align="center">897
+</td>
+<td align="center">1481
+</td>
+<td>2026-02-02
+</td>
+<td>2026-02-04 22:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Github/index.html" target="_blank">Github</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Gitlab-Projects" title="Gitlab-Projects">Gitlab</a></b>
+</td>
+<td align="center">43
+</td>
+<td align="center">5
+</td>
+<td>2026-01-27
+</td>
+<td>2026-01-28 11:55
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Gitlab/index.html" target="_blank">Gitlab</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/GoogleCode-Projects" title="GoogleCode-Projects">GoogleCode</a></b>
+</td>
+<td align="center">10
+</td>
+<td align="center">0
+</td>
+<td>2018-12-01
+</td>
+<td>2070-01-01 12:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Google_Developers/index.html" target="_blank">Google Developers</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/NonGNU-Projects" title="NonGNU-Projects">NonGNU</a></b>
+</td>
+<td align="center">3
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2017-06-02 07:57
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/GNU_Savannah/index.html" target="_blank">GNU Savannah</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Packagist-Projects" title="Packagist-Projects">Packagist</a></b>
+</td>
+<td align="center">10
+</td>
+<td align="center">0
+</td>
+<td>2026-01-07
+</td>
+<td>2025-01-30 20:59
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/Packagist/index.html" target="_blank">Packagist</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/RubyGems-Projects" title="RubyGems-Projects">RubyGems</a></b>
+</td>
+<td align="center">1
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2026-02-05 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/RubyGems/index.html" target="_blank">RubyGems</a></span>
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/SourceForge-Projects" title="SourceForge-Projects">SourceForge</a></b>
+</td>
+<td align="center">30
+</td>
+<td align="center">0
+</td>
+<td>2026-01-04
+</td>
+<td>2025-07-19 00:00
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wiki/SourceForge/index.html" target="_blank">SourceForge</a></span>
+</td></tr><tr><th scope="row" colspan="7">998 projects and 1486 forks on 8 hosters
+</th></tr></tbody></table><h3><span class="mw-headline" id="OSS_by_Special">OSS by Special</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Open-Source&amp;action=edit&amp;section=6" title="Edit section: OSS by Special">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Special sortings for administrative and research purposes.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Special
+</th>
+<th>Projects
+</th>
+<th>Forks
+</th>
+<th>Added
+</th>
+<th>Updated
+</th>
+<th>Wikipedia / URL
+</th></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/AllOSS-Projects" title="AllOSS-Projects">AllOSS</a></b>
+</td>
+<td align="center">998
+</td>
+<td align="center">1486
+</td>
+<td>2026-02-02
+</td>
+<td>2070-01-01 12:00
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a></b>
+</td>
+<td align="center">20
+</td>
+<td align="center">39
+</td>
+<td>2026-02-02
+</td>
+<td>2026-02-02 18:17
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a></b>
+</td>
+<td align="center">43
+</td>
+<td align="center">899
+</td>
+<td>2026-02-02
+</td>
+<td>2026-02-05 00:00
+</td>
+<td>-
+</td></tr><tr><td><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a>
+</td>
+<td><b><a href="../../wiki/Untagged-Projects" title="Untagged-Projects">Untagged</a></b>
+</td>
+<td align="center">140
+</td>
+<td align="center">109
+</td>
+<td>2026-01-31
+</td>
+<td>2026-02-05 00:00
+</td>
+<td>-
+</td></tr><tr><th scope="row" colspan="7">4 special sortings
+</th></tr></tbody></table><h3><span class="mw-headline" id="Legend">Legend</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Open-Source&amp;action=edit&amp;section=7" title="Edit section: Legend">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a> = contains projects live from the search.<br><a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> = contains projects added during the last 2 weeks.<br><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a> = only contains archived projects from previous polls.
+</p>
+<h3><span class="mw-headline" id="TODO">TODO</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Open-Source&amp;action=edit&amp;section=8" title="Edit section: TODO">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<ul><li><a rel="nofollow" class="external free" href="../../index.html">https://hub.docker.com/</a> (docker)</li>
+<li><a rel="nofollow" class="external free" href="../../index.html">https://quay.io/</a> (docker)</li>
+<li><a rel="nofollow" class="external free" href="../../index.html">https://www.nuget.org/</a> (.net)</li>
+<li><a rel="nofollow" class="external free" href="../../index.html">https://crates.io/</a> (rust)</li>
+<li><a rel="nofollow" class="external free" href="../../index.html">https://hex.pm/</a> (elixir)</li>
+<li><a rel="nofollow" class="external free" href="../../index.html">https://www.skypack.dev/</a> (javascript)</li>
+<li><a rel="nofollow" class="external free" href="../../index.html">https://libraries.io/</a> (meta)</li></ul><p class="mw-empty-elt">
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__qf9f3f50e3a9a.php">https://boxmatrix.info/w/index.php?title=Open-Source&amp;oldid=159598</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Software" title="Category:Software">Software</a></li><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Open-2DSource" title="Special:Browse/:Open-2DSource">Open-Source</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Open-Source" title="Special:ExportRDF/Open-Source">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:OSS-Categories" title="Property:OSS-Categories">OSS-Categories</a></td><td class="smwprops">182  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DCategories/182" title="Special:SearchByProperty/:OSS-2DCategories/182">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:OSS-Forks" title="Property:OSS-Forks">OSS-Forks</a></td><td class="smwprops">1,486  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DForks/1486" title="Special:SearchByProperty/:OSS-2DForks/1486">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:OSS-Formats" title="Property:OSS-Formats">OSS-Formats</a></td><td class="smwprops">12  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DFormats/12" title="Special:SearchByProperty/:OSS-2DFormats/12">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:OSS-Hosters" title="Property:OSS-Hosters">OSS-Hosters</a></td><td class="smwprops">8  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DHosters/8" title="Special:SearchByProperty/:OSS-2DHosters/8">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:OSS-Languages" title="Property:OSS-Languages">OSS-Languages</a></td><td class="smwprops">32  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DLanguages/32" title="Special:SearchByProperty/:OSS-2DLanguages/32">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:OSS-MainTopics" title="Property:OSS-MainTopics">OSS-MainTopics</a></td><td class="smwprops">15  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DMainTopics/15" title="Special:SearchByProperty/:OSS-2DMainTopics/15">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:OSS-Projects" title="Property:OSS-Projects">OSS-Projects</a></td><td class="smwprops">998  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DProjects/998" title="Special:SearchByProperty/:OSS-2DProjects/998">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:OSS-Specials" title="Property:OSS-Specials">OSS-Specials</a></td><td class="smwprops">4  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DSpecials/4" title="Special:SearchByProperty/:OSS-2DSpecials/4">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:OSS-SubTopics" title="Property:OSS-SubTopics">OSS-SubTopics</a></td><td class="smwprops">115  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DSubTopics/115" title="Special:SearchByProperty/:OSS-2DSubTopics/115">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:OSS-Topics" title="Property:OSS-Topics">OSS-Topics</a></td><td class="smwprops">130  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OSS-2DTopics/130" title="Special:SearchByProperty/:OSS-2DTopics/130">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Open-Source" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Open-Source&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Open-Source&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Open-Source&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Open-Source" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-What-happened.3F"><a href="../../wiki/Project:What_happened">What happened?</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-Random-property"><a href="../../wiki/Special:Random/Property">Random property</a></li><li id="n-Random-image"><a href="../../wiki/Special:Random/Image">Random image</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Accessibility"><a href="../../wiki/Project:Accessibility">Accessibility</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-Upload-file"><a href="../../wiki/Special:Upload">Upload file</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 24 April 2023, at 13:27.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.015},"limitreport":{"cputime":"0.803","walltime":"1.069","ppvisitednodes":{"value":18401,"limit":1000000},"ppgeneratednodes":{"value":16405,"limit":1000000},"postexpandincludesize":{"value":149995,"limit":4194304},"templateargumentsize":{"value":48554,"limit":4194304},"expansiondepth":{"value":8,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%  596.946      1 -total"," 76.18%  454.735    186 Template:oss_language"," 16.54%   98.758    153 Template:urls","  5.88%   35.123      1 Template:Info","  4.65%   27.739      1 Template:Navi-Software-Sections","  1.54%    9.193      1 Template:Navi","  0.61%    3.669      1 Template:translate","  0.56%    3.361      1 Template:smw","  0.48%    2.864      1 Template:Navi-Sections","  0.47%    2.830      1 Template:updated"]},"cachereport":{"timestamp":"20261013192122","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1846});});</script></body></html>

@@ -1,0 +1,1056 @@
+m	filename:       /lib/modules/igmp_drv.ko
+m	author:         RealTek
+m	description:    RealTek IGMP kernel module
+m	license:        GPL
+m	depends:        
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	send_igmp
+s	igmp_send_to_nic
+s	igmp_ctrl_pkt_rx
+s	skb_push_qtag
+s	cleanup_module
+s	init_module
+s	igmp_drv_init
+s	igmp_drv_exit
+
+m	filename:       /lib/modules/3.18.24/kernel/drivers/char/avm_new/avm_core_debug.ko
+m	license:        GPL
+m	depends:        
+m	intree:         Y
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	event_dummy
+s	add_generic_stat
+s	lproc_simulate_read
+s	simulate_kernel_crash
+s	kcrash_cmd
+s	lproc_simulate_write
+s	parse_obj
+s	stackfail_cmd
+s	panic_cmd
+s	bug_on_cmd
+s	faila_cmd
+s	print_size_order
+s	print_generic
+s	human_bytes
+s	print_callback_string
+s	call_function
+s	print_alloc_statistic
+s	lproc_allocstress_read
+s	event_ovr_cmd
+s	simulate_event_ovr_thread
+s	event_received
+s	mutex_hang_cmd
+s	mutex_hanging_task_fun
+s	waste_timer_func
+s	timer_cmd
+s	knockout_cpu
+s	simulate_oom
+s	oom_cmd
+s	oomslab_cmd
+s	oomskb_cmd
+s	scan_addr_and_param
+s	raddr_cmd
+s	waddr_cmd
+s	lproc_call_read
+s	lproc_call
+s	hw_wdog_cmd
+s	free_buffers
+s	alloc_stress_cmd
+s	alloc_stress_thread
+s	avm_proc_call_init
+s	init_module
+
+m	filename:       /lib/modules/3.18.24/kernel/drivers/net/ethernet/realtek/rtl86900/sdk/src/module/epon_polling/epon_polling.ko
+m	author:         Realtek
+m	description:    RealTek EPON polling module
+m	license:        GPL
+m	depends:        
+m	intree:         Y
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	polling_flag_open
+s	polling_flag_read
+s	polling_flag_write
+s	cleanup_module
+s	init_module
+s	epon_poling_init
+s	epon_polling_thread
+s	epon_polling_exit
+
+m	filename:       /lib/modules/3.18.24/kernel/drivers/net/ethernet/realtek/rtl86900/sdk/src/module/ds_pkt_bcaster/dpbcaster.ko
+m	author:         Alvin Wu <alvinwu@realtek.com>
+m	description:    Realtek DS Packet Broadcasting Module
+m	license:        GPL
+m	depends:        
+m	intree:         Y
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	ds_pkt_bcaster_ds_bc_skb_dump
+s	rule_read_proc
+s	ds_pkt_bcaster_pkt_modify_and_xmit
+s	trac_cnt_write_proc
+s	gem_write_proc
+s	trac_cnt_open_proc
+s	trac_cnt_read_proc
+s	rule_open_proc
+s	gem_open_proc
+s	gem_read_proc
+s	ds_pkt_bcaster_ds_tag_operation_dump
+s	cleanup_module
+s	ds_pkt_bcaster_ds_tag_operation_flush
+s	init_module
+s	ds_pkt_bcaster_init
+s	ds_pkt_bcaster_ds_bc_gem_pkt_rx
+s	ds_pkt_bcaster_exit
+s	ds_pkt_bcaster_ds_tag_operation_add
+s	ds_pkt_bcaster_ds_bc_gem_flow_id_set
+s	ds_pkt_bcaster_ds_tag_operation_del
+
+m	filename:       /lib/modules/3.18.24/kernel/drivers/net/ethernet/realtek/rtl86900/sdk/src/module/epon_mpcp/epon_mpcp.ko
+m	author:         Realtek
+m	description:    RealTek EPON mpcp check module
+m	license:        GPL
+m	depends:        
+m	intree:         Y
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	epon_mpcp_exit
+s	epon_mpcp_isr_entry
+s	cleanup_module
+s	init_module
+s	epon_mpcp_pkt_rx
+s	epon_mpcp_init
+s	epon_mpcp_gate_checking
+
+m	filename:       /lib/modules/3.18.24/kernel/drivers/net/ethernet/realtek/rtl86900/sdk/src/module/epon_drv/epon_drv.ko
+m	author:         Realtek
+m	description:    RealTek EPON drive module
+m	license:        GPL
+m	depends:        
+m	intree:         Y
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	epon_oam_reset_info
+s	proc_oam_keeplive_open
+s	epon_oam_keeplive_read_proc
+s	proc_igmp_rate_limit_open
+s	epon_igmp_rate_limit_read_proc
+s	epon_igmp_rate_limit_write_proc
+s	epon_igmp_rate_limit_timer
+s	epon_oam_stdInfo_process
+s	epon_oam_pkt_rx
+s	epon_oam_pkt_tx_for_keeplive
+s	epon_oam_pkt_tx
+s	skb_push_qtag
+s	epon_oam_keeplive_write_proc
+s	cleanup_module
+s	epon_drv_exit
+s	epon_drv_init
+s	epon_oam_dyingGasp_tx
+s	init_module
+s	epon_muticast_pkt_tx
+s	epon_oam_handle_event
+s	epon_muticast_pkt_rx
+s	epon_igmp_rate_limit_drop
+
+m	filename:       /lib/modules/features/me_00000001.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	fe_slotId_eq_ge_slotId
+s	omci_feSlotId_eq_geSlotId_exit.part.1
+s	cleanup_module
+s	init_module
+s	omci_feSlotId_eq_geSlotId_exit
+s	omci_feSlotId_eq_geSlotId_init
+
+m	filename:       /lib/modules/features/bdp_00000001.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	tls_4095_us_act_to_ds_cact
+s	tls_4095_us_act_to_ds_sact
+s	tls_4095_us_rule_to_ds_rule
+s	tls_4095_us_del_mbr_port_by_svlan
+s	tls_4095_us_set_mbr_port_by_svlan
+s	omci_tls_4095_exit
+s	cleanup_module
+s	init_module
+s	omci_tls_4095_init
+
+m	filename:       /lib/modules/features/me_00100000.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+m	parm:           customOpt:int
+s	report_tcont_number
+s	omci_report_tcont_number_exit.part.1
+s	cleanup_module
+s	init_module
+s	omci_report_tcont_number_exit
+s	omci_report_tcont_number_init
+
+m	filename:       /lib/modules/features/bdp_00001000.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	omci_apply_maclimiter_vlan
+s	omci_maclearninglimiter_vlan_exit
+s	cleanup_module
+s	init_module
+s	omci_maclearninglimiter_vlan_init
+
+m	filename:       /lib/modules/features/me_00020000.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+m	parm:           customOpt:int
+s	apply_port_remapping
+s	omci_apply_port_remapping_exit.part.1
+s	cleanup_module
+s	init_module
+s	omci_apply_port_remapping_init
+s	omci_apply_port_remapping_exit
+
+m	filename:       /lib/modules/features/bdp_00000100.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	force_veip_ds_rule_to_sfu
+s	force_veip_rule_to_sfu
+s	force_veip_us_rule_to_sfu
+s	cleanup_module
+s	init_module
+s	omci_force_veipRule_to_sfu_exit
+s	omci_force_veipRule_to_sfu_init
+
+m	filename:       /lib/modules/features/rdp_00000020.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	iphost_from_filter
+s	omci_iphost_from_filter_exit.part.1
+s	cleanup_module
+s	init_module
+s	omci_iphost_from_filter_exit
+s	omci_iphost_from_filter_init
+
+m	filename:       /lib/modules/features/me_00000200.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	reverse_fe_ge_port_sequence
+s	omci_reverse_fe_ge_port_sequence_exit.part.1
+s	omci_reverse_fe_ge_port_sequence_init
+s	cleanup_module
+s	init_module
+s	omci_reverse_fe_ge_port_sequence_exit
+
+m	filename:       /lib/modules/features/bdp_00000010.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        dpbcaster,omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	omci_apply_ds_bcster_mod
+s	omci_reset_to_ds_bcster_mod
+s	omci_del_ds_tag_rule_to_ds_bcster_mod
+s	omci_add_ds_tag_rule_to_ds_bcster_mod
+s	omcidrv_update_ds_bc_gem_trap_acl
+s	omci_set_ds_bc_gem_flow_to_ds_bcster_mod
+s	omci_trap_ds_bc_gem_pkt_to_sw_exit
+s	cleanup_module
+s	init_module
+s	omci_trap_ds_bc_gem_pkt_to_sw_init
+
+m	filename:       /lib/modules/features/rdp_00000002.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	force_ds_bridge_untagged
+s	omci_force_ds_bridge_untagged_exit.part.1
+s	cleanup_module
+s	omci_force_ds_bridge_untagged_exit
+s	init_module
+s	omci_force_ds_bridge_untagged_init
+
+m	filename:       /lib/modules/features/bdp_00000002.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	ignore_ds_pbit
+s	omci_ignore_ds_pbit_exit.part.1
+s	cleanup_module
+s	init_module
+s	omci_ignore_ds_pbit_init
+s	omci_ignore_ds_pbit_exit
+
+m	filename:       /lib/modules/features/bdp_00000800.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	force_diff_gem_to_diff_queue
+s	omci_force_diff_gem_to_diff_queue_exit.part.1
+s	cleanup_module
+s	omci_force_diff_gem_to_diff_queue_exit
+s	init_module
+s	omci_force_diff_gem_to_diff_queue_init
+
+m	filename:       /lib/modules/pf_fc.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+
+m	filename:       /lib/modules/pf_rtk.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        omcidrv
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	omci_find_ds_aggregated_entry
+s	omci_find_ds_aggregated_group_entry
+s	omci_check_vid_used_in_sp2c
+s	omci_GetDsCVlanRawAct
+s	omci_GetCVlanRawAct
+s	omci_GetDsSVlanRawAct
+s	omci_GetDsPriRawAct
+s	omci_GetPriRawAct
+s	omci_GetDownStreamFilterRule
+s	omcidrv_matchVeipRule
+s	dsDpGemStagAcl_find_by_dpMarking
+s	dsDpGemStagAcl_find_entry
+s	omci_vlan_aggregate_fill_xlateVID
+s	pf_rtl96xx_ResetDsFlowStat
+s	pf_rtl96xx_ResetDsFecStat
+s	pf_avm_rtl96xx_SetDiagEnable
+s	pf_rtl96xx_DumpDebugInfo
+s	pf_rtl96xx_DumpUniQosInfo
+s	pf_rtl96xx_DumpFlow2dsPq
+s	pf_rtl96xx_DumpMacFilter
+s	pf_rtl96xx_DumpCfMap
+s	pf_rtl96xx_GetOnuState
+s	pf_rtl96xx_SetPonBwThreshold
+s	pf_avm_rtl96xx_SetDrvSettings
+s	ploam_to_user
+s	omci_send_to_user
+s	omci_copyArpToCpu
+s	omci_CreateGroupMacFilterAcl
+s	omci_set_stag_acl_by_dp_marking
+s	omci_CreateDsDeiDpAcl
+s	avm_add_icmpv6_ds_rule
+s	get_dev_mac_addr
+s	omci_device_event
+s	pf_rtl96xx_SetOmciMirror
+s	omci_get_acl_field_id_by_template_index_field_type
+s	omci_setInnerTagAclRule
+s	omci_SetExtValnClassifyRule
+s	omci_SetClassifyDsRule
+s	omci_SetClassifyUsRule
+s	omci_setOmciInternalPri
+s	pf_rtl96xx_SendOmciEvent
+s	dsDpGemStagAcl_del_entry
+s	omcidrv_delVeipRule
+s	pf_rtl96xx_SetFloodingPortMask
+s	pf_rtl96xx_SetPortBridging
+s	pf_rtl96xx_SetMacAgeTime
+s	pf_rtl96xx_GetBridgeTblPerPort
+s	pf_rtl96xx_DelDot1RateLimiter
+s	pf_rtl96xx_GetCvlanState
+s	pf_rtl96xx_GetSvlanTpid
+s	pf_rtl96xx_SetSvlanTpid
+s	omci_CreateMacFilterAcl
+s	pf_rtl96xx_SetGroupMacFilter
+s	omci_replace_stag_acl_by_dp_marking
+s	pf_rtl96xx_SetMacFilter
+s	pf_rtl96xx_SetMacLearnLimit
+s	pf_rtl96xx_SetDscpRemap
+s	omci_vlan_aggregate_sp2c_delAll
+s	pf_rtl96xx_DumpVeipServ
+s	omci_delMemberPortBySvlan
+s	omci_delServicePort
+s	omci_changeVlanRuleByTpid8100
+s	omci_is_last_latch_acl
+s	omci_SetServicePort
+s	omci_SetMemberPortBySvlan
+s	pf_rtl96xx_GetDsFecStat
+s	pf_rtl96xx_GetDsFlowStat
+s	pf_rtl96xx_GetUsFlowStat
+s	pf_rtl96xx_ResetPortStat
+s	pf_rtl96xx_GetPortStat
+s	pf_rtl96xx_GetPauseControl
+s	pf_rtl96xx_GetPortAutoNegoAbility
+s	pf_rtl96xx_SetPortAutoNegoAbility
+s	pf_rtl96xx_GetPortPhyPwrDown
+s	pf_rtl96xx_SetPortPhyPwrDown
+s	pf_rtl96xx_GetPortPhyLoopback
+s	pf_rtl96xx_SetPortPhyLoopback
+s	pf_rtl96xx_GetPortMaxFrameSize
+s	pf_rtl96xx_SetPortMaxFrameSize
+s	pf_rtl96xx_GetPortSpeedDuplexStatus
+s	pf_rtl96xx_GetPortLinkStatus
+s	pf_rtl96xx_SetForceEmergencyStop
+s	omci_SetPriRemapByDpMarking
+s	pf_rtl96xx_CreateTcont
+s	pf_rtl96xx_SetGemBlkLen
+s	pf_rtl96xx_GetGemBlkLen
+s	pf_rtl96xx_SetGponPasswd
+s	pf_rtl96xx_GetSerialNum
+s	pf_rtl96xx_SetSerialNum
+s	pf_rtl96xx_SetSigParameter
+s	pf_rtl96xx_GetTransceiverStatus
+s	pf_rtl96xx_GetUsDBRuStatus
+s	pf_rtl96xx_GetDrvVersion
+s	pf_rtl96xx_GetDevIdVersion
+s	pf_rtl96xx_GetDevCapabilities
+s	pf_rtl96xx_ResetMib
+s	omci_CreateDsDefaultDropCf
+s	platform_db_init
+s	omci_set_ds_aggregated_list_by_srvId
+s	dsDpGemStagAcl_add_entry
+s	omci_cfg_ds_dp_stag_acl
+s	omci_MaintainVlanTable
+s	omci_SetIgmpMldInternalPri
+s	pf_rtl96xx_InitPlatform
+s	omci_send_to_nic
+s	omci_ploam_callback
+s	omci_SetDsTagActByUsFilter.isra.0
+s	omci_SetUsRuleInvert2Ds
+s	omci_getTcontQid
+s	pf_rtl96xx_CfgGemFlow
+s	pf_rtl96xx_SetPriQueue
+s	omci_vlan_aggregate_fill_outerVID
+s	pf_rtl96xx_SetCfMap
+s	omci_dump_ds_aggregated_list.part.6
+s	pf_rtl96xx_DumpMBServ
+s	pf_rtl96xx_DumpL2Serv
+s	gpon_alarm_callback.part.7
+s	gpon_alarm_callback
+s	gpon_state_change
+s	omci_ipv4_event
+s	pf_rtl96xx_SetDsBcGemFlow
+s	omci_is_same_rule_by_ds_vlan_filter.part.12
+s	pf_rtl96xx_SetTodInfo
+s	pf_rtl96xx_SetLoidAuthStatus
+s	pf_rtl96xx_SetUniPortRate
+s	pf_rtl96xx_SetDot1RateLimiter
+s	omci_cfg_us_dp_stag_acl.part.20
+s	omci_CreateUsDpCf
+s	pf_rtl96xx_SetPauseControl
+s	pf_rtl96xx_GetPortState
+s	pf_rtl96xx_SetPortState
+s	pf_rtl96xx_ClearPriQueue
+s	omci_reqTcontEmptyQ.part.27
+s	pf_rtl96xx_ActivateGpon
+s	pf_rtl96xx_ResetUsFlowStat
+s	omci_DeleteUsDpCf.part.21
+s	omci_SetClassifyUsAct
+s	pf_rtl96xx_UpdateTcont
+s	omci_SetClassifyDsAct
+s	change_cf_priority
+s	pf_rtl96xx_SetUniQosInfo
+s	omci_set_vlan_aggregate_cf
+s	omci_mb_vlan_aggregate_proc
+s	omci_l2_vlan_aggregate_proc
+s	pf_rtl96xx_SetL2Rule
+s	pf_rtl96xx_DeactiveBdgConn
+s	omcidrv_setVeipUsWanIntfCf
+s	omcidrv_setVeipUsWanVlanCf
+s	omcidrv_setVeipRule.isra.16
+s	pf_rtl96xx_UpdateVeipRule
+s	omcidrv_ds_tag_operation_rule_add
+s	omcidrv_updateMcastBcastRule
+s	pf_rtl96xx_ActiveBdgConn
+s	cleanup_module
+s	init_module
+s	rtk_platform_init
+s	rtk_platform_exit
+s	comparePriority
+
+m	filename:       /lib/modules/omcidrv.ko
+m	author:         RealTek
+m	description:    RealTek OMCI kernel module
+m	license:        GPL
+m	depends:        
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+s	f2dq_read_proc
+s	range_read_proc
+s	veip_read_proc
+s	vgf_read_proc
+s	dmMode_read_proc
+s	l2Serv_read_proc
+s	devMode_read_proc
+s	usage_read_proc
+s	macFilter_read_proc
+s	MBServ_read_proc
+s	omciMirror_read_proc
+s	omcidev_open_proc
+s	omcidev_release_proc
+s	dmMode_write_proc
+s	range_write_proc
+s	MBServ_write_proc
+s	l2Serv_write_proc
+s	veip_write_proc
+s	veip_open_proc
+s	vgf_open_proc
+s	dmMode_open_proc
+s	wanInfo_open_proc
+s	wanInfo_read_proc
+s	l2Serv_open_proc
+s	devMode_open_proc
+s	usage_open_proc
+s	range_open_proc
+s	macFilter_open_proc
+s	MBServ_open_proc
+s	f2dq_open_proc
+s	uniQos_open_proc
+s	uniQos_read_proc
+s	debugInfo_open_proc
+s	debugInfo_read_proc
+s	omciMirror_open_proc
+s	wanInfo_write_proc
+s	devMode_write_proc
+s	omciMirror_write_proc
+s	omcidev_mmap_proc
+s	veipServ_entry_add.part.1
+s	do_omcidrv_get_ctl.part.4
+s	uni_qos_entry_del
+s	veipServ_entry_add
+s	omcidrv_wrapper_dumpMBServ
+s	omcidrv_wrapper_getDrvVersion
+s	macLimiterPort_entry_find
+s	omcidrv_wrapper_setDsBcGemFlow
+s	l2Serv_entry_delAll
+s	efServ_entry_find
+s	omcidrv_wrapper_getUsFlowStat
+s	omcidrv_wrapper_getDevIdVersion
+s	mbcastServ_entry_find
+s	veipServ_entry_del
+s	omcidrv_wrapper_setGponPasswd
+s	omcidrv_wrapper_setPortPhyLoopback
+s	omcidrv_wrapper_updateTcont
+s	omcidrv_wrapper_dumpUsVeipGemFlow
+s	omcidrv_wrapper_setDevMode
+s	omcidrv_wrapper_resetPortStat
+s	dpStagAcl_entry_add
+s	omcidrv_wrapper_getPauseControl
+s	omcidrv_wrapper_setForceEmergencyStop
+s	omcidrv_platform_register
+s	omcidrv_wrapper_getDevCapabilities
+s	cleanup_module
+s	omcidrv_wrapper_clearPPPoEDb
+s	omcidrv_wrapper_setDualMgmtMode
+s	omcidrv_wrapper_setDscpRemap
+s	omcidrv_wrapper_getPortMaxFrameSize
+s	flow2DsPq_entry_find
+s	omcidrv_wrapper_setMacAgeingTime
+s	omcidrv_wrapper_setLoidAuthStatus
+s	flow2DsPq_entry_del
+s	macLimiterPort_entry_findByPort
+s	omcidrv_wrapper_getOnuState
+s	omcidrv_wrapper_resetDsFecStat
+s	omcidrv_wrapper_setFloodingPortMask
+s	init_module
+s	omcidrv_wrapper_sendOmciEvent
+s	omcidrv_wrapper_cfgGemFlow
+s	omci_drv_exit
+s	omcidrv_wrapper_clearPriQueue
+s	macFilter_entry_find
+s	omcidrv_feature_register
+s	flow2DsPq_entry_delAll
+s	omcidrv_wrapper_dumpFlow2dsPq
+s	omcidrv_wrapper_getSvlanTpid
+s	omcidrv_wrapper_setOmciIk
+s	omcidrv_wrapper_getGemBlkLen
+s	omcidrv_wrapper_setRDIMode
+s	omcidrv_wrapper_setCfMap
+s	omcidrv_getWanInfoByIfIdx
+s	l2_mb_serv_entry_cfIdx_replace
+s	uni_qos_entry_find
+s	dpStagAcl_entry_find
+s	efServ_entry_find_by_rule_index
+s	omcidrv_wrapper_setExtEthPmFilter
+s	omcidrv_wrapper_getPortState
+s	l2Serv_entry_find
+s	omcidrv_wrapper_setDot1RateLimiter
+s	omcidrv_wrapper_dumpUniQos
+s	omcidrv_wrapper_dumpCfMap
+s	omcidrv_wrapper_getBgTblPerPort
+s	mbcastServ_entry_del
+s	omcidrv_wrapper_setPortRemap
+s	macLimiterPort_entry_del
+s	omcidrv_alloc_resource
+s	l2Serv_entry_add
+s	uni_qos_entry_add
+s	omcidrv_wrapper_setSignalParameter
+s	omcidrv_wrapper_setPortPhyPwrDown
+s	omcidrv_wrapper_setMacLearnLimit
+s	omcidrv_wrapper_setTodInfo
+s	omcidrv_wrapper_setPriQueue
+s	omcidrv_wrapper_setPonBwThreshold
+s	omcidrv_wrapper_activeBdgConn
+s	veipGemFlow_entry_find
+s	do_omcidrv_get_ctl
+s	omcidrv_wrapper_activateGpon
+s	omcidrv_wrapper_createTcont
+s	omcidrv_wrapper_setPortBridging
+s	omcidrv_wrapper_delUsVeipGemFlow
+s	omcidrv_wrapper_deactiveBdgConn
+s	omcidrv_wrapper_delDot1RateLimiter
+s	omcidrv_wrapper_setPortMaxFrameSize
+s	veipGemFlow_entry_del
+s	veipGemFlow_entry_delAll
+s	omcidrv_wrapper_setSvlanTpid
+s	mbcastServ_entry_add
+s	omcidrv_wrapper_dumpMacFilter
+s	macLimiterPort_entry_add
+s	omcidrv_wrapper_cfgGemRate
+s	efServ_entry_add
+s	omcidrv_wrapper_setPortAutoNegoAbility
+s	l2Serv_entry_del
+s	omcidrv_setWanStatusByIfIdx
+s	omcidrv_wrapper_setMacFilter
+s	flow2DsPq_entry_add
+s	omcidrv_updateWanInfoByProcEntry
+s	omcidrv_dumpWanInfo
+s	uni_qos_entry_delAll
+s	omcidrv_wrapper_setPortState
+s	omcidrv_wrapper_updateVeipRule
+s	omcidrv_wrapper_getTransceiverStatus
+s	macFilter_entry_add
+s	omcidrv_feature_unregister
+s	omcidrv_wrapper_avm_setDiagEnable
+s	omcidrv_wrapper_setWanQueueNum
+s	omcidrv_wrapper_dumpVeipServ
+s	mbcastServ_entry_delAll
+s	omcidrv_wrapper_getXgponMib
+s	omcidrv_wrapper_resetUsFlowStat
+s	omcidrv_wrapper_getUsDBRuStatus
+s	omcidrv_wrapper_getDsFecStat
+s	veipGemFlow_entry_add
+s	omcidrv_wrapper_setUniQos
+s	omcidrv_wrapper_setMcKey
+s	omcidrv_wrapper_avm_setDrvSettings
+s	omcidrv_wrapper_setPauseControl
+s	omcidrv_wrapper_getPortAutoNegoAbility
+s	omcidrv_wrapper_setUniPortRate
+s	omcidrv_wrapper_getCvlanState
+s	omcidrv_wrapper_getPortLinkStatus
+s	omcidrv_wrapper_dumpDebugInfo
+s	omci_drv_init
+s	omcidrv_feature_api
+s	dpStagAcl_entry_del
+s	omcidrv_wrapper_getPortSpeedDuplexStatus
+s	omcidrv_wrapper_resetMib
+s	omcidrv_wrapper_resetExtEthPmFilter
+s	get_resouce_by_dev_feature
+s	omcidrv_wrapper_getPonTag
+s	omcidrv_wrapper_getDsFlowStat
+s	omcidrv_wrapper_setMSK
+s	omcidrv_wrapper_resetDsFlowStat
+s	omcidrv_wrapper_resetExtEthPmMib
+s	omcidrv_dealloc_resource
+s	omcidrv_wrapper_dumpL2Serv
+s	macFilter_entry_del
+s	omcidrv_wrapper_setGemBlkLen
+s	veipServ_entry_delAll
+s	dpStagAcl_entry_delAll
+s	omcidrv_wrapper_getPortStat
+s	omcidrv_wrapper_setSerialNum
+s	omcidrv_wrapper_getPortPhyLoopback
+s	omcidrv_wrapper_setLog
+s	omci_osmisc_getDevFromNotifier
+s	omcidrv_wrapper_setGroupMacFilter
+s	omcidrv_wrapper_getPortPhyPwrDown
+s	omcidrv_wrapper_getExtEthPmMib
+s	omcidrv_ioctl
+s	omcidrv_wrapper_getSerialNum
+s	omcidrv_wrapper_setUsVeipGemFlow
+s	veipServ_entry_find
+
+m	filename:       /lib/modules/europa_drv.ko
+m	author:         RealTek
+m	description:    RealTek RTL8290 kernel module
+m	license:        Proprietary
+m	depends:        
+m	vermagic:       3.18.24 mod_unload RLX 32BIT 
+m	parm:           loopmode:Europa Loop Mode: 0 for DOL, 1 for DCL, 2 for SCL bias, 3 for SCL mode. (byte)
+m	parm:           I2C_PORT:Europa i2c port. (byte)
+m	parm:           INTR_PIN:Europa Interrupt GPIO pin. (byte)
+m	parm:           TXDIS_PIN:Europa Tx Dis GPIO pin (byte)
+m	parm:           TXPWR_PIN:Europa Tx Power GPIO pin. (byte)
+m	parm:           PON_MODE:Europa PON Mode. (byte)
+m	parm:           W6932:W69[3:2] APCDIG_SING_ANAGAIN (byte)
+s	europa_init.part.0
+s	europa_i2c_write.constprop.1
+s	rtl8290b_txBleedP_set
+s	rtl8290b_init2
+s	rtl8290b_setRegBit
+s	rtl8290_tx_mod_set
+s	rtl8290b_autoPowerLevelingHth_set
+s	rtl8290b_txDcdCalEn_get
+s	rtl8290b_fsuErcLoopGain_get
+s	rtl8290b_setRegBits
+s	rtl8290b_txCrossEn_get
+s	ddmi_volt_threshold_set
+s	europa_poling_init
+s	rtl8290b_patch_code_a4_init
+s	rtl8290_parameter_get
+s	rtl8290b_txsdLowLoopGain_get
+s	rtl8290b_autoPowerLevelingHth_get
+s	rtl8290b_txDcdCalEn_set
+s	rtl8290b_rxlosClkMode_set
+s	rtl8290b_reset
+s	rtl8290b_parameter_get
+s	rtl8290b_txDisPinEn_set
+s	rtl8290b_rxlosResetb_set
+s	rtl8290b_apcErcChopperEn_get
+s	rtl8290b_rxlosHystSel_set
+s	rtl8290b_rxSleepPin_set
+s	rtl8290_tx_bias_set
+s	rtl8290b_apcLoopModeEx_set
+s	rtl8290b_apcSettleCnt_set
+s	rtl8290b_txsdMode_set
+s	user_parameter_init
+s	rtl8290b_ddmiTxpwrLatchSel_get
+s	Check_C0_C1
+s	rtl8290b_apc_init
+s	rtl8290b_fsuApcRampm_get
+s	rtl8290b_txSdPinEn_set
+s	rtl8290b_apcIbiasInitCode_get
+s	ldd_mapper_exit
+s	rtl8290b_rxSleepPdBooster_get
+s	rtl8290_mpd0_get_NoBackUpW48
+s	rtl8290b_apcIavg_set
+s	rtl8290_steering_mode_fixup
+s	rtl8290b_apcBiasMax_get
+s	rtl8290b_apcCrossEn_set
+s	ddmi_diagnostic_monitor_rx_power
+s	rtl8290_temperature_get
+s	rtl8290_offK_get
+s	rtl8290b_rxlosPinEn_set
+s	laser_drv_fault_status
+s	calibration_state_set
+s	drv_getAsicRegBits
+s	rtl8290b_rxlosRangSel_get
+s	rtl8290b_autoPowerLevelingLth_get
+s	rtl8290b_rssiVoltage2_get
+s	rtl8290b_txOutPolSwap_set
+s	rtl8290b_apcLoopModeEx_get
+s	rtl8290b_apcSettleCnt_get
+s	rtl8290b_txBleedN_set
+s	europa_intrDeInit
+s	cleanup_module
+s	rtl8290b_rxlosRefDac_get
+s	rtl8290b_apcModMaxEn_set
+s	rtl8290b_apcImodInitCode_get
+s	rtl8290b_apcModMax_set
+s	rtl8290b_apcBiasMinEn_set
+s	rtl8290b_apcImodInitCode_set
+s	rtl8290b_fsuApcRampm_set
+s	rtl8290b_apcErcTimer_get
+s	rtl8290b_txInTypOpt_get
+s	rtl8290b_txIntenalRlpn_set
+s	rtl8290b_rxlosHystSel_get
+s	rtl8290b_fsuErcRampm_get
+s	rtl8290b_init
+s	up_init
+s	rtl8290b_apcErcTimer_set
+s	rtl8290b_fsuMode_get
+s	rtl8290b_rxOutPolSwap_set
+s	rtl8290b_apcBiasMin_set
+s	rtl8290_tx_bias_get
+s	rtl8290b_tx_bias_get
+s	rtl8290b_rxOutSwing_set
+s	rtl8290b_apcEr_set
+s	rtl8290b_rxOutPolSwap_get
+s	europa_tx_polling_thread
+s	rtl8290b_apcCmpd_get
+s	delay_loop
+s	rtl8290b_parameter_init
+s	rtl8290_laserLut_set
+s	rtl8290b_rxOutSwing_get
+s	rtl8290b_apcErcLoopGain_get
+s	rtl8290b_vdd_get
+s	rtl8290_rx_power_get
+s	ddmi_diagnostic_monitor_tx_power
+s	rtl8290b_fsuEnable_set
+s	rtl8290b_config_refresh
+s	rtl8290b_txInTypOpt_set
+s	rtl8290b_ddmi_a0_init
+s	europa_exit
+s	rtl8290b_apcErcLoopGain_set
+s	rtl8290b_apcCrossStr_get
+s	rtl8290b_txLdo_set
+s	rtl8290b_fsuRstCount_set
+s	rtl8290b_initProcFaultAction_set
+s	ddmi_rx_power
+s	init_module
+s	rtl8290_calibration_state_set
+s	ddmi_temp_threshold_set
+s	rtl8290_rxEnableFlow_set
+s	europa_int_polling_thread
+s	rtl8290_mpd0_get
+s	rtl8290b_tx_mod_bias_set
+s	rtl8290b_txsdLowLoopGain_set
+s	rtl8290b_txsdHighLoopGain_set
+s	rtl8290b_apcLoopMode_set
+s	rtl8290b_fsuEnable_get
+s	rtl8290_reset
+s	rtl8290b_txCross_set
+s	europa_init
+s	rtl8290b_apcErTrim_get
+s	rtl8290b_i2c_init
+s	rtl8290b_apcPwrLvlMaxEr_set
+s	rtl8290b_getRegBits
+s	rtl8290b_rxlosInputSel_get
+s	europa_intrInit
+s	rtl8290b_apcApcTimer_get
+s	rtl8290b_rxlosTestMode_get
+s	rtl8290b_apcIavg_get
+s	rtl8290b_user_parameter_init
+s	rtl8290b_fault_status
+s	rtl8290_gpio_init
+s	rtl8290b_fsuSettleCount_set
+s	update_ddmi_tx_bias
+s	rtl8290b_txsdHighLoopGain_get
+s	rtl8290_integration_mode_fixup
+s	rtl8290b_rxlosRefDac_set
+s	europa_debug_level_get
+s	rtl8290b_up_init
+s	rtl8290b_rxlosResetb_get
+s	rtl8290b_rxlosSampleSel_get
+s	apc_power_init
+s	rtl8290b_apcBiasMaxEn_get
+s	rtl8290b_apcLdo_get
+s	rtl8290b_fsuApcLoopGain_set
+s	rtl8290b_rxlosLaMagComp_set
+s	drv_setAsicRegBits
+s	rtl8290b_rxSleepPdRssi_get
+s	rtl8290b_dac_set
+s	europa_debug_level_set
+s	rtl8290b_tx_mod_set
+s	rtl8290b_txsdOffRstCount_set
+s	rtl8290b_rxSleepPdLa_get
+s	rtl8290b_txModDac_set
+s	rtl8290_irom_go
+s	rtl8290b_getReg
+s	rtl8290b_txBackTerm_get
+s	laser_drv_intrEnable
+s	rtl8290b_rssiV0_get
+s	laser_drv_tx_dis_intrHandle
+s	rtl8290b_txSdPinEn_get
+s	rtl8290b_txBleedN_get
+s	rtl8290_i2c_init
+s	update_ddmi_vcc
+s	rtl8290b_init3
+s	rtl8290b_txsdTiaGain_get
+s	rtl8290b_apcErcChopperEn_set
+s	rtl8290b_rxLdo_get
+s	calibration_state_get
+s	rtl8290b_txInterface_get
+s	rtl8290b_rxlosSquelch_set
+s	laser_drv_intrDisable
+s	rtl8290_tx_mod_get
+s	rtl8290b_autoPowerLeveling_get
+s	ldd_mapper_init
+s	rtl8290b_txsdTh_get
+s	laser_drv_underTxDisFaultReleaseIntrHandle
+s	rtl8290b_rxlosAssertSel_get
+s	rtl8290b_rxlosChopperEn_set
+s	rtl8290_loopMode_set
+s	rtl8290b_tx_impd_compensate
+s	rtl8290b_rxlosPolarity_get
+s	rtl8290b_bwparser
+s	rtl8290b_rxSleepForceLos_get
+s	ddmi_temperature
+s	rtl8290b_apcEr_get
+s	rtl8290b_txDcdCalLutSel_set
+s	rtl8290b_apdLut_set
+s	rtl8290_parameter_set
+s	rtl8290b_ddmi_a2_init
+s	rtl8290b_apcBiasMin_get
+s	rtl8290_vdd_get
+s	rtl8290b_apcIbiasInitCode_set
+s	rtl8290b_rxlosSampleSel_set
+s	rtl8290b_fsuSettleCount_get
+s	rtl8290b_rxlosDebounceSel_set
+s	ldd_ploamState_handler_init
+s	laser_drv_ddmi_tx_dis_intrHandle
+s	laser_drv_functionCtrl
+s	rtl8290b_txsdTh_set
+s	getReg
+s	rtl8290b_rxlosAssertSel_set
+s	rtl8290b_ready_check
+s	rtl8290b_rxPower_get
+s	rtl8290b_txDisPinEn_get
+s	rtl8290b_rxlosBufAutozero_get
+s	rtl8290b_rxlosChopperFreq_get
+s	ddmi_vcc
+s	rtl8290b_fsuApcLoopGain_get
+s	ddmi_diagnostic_monitor_vcc
+s	rtl8290b_rxlosPinEn_get
+s	rtl8290b_txsdOnRstCount_set
+s	rtl8290b_rxSleepPdLa_set
+s	rtl8290b_txCross_get
+s	rtl8290_irom_loader
+s	rtl8290b_rxSleepPdRssi_set
+s	rtl8290b_apcErTrim_set
+s	drv_getAsicRegBit
+s	kick_ddmi
+s	rtl8290_txEnableFlow_set
+s	rssi_err_intrRelease
+s	rtl8290b_apcCmpd_set
+s	rtl8290b_txInPolSwap_get
+s	rtl8290b_rxlosPolarity_set
+s	rtl8290b_txBiasDac_set
+s	rtl8290b_txCrossEn_set
+s	rtl8290b_apcLpfBw_get
+s	rtl8290b_txsdFaultTimer_get
+s	rtl8290b_apcLdo_set
+s	rtl8290b_rxlosLaMagComp_get
+s	rtl8290b_fsuApcRampb_get
+s	rtl8290b_apcCrossEn_get
+s	rtl8290b_rx_init
+s	rtl8290_powerOnStatus_get
+s	rtl8290b_rxlosChopperFreq_set
+s	rtl8290b_rxDisOffcan_get
+s	ddmi_reg_move
+s	rtl8290_tx_power_get
+s	apollo_init
+s	rtl8290_offK_avg
+s	ddmi_diagnostic_monitor_tx_bias
+s	rtl8290b_rxSleepPin_get
+s	rtl8290b_ddmiTxpwrLatchSel_set
+s	rtl8290b_rxSleepPdVcm_set
+s	rtl8290_driver_version_get
+s	rtl8290b_init4
+s	rtl8290b_txInterface_set
+s	rtl8290_apcEnableFlow_set
+s	rtl8290_rssiVoltage_get
+s	ddmi_a2_init
+s	rtl8290b_apcLaserOnDelay_get
+s	rtl8290b_apcApcLoopGain_get
+s	rtl8290b_rxlosClkMode_get
+s	rtl8290b_txCrossAdj_get
+s	rtl8290_apdLut_set
+s	rtl8290b_txdisCtrl_get
+s	rtl8290b_booster_set
+s	rtl8290b_rxSleepPdVcm_get
+s	rtl8290b_rxDisOffcan_set
+s	rtl8290b_txdisCtrl_set
+s	ldd_ploamState_handler
+s	rtl8290b_apcImod_biasInitCode_set
+s	rtl8290b_setReg
+s	update_ddmi_temperature
+s	rtl8290b_apcApcTimer_set
+s	laser_drv_intrHandle
+s	rtl8290b_rxlosInputSel_set
+s	ddmi_tx_bias
+s	europa_load_config_file
+s	rtl8290b_txModDac_get
+s	rtl8290b_fsuRstCount_get
+s	rtl8290b_rxSleepPdBooster_set
+s	rtl8290b_txLdo_get
+s	rtl8290_offK_set
+s	rtl8290b_txsdMode_get
+s	compare_imod_threshold
+s	rtl8290b_rxlosSquelch_get
+s	rtl8290b_fsuErcRampm_set
+s	rtl8290b_temperature_get
+s	rtl8290b_getRegBit
+s	europa_ddmi_polling_thread
+s	rtl8290b_fsuApcRampb_set
+s	rtl8290b_apcModMax_get
+s	ddmi_tx_power
+s	rssi_err_intrHandle
+s	rtl8290b_txsdTiaGain_set
+s	rtl8290b_laserLut_set
+s	rtl8290_integration_mode_set
+s	rtl8290b_tx_bias_set
+s	update_ddmi
+s	rtl8290b_rxSleepForceLos_set
+s	rtl8290b_rssiVoltage_get
+s	rtl8290b_apcModMaxEn_get
+s	rtl8290b_rxLdo_set
+s	rtl8290b_rxlosBufAutozero_set
+s	rtl8290b_rxlosDebounceSel_get
+s	get_internal
+s	rtl8290b_txDcdCalLutSel_get
+s	rtl8290b_rxlosChopperEn_get
+s	rtl8290b_apcLaserOnDelay_set
+s	rtl8290b_fsuMode_set
+s	rtl8290_rssiV0_get
+s	rtl8290b_parameter_set
+s	rtl8290b_rxlosDebounceOpt_get
+s	parameter_init
+s	rtl8290b_apcBiasMinEn_get
+s	rtl8290b_tx_init
+s	rtl8290b_apcLpfBw_set
+s	rtl8290b_txsdOnRstCount_get
+s	rtl8290b_apcBiasMaxEn_set
+s	rtl8290b_powerOnStatus_get
+s	ddmi_intr_handle
+s	rtl8290b_txsdOffRstCount_get
+s	ldd_ploamState_handler_exit
+s	rtl8290b_txPower2_get
+s	rtl8290b_temperature2_get
+s	rtl8290b_apcPwrLvlMaxEr_get
+s	ddmi_diagnostic_monitor_temperature
+s	rtl8290b_fsuDoneFlag_check
+s	rtl8290b_rxlosTestMode_set
+s	rtl8290b_apcBiasMax_set
+s	ddmi_a0_init
+s	update_ddmi_tx_power
+s	rtl8290b_rxlosRangSel_set
+s	rtl8290b_txInPolSwap_set
+s	patch_code_a4_init
+s	europa_LoopMon_thread
+s	rtl8290b_txIntenalRlpn_get
+s	rtl8290b_apcCrossStr_set
+s	rtl8290b_autoPowerLevelingLth_set
+s	rtl8290_steering_mode_set
+s	rtl8290b_bosaType_get
+s	rtl8290b_fsuErcLoopGain_set
+s	rtl8290b_txCrossAdj_set
+s	rtl8290b_txOutPolSwap_get
+s	rtl8290b_vmpdCal_get
+s	rtl8290b_api_test
+s	rtl8290b_txPower_get
+s	setReg
+s	rtl8290b_txBackTerm_set
+s	rtl8290b_calibration_state_set
+s	rtl8290b_txsdFaultTimer_set
+s	rtl8290b_tx_mod_get
+s	rtl8290b_txBleedP_get
+s	rtl8290b_autoPowerLeveling_set
+s	update_ddmi_rx_power
+s	europa_module_init
+s	rtl8290b_rxlosDebounceOpt_set
+s	rtl8290_config_refresh
+s	rtl8290b_txBiasDac_get
+s	drv_setAsicRegBit
+s	rtl8290b_apcApcLoopGain_set
+s	laser_drv_faultReleaseIntrHandle
+s	busy_loop
+s	rtl8290b_apcLoopMode_get
+

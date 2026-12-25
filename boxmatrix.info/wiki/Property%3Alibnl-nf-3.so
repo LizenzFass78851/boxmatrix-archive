@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libnl-nf-3.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libnl-nf-3.so","wgTitle":"libnl-nf-3.so","wgCurRevisionId":65536,"wgRevisionId":65536,"wgArticleId":34555,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libnl-nf-3.so","wgRelevantArticleId":34555,"wgRequestId":"Y9NW0Gvg33ilBcKMlDGG1wAAAAA","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["5"],"firmw":["7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''","7.14 - '''7.51'''"],"symbol":["nfnl_connect","nfnl_ct_add","nfnl_ct_alloc","nfnl_ct_alloc_cache","nfnl_ct_build_add_request","nfnl_ct_build_delete_request","nfnl_ct_build_query_request","nfnl_ct_del","nfnl_ct_dump_request","nfnl_ct_get","nfnl_ct_get_bytes","nfnl_ct_get_dst","nfnl_ct_get_dst_port","nfnl_ct_get_family","nfnl_ct_get_icmp_code","nfnl_ct_get_icmp_id","nfnl_ct_get_icmp_type","nfnl_ct_get_id","nfnl_ct_get_mark","nfnl_ct_get_packets","nfnl_ct_get_proto","nfnl_ct_get_src","nfnl_ct_get_src_port","nfnl_ct_get_status","nfnl_ct_get_tcp_state","nfnl_ct_get_timeout","nfnl_ct_get_timestamp","nfnl_ct_get_use","nfnl_ct_get_zone","nfnl_ct_put","nfnl_ct_query","nfnl_ct_set_bytes","nfnl_ct_set_dst","nfnl_ct_set_dst_port","nfnl_ct_set_family","nfnl_ct_set_icmp_code","nfnl_ct_set_icmp_id","nfnl_ct_set_icmp_type","nfnl_ct_set_id","nfnl_ct_set_mark","nfnl_ct_set_packets","nfnl_ct_set_proto","nfnl_ct_set_src","nfnl_ct_set_src_port","nfnl_ct_set_status","nfnl_ct_set_tcp_state","nfnl_ct_set_timeout","nfnl_ct_set_timestamp","nfnl_ct_set_use","nfnl_ct_set_zone","nfnl_ct_status2str","nfnl_ct_str2status","nfnl_ct_str2tcp_state","nfnl_ct_tcp_state2str","nfnl_ct_test_bytes","nfnl_ct_test_dst_port","nfnl_ct_test_icmp_code","nfnl_ct_test_icmp_id","nfnl_ct_test_icmp_type","nfnl_ct_test_id","nfnl_ct_test_mark","nfnl_ct_test_packets","nfnl_ct_test_proto","nfnl_ct_test_src_port","nfnl_ct_test_status","nfnl_ct_test_tcp_state","nfnl_ct_test_timeout","nfnl_ct_test_timestamp","nfnl_ct_test_use","nfnl_ct_test_zone","nfnl_ct_unset_status","nfnl_exp_add","nfnl_exp_alloc","nfnl_exp_alloc_cache","nfnl_exp_build_add_request","nfnl_exp_build_delete_request","nfnl_exp_build_query_request","nfnl_exp_del","nfnl_exp_dump_request","nfnl_exp_flags2str","nfnl_exp_get","nfnl_exp_get_class","nfnl_exp_get_dst","nfnl_exp_get_dst_port","nfnl_exp_get_family","nfnl_exp_get_flags","nfnl_exp_get_fn","nfnl_exp_get_helper_name","nfnl_exp_get_icmp_code","nfnl_exp_get_icmp_id","nfnl_exp_get_icmp_type","nfnl_exp_get_id","nfnl_exp_get_l4protonum","nfnl_exp_get_nat_dir","nfnl_exp_get_src","nfnl_exp_get_src_port","nfnl_exp_get_timeout","nfnl_exp_get_zone","nfnl_exp_put","nfnl_exp_query","nfnl_exp_set_class","nfnl_exp_set_dst","nfnl_exp_set_family","nfnl_exp_set_flags","nfnl_exp_set_fn","nfnl_exp_set_helper_name","nfnl_exp_set_icmp","nfnl_exp_set_id","nfnl_exp_set_l4protonum","nfnl_exp_set_nat_dir","nfnl_exp_set_ports","nfnl_exp_set_src","nfnl_exp_set_timeout","nfnl_exp_set_zone","nfnl_exp_str2flags","nfnl_exp_test_class","nfnl_exp_test_dst","nfnl_exp_test_flags","nfnl_exp_test_fn","nfnl_exp_test_helper_name","nfnl_exp_test_icmp","nfnl_exp_test_id","nfnl_exp_test_l4protonum","nfnl_exp_test_nat_dir","nfnl_exp_test_ports","nfnl_exp_test_src","nfnl_exp_test_timeout","nfnl_exp_test_zone","nfnl_exp_unset_flags","nfnl_inet_hook2str","nfnl_log_alloc","nfnl_log_build_change_request","nfnl_log_build_create_request","nfnl_log_build_delete_request","nfnl_log_build_pf_bind","nfnl_log_build_pf_unbind","nfnl_log_change","nfnl_log_copy_mode2str","nfnl_log_create","nfnl_log_delete","nfnl_log_flags2str","nfnl_log_get","nfnl_log_get_alloc_size","nfnl_log_get_copy_mode","nfnl_log_get_copy_range","nfnl_log_get_flush_timeout","nfnl_log_get_group","nfnl_log_get_queue_threshold","nfnl_log_msg_alloc","nfnl_log_msg_get","nfnl_log_msg_get_family","nfnl_log_msg_get_gid","nfnl_log_msg_get_hook","nfnl_log_msg_get_hwaddr","nfnl_log_msg_get_hwproto","nfnl_log_msg_get_indev","nfnl_log_msg_get_mark","nfnl_log_msg_get_outdev","nfnl_log_msg_get_payload","nfnl_log_msg_get_physindev","nfnl_log_msg_get_physoutdev","nfnl_log_msg_get_prefix","nfnl_log_msg_get_seq","nfnl_log_msg_get_seq_global","nfnl_log_msg_get_timestamp","nfnl_log_msg_get_uid","nfnl_log_msg_put","nfnl_log_msg_set_family","nfnl_log_msg_set_gid","nfnl_log_msg_set_hook","nfnl_log_msg_set_hwaddr","nfnl_log_msg_set_hwproto","nfnl_log_msg_set_indev","nfnl_log_msg_set_mark","nfnl_log_msg_set_outdev","nfnl_log_msg_set_payload","nfnl_log_msg_set_physindev","nfnl_log_msg_set_physoutdev","nfnl_log_msg_set_prefix","nfnl_log_msg_set_seq","nfnl_log_msg_set_seq_global","nfnl_log_msg_set_timestamp","nfnl_log_msg_set_uid","nfnl_log_msg_test_gid","nfnl_log_msg_test_hook","nfnl_log_msg_test_hwproto","nfnl_log_msg_test_mark","nfnl_log_msg_test_seq","nfnl_log_msg_test_seq_global","nfnl_log_msg_test_uid","nfnl_log_pf_bind","nfnl_log_pf_unbind","nfnl_log_put","nfnl_log_set_alloc_size","nfnl_log_set_copy_mode","nfnl_log_set_copy_range","nfnl_log_set_flags","nfnl_log_set_flush_timeout","nfnl_log_set_group","nfnl_log_set_queue_threshold","nfnl_log_str2copy_mode","nfnl_log_str2flags","nfnl_log_test_alloc_size","nfnl_log_test_copy_mode","nfnl_log_test_copy_range","nfnl_log_test_flush_timeout","nfnl_log_test_group","nfnl_log_test_queue_threshold","nfnl_log_unset_flags","nfnl_queue_alloc","nfnl_queue_build_change_request","nfnl_queue_build_create_request","nfnl_queue_build_delete_request","nfnl_queue_build_pf_bind","nfnl_queue_build_pf_unbind","nfnl_queue_change","nfnl_queue_copy_mode2str","nfnl_queue_create","nfnl_queue_delete","nfnl_queue_get","nfnl_queue_get_copy_mode","nfnl_queue_get_copy_range","nfnl_queue_get_group","nfnl_queue_get_maxlen","nfnl_queue_msg_alloc","nfnl_queue_msg_build_verdict","nfnl_queue_msg_build_verdict_batch","nfnl_queue_msg_get","nfnl_queue_msg_get_family","nfnl_queue_msg_get_group","nfnl_queue_msg_get_hook","nfnl_queue_msg_get_hwaddr","nfnl_queue_msg_get_hwproto","nfnl_queue_msg_get_indev","nfnl_queue_msg_get_mark","nfnl_queue_msg_get_outdev","nfnl_queue_msg_get_packetid","nfnl_queue_msg_get_payload","nfnl_queue_msg_get_physindev","nfnl_queue_msg_get_physoutdev","nfnl_queue_msg_get_timestamp","nfnl_queue_msg_get_verdict","nfnl_queue_msg_put","nfnl_queue_msg_send_verdict","nfnl_queue_msg_send_verdict_batch","nfnl_queue_msg_send_verdict_payload","nfnl_queue_msg_set_family","nfnl_queue_msg_set_group","nfnl_queue_msg_set_hook","nfnl_queue_msg_set_hwaddr","nfnl_queue_msg_set_hwproto","nfnl_queue_msg_set_indev","nfnl_queue_msg_set_mark","nfnl_queue_msg_set_outdev","nfnl_queue_msg_set_packetid","nfnl_queue_msg_set_payload","nfnl_queue_msg_set_physindev","nfnl_queue_msg_set_physoutdev","nfnl_queue_msg_set_timestamp","nfnl_queue_msg_set_verdict","nfnl_queue_msg_test_family","nfnl_queue_msg_test_group","nfnl_queue_msg_test_hook","nfnl_queue_msg_test_hwaddr","nfnl_queue_msg_test_hwproto","nfnl_queue_msg_test_indev","nfnl_queue_msg_test_mark","nfnl_queue_msg_test_outdev","nfnl_queue_msg_test_packetid","nfnl_queue_msg_test_payload","nfnl_queue_msg_test_physindev","nfnl_queue_msg_test_physoutdev","nfnl_queue_msg_test_timestamp","nfnl_queue_msg_test_verdict","nfnl_queue_pf_bind","nfnl_queue_pf_unbind","nfnl_queue_put","nfnl_queue_set_copy_mode","nfnl_queue_set_copy_range","nfnl_queue_set_group","nfnl_queue_set_maxlen","nfnl_queue_socket_alloc","nfnl_queue_str2copy_mode","nfnl_queue_test_copy_mode","nfnl_queue_test_copy_range","nfnl_queue_test_group","nfnl_queue_test_maxlen","nfnl_send_simple","nfnl_str2inet_hook","nfnl_str2verdict","nfnl_verdict2str","nfnlmsg_alloc_simple","nfnlmsg_ct_group","nfnlmsg_ct_parse","nfnlmsg_exp_group","nfnlmsg_exp_parse","nfnlmsg_family","nfnlmsg_log_msg_parse","nfnlmsg_put","nfnlmsg_queue_msg_parse","nfnlmsg_res_id","nfnlmsg_subsys","nfnlmsg_subtype"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1gkucoz",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libnl-nf-3.so - Netlink-Sockets Netfilter API - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libnl-nf-3.so" href="/w/index.php?title=Special:ExportRDF/Property:libnl-nf-3.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libnl-nf-3_so rootpage-Property_libnl-nf-3_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 03:50, 27 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libnl-nf-3.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libnl-nf-3.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibnl-nf-3.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibnl-nf-3.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibnl-nf-3.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibnl-nf-3.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibnl-nf-3.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibnl-nf-3.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseoe845"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libnl-nf-3.so</b>    -   type <b><a href="/wiki/libnl-nf-3.so" class="mw-redirect" title="libnl-nf-3.so">Link</a></b>, Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libnl-nf-3.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libnl-nf-3.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libnl-nf-3.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libnl-nf-3.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libnl-nf-3.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libnl-nf-3.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /usr/lib<br>Lab+Rel: /usr/lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 71.2k - 100k, Link   -   Firmware: 7.14 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Netlink-Sockets" title="Netlink-Sockets">Netlink-Sockets</a> Netfilter <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><p><b>   </b>
+</p><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2023-01-26 07:14 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.20 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libnl-3.so" title="Property:libnl-3.so">libnl-3.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><a href="/wiki/Netlink-Sockets" title="Netlink-Sockets">Netlink-Sockets</a> Core <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libnl-route-3.so" title="Property:libnl-route-3.so">libnl-route-3.so</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><a href="/wiki/Netlink-Sockets" title="Netlink-Sockets">Netlink-Sockets</a> Routing Family <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpthread.so" title="Property:libpthread.so">libpthread.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> threading library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libnl-cli-3.so" title="Property:libnl-cli-3.so">libnl-cli-3.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><a href="/wiki/Netlink-Sockets" title="Netlink-Sockets">Netlink-Sockets</a> Command Line Interface <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">6 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2023-01-26 05:53 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (prx)
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;">7.26 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">71.2k - 75.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (main)
+</td>
+<td style="text-align:center;">7.21 - <b>7.30</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (arm)
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">71.2k - 88.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (prx)
+</td>
+<td style="text-align:center;">7.27 - <b>7.30</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">91.4k - 100k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">91.4k - 100k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">84.6k - 100k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">84.6k - 100k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">91.4k - 100k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">91.4k - 100k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;">7.26 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k - 88.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k - 88.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k - 88.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k - 88.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.6k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;">7.30 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">71.3k - 75.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">71.2k - 75.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7560" title="FRITZ!Box 7560">FRITZ!Box 7560</a></b>
+</td>
+<td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7580" title="FRITZ!Box 7580">FRITZ!Box 7580</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.29</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583" title="FRITZ!Box 7583">FRITZ!Box 7583</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.31</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583_VDSL" title="FRITZ!Box 7583 VDSL">FRITZ!Box 7583 VDSL</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k - 88.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">88.2k - 88.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_1200_AX" title="FRITZ!Repeater 1200 AX">FRITZ!Repeater 1200 AX</a></b>
+</td>
+<td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">71.3k - 75.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_3000_AX" title="FRITZ!Repeater 3000 AX">FRITZ!Repeater 3000 AX</a></b>
+</td>
+<td style="text-align:center;">7.39 - <b>7.41</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">75.4k - 75.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_6000" title="FRITZ!Repeater 6000">FRITZ!Repeater 6000</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">71.2k - 75.5k, Link
+</td></tr><tr><th scope="row" colspan="4">27 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2023-01-26 07:14 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_connect</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_add</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_alloc_cache</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_build_add_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_build_delete_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_build_query_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_del</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_dump_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_bytes</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_dst</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_dst_port</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_icmp_code</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_icmp_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_icmp_type</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_packets</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_proto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_src</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_src_port</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_status</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_tcp_state</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_use</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_get_zone</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_put</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_query</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_bytes</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_dst</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_dst_port</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_icmp_code</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_icmp_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_icmp_type</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_packets</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_proto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_src</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_src_port</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_status</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_tcp_state</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_use</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_set_zone</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_status2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_str2status</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_str2tcp_state</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_tcp_state2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_bytes</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_dst_port</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_icmp_code</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_icmp_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_icmp_type</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_packets</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_proto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_src_port</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_status</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_tcp_state</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_use</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_test_zone</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_ct_unset_status</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_add</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_alloc_cache</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_build_add_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_build_delete_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_build_query_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_del</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_dump_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_flags2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_class</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_dst</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_dst_port</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_flags</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_fn</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_helper_name</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_icmp_code</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_icmp_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_icmp_type</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_l4protonum</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_nat_dir</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_src</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_src_port</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_get_zone</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_put</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_query</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_class</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_dst</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_flags</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_fn</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_helper_name</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_icmp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_l4protonum</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_nat_dir</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_ports</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_src</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_set_zone</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_str2flags</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_class</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_dst</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_flags</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_fn</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_helper_name</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_icmp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_l4protonum</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_nat_dir</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_ports</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_src</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_test_zone</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_exp_unset_flags</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_inet_hook2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_build_change_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_build_create_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_build_delete_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_build_pf_bind</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_build_pf_unbind</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_change</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_copy_mode2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_create</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_delete</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_flags2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_get</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_get_alloc_size</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_get_copy_mode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_get_copy_range</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_get_flush_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_get_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_get_queue_threshold</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_gid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_hook</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_hwaddr</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_hwproto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_indev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_outdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_payload</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_physindev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_physoutdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_prefix</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_seq</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_seq_global</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_get_uid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_put</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_gid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_hook</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_hwaddr</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_hwproto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_indev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_outdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_payload</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_physindev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_physoutdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_prefix</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_seq</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_seq_global</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_set_uid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_test_gid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_test_hook</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_test_hwproto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_test_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_test_seq</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_test_seq_global</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_msg_test_uid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_pf_bind</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_pf_unbind</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_put</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_set_alloc_size</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_set_copy_mode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_set_copy_range</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_set_flags</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_set_flush_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_set_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_set_queue_threshold</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_str2copy_mode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_str2flags</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_test_alloc_size</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_test_copy_mode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_test_copy_range</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_test_flush_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_test_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_test_queue_threshold</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_log_unset_flags</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_build_change_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_build_create_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_build_delete_request</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_build_pf_bind</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_build_pf_unbind</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_change</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_copy_mode2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_create</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_delete</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_get</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_get_copy_mode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_get_copy_range</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_get_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_get_maxlen</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_build_verdict</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_build_verdict_batch</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_hook</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_hwaddr</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_hwproto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_indev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_outdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_packetid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_payload</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_physindev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_physoutdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_get_verdict</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_put</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_send_verdict</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_send_verdict_batch</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_send_verdict_payload</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_hook</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_hwaddr</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_hwproto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_indev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_outdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_packetid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_payload</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_physindev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_physoutdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_set_verdict</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_hook</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_hwaddr</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_hwproto</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_indev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_mark</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_outdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_packetid</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_payload</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_physindev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_physoutdev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_timestamp</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_msg_test_verdict</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_pf_bind</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_pf_unbind</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_put</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_set_copy_mode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_set_copy_range</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_set_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_set_maxlen</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_socket_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_str2copy_mode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_test_copy_mode</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_test_copy_range</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_test_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_queue_test_maxlen</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_send_simple</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_str2inet_hook</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_str2verdict</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnl_verdict2str</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_alloc_simple</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_ct_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_ct_parse</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_exp_group</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_exp_parse</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_family</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_log_msg_parse</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_put</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_queue_msg_parse</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_res_id</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_subsys</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.51</b>
+</td>
+<td><b>nfnlmsg_subtype</b>
+</td></tr><tr><th scope="row" colspan="2">303 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libnl-nf-3.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libnl-nf-3.so" title="Property:libnl-nf-3.so">Property:libnl-nf-3.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>l</h3>
+<ul><li><a href="/wiki/libnl-nf-3.so" class="mw-redirect" title="libnl-nf-3.so">libnl-nf-3.so</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libnl-nf-3.so&amp;oldid=65536">https://boxmatrix.info/w/index.php?title=Property:libnl-nf-3.so&amp;oldid=65536</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libnl-nf-3.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libnl-nf-3.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libnl-nf-3.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libnl-nf-3.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Alibnl-nf-3.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:libnl-nf-3.so" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:libnl-nf-3.so" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:libnl-nf-3.so&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:libnl-nf-3.so&amp;oldid=65536" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:libnl-nf-3.so&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:libnl-2Dnf-2D3.so" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 27 November 2019, at 14:46.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.285","walltime":"0.316","ppvisitednodes":{"value":5159,"limit":1000000},"ppgeneratednodes":{"value":8436,"limit":1000000},"postexpandincludesize":{"value":142364,"limit":4194304},"templateargumentsize":{"value":14877,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1489,"limit":5000000},"timingprofile":["100.00%  204.576      1 -total","100.00%  204.576      1 Template:SharedLibrary"," 99.37%  203.287      1 Template:Command"," 39.86%   81.553    303 Template:command_symbol","  9.81%   20.074     27 Template:command_model","  3.01%    6.159      1 Template:Navi","  2.51%    5.143      3 Template:updated","  2.32%    4.745      6 Template:dependency","  2.16%    4.420      1 Template:seo","  1.20%    2.456      1 Template:Navi-Sections"]},"cachereport":{"timestamp":"20230127044505","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1012});});</script></body></html>

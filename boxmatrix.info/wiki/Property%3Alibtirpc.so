@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libtirpc.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libtirpc.so","wgTitle":"libtirpc.so","wgCurRevisionId":71068,"wgRevisionId":71068,"wgArticleId":36594,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libtirpc.so","wgRelevantArticleId":36594,"wgRequestId":"Y9LwS@jg20UsQYI7myUOQwAAAAs","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["8"],"firmw":["7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.39'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.25","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.25","7.19 - '''7.39'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - 6.64","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - 6.64","7.19 - '''7.50'''","7.19 - '''7.50'''","6.20 - 6.64","6.20 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - 6.64","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.25","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - 6.64","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.39'''","7.19 - '''7.39'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","7.19 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''","6.20 - '''7.50'''"],"symbol":["authdes_create","authdes_pk_create","authdes_seccreate","authnone_create","authunix_create","authunix_create_default","bindresvport","bindresvport_sa","callrpc","cbc_crypt","clnt_broadcast","clnt_create","clnt_create_timed","clnt_create_vers","clnt_create_vers_timed","clnt_dg_create","clnt_pcreateerror","clnt_perrno","clnt_perror","clnt_raw_create","clnt_spcreateerror","clnt_sperrno","clnt_sperror","clnt_tli_create","clnt_tp_create","clnt_tp_create_timed","clnt_vc_create","clnt_vca_create","clntraw_create","clnttcp_create","clntudp_bufcreate","clntudp_create","clntunix_create","createnetconfigent","ecb_crypt","endnetconfig","endnetpath","endrpcent","freenetconfigent","get_myaddress","getnetconfig","getnetconfigent","getnetname","getnetpath","getpeereid","getpublicandprivatekey","getpublickey","getrpcent","getrpcport","host2netname","key_decryptsession","key_decryptsession_pk","key_encryptsession","key_encryptsession_pk","key_gendes","key_get_conv","key_secretkey_is_set","key_setnet","key_setsecret","libtirpc_set_debug","nc_perror","nc_sperror","netname2host","netname2user","pmap_getmaps","pmap_getport","pmap_rmtcall","pmap_set","pmap_unset","registerrpc","rpc_broadcast","rpc_broadcast_exp","rpc_call","rpc_control","rpc_nullproc","rpc_reg","rpcb_getaddr","rpcb_getmaps","rpcb_gettime","rpcb_rmtcall","rpcb_set","rpcb_taddr2uaddr","rpcb_uaddr2taddr","rpcb_unset","rtime","setnetconfig","setnetpath","setrpcent","svc_auth_reg","svc_create","svc_dg_create","svc_dg_enablecache","svc_exit","svc_fd_create","svc_getreq","svc_getreq_common","svc_getreq_poll","svc_getreqset","svc_raw_create","svc_reg","svc_register","svc_run","svc_sendreply","svc_tli_create","svc_tp_create","svc_unreg","svc_unregister","svc_vc_create","svc_vca_create","svcerr_auth","svcerr_decode","svcerr_noproc","svcerr_noprog","svcerr_progvers","svcerr_systemerr","svcerr_weakauth","svcfd_create","svcraw_create","svctcp_create","svcudp_bufcreate","svcudp_create","svcunix_create","svcunixfd_create","taddr2uaddr","tsd_key_delete","uaddr2taddr","user2netname","xdr_accepted_reply","xdr_array","xdr_authdes_cred","xdr_authdes_verf","xdr_authunix_parms","xdr_bool","xdr_bytes","xdr_callhdr","xdr_callmsg","xdr_char","xdr_cryptkeyarg","xdr_cryptkeyarg2","xdr_cryptkeyres","xdr_des_block","xdr_double","xdr_enum","xdr_float","xdr_free","xdr_getcredres","xdr_hyper","xdr_int","xdr_int16_t","xdr_int32_t","xdr_int64_t","xdr_int8_t","xdr_key_netstarg","xdr_key_netstres","xdr_keybuf","xdr_keystatus","xdr_long","xdr_longlong_t","xdr_netbuf","xdr_netnamestr","xdr_netobj","xdr_opaque","xdr_opaque_auth","xdr_pmap","xdr_pmaplist","xdr_pmaplist_ptr","xdr_pointer","xdr_quad_t","xdr_reference","xdr_rejected_reply","xdr_replymsg","xdr_rmtcall_args","xdr_rmtcallres","xdr_rpcb","xdr_rpcb_entry","xdr_rpcb_entry_list_ptr","xdr_rpcb_rmtcallargs","xdr_rpcb_rmtcallres","xdr_rpcb_stat","xdr_rpcb_stat_byvers","xdr_rpcblist","xdr_rpcblist_ptr","xdr_rpcbs_addrlist","xdr_rpcbs_addrlist_ptr","xdr_rpcbs_proc","xdr_rpcbs_rmtcalllist","xdr_rpcbs_rmtcalllist_ptr","xdr_short","xdr_sizeof","xdr_string","xdr_u_char","xdr_u_hyper","xdr_u_int","xdr_u_int16_t","xdr_u_int32_t","xdr_u_int64_t","xdr_u_int8_t","xdr_u_long","xdr_u_longlong_t","xdr_u_quad_t","xdr_u_short","xdr_uint16_t","xdr_uint32_t","xdr_uint64_t","xdr_uint8_t","xdr_union","xdr_unixcred","xdr_vector","xdr_void","xdr_wrapstring","xdrmem_create","xdrrec_create","xdrrec_endofrecord","xdrrec_eof","xdrrec_skiprecord","xdrstdio_create","xprt_register","xprt_unregister"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1gkucoz",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libtirpc.so - TODO - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libtirpc.so" href="/w/index.php?title=Special:ExportRDF/Property:libtirpc.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libtirpc_so rootpage-Property_libtirpc_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 21:27, 26 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libtirpc.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libtirpc.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibtirpc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibtirpc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibtirpc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibtirpc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibtirpc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibtirpc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseoacb0"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libtirpc.so</b>    -   type <b><a href="/wiki/libtirpc.so" class="mw-redirect" title="libtirpc.so">Link</a></b>, Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libtirpc.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libtirpc.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libtirpc.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libtirpc.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libtirpc.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libtirpc.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /lib<br>Lab+Rel: /lib, /usr/lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 1.2k - 287k, Link   -   Firmware: 6.20 - <b>7.50</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">TODO
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><p><b>   </b>
+</p><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2023-01-26 07:14 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpthread.so" title="Property:libpthread.so">libpthread.so</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> threading library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libslibc.so" title="Property:libslibc.so">libslibc.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>Bounds-checking C functions for use with the <a href="/w/index.php?title=GNU&amp;action=edit&amp;redlink=1" class="new" title="GNU (page does not exist)">GNU</a> C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libticc.so" title="Property:libticc.so">libticc.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwlancsi.so" title="Property:libwlancsi.so">libwlancsi.so</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.25
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:atom_swdl_utility" title="Property:atom swdl utility">atom_swdl_utility</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:busybox_(bbcmd)" title="Property:busybox (bbcmd)">busybox</a></b> (bbcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>The <a href="/w/index.php?title=BusyBox&amp;action=edit&amp;redlink=1" class="new" title="BusyBox (page does not exist)">BusyBox</a> executable itself. Contains the code for all applets.
+</td>
+<td style="text-align:center;">BusyBox
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpc_management_client" title="Property:rpc management client">rpc_management_client</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpc_management_server_(chipcmd)" title="Property:rpc management server (chipcmd)">rpc_management_server</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpcbind_(lincmd)" title="Property:rpcbind (lincmd)">rpcbind</a></b> (lincmd)
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td>A server that converts RPC program numbers into universal addresses.
+</td>
+<td style="text-align:center;">Nfs
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpcinfo" title="Property:rpcinfo">rpcinfo</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td>Report RPC information.
+</td>
+<td style="text-align:center;">Nfs
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:wland_(avmcmd)" title="Property:wland (avmcmd)">wland</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.25
+</td>
+<td><a href="/w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> configuration daemon.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:wland_ctl" title="Property:wland ctl">wland_ctl</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.25
+</td>
+<td><a href="/w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> configuration program to control <a href="/wiki/wland" title="wland">wland</a>.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">14 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2023-01-26 05:53 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">130k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">99.3k - 131k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.20 - 6.64
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">131k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">99.3k - 130k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">1.2k - 287k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">1.4k - 287k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">1.2k - 287k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">1.4k - 287k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">1.2k - 286k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">1.5k - 286k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">6.25
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">99.3k, Link
+</td></tr><tr><th scope="row" colspan="4">11 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2023-01-26 07:14 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>authdes_create</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>authdes_pk_create</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>authdes_seccreate</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>authnone_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>authunix_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>authunix_create_default</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>bindresvport</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>bindresvport_sa</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>callrpc</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>cbc_crypt</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_broadcast</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_create_timed</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_create_vers</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_create_vers_timed</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_dg_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_pcreateerror</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_perrno</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_perror</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_raw_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_spcreateerror</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_sperrno</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_sperror</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_tli_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_tp_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_tp_create_timed</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnt_vc_create</b>
+</td></tr><tr><td style="text-align:center;">6.25
+</td>
+<td><b>clnt_vca_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clntraw_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clnttcp_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clntudp_bufcreate</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clntudp_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>clntunix_create</b>
+</td></tr><tr><td style="text-align:center;">6.25
+</td>
+<td><b>createnetconfigent</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>ecb_crypt</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>endnetconfig</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>endnetpath</b>
+</td></tr><tr><td style="text-align:center;">6.20 - 6.64
+</td>
+<td><b>endrpcent</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>freenetconfigent</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>get_myaddress</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>getnetconfig</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>getnetconfigent</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>getnetname</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>getnetpath</b>
+</td></tr><tr><td style="text-align:center;">6.20 - 6.64
+</td>
+<td><b>getpeereid</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>getpublicandprivatekey</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>getpublickey</b>
+</td></tr><tr><td style="text-align:center;">6.20 - 6.64
+</td>
+<td><b>getrpcent</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>getrpcport</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>host2netname</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_decryptsession</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_decryptsession_pk</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_encryptsession</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_encryptsession_pk</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_gendes</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_get_conv</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_secretkey_is_set</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_setnet</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>key_setsecret</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>libtirpc_set_debug</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>nc_perror</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>nc_sperror</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>netname2host</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>netname2user</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>pmap_getmaps</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>pmap_getport</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>pmap_rmtcall</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>pmap_set</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>pmap_unset</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>registerrpc</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpc_broadcast</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpc_broadcast_exp</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpc_call</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpc_control</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpc_nullproc</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpc_reg</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpcb_getaddr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpcb_getmaps</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpcb_gettime</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpcb_rmtcall</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpcb_set</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpcb_taddr2uaddr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpcb_uaddr2taddr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>rpcb_unset</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>rtime</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>setnetconfig</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>setnetpath</b>
+</td></tr><tr><td style="text-align:center;">6.20 - 6.64
+</td>
+<td><b>setrpcent</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_auth_reg</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_dg_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_dg_enablecache</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_exit</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_fd_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_getreq</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_getreq_common</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_getreq_poll</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_getreqset</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_raw_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_reg</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_register</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_run</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_sendreply</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_tli_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_tp_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_unreg</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_unregister</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svc_vc_create</b>
+</td></tr><tr><td style="text-align:center;">6.25
+</td>
+<td><b>svc_vca_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcerr_auth</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcerr_decode</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcerr_noproc</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcerr_noprog</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcerr_progvers</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcerr_systemerr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcerr_weakauth</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcfd_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcraw_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svctcp_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcudp_bufcreate</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcudp_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcunix_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>svcunixfd_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>taddr2uaddr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - 6.64
+</td>
+<td><b>tsd_key_delete</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>uaddr2taddr</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>user2netname</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_accepted_reply</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_array</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xdr_authdes_cred</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>xdr_authdes_verf</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_authunix_parms</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_bool</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_bytes</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_callhdr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_callmsg</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_char</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_cryptkeyarg</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_cryptkeyarg2</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_cryptkeyres</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_des_block</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_double</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_enum</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_float</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_free</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_getcredres</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_hyper</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_int</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_int16_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_int32_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_int64_t</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_int8_t</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_key_netstarg</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_key_netstres</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_keybuf</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_keystatus</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_long</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_longlong_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_netbuf</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_netnamestr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_netobj</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_opaque</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_opaque_auth</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_pmap</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_pmaplist</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_pmaplist_ptr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_pointer</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_quad_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_reference</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rejected_reply</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_replymsg</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rmtcall_args</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rmtcallres</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcb</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcb_entry</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcb_entry_list_ptr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcb_rmtcallargs</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcb_rmtcallres</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcb_stat</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcb_stat_byvers</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcblist</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcblist_ptr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcbs_addrlist</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcbs_addrlist_ptr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcbs_proc</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcbs_rmtcalllist</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_rpcbs_rmtcalllist_ptr</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_short</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_sizeof</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_string</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_char</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_hyper</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_int</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_int16_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_int32_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_int64_t</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_u_int8_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_long</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_longlong_t</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_u_quad_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_u_short</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_uint16_t</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_uint32_t</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_uint64_t</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_uint8_t</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_union</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>xdr_unixcred</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_vector</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_void</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdr_wrapstring</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdrmem_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdrrec_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdrrec_endofrecord</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdrrec_eof</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdrrec_skiprecord</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xdrstdio_create</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xprt_register</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.50</b>
+</td>
+<td><b>xprt_unregister</b>
+</td></tr><tr><th scope="row" colspan="2">218 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libtirpc.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libtirpc.so" title="Property:libtirpc.so">Property:libtirpc.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>l</h3>
+<ul><li><a href="/wiki/libtirpc.so" class="mw-redirect" title="libtirpc.so">libtirpc.so</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libtirpc.so&amp;oldid=71068">https://boxmatrix.info/w/index.php?title=Property:libtirpc.so&amp;oldid=71068</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libtirpc.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libtirpc.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libtirpc.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libtirpc.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Alibtirpc.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:libtirpc.so" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:libtirpc.so" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:libtirpc.so&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:libtirpc.so&amp;oldid=71068" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:libtirpc.so&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:libtirpc.so" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 27 January 2020, at 10:23.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.220","walltime":"0.246","ppvisitednodes":{"value":3899,"limit":1000000},"ppgeneratednodes":{"value":7044,"limit":1000000},"postexpandincludesize":{"value":105757,"limit":4194304},"templateargumentsize":{"value":9217,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1481,"limit":5000000},"timingprofile":["100.00%  159.890      1 -total","100.00%  159.890      1 Template:SharedLibrary"," 99.21%  158.621      1 Template:Command"," 35.51%   56.779    218 Template:command_symbol","  5.84%    9.343     14 Template:dependency","  5.77%    9.233     11 Template:command_model","  3.82%    6.107      1 Template:Navi","  3.11%    4.976      3 Template:updated","  2.74%    4.378      1 Template:seo","  1.55%    2.472      1 Template:Navi-Sections"]},"cachereport":{"timestamp":"20230126212740","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1056});});</script></body></html>

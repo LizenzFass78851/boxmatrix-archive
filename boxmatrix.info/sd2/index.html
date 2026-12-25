@@ -1,0 +1,1066 @@
+#!/bin/sh
+# sd2 - (C) 2022++ Ralf Steines aka Hippie2000 - <hippie2000@webnmail.de> - PROPRIETARY!
+# Collects information for boxmatrix.info which is not present in supportdata.
+# Docs and latest version can be found at https://boxmatrix.info/wiki/Supportdata2
+
+version="09b"
+hippie="hippie2000@webnmail.de"
+dstamp=$(date +"%s") 2>/dev/null
+
+args=$@
+while [ $# -gt 0 ]; do
+    case "$1" in
+        -r) refetch="1";;
+        -i) refetch="";;
+        -s) stdout="1";;
+        -l) list="1";;
+        -n) nogzip="1";;
+        -t) shift && tftpserver="$1" || exit 1;;
+        -m) mail="1";;
+        -d) delete="1";;
+        -T) test="1";;
+        -b) benchmark="1";;
+        -B) benchmark="1";;
+        -N) netperf="1";;
+        -u) urlader="1";;
+    esac
+    shift
+done
+
+if [ "${refetch}" != "" ] ; then
+    if [ "${tftpserver}" != "" ] ; then
+        echo "Refetching sd2 from tftp server '${tftpserver}'..."
+        mv -f sd2 sd2.old 2>/dev/null
+        tftp -g -r sd2 "${tftpserver}" || exit 1
+	chmod +x sd2
+	exec ./sd2 $args -i
+    else
+        echo "Refetching sd2 from BoxMatrix server..."
+        mv -f sd2 sd2.old 2>/dev/null
+        wget -q boxmatrix.info/sd2 || exit 1
+	chmod +x sd2
+	exec ./sd2 $args -i
+    fi      
+fi
+
+product="${CONFIG_PRODUKT_NAME}"
+[ -x /bin/sed ] && product=$(echo -n "${CONFIG_PRODUKT_NAME}" | sed "s/ /_/g")
+
+subver="${CONFIG_SUBVERSION}"
+[ "${subver}" != "" ] || subver="-0"
+
+base="sd2-${version}-${product}-${HWRevision}-${HWSubRevision}-"
+base="${base}${CONFIG_VERSION_MAJOR}-${CONFIG_VERSION}${subver}-"
+base="${base}${OEM}-${ANNEX}-${Country}-${Language}-${dstamp}"
+file="${base}.txt"
+blob="${base}.bin"
+
+[ -x /bin/nice ] && nice="nice -n 19"
+[ -x /bin/sleep ] && sleep=">&2 echo '  Pause for the watchdog...' && sleep 3"
+
+if [ "${stdout}" != "" ] ; then
+    exec 2> /dev/null
+else
+    exec > "${file}"
+fi
+
+if [ "${test}" != "" ] ; then
+    echo "hippie's test space:"
+###############################
+
+#>&2 rpc ls /dev/null
+
+###############################
+    exit
+fi
+
+>&2 echo "Creating BoxMatrix Supportdata2"
+
+echo "##### BEGIN SD2 ${version} '${file}'"
+
+
+if [ -e /etc/freetz_info.cfg ] ; then
+
+    >&2 echo "Listing freetz info"
+    echo "##### SECTION freetz_info"
+    echo
+
+    cat /etc/freetz_info.cfg
+    echo
+
+fi
+
+if [ -e /etc/packages.lst ] ; then
+
+    >&2 echo "Listing freetz packages"
+    echo "##### SECTION freetz_packages"
+    echo
+
+    cat /etc/packages.lst
+    echo
+
+fi
+
+if [ -e /etc/.config ] ; then
+
+    >&2 echo "Listing freetz build config"
+    echo "##### SECTION freetz_config"
+    echo
+
+    cat /etc/.config
+    echo
+
+fi
+
+if [ -e /var/flash/freetz ] ; then
+
+    >&2 echo "Listing freetz tffs config"
+    echo "##### SECTION freetz_tffs"
+    echo
+
+    cat /var/flash/freetz | tar tvf - 2>/dev/null
+    echo
+
+fi
+
+if [ -d /var/mod ] ; then
+
+    >&2 echo "Listing freetz temp files"
+    echo "##### SECTION freetz_temp"
+    echo
+
+    ls -lRa /var/mod
+    echo
+
+fi
+
+>&2 echo "Listing local versions"
+echo "##### SECTION versions_local"
+echo
+
+echo "# version:"
+cat /proc/version
+echo
+
+echo "# uname:"
+uname -a
+echo
+
+echo "# tainted:"
+cat /proc/sys/kernel/tainted 2>/dev/null
+echo
+
+echo "# gcc:"
+grep GCC /bin/allcfgconv 2>/dev/null
+echo
+
+echo "# uptime:"
+cat /proc/uptime
+echo
+
+echo "# developers:"
+cat /proc/avalanche/developers 2>/dev/null
+echo
+
+echo "# boardinfo:"
+cat /proc/boardinfo 2>/dev/null
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote versions"
+    echo "##### SECTION versions_remote"
+    echo
+ 
+    echo "# version:"
+    rpc cat /proc/version
+    echo
+
+    echo "# uname:"
+    rpc uname -a
+    echo
+
+    echo "# tainted:"
+    rpc cat /proc/sys/kernel/tainted
+    echo
+
+    echo "# gcc:"
+    rpc grep GCC /bin/allcfgconv 2>/dev/null
+    echo
+
+    echo "# uptime:"
+    rpc cat /proc/uptime
+    echo
+
+    echo "# developers:"
+    rpc cat /proc/avalanche/developers
+    echo
+
+fi
+
+>&2 echo "Listing local cpuinfo"
+echo "##### SECTION cpuinfo_local"
+echo
+
+echo "# cpuinfo:"
+cat /proc/cpuinfo
+echo
+
+echo "# clocks:"
+cat /proc/clocks 2>/dev/null
+echo
+
+echo "# smtc:"
+cat /proc/smtc 2>/dev/null
+echo
+
+echo "# psp_version:"
+cat /proc/avalanche/psp_version 2>/dev/null
+cat /proc/avalanche/base_psp_version 2>/dev/null
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote cpuinfo"
+    echo "##### SECTION cpuinfo_remote"
+    echo
+
+    echo "# cpuinfo:"
+    rpc cat /proc/cpuinfo
+    echo
+
+    echo "# psp_version:"
+    rpc cat /proc/avalanche/base_psp_version
+    echo
+
+fi
+
+if [ "${benchmark}" != "" ] ; then
+
+    >&2 echo "Listing local benchmarks"
+    echo "##### SECTION benchmarks_local"
+    echo
+
+    if [ -e /proc/avm/benchmark/do_read_pipe -o -e /proc/avm/do_read_pipe ] ; then
+
+        >&2 echo "  MemBench benchmark..."
+
+        echo "# read_pipe:"
+        cat /proc/avm/benchmark/do_read_pipe 2>/dev/null || cat /proc/avm/do_read_pipe 2>/dev/null
+        echo
+
+        echo "# read_extreme:"
+        cat /proc/avm/benchmark/do_read_extreme 2>/dev/null || cat /proc/avm/do_read_extreme 2>/dev/null
+        echo
+
+        echo "# read_write:"
+        cat /proc/avm/benchmark/do_read_write 2>/dev/null || cat /proc/avm/do_read_write 2>/dev/null
+        echo
+
+        echo "# write:"
+        cat /proc/avm/benchmark/do_write 2>/dev/null || cat /proc/avm/do_write 2>/dev/null
+        echo
+
+        echo "# writeburst:"
+        cat /proc/avm/benchmark/do_writeburst 2>/dev/null
+        echo
+
+        eval "${sleep}"
+
+        if [ -e /proc/avm/do_dettmer_read -o -e /proc/avm/benchmark/do_dettmer_read ] ; then
+
+            echo "# dettmer_read:"
+            echo AVM_PRINTK > /dev/debug
+            cat /proc/avm/benchmark/do_dettmer_read 2>/dev/null || cat /proc/avm/do_dettmer_read 2>/dev/null
+            echo
+            echo AVMDBG_EOF 1+ >/dev/debug
+            tail /dev/debug 2>/dev/null | grep -e MHz -e MB -e msec
+            echo AVMDBG_EOF 0 >/dev/debug
+            dmesg | tail | grep -e MHz -e MB -e msec
+            echo
+
+            echo "# dettmer_write:"
+            echo AVM_PRINTK > /dev/debug
+            cat /proc/avm/benchmark/do_dettmer_write 2>/dev/null || cat /proc/avm/do_dettmer_write 2>/dev/null
+            echo
+            echo AVMDBG_EOF 1+ >/dev/debug
+            tail /dev/debug 2>/dev/null | grep -e MHz -e MB -e msec
+            echo AVMDBG_EOF 0 >/dev/debug
+            dmesg | tail | grep -e MHz -e MB -e msec
+            echo
+
+        fi
+
+    fi
+
+    if [ -e /proc/avm/benchmark/performance_index -o -e /proc/avm/performance_index ] ; then
+
+        >&2 echo "  Performance-Index benchmark..."
+
+        echo "# performance_index:"
+        cat /proc/avm/benchmark/performance_index 2>/dev/null || cat /proc/avm/performance_index 2>/dev/null
+        echo
+
+        eval "${sleep}"
+
+    fi
+
+    if [ -x /usr/bin/dhrystone -o -x ./dhrystone ] ; then
+
+        >&2 echo "  Dhrystone benchmark..."
+
+        echo "# dhrystone:"
+        dhrystone 10000000 2>/dev/null || ./dhrystone 10000000
+        echo
+
+        eval "${sleep}"
+
+    fi
+
+    if [ -x /usr/bin/rpc ] ; then
+
+        >&2 echo "Listing remote benchmarks"
+        echo "##### SECTION benchmarks_remote"
+        echo
+
+        >&2 echo "  MemBench benchmark..."
+
+        echo "# read_pipe:"
+        rpc cat /proc/avm/benchmark/do_read_pipe
+        echo
+
+        echo "# read_extreme:"
+        rpc cat /proc/avm/benchmark/do_read_extreme
+        echo
+
+        echo "# read_write:"
+        rpc cat /proc/avm/benchmark/do_read_write
+        echo
+
+        echo "# write:"
+        rpc cat /proc/avm/benchmark/do_write
+        echo
+
+        echo "# writeburst:"
+        rpc cat /proc/avm/benchmark/do_writeburst
+        echo
+
+        eval "${sleep}"
+
+        >&2 echo "  Performance-Index benchmark..."
+
+        echo "# performance_index:"
+        rpc cat /proc/avm/benchmark/performance_index
+        echo
+
+        eval "${sleep}"
+
+        >&2 echo "  Dhrystone benchmark..."
+
+        echo "# dhrystone:"
+        rpc dhrystone 10000000
+        echo
+
+        eval "${sleep}"
+
+    fi
+
+fi
+
+>&2 echo "Listing local meminfo"
+echo "##### SECTION meminfo_local"
+echo
+
+echo "# meminfo:"
+cat /proc/meminfo
+echo
+
+echo "# iomem:"
+cat /proc/iomem
+echo
+
+echo "# ioports:"
+cat /proc/ioports
+echo
+
+echo "# swaps:"
+cat /proc/swaps 2>/dev/null
+echo
+
+echo "# buddyinfo:"
+cat /proc/buddyinfo 2>/dev/null
+echo
+
+echo "# vmstat:"
+cat /proc/vmstat 2>/dev/null
+echo
+
+echo "# zoneinfo:"
+cat /proc/zoneinfo 2>/dev/null
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote meminfo"
+    echo "##### SECTION meminfo_remote"
+    echo
+
+    echo "# meminfo:"
+    rpc cat /proc/meminfo
+    echo
+
+    echo "# iomem:"
+    rpc cat /proc/iomem
+    echo
+
+    echo "# ioports:"
+    rpc cat /proc/ioports
+    echo
+
+    echo "# swaps:"
+    rpc cat /proc/swaps
+    echo
+
+    echo "# buddyinfo:"
+    rpc cat /proc/buddyinfo
+    echo
+
+    echo "# vmstat:"
+    rpc cat /proc/vmstat
+    echo
+
+    echo "# zoneinfo:"
+    rpc cat /proc/zoneinfo
+    echo
+
+fi
+
+>&2 echo "Listing local interrupts"
+
+echo "##### SECTION interrupts_local"
+echo
+
+echo "# interrupts:"
+cat /proc/interrupts
+echo
+
+echo "# softirqs:"
+cat /proc/softirqs 2>/dev/null
+echo
+
+echo "# fastinterrupts:"
+cat /proc/fastinterrupts 2>/dev/null
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote interrupts"
+
+    echo "##### SECTION interrupts_remote"
+    echo
+
+    echo "# interrupts:"
+    rpc cat /proc/interrupts
+    echo
+
+    echo "# softirqs:"
+    rpc cat /proc/softirqs
+    echo
+
+    echo "# fastinterrupts:"
+    rpc cat /proc/fastinterrupts
+    echo
+
+fi
+
+>&2 echo "Listing local gpio"
+echo "##### SECTION gpio_local"
+echo
+
+echo "# iogpio:"
+cat /proc/iogpio 2>/dev/null
+echo
+
+echo "# gpio:"
+cat /proc/gpio 2>/dev/null
+echo
+
+if [ -x /usr/bin/gpioinfo ] ; then
+
+    echo "# gpioinfo:"
+    gpioinfo
+    echo
+
+fi
+
+echo "# consoles:"
+cat /proc/consoles 2>/dev/null
+echo
+
+echo "# list:"
+cat /proc/avm/gpio/list 2>/dev/null
+echo
+
+echo "# gpio2:"
+cat /sys/kernel/debug/gpio 2>/dev/null
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote gpio"
+    echo "##### SECTION gpio_remote"
+    echo
+
+    echo "# iogpio:"
+    rpc cat /proc/iogpio
+    echo
+
+    echo "# gpio:"
+    rpc cat /proc/gpio
+    echo
+
+    echo "# consoles:"
+    rpc cat /proc/consoles
+    echo
+
+fi
+
+if [ -x /usr/bin/find ] ; then
+
+    >&2 echo "Listing local symlinks"
+    echo "##### SECTION symlinks_local"
+    echo
+
+    find /bin /sbin /usr/bin /usr/sbin -type l 2>/dev/null
+    echo
+ 
+    if [ -x /usr/bin/rpc ] ; then
+
+        >&2 echo "Listing remote symlinks"
+        echo "##### SECTION symlinks_remote"
+        echo
+
+        rpc find /bin /sbin /usr/bin /usr/sbin -type l | sort 2>/dev/null
+        echo
+ 
+    fi
+
+fi
+
+>&2 echo "Listing local busybox applets"
+echo "##### SECTION busybox_local"
+echo
+
+busybox 2>&1
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote busybox applets"
+    echo "##### SECTION busybox_remote"
+    echo
+
+    rpc busybox 2>&1
+    echo
+
+fi
+
+>&2 echo "Listing local processes"
+echo "##### SECTION processes_local"
+echo
+
+ps -l 2>/dev/null
+if [ $? -ne 0 ] ; then
+    ps -w 2>/dev/null
+fi
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote processes"
+    echo "##### SECTION processes_remote"
+    echo
+
+    rpc ps -l
+    echo
+
+fi
+
+>&2 echo "Listing local sockets"
+echo "##### SECTION sockets_local"
+echo
+
+netstat -xlpen 2>/dev/null
+if [ $? -ne 0 ] ; then
+    netstat -xlen 2>/dev/null
+fi
+echo
+
+netstat -xpen 2>/dev/null
+if [ $? -ne 0 ] ; then
+    netstat -xen 2>/dev/null
+fi
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote sockets"
+    echo "##### SECTION sockets_remote"
+    echo
+
+    rpc netstat -xlpen
+    echo
+
+    rpc netstat -xpen
+    echo
+
+fi
+
+if [ -x /bin/aicmd ] ; then
+
+    >&2 echo "Listing local genetlink sockets"
+    echo "##### SECTION genetlink_local"
+    echo
+
+    for daemon in ctlmgr dsld multid l2tpv3d; do
+
+        aicmd $daemon ewnwlinux show genetlink 2>/dev/null
+
+    done
+    echo
+
+fi
+
+>&2 echo "Listing local netlink sockets"
+echo "##### SECTION netlink_local"
+echo
+
+cat /proc/net/netlink
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote netlink sockets"
+    echo "##### SECTION netlink_remote"
+    echo
+
+    rpc cat /proc/net/netlink
+    echo
+
+fi
+
+if [ -x /bin/aicmd ] ; then
+
+    >&2 echo "Listing local avmipcd datastore"
+    echo "##### SECTION avmipcd_local"
+    echo
+
+    echo "# aicmd:"
+    aicmd avmipcd datastore show full 2>/dev/null
+    aicmd avmipcd show data_store full 2>/dev/null
+    echo
+
+    if [ -x /bin/avmipcshow ] ; then
+
+        echo "# avmipcshow:"
+        avmipcshow -O raw 2>/dev/null
+        echo
+
+    fi
+
+    if [ -x /usr/bin/rpc ] ; then
+
+        >&2 echo "Listing remote avmipcd datastore"
+        echo "##### SECTION avmipcd_remote"
+        echo
+
+        echo "# aicmd:"
+	rpc aicmd avmipcd datastore show full 2>/dev/null
+        rpc aicmd avmipcd show data_store full 2>/dev/null
+        echo
+
+        echo "# avmipcshow:"
+        rpc avmipcshow -O raw 2>/dev/null
+        echo
+
+    fi
+fi
+
+>&2 echo "Listing local filesystems"
+echo "##### SECTION filesystems_local"
+echo
+
+echo "filesystems:"
+cat /proc/filesystems
+echo
+
+echo "mounts:"
+cat /proc/mounts
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote filesystems"
+    echo "##### SECTION filesystems_remote"
+    echo
+
+    echo "filesystems:"
+    rpc cat /proc/filesystems
+    echo
+
+    echo "mounts:"
+    rpc cat /proc/mounts
+    echo
+
+fi
+
+>&2 echo "Listing local partitions"
+
+echo "##### SECTION partitions_local"
+echo
+
+echo "# mtd:"
+cat /proc/mtd 2>/dev/null && echo
+
+echo "# partitions:"
+cat /proc/partitions
+echo
+
+echo "# tffs:"
+cat /proc/tffs
+echo
+
+echo "# urlader:"
+grep -e mtd -e flashsize -e memsize /proc/sys/urlader/environment 2>/dev/null
+grep -e mtd -e flashsize -e memsize /proc/avalanche/env 2>/dev/null
+echo
+
+echo "# avm_partitions:"
+cat /proc/avm_partitions 2>/dev/null
+echo
+
+echo "# mtd_bbt:"
+cat /proc/avm/mtd_bbt 2>/dev/null
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote partitions"
+
+    echo "##### SECTION partitions_remote"
+    echo
+
+    echo "# mtd:"
+    rpc cat /proc/mtd
+    echo
+
+    echo "# partitions:"
+    rpc cat /proc/partitions
+    echo
+
+    echo "# tffs:"
+    rpc cat /proc/tffs
+    echo
+
+    echo "# urlader:"
+    rpc grep -e mtd -e flashsize -e memsize /proc/sys/urlader/environment 
+    echo
+
+    echo "# avm_partitions:"
+    rpc cat /proc/avm_partitions
+    echo
+
+fi
+
+if [ -x /usr/sbin/ubinfo ] ; then
+
+    >&2 echo "Listing local UBI info"
+
+    echo "##### SECTION ubinfo_local"
+    echo
+
+    ubinfo --all
+    echo
+
+fi
+
+>&2 echo "Listing local devices"
+
+echo "##### SECTION devices_local"
+echo
+
+echo "# devices:"
+cat /proc/devices
+echo
+
+echo "misc:"
+cat /proc/misc
+echo
+
+ls -lRa /dev
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote devices"
+
+    echo "##### SECTION devices_remote"
+    echo
+
+    echo "# devices:"
+    rpc cat /proc/devices
+    echo
+
+    echo "misc:"
+    rpc cat /proc/misc
+    echo
+
+    rpc ls -lRa /dev
+    echo
+
+fi
+
+>&2 echo "Listing local procfs"
+
+echo "##### SECTION procfs_local"
+echo
+
+echo "/proc:"
+ls -la /proc | grep -v '^d'
+
+echo
+${nice} ls -lRa /proc/1 2>/dev/null
+
+for obj in /proc/*
+do
+
+    [ -d "$obj" ] || continue
+
+    dir=$(basename "$obj")
+    [ "$dir" -eq "$dir" ] 2> /dev/null
+    [ $? -ne 0 ] || continue 
+
+    echo
+    ${nice} ls -lRa "$obj"
+
+done
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote procfs"
+
+    echo "##### SECTION procfs_remote"
+    echo
+
+    echo "/proc:"
+    rpc ls -la /proc | grep -v '^d'
+    echo
+    rpc ls -la /proc | grep '^d'
+    echo
+
+    rpc ${nice} ls -lRa /proc/1 2>/dev/null
+    echo
+
+    dirs="P-UNIT avalanche avm bus capi cppi cpu docint driver fs irq sys sysvipc tty"
+    for dir in ${dirs} ; do
+
+        rpc ${nice} ls -lRa "/proc/${dir}"
+    	echo
+
+    done
+
+fi
+
+if [ -e /sys ] ; then
+
+    >&2 echo "Listing local sysfs"
+
+    echo "##### SECTION sysfs_local"
+    echo
+
+    ${nice} ls -lRa /sys
+    echo
+
+fi
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote sysfs"
+
+    echo "##### SECTION sysfs_remote"
+    echo
+
+    rpc ${nice} ls -lRa /sys
+    echo
+
+fi
+
+>&2 echo "Listing local tempfiles"
+
+echo "##### SECTION tempfiles_local"
+echo
+
+${nice} ls -lRa /var
+echo
+
+if [ -x /usr/bin/rpc ] ; then
+
+    >&2 echo "Listing remote tempfiles"
+
+    echo "##### SECTION tempfiles_remote"
+    echo
+
+    rpc ${nice} ls -lRa /var
+    echo
+
+fi
+
+if [ "${urlader}" != "" -a -x /bin/sed -a -x /bin/dd ] ; then
+
+    dev=$(grep -e bootloader -e '"urlader"' /proc/mtd | sed 's/:.*//' | sed 's/^mtd//')
+    if [ "${dev}" != "" -a -e "/dev/mtdblock${dev}" ] ; then
+
+        >&2 echo "Dumping local urlader"
+
+        echo "##### SECTION urlader_local"
+        echo
+
+        echo "# urlader"
+        blob1="${blob}"
+        dd if="/dev/mtdblock${dev}" of="${blob1}" bs=256 2>/dev/null
+        echo
+ 
+        ls -l "${blob1}"
+        echo
+
+    fi
+
+    if [ -x /usr/bin/rpc ] ; then
+
+        dev=$(rpc grep -e bootloader -e '"urlader"' /proc/mtd | sed 's/:.*//' | sed 's/^mtd//')
+        if [ "${dev}" != "" -a $(rpc ls "/dev/mtdblock${dev}")  != "" ] ; then
+
+            >&2 echo "Dumping remote urlader"
+
+            echo "##### SECTION urlader_remote"
+            echo
+
+            echo "# urlader"
+            blob2="${blob}2"
+            rpc dd if="/dev/mtdblock${dev}" bs=256 >"${blob2}" 2>/dev/null
+            echo
+ 
+            ls -l "${blob2}"
+            echo
+
+        fi
+
+    fi
+
+fi
+
+echo "##### END SD2"
+
+if [ "${stdout}" != "" ] ; then
+    exit 0
+fi
+
+>&2 echo "Created '${file}'"
+
+if [ "${list}" != "" ] ; then
+
+    >&2  echo "Listing created file..."
+
+    if [ -x /usr/bin/less ] ; then
+        1>&2 less "${file}"
+    else
+        1>&2 more "${file}"
+    fi
+
+fi
+
+if [ "${nogzip}" = "" -a -x /bin/gzip ] ; then
+
+    >&2  echo "Compressing files with gzip..."
+
+    gzip "${file}"
+    if [ $? -eq 0 ] ; then
+        >&2 echo "  Gzipped ${file}" 
+        file="${file}.gz"
+    else
+        >&2 echo "  *** FAILED to gzip ${file} ***" 
+    fi
+
+    if [ "${blob1}" != "" ] ; then
+
+        gzip "${blob1}"
+        if [ $? -eq 0 ] ; then
+            >&2 echo "  Gzipped ${blob1}" 
+            blob1="${blob1}.gz"
+        else
+            >&2 echo "  *** FAILED to gzip ${blob1} ***" 
+        fi
+
+    fi
+
+    if [ "${blob2}" != "" ] ; then
+
+        gzip "${blob2}"
+        if [ $? -eq 0 ] ; then
+            >&2 echo "  Gzipped ${blob2}" 
+            blob2="${blob2}.gz"
+        else
+            >&2 echo "  *** FAILED to gzip ${blob2} ***" 
+        fi
+
+    fi
+
+fi
+
+if [ "${tftpserver}" != "" ] ; then
+
+    >&2  echo "Sending files to tftp server '${tftpserver}'..."
+
+    for item in "${file}" "${blob1}" "${blob2}"; do
+	[ "${item}" = "" ] && continue
+
+        tftp -p -l "${item}" -r "${item}" "${tftpserver}"
+
+        if [ $? -eq 0 ] ; then
+            >&2 echo "  Uploaded ${item}" 
+        else
+            >&2 echo "  *** FAILED to tftp ${item} ***" 
+        fi
+ 
+    done
+
+fi
+
+if [ "${mail}" != "" ] ; then
+
+    >&2  echo "Mailing files to hippie2000..."
+
+    for item in "${file}" "${blob1}" "${blob2}"; do
+	[ "${item}" = "" ] && continue
+
+        mailer -t "${hippie}" -s "${item}" -d "${item}"
+
+        if [ $? -eq 0 ] ; then
+            >&2 echo "  Mailed ${item}" 
+        else
+            >&2 echo "  *** FAILED to mail ${item} ***" 
+        fi
+
+    done
+
+fi
+
+if [ "${delete}" != "" ] ; then
+
+    >&2  echo "Deleting created files..."
+
+    rm -f "${file}" "${blob1}" "${blob2}"
+
+fi
+

@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>CGI-Environment - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"CGI-Environment","wgTitle":"CGI-Environment","wgCurRevisionId":127027,"wgRevisionId":127027,"wgArticleId":27163,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","Missing-Supportdata","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"CGI-Environment","wgRelevantArticleId":27163,"wgRequestId":"aOhN6F7ShQQlzCEF5r24RQAAAAI","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0fhodtb",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="CGI-Environment" href="../../w/index.php?title=Special:ExportRDF/CGI-Environment&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-CGI-Environment rootpage-CGI-Environment skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">CGI-Environment</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Environment" title="Environment">Environment</a> &gt;&gt; CGI-Environment</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q897f2bee7016/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qab06f6e8f506/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q4092d9d1ad02/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q115f5c4c759d/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qb136d44cc198/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__qd26ccaa570e4/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><b><a href="../../wiki/Environment" title="Environment">Environment</a></b>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Bootloader-Environment" title="Bootloader-Environment">Bootloader-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Bootloader-Brandings" title="Bootloader-Brandings">Brandings</a>
+</td>
+<td align="left"><a href="../../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Environment" title="Linux-Environment">Linux-Env</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Environment" title="AVM-Environment">AVM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Config-Environment" title="Config-Environment">Config-Env</a>
+</td>
+<td align="left"><a class="mw-selflink selflink">CGI-Env</a>
+</td>
+<td align="left"><a href="../../wiki/WebCM-Environment" title="WebCM-Environment">WebCM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Cfg</a>
+</td>
+<td align="right"><a href="../../wiki/Environment-Research" title="Environment-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>The <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> specification <b><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../html/rfc3875/index.html" target="_blank">RFC-3875</a></span></b> defines a set of variables to be passed by a webserver to a CGI program it runs. It contains information about the <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> or <a href="../../wiki/HTTPS" title="HTTPS">HTTPS</a> request triggering the CGI. In <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> the webserver is built into <code><a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a></code>, older models used <code><a href="../../wiki/websrv" title="websrv">websrv</a></code>. Both pass the variables from the CGI specification to the CGI they run. Famous CGI programs in <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> are <code><a href="../../wiki/webcm" class="mw-redirect" title="webcm">webcm</a></code> doing the <a href="../../wiki/Webinterface" title="Webinterface">Webinterface</a> and <code><a href="../../wiki/firmwarecfg" class="mw-redirect" title="firmwarecfg">firmwarecfg</a></code> doing file up- and downloads. If you create <code><a href="../../wiki/supportdata" class="mw-redirect" title="supportdata">supportdata</a></code> from the <a href="../../wiki/Webinterface" title="Webinterface">Webinterface</a> the request is handled by <code><a href="../../wiki/firmwarecfg" class="mw-redirect" title="firmwarecfg">firmwarecfg</a></code> calling the <code><a href="../../wiki/supportdata" class="mw-redirect" title="supportdata">supportdata</a></code> script, which lists the entire environment of this request, including the <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> part.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="CGI-Environment">CGI-Environment</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=CGI-Environment&amp;action=edit&amp;section=1" title="Edit section: CGI-Environment">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Daily updated index of all <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> environment variables found scanning <b><a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a></b>. Last update: 2025-05-26 05:39 GMT.<br>
+The label <code>(cgienv)</code> in the <code>Variable</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective variable. Click the column header to sort by this number.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Variable
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><b><a href="../../wiki/Property:CLIENTCONNECTION" title="Property:CLIENTCONNECTION">CLIENTCONNECTION</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td><a href="../../wiki/IP" class="mw-redirect" title="IP">IP</a> address and port of the client requesting this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a>. <a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a> specific.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/Property:CONTENT_LENGTH" title="Property:CONTENT LENGTH">CONTENT_LENGTH</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The length of the body responded by the <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a>.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:CONTENT_TYPE_(cgienv)" title="Property:CONTENT TYPE (cgienv)">CONTENT_TYPE</a></b> (cgienv)
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The <a href="../../wiki/MIME" class="mw-redirect" title="MIME">MIME</a> type of the body responded by the <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a>.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:GATEWAY_INTERFACE" title="Property:GATEWAY INTERFACE">GATEWAY_INTERFACE</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The version of the <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> specification used, always 'CGI/1.1' in <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:HOME_(cgienv)" title="Property:HOME (cgienv)">HOME</a></b> (cgienv)
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">4.57 - <b>7.81</b>
+</td>
+<td>The home directory of the <a href="../../w/index.php?title=Shell&amp;action=edit&amp;redlink=1" class="new" title="Shell (page does not exist)">Shell</a> which launched the webserver.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:HTTPS_(cgienv)" title="Property:HTTPS (cgienv)">HTTPS</a></b> (cgienv)
+</td>
+<td style="text-align:center;">118
+</td>
+<td style="text-align:center;">4.52 - <b>8.00</b>
+</td>
+<td>on= The client requested this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> via <a href="../../wiki/HTTPS" title="HTTPS">HTTPS</a>. <a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a> specific.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/Property:HTTP_ACCEPT" title="Property:HTTP ACCEPT">HTTP_ACCEPT</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The <a href="../../wiki/MIME" class="mw-redirect" title="MIME">MIME</a> types the requesting client accepts as a response format.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:HTTP_ACCEPT_ENCODING" title="Property:HTTP ACCEPT ENCODING">HTTP_ACCEPT_ENCODING</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>A colon separated list of compression formats the client accepts as a respose.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:HTTP_ACCEPT_LANGUAGE" title="Property:HTTP ACCEPT LANGUAGE">HTTP_ACCEPT_LANGUAGE</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>A list of languages the client accepts as a response, and their priority.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:HTTP_COOKIE" title="Property:HTTP COOKIE">HTTP_COOKIE</a></b>
+</td>
+<td style="text-align:center;">55
+</td>
+<td style="text-align:center;">4.15 - <b>7.39</b>
+</td>
+<td>A semicolon separated list of variable=value <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> <a href="../../w/index.php?title=Cookie&amp;action=edit&amp;redlink=1" class="new" title="Cookie (page does not exist)">Cookie</a> assignments.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:HTTP_HOST" title="Property:HTTP HOST">HTTP_HOST</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The hostname used by the client to access this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a>. May be an <a href="../../wiki/IP" class="mw-redirect" title="IP">IP</a>, fritz.box or a dyndns host.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:HTTP_REFERER" title="Property:HTTP REFERER">HTTP_REFERER</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The <a href="../../wiki/URL" title="URL">URL</a> of the referring page from which the client requested this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a>.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:HTTP_USER_AGENT" title="Property:HTTP USER AGENT">HTTP_USER_AGENT</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The name of the user agent used to perform this request. Browser specific.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:PATH_(cgienv)" title="Property:PATH (cgienv)">PATH</a></b> (cgienv)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>The path to search for commands of the <a href="../../w/index.php?title=Shell&amp;action=edit&amp;redlink=1" class="new" title="Shell (page does not exist)">Shell</a> which launched the webserver.
+</td>
+<td style="text-align:center;">[[Special:Types/|]]
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:PATH_INFO_(cgienv)" title="Property:PATH INFO (cgienv)">PATH_INFO</a></b> (cgienv)
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The local path of the executable handling this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> request.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:PATH_TRANSLATED" title="Property:PATH TRANSLATED">PATH_TRANSLATED</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The filesystem path  of the executable handling this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> request.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:PROTO_(cgienv)" title="Property:PROTO (cgienv)">PROTO</a></b> (cgienv)
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.27 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:PWD_(cgienv)" title="Property:PWD (cgienv)">PWD</a></b> (cgienv)
+</td>
+<td style="text-align:center;">153
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The current working directory of the <a href="../../w/index.php?title=Shell&amp;action=edit&amp;redlink=1" class="new" title="Shell (page does not exist)">Shell</a> which launched the webserver.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/Property:REMOTE_ADDR_(cgienv)" title="Property:REMOTE ADDR (cgienv)">REMOTE_ADDR</a></b> (cgienv)
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The <a href="../../wiki/IP" class="mw-redirect" title="IP">IP</a> address of the client requesting this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a>. May be local or public, v4 or v6.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:REMOTE_PORT_(cgienv)" title="Property:REMOTE PORT (cgienv)">REMOTE_PORT</a></b> (cgienv)
+</td>
+<td style="text-align:center;">78
+</td>
+<td style="text-align:center;">6.24 - <b>8.00</b>
+</td>
+<td>The (random) remote port the client used for requesting this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a>.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:REQUEST_METHOD_(cgienv)" title="Property:REQUEST METHOD (cgienv)">REQUEST_METHOD</a></b> (cgienv)
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> request method (GET, POST, PUT, ...) used for this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> request.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:RUNLEVEL_(cgienv)" title="Property:RUNLEVEL (cgienv)">RUNLEVEL</a></b> (cgienv)
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.21</b>
+</td>
+<td>The system runlevel while the webserver was launched.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:SCRIPT_NAME_(cgienv)" title="Property:SCRIPT NAME (cgienv)">SCRIPT_NAME</a></b> (cgienv)
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The local path of the executable handling this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> request.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:SERVER_ADDR" title="Property:SERVER ADDR">SERVER_ADDR</a></b>
+</td>
+<td style="text-align:center;">98
+</td>
+<td style="text-align:center;">5.50 - <b>8.00</b>
+</td>
+<td>The <a href="../../wiki/IP" class="mw-redirect" title="IP">IP</a> address of the server handling this request. May be local or public, v4 or v6.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:SERVER_PORT" title="Property:SERVER PORT">SERVER_PORT</a></b>
+</td>
+<td style="text-align:center;">78
+</td>
+<td style="text-align:center;">6.24 - <b>8.00</b>
+</td>
+<td>The server port used to request this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a>. Typically 80 for <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> or 443 for <a href="../../wiki/HTTPS" title="HTTPS">HTTPS</a>.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:SERVER_PROTOCOL" title="Property:SERVER PROTOCOL">SERVER_PROTOCOL</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> version used for this request. Depends on the client request.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:SERVER_SOFTWARE" title="Property:SERVER SOFTWARE">SERVER_SOFTWARE</a></b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td>The name of the server software handling this request. Always 'AVM websrv' in <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">CGI
+</td></tr><tr><td><b><a href="../../wiki/Property:SHELL_(cgienv)" title="Property:SHELL (cgienv)">SHELL</a></b> (cgienv)
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">4.57 - <b>7.81</b>
+</td>
+<td>The absolute path of the <a href="../../w/index.php?title=Shell&amp;action=edit&amp;redlink=1" class="new" title="Shell (page does not exist)">Shell</a> which launched the webserver.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:SHLVL_(cgienv)" title="Property:SHLVL (cgienv)">SHLVL</a></b> (cgienv)
+</td>
+<td style="text-align:center;">78
+</td>
+<td style="text-align:center;">6.25 - <b>8.00</b>
+</td>
+<td>The number of shell levels running above the <a href="../../w/index.php?title=Shell&amp;action=edit&amp;redlink=1" class="new" title="Shell (page does not exist)">Shell</a> which launched the webserver.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:TCPCONCURRENCY_(cgienv)" title="Property:TCPCONCURRENCY (cgienv)">TCPCONCURRENCY</a></b> (cgienv)
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.27 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:TCPLOCALADDR" title="Property:TCPLOCALADDR">TCPLOCALADDR</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.27 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:TCPREMOTEADDR" title="Property:TCPREMOTEADDR">TCPREMOTEADDR</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.27 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:TERM_(cgienv)" title="Property:TERM (cgienv)">TERM</a></b> (cgienv)
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">4.57 - <b>7.81</b>
+</td>
+<td>The terminal emulation used by the <a href="../../w/index.php?title=Shell&amp;action=edit&amp;redlink=1" class="new" title="Shell (page does not exist)">Shell</a> which launched the webserver.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:USER_(cgienv)" title="Property:USER (cgienv)">USER</a></b> (cgienv)
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">4.57 - <b>7.81</b>
+</td>
+<td>The user who owns the <a href="../../w/index.php?title=Shell&amp;action=edit&amp;redlink=1" class="new" title="Shell (page does not exist)">Shell</a> which launched the webserver.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">Shell
+</td></tr><tr><td><b><a href="../../wiki/Property:WAN_ACCESS" title="Property:WAN ACCESS">WAN_ACCESS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.01 - <b>7.61</b>
+</td>
+<td>1= The client requested this <a href="../../wiki/CGI" class="mw-redirect" title="CGI">CGI</a> from the internet (remote <a href="../../wiki/HTTPS" title="HTTPS">HTTPS</a>). <a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a> specific.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td><b><a href="../../wiki/Property:WEBDIR_PATH" title="Property:WEBDIR PATH">WEBDIR_PATH</a></b>
+</td>
+<td style="text-align:center;">106
+</td>
+<td style="text-align:center;">4.86 - <b>8.00</b>
+</td>
+<td>The filesystem path of the <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> document root of the <a href="../../wiki/Webinterface" title="Webinterface">Webinterface</a>. <a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a> specific.
+</td>
+<td style="text-align:center;"><a href="../../wiki/Special:Types/Text" title="Special:Types/Text">Text</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="6">36 CGI variables
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="Missing_Supportdata">Missing Supportdata</span></h2> </span>  
+<p>The data in this article is incomplete due to missing <b><a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a></b> for the models listed below.<br> 
+If you own any of these models and would like to help then please <a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Model
+</th>
+<th>Method
+</th>
+<th>Info
+</th></tr><tr><td><b><a href="../../wiki/Eumex_300_IP" title="Eumex 300 IP">Eumex 300 IP</a></b>
+</td>
+<td style="text-align:center;">telnet
+</td>
+<td>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_5010" title="FRITZ!Box Fon 5010">FRITZ!Box Fon 5010</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_5012" title="FRITZ!Box Fon 5012">FRITZ!Box Fon 5012</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_ata" title="FRITZ!Box Fon ata">FRITZ!Box Fon ata</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_ata_1020" title="FRITZ!Box Fon ata 1020">FRITZ!Box Fon ata 1020</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7113_INT" title="FRITZ!Box Fon WLAN 7113 INT">FRITZ!Box Fon WLAN 7113 INT</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270_IT" title="FRITZ!Box WLAN 3270 IT">FRITZ!Box WLAN 3270 IT</a></b>
+</td>
+<td style="text-align:center;">lua
+</td>
+<td><a rel="nofollow" class="external free" href="../../support.lua">http://fritz.box/support.lua</a>
+</td></tr><tr><td><b><a href="../../wiki/Speedport_W_501V" title="Speedport W 501V">Speedport W 501V</a></b>
+</td>
+<td style="text-align:center;">telnet
+</td>
+<td>
+</td></tr><tr><td><b><a href="../../wiki/Speedport_W_722V" title="Speedport W 722V">Speedport W 722V</a></b>
+</td>
+<td style="text-align:center;">console
+</td>
+<td>
+</td></tr><tr><th scope="row" colspan="3">9 models without supportdata probes
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__qa7b46450eb14.php">https://boxmatrix.info/w/index.php?title=CGI-Environment&amp;oldid=127027</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:Missing-Supportdata&amp;action=edit&amp;redlink=1" class="new" title="Category:Missing-Supportdata (page does not exist)">Missing-Supportdata</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:CGI-2DEnvironment" title="Special:Browse/:CGI-2DEnvironment">CGI-Environment</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/CGI-Environment" title="Special:ExportRDF/CGI-Environment">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:CGI-Variables" title="Property:CGI-Variables">CGI-Variables</a></td><td class="smwprops">36  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:CGI-2DVariables/36" title="Special:SearchByProperty/:CGI-2DVariables/36">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../w/index.php?title=Property:Standards&amp;action=edit&amp;redlink=1" class="new" title="Property:Standards (page does not exist)">Standards</a></td><td class="smwprops">RFC-3875  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Standards/RFC-2D3875" title="Special:SearchByProperty/:Standards/RFC-2D3875">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/CGI-Environment" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:CGI-Environment&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=CGI-Environment&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=CGI-Environment&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=CGI-Environment" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/CGI-Environment" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/CGI-Environment" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=CGI-Environment&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=CGI-Environment&amp;oldid=127027" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=CGI-Environment&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:CGI-2DEnvironment" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 10 October 2025, at 02:06.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.006},"limitreport":{"cputime":"0.423","walltime":"0.488","ppvisitednodes":{"value":9802,"limit":1000000},"ppgeneratednodes":{"value":12822,"limit":1000000},"postexpandincludesize":{"value":131525,"limit":4194304},"templateargumentsize":{"value":13841,"limit":4194304},"expansiondepth":{"value":6,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%  409.041      1 -total"," 69.18%  282.964      1 Template:get_collisions"," 36.36%  148.726    918 Template:collision"," 12.17%   49.792     36 Template:cgi_variable","  2.78%   11.363      1 Template:Navi-Environment-Section","  2.45%   10.018      1 Template:missing_supportdata","  1.76%    7.216      1 Template:Navi","  1.70%    6.972      1 Template:Info","  1.55%    6.331      1 Template:scanned_supportdata","  1.00%    4.072      9 Template:missing_suppdata"]},"cachereport":{"timestamp":"20251009043255","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":924});});</script></body></html>

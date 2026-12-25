@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>shellinaboxd - Linux-Commands - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:shellinaboxd","wgTitle":"shellinaboxd","wgCurRevisionId":136750,"wgRevisionId":136750,"wgArticleId":31218,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Linux-Commands","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:shellinaboxd","wgRelevantArticleId":31218,"wgRequestId":"Y960vM6hXzbt23OrMgyT-wAAAAs","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"shellinaboxd","srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["4"],"firmw":["5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - 6.35","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.27'''","5.07 - '''7.19'''","5.07 - '''7.19'''","'''7.19'''","5.07 - '''7.19'''","'''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","'''7.19'''","5.07 - '''7.27'''","'''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","'''7.19'''","'''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.27'''","5.07 - '''7.27'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.27'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","'''7.19'''","'''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","'''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.27'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","'''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","'''7.19'''","'''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.27'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","6.25 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.19'''","5.07 - '''7.27'''"],"symbol":["FirewallCloseAll","FirewallClosePort","FirewallInit","FirewallOpenPort","abandonSession","addToGraveyard","addToHashMap","addToTrie","atexit","checkGraveyard","closeAllFds","debug","deleteFromHashMap","deleteHashMap","deleteHttpConnection","deleteServer","deleteService","deleteSession","deleteURL","deleteUtmp","destroyHashMap","destroyHttpConnection","destroySSL","destroyServer","destroyService","destroyServiceHashEntry","destroySession","destroyTrie","destroyURL","destroyUserCSS","destroyUtmp","dropPrivileges","enumerateServices","error","fatal","findCGISession","finishAllSessions","finishSession","forkLauncher","getFromHashMap","getFromTrie","getGroupId","getGroupName","getHashmapSize","getRefFromHashMap","getUserCSSString","getUserId","getUserName","httpExitLoop","httpGetHeaders","httpGetHost","httpGetMethod","httpGetPath","httpGetPathInfo","httpGetPeerName","httpGetPort","httpGetPrivate","httpGetProtocol","httpGetQuery","httpGetServer","httpGetServerConnection","httpHandleConnection","httpSendReply","httpSetCallback","httpSetPrivate","httpTransfer","httpTransferPartialReply","info","initHashMap","initHttpConnection","initSSL","initServer","initService","initSession","initTrie","initURL","initUserCSS","iterateOverHashMap","iterateOverSessions","launchChild","logIsDebug","logIsDefault","logIsInfo","logIsQuiet","logSetLogLevel","lowerPrivileges","main","message","newCGIServer","newHashMap","newHttpConnection","newServer","newService","newSession","newSessionKey","newURL","newUserCSS","newUtmp","parseGroup","parseUser","parseUserCSS","registerExternalFiles","serverAddConnection","serverConnectionSetEvents","serverDeleteConnection","serverEnableSSL","serverExitLoop","serverGetConnection","serverGetFd","serverGetHttpHandlers","serverGetListeningPort","serverGetTimeout","serverLoop","serverRegisterHttpHandler","serverRegisterStreamingHttpHandler","serverSetCertificate","serverSetCertificateFd","serverSetCertificatePW","serverSetNumericHosts","serverSetTimeout","serverSupportsSSL","setWindowSize","sslBlockSigPipe","sslEnable","sslFreeHndl","sslPromoteToSSL","sslSetCertificate","sslSetCertificateFd","sslSetCertificatePassword","sslUnblockSigPipe","stringPrintf","stringPrintfUnchecked","supportsPAM","terminateLauncher","urlGetArgs","urlGetHost","urlGetPath","urlGetPathInfo","urlGetURL","userCSSGetDefine","vStringPrintf","warn"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false,"wgInternalRedirectTargetUrl":"/wiki/Property:shellinaboxd"});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0jkr2pc",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["mediawiki.action.view.redirect","ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="shellinaboxd - Publish command line shell through AJAX interface. - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:shellinaboxd" href="../../w/index.php?title=Special:ExportRDF/Property:shellinaboxd&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<link rel="canonical" href="../../wiki/Property%3Ashellinaboxd/index.html"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_shellinaboxd rootpage-Property_shellinaboxd skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 19:40, 4 February 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:shellinaboxd</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"><span class="mw-redirectedfrom">(Redirected from <a href="../../w/index.php?title=shellinaboxd&amp;redirect=no" class="mw-redirect" title="shellinaboxd">shellinaboxd</a>)</span></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; shellinaboxd</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q4eb7d057a943/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qd559d3edb5b8/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q4785de3f0823/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q98f567c16a6b/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q3cb9e35f7be0/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q506858ce109f/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="../../wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="../../wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><b><a href="../../wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a></b>
+</td>
+<td align="left"><a href="../../wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="../../wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Linux-Command">Linux-Command</span></h2>
+<p id="wikiseocbdc"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>shellinaboxd</b>    -   type Exec</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q596ec0ae3a43/index.html" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q7854d3c1227e/index.html" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q32e4d6d114fc/index.html" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q6ad1ffe5e2f4/index.html" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__q52b2424da7ff/index.html" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="../../search__qac4a190a38fc/index.html" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="../../wiki/Linux-Commands" title="Linux-Commands">Linux-Commands</a>   -   <a href="../../w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /sbin<br>Lab+Rel: /sbin
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 276k - 309k   -   Firmware: 5.07 - <b>7.27</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Publish command line shell through AJAX interface.
+</td></tr></tbody></table><p><b>Goto:   <a href="#Examples">Examples</a>  -  <a href="#Download">Download</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>shellinaboxd</b> starts a <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> or <a href="../../wiki/HTTPS" title="HTTPS">HTTPS</a> server and serves a <a href="../../w/index.php?title=Shell&amp;action=edit&amp;redlink=1" class="new" title="Shell (page does not exist)">Shell</a> emulation using <a href="../../w/index.php?title=AJAX&amp;action=edit&amp;redlink=1" class="new" title="AJAX (page does not exist)">AJAX</a>. It could also be run in <a href="../../w/index.php?title=CGI&amp;action=edit&amp;redlink=1" class="new" title="CGI (page does not exist)">CGI</a> mode.<br>
+By default it runs on <b><a href="../../wiki/Port-4200-tcp" class="mw-redirect" title="Port-4200-tcp">Port-4200-tcp</a></b>, but uses different ports on the Fritzbox, see the <a href="#Examples">Examples</a> below.
+</p><p><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a> uses it during development since <a href="../../wiki/telnetd" title="telnetd">telnetd</a> is removed.<br>
+It is never part of release firmware, but there are some occurences in older Labor.
+</p><p>Up to fw 6.35 shellinaboxd is started by <a href="../../wiki/shellinabox_launcher" class="mw-redirect" title="shellinabox launcher">shellinabox_launcher</a> or by <a href="../../wiki/shellinabox.lua" class="mw-redirect" title="shellinabox.lua">shellinabox.lua</a>, see the <a href="#Examples">Examples</a> below.<br>
+Later it is launched by <a href="../../wiki/libcmapi.so" class="mw-redirect" title="libcmapi.so">libcmapi.so</a>, see the explanation of the <a href="../../wiki/shellinabox" class="mw-redirect" title="shellinabox">shellinabox</a> ui-module.
+</p><p>See also the <b><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../man/1/shellinaboxd/index.html" target="_blank">shellinaboxd(1)</a></span></b> man page and the <b><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../shellinabox/shellinabox/index.html" target="_blank">Github Repo</a></span></b>.
+</p><p><a href="../../wiki/7490" class="mw-redirect" title="7490">7490</a> fw 6.35 help - ShellInABox version 2.10 (revision 186):
+</p>
+<pre>fritz:/var/mod/root $ shellinaboxd --help
+
+Usage: shellinaboxd [OPTIONS]...
+
+Starts an HTTP server that serves terminal emulators to AJAX enabled browsers.
+
+List of command line options:
+  -b, --background[=PIDFILE]  run in background
+  -c, --cert=CERTDIR          set certificate dir (default: $PWD)
+      --cert-fd=FD            set certificate file from fd
+      --cert-pw=password      certificate private key password
+      --css=FILE              attach contents to CSS style sheet
+      --cgi[=PORTMIN-PORTMAX] run as CGI
+  -d, --debug                 enable debug mode
+  -f, --static-file=URL:FILE  serve static file from URL path
+  -g, --group=GID             switch to this group (default: nobody)
+  -h, --help                  print this message
+      --linkify=[none|normal|agressive] default is "normal"
+      --localhost-only        only listen on 127.0.0.1
+      --no-beep               suppress all audio output
+  -n, --numeric               do not resolve hostnames
+  -p, --port=PORT             select a port (default: 4200)
+  -s, --service=SERVICE       define one or more services
+  -t, --disable-ssl           disable transparent SSL support
+      --disable-ssl-menu      disallow changing transport mode
+  -q, --quiet                 turn off all messages
+  -u, --user=UID              switch to this user (default: nobody)
+      --user-css=STYLES       defines user-selectable CSS options
+  -v, --verbose               enable logging messages
+      --version               prints version information
+
+Debug, quiet, and verbose are mutually exclusive.
+
+One or more --service arguments define services that should be made available
+through the web interface:
+  SERVICE := &lt;url-path&gt; ':' APP
+  APP     := 'LOGIN' | 'SSH' [ : &lt;host&gt; ] | USER ':' CWD ':' &lt;cmdline&gt;
+  USER    := &lt;username&gt; ':' &lt;groupname&gt;
+  CWD     := 'HOME' | &lt;dir&gt;
+
+&lt;cmdline&gt; supports variable expansion:
+  ${columns} - number of columns
+  ${gid}     - gid id
+  ${group}   - group name
+  ${home}    - home directory
+  ${lines}   - number of rows
+  ${peer}    - name of remote peer
+  ${uid}     - user id
+  ${url}     - the URL that serves the terminal session
+  ${user}    - user name
+
+One or more --user-css arguments define optional user-selectable CSS options.
+These options show up in the right-click context menu:
+  STYLES  := GROUP { ';' GROUP }*
+  GROUP   := OPTION { ',' OPTION }*
+  OPTION  := &lt;label&gt; ':' [ '-' | '+' ] &lt;css-file&gt;
+
+OPTIONs that make up a GROUP are mutually exclusive. But individual GROUPs are
+independent of each other.
+</pre>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Examples">Examples</span></h2> </span>
+<p>From <a href="../../wiki/shellinabox.lua" class="mw-redirect" title="shellinabox.lua">shellinabox.lua</a> fw 6.35 - <a href="../../wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> mode on <b><a href="../../wiki/Port-44406-44416-tcp" class="mw-redirect" title="Port-44406-44416-tcp">Port-44406-44416-tcp</a></b>:
+</p>
+<pre>shellinaboxd 
+    -t 
+    --cgi=44406-44416 
+    -n -g 0 -u 0 
+    --service=/:0:0:/:'/bin/<a href="../../wiki/sh" title="sh">sh</a> -c /sbin/<a href="../../wiki/ar7login" class="mw-redirect" title="ar7login">ar7login</a>'
+</pre>
+<p>From <a href="../../wiki/shellinabox_launcher" class="mw-redirect" title="shellinabox launcher">shellinabox_launcher</a> fw 6.35 - <a href="../../wiki/HTTPS" title="HTTPS">HTTPS</a> mode on <b><a href="../../wiki/Port-44395-44405-tcp" class="mw-redirect" title="Port-44395-44405-tcp">Port-44395-44405-tcp</a></b>:
+</p>
+<pre>shellinaboxd
+    --cert-fd=&lt;num&gt;
+    --cert-pw=&lt;secret&gt;
+    --cgi=44395-44405 
+    -n -g 0 -u 0 
+    --service=/:0:0:/:'/bin/<a href="../../wiki/sh" title="sh">sh</a> -c /sbin/<a href="../../wiki/ar7login_frominternet" class="mw-redirect" title="ar7login frominternet">ar7login_frominternet</a>'
+</pre>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Download">Download</span></h2> </span>
+<ul><li><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../PeterPawn/first_aid/index.html" target="_blank">PeterPawn's first aid kit can install shellinabox for some models</a></span>.</li>
+<li>Freetz-ng can build shellinabox with webinterface, optionaly with support for <a href="../../wiki/SSL" class="mw-redirect" title="SSL">SSL</a>, non freetzed boxes and statically linked</li></ul><p>BoxMatrix will host some statically built binaries here one day, similar to <a href="../../wiki/dhrystone" title="dhrystone">dhrystone</a> Downloads.  
+</p>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this command. Last update: 2023-02-04 07:20 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.08</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libcrypto.so" title="Property:libcrypto.so">libcrypto.so</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><a href="../../w/index.php?title=OpenSSL&amp;action=edit&amp;redlink=1" class="new" title="OpenSSL (page does not exist)">OpenSSL</a> general crypto and X.509 library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libdl.so" title="Property:libdl.so">libdl.so</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">5.07 - <b>7.08</b>
+</td>
+<td>Dynamic linking library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">5.07 - 6.25
+</td>
+<td><a href="../../w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="../../wiki/Property:libssl.so" title="Property:libssl.so">libssl.so</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><a href="../../w/index.php?title=OpenSSL&amp;action=edit&amp;redlink=1" class="new" title="OpenSSL (page does not exist)">OpenSSL</a> implementations of <a href="../../wiki/SSL" class="mw-redirect" title="SSL">SSL</a> and <a href="../../wiki/TLS" class="mw-redirect" title="TLS">TLS</a>
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">6 dependencies for this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this command for each model. Last update: 2023-02-04 05:56 GMT.<br><b>Showing all models using this command.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="../../wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="../../wiki/FRITZ!Box_6840_LTE" title="FRITZ!Box 6840 LTE">FRITZ!Box 6840 LTE</a></b>
+</td>
+<td style="text-align:center;">5.25 - 5.27
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">285k - 306k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7270_v3" title="FRITZ!Box Fon WLAN 7270 v3">FRITZ!Box Fon WLAN 7270 v3</a></b>
+</td>
+<td style="text-align:center;">5.07
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">306k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7360_v2" title="FRITZ!Box Fon WLAN 7360 v2">FRITZ!Box Fon WLAN 7360 v2</a></b>
+</td>
+<td style="text-align:center;">5.29
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">285k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7390" title="FRITZ!Box Fon WLAN 7390">FRITZ!Box Fon WLAN 7390</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">285k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">6.35
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">286k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.19</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">309k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!WLAN_Repeater_300E" title="FRITZ!WLAN Repeater 300E">FRITZ!WLAN Repeater 300E</a></b>
+</td>
+<td style="text-align:center;">5.09
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">306k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_1200_AX" title="FRITZ!Repeater 1200 AX">FRITZ!Repeater 1200 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.27</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">288k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_3000" title="FRITZ!Repeater 3000">FRITZ!Repeater 3000</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.08</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">276k - 288k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Repeater_6000" title="FRITZ!Repeater 6000">FRITZ!Repeater 6000</a></b>
+</td>
+<td style="text-align:center;"><b>7.19</b>
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">288k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_540E" title="FRITZ!Powerline 540E">FRITZ!Powerline 540E</a></b>
+</td>
+<td style="text-align:center;">5.58 - 6.25
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">285k - 287k
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Powerline_546E" title="FRITZ!Powerline 546E">FRITZ!Powerline 546E</a></b>
+</td>
+<td style="text-align:center;">5.55 - 6.25
+</td>
+<td>/sbin
+</td>
+<td style="text-align:center;">285k - 287k
+</td></tr><tr><th scope="row" colspan="4">12 models use this command
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this command. Last update: 2023-02-04 07:20 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>FirewallCloseAll</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>FirewallClosePort</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>FirewallInit</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>FirewallOpenPort</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>abandonSession</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>addToGraveyard</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>addToHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>addToTrie</b>
+</td></tr><tr><td style="text-align:center;">5.07 - 6.35
+</td>
+<td><b>atexit</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>checkGraveyard</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>closeAllFds</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>debug</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>deleteFromHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>deleteHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><b>deleteHttpConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>deleteServer</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>deleteService</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>deleteSession</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>deleteURL</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>deleteUtmp</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>destroyHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>destroyHttpConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>destroySSL</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>destroyServer</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>destroyService</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><b>destroyServiceHashEntry</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>destroySession</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>destroyTrie</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>destroyURL</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>destroyUserCSS</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>destroyUtmp</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>dropPrivileges</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>enumerateServices</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><b>error</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><b>fatal</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>findCGISession</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>finishAllSessions</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>finishSession</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>forkLauncher</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getFromHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getFromTrie</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getGroupId</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getGroupName</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getHashmapSize</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getRefFromHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getUserCSSString</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getUserId</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>getUserName</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpExitLoop</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetHeaders</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetHost</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetMethod</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetPath</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetPathInfo</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetPeerName</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetPort</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetPrivate</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetProtocol</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetQuery</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetServer</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpGetServerConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><b>httpHandleConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpSendReply</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpSetCallback</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpSetPrivate</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpTransfer</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>httpTransferPartialReply</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>info</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>initHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>initHttpConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>initSSL</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>initServer</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>initService</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>initSession</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>initTrie</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>initURL</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>initUserCSS</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>iterateOverHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>iterateOverSessions</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>launchChild</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>logIsDebug</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>logIsDefault</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>logIsInfo</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>logIsQuiet</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>logSetLogLevel</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>lowerPrivileges</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><b>main</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>message</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>newCGIServer</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>newHashMap</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>newHttpConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>newServer</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>newService</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>newSession</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>newSessionKey</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>newURL</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>newUserCSS</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>newUtmp</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>parseGroup</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>parseUser</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>parseUserCSS</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><b>registerExternalFiles</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverAddConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverConnectionSetEvents</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverDeleteConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverEnableSSL</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverExitLoop</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverGetConnection</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverGetFd</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverGetHttpHandlers</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverGetListeningPort</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverGetTimeout</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverLoop</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverRegisterHttpHandler</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverRegisterStreamingHttpHandler</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverSetCertificate</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverSetCertificateFd</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverSetCertificatePW</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverSetNumericHosts</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverSetTimeout</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>serverSupportsSSL</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>setWindowSize</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>sslBlockSigPipe</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>sslEnable</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>sslFreeHndl</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>sslPromoteToSSL</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>sslSetCertificate</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>sslSetCertificateFd</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>sslSetCertificatePassword</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>sslUnblockSigPipe</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>stringPrintf</b>
+</td></tr><tr><td style="text-align:center;">6.25 - <b>7.19</b>
+</td>
+<td><b>stringPrintfUnchecked</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>supportsPAM</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>terminateLauncher</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>urlGetArgs</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>urlGetHost</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>urlGetPath</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>urlGetPathInfo</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>urlGetURL</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>userCSSGetDefine</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.19</b>
+</td>
+<td><b>vStringPrintf</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.27</b>
+</td>
+<td><b>warn</b>
+</td></tr><tr><th scope="row" colspan="2">142 symbols for this command
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="shellinaboxd#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="../../wiki/Help%3A$smwgBrowseByApi/index.html">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="../../wiki/Property:shellinaboxd" title="Property:shellinaboxd">Property:shellinaboxd</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>s</h3>
+<ul><li><a href="../../wiki/shellinaboxd" class="mw-redirect" title="shellinaboxd">shellinaboxd</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q003603a60cb3.php">https://boxmatrix.info/w/index.php?title=Property:shellinaboxd&amp;oldid=136750</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../w/index.php?title=Category:Linux-Commands&amp;action=edit&amp;redlink=1" class="new" title="Category:Linux-Commands (page does not exist)">Linux-Commands</a></li><li><a href="../../wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="../../w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="../../w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="../../wiki/Property:shellinaboxd">Property</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Property_talk:shellinaboxd&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Property:shellinaboxd&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Property:shellinaboxd&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Property%3Ashellinaboxd" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Property:shellinaboxd" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Property:shellinaboxd" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Property:shellinaboxd&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Property:shellinaboxd&amp;oldid=136750" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Property:shellinaboxd&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Property:shellinaboxd" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="../../wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 15 November 2022, at 14:55.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.176","walltime":"0.196","ppvisitednodes":{"value":2842,"limit":1000000},"ppgeneratednodes":{"value":5940,"limit":1000000},"postexpandincludesize":{"value":82209,"limit":4194304},"templateargumentsize":{"value":12771,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":4079,"limit":5000000},"timingprofile":["100.00%  128.800      1 -total","100.00%  128.800      1 Template:LinuxCommand"," 98.99%  127.504      1 Template:Command"," 28.68%   36.936    142 Template:command_symbol","  7.26%    9.349     12 Template:command_model","  4.74%    6.108      1 Template:Navi","  3.77%    4.851      3 Template:updated","  3.53%    4.549      6 Template:dependency","  3.39%    4.361      1 Template:seo","  2.03%    2.621      2 Template:go"]},"cachereport":{"timestamp":"20230204194045","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":932});});</script></body></html>

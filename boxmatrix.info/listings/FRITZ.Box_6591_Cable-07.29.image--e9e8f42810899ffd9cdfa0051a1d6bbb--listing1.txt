@@ -1,0 +1,1511 @@
+/
+drwxr-xr-x      242 2021-10-27 /
+drwxr-xr-x     1695 2021-10-27 /bin
+-rwxrwxrwx     9968 2021-10-27 /bin/aicmd
+-rwxrwxrwx    10000 2021-10-27 /bin/allcfgconv
+-rwxrwxrwx       42 2021-10-27 /bin/ar7cfgchanged
+-rwxrwxrwx     9816 2021-10-27 /bin/ar7cfgctl
+-rwxrwxrwx     5632 2021-10-27 /bin/ar7cfgget
+lrwxrwxrwx        7 2021-10-27 /bin/ash -> busybox
+-rwxrwxrwx     5636 2021-10-27 /bin/avmipc_send_event
+-rwxrwxrwx    18396 2021-10-27 /bin/avmipcd
+lrwxrwxrwx        7 2021-10-27 /bin/base64 -> busybox
+-rwxr-xr-x     2108 2021-10-27 /bin/boxfeaturedisable
+-rwxrwxrwx   469468 2021-10-27 /bin/busybox
+lrwxrwxrwx        7 2021-10-27 /bin/cat -> busybox
+-rwxrwxrwx     9632 2021-10-27 /bin/chattr
+lrwxrwxrwx        7 2021-10-27 /bin/chgrp -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/chmod -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/chown -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/cp -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/cpio -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/date -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/dd -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/df -> busybox
+-rwxrwxrwx    55212 2021-10-27 /bin/dmesg
+-rwxrwxrwx      200 2021-10-27 /bin/docsis_bootdebug
+-rwxrwxrwx      193 2021-10-27 /bin/docsis_dhcp_tr069info
+-rwxrwxrwx      723 2021-10-27 /bin/docsis_ext_supportdata
+-rwxr-xr-x     3192 2021-10-27 /bin/docsis_feature_disable
+-rwxrwxrwx     1107 2021-10-27 /bin/docsis_state_changed
+-rwxrwxrwx      569 2021-10-27 /bin/docsis_update_notify
+-rwxrwxrwx      348 2021-10-27 /bin/docsisfactorydefaults
+-rwxrwxrwx    13972 2021-10-27 /bin/docsisinfod
+lrwxrwxrwx        7 2021-10-27 /bin/echo -> busybox
+-rwxrwxrwx       45 2021-10-27 /bin/edocsis_softreset
+-rwxrwxrwx      754 2021-10-27 /bin/edocsis_state_changed
+lrwxrwxrwx        7 2021-10-27 /bin/egrep -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/false -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/fgrep -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/getopt -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/grep -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/gunzip -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/gzip -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/hostname -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/iostat -> busybox
+-rwxrwxrwx    13780 2021-10-27 /bin/ipcs
+lrwxrwxrwx        7 2021-10-27 /bin/kill -> busybox
+-rwxrwxrwx    79340 2021-10-27 /bin/led-ctrl
+lrwxrwxrwx        7 2021-10-27 /bin/ln -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/login -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/ls -> busybox
+-rwxrwxrwx     9764 2021-10-27 /bin/luavar
+lrwxrwxrwx        7 2021-10-27 /bin/mkdir -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/mknod -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/mkswap -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/mktemp -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/more -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/mount -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/mpstat -> busybox
+-rwxrwxrwx     9864 2021-10-27 /bin/msgsend
+lrwxrwxrwx        7 2021-10-27 /bin/mv -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/netstat -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/nice -> busybox
+-rwxrwxrwx    76608 2021-10-27 /bin/openssl_req
+-rwxrwxrwx      457 2021-10-27 /bin/pacm_state_changed
+lrwxrwxrwx        7 2021-10-27 /bin/pidof -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/ping -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/ping6 -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/ps -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/pwd -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/rm -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/rmdir -> busybox
+-rwxrwxrwx    28788 2021-10-27 /bin/rpcinfo
+-rwxrwxrwx    13848 2021-10-27 /bin/run_clock
+lrwxrwxrwx        7 2021-10-27 /bin/sed -> busybox
+-rwxr-xr-x     5394 2021-10-27 /bin/setfactorydefaults
+lrwxrwxrwx        7 2021-10-27 /bin/setserial -> busybox
+-rwxrwxrwx     5564 2021-10-27 /bin/setsystz
+lrwxrwxrwx        7 2021-10-27 /bin/sh -> busybox
+-rwxrwxrwx      410 2021-10-27 /bin/showcppistats
+-rwxrwxrwx     9864 2021-10-27 /bin/showfbstate
+-rwxrwxrwx     5676 2021-10-27 /bin/showshringbuf
+-rwxrwxrwx     9700 2021-10-27 /bin/slabparse
+lrwxrwxrwx        7 2021-10-27 /bin/sleep -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/stat -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/stty -> busybox
+-rwxr-xr-x    37056 2021-10-27 /bin/supervisor
+-rwxr-xr-x     2678 2021-10-27 /bin/supportdata.argo
+-rwxrwxrwx     7932 2021-10-27 /bin/supportdata.arm
+-rwxr-xr-x     2783 2021-10-27 /bin/supportdata.basis
+-rwxrwxrwx     2930 2021-10-27 /bin/supportdata.kabel
+-rwxrwxrwx     1576 2021-10-27 /bin/supportdata.tffs
+-rwxr-xr-x    13540 2021-10-27 /bin/svctl
+lrwxrwxrwx        7 2021-10-27 /bin/swapoff -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/swapon -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/sync -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/tar -> busybox
+-rwxrwxrwx     5564 2021-10-27 /bin/testvalue
+lrwxrwxrwx        7 2021-10-27 /bin/touch -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/true -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/umount -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/uname -> busybox
+-rwxr-xr-x       90 2021-10-27 /bin/unless_reboot4update
+-rwxr-xr-x       93 2021-10-27 /bin/update_led_off
+-rwxr-xr-x       91 2021-10-27 /bin/update_led_on
+lrwxrwxrwx        7 2021-10-27 /bin/usleep -> busybox
+lrwxrwxrwx        7 2021-10-27 /bin/vi -> busybox
+drwxr-xr-x       26 2021-10-27 /data
+lrwxrwxrwx       36 2021-10-27 /data/tam -> /var/InternerSpeicher/FRITZ/voicebox
+drwxr-xr-x       81 2021-10-27 /dev
+lrwxrwxrwx       19 2021-10-27 /dev/kdsld_misc -> /var/dev/kdsld_misc
+crw-rw-rw-  247,  0 2021-10-27 /dev/led
+lrwxrwxrwx       10 2021-10-27 /dev/log -> ../tmp/log
+lrwxrwxrwx        9 2021-10-27 /dev/new_led -> /dev/null
+drwxr-xr-x        3 2021-10-27 /dev/pts
+drwxr-xr-x     2243 2021-10-27 /etc
+-rw-r--r--        6 2021-10-27 /etc/.revision
+-rw-r--r--        1 2021-10-27 /etc/.subversion
+-rw-r--r--        6 2021-10-27 /etc/.version
+lrwxrwxrwx       16 2021-10-27 /etc/Country_iso -> /var/Country_iso
+lrwxrwxrwx        7 2021-10-27 /etc/TZ -> /var/TZ
+-rwxrwxrwx     1292 2021-10-27 /etc/agent_cm.cnf
+-rwxrwxrwx     1308 2021-10-27 /etc/agent_cm_production.cnf
+-rwxrwxrwx     1311 2021-10-27 /etc/agent_cm_test.cnf
+-rwxrwxrwx     1191 2021-10-27 /etc/agent_mta.cnf
+-rw-r--r--      266 2021-10-27 /etc/avm_firmware_public_key1
+-rw-r--r--      266 2021-10-27 /etc/avm_firmware_public_key2
+-rwxrwxrwx      429 2021-10-27 /etc/bindresvport.blacklist
+drwxr-xr-x      115 2021-10-27 /etc/boot.d
+-rwxr-xr-x      984 2021-10-27 /etc/boot.d/1
+drwxr-xr-x      247 2021-10-27 /etc/boot.d/core
+-rwxr-xr-x      431 2021-10-27 /etc/boot.d/core/apparmor
+-rwxr-xr-x      125 2021-10-27 /etc/boot.d/core/capi
+-rwxr-xr-x      456 2021-10-27 /etc/boot.d/core/config
+-rwxr-xr-x      570 2021-10-27 /etc/boot.d/core/devnodes
+-rwxr-xr-x      282 2021-10-27 /etc/boot.d/core/disable_ipv6
+-rwxr-xr-x      213 2021-10-27 /etc/boot.d/core/flash-update
+-rwxr-xr-x      563 2021-10-27 /etc/boot.d/core/head
+-rwxr-xr-x      329 2021-10-27 /etc/boot.d/core/modules
+-rwxr-xr-x      304 2021-10-27 /etc/boot.d/core/oemcheck
+-rwxr-xr-x      381 2021-10-27 /etc/boot.d/core/rekey
+-rwxr-xr-x      301 2021-10-27 /etc/boot.d/core/swap
+-rwxr-xr-x      515 2021-10-27 /etc/boot.d/core/sysctl
+-rwxr-xr-x      296 2021-10-27 /etc/boot.d/core/tail
+-rwxr-xr-x      987 2021-10-27 /etc/boot.d/core/tffs
+-rwxr-xr-x      123 2021-10-27 /etc/boot.d/core/udev
+-rwxr-xr-x       46 2021-10-27 /etc/boot.d/core/watchdog
+-rwxr-xr-x      316 2021-10-27 /etc/boot.d/major_nr
+-rwxr-xr-x      325 2021-10-27 /etc/boot.d/msg
+-rwxr-xr-x      251 2021-10-27 /etc/boot.d/rc.conf
+-rwxr-xr-x     1487 2021-10-27 /etc/boot.d/ubi_functions
+-rwxr-xr-x      356 2021-10-27 /etc/boot.d/watchdog
+drwxr-xr-x       26 2021-10-27 /etc/certs
+drwxr-xr-x      211 2021-10-27 /etc/certs/mta
+-rwxrwxrwx      951 2021-10-27 /etc/certs/mta/cablelabs_tst_service_provider_root.cer
+-rwxrwxrwx     1062 2021-10-27 /etc/certs/mta/manuf_euro_ca.cer
+-rwxrwxrwx     1034 2021-10-27 /etc/certs/mta/manuf_us_ca.cer
+-rwxrwxrwx       13 2021-10-27 /etc/certs/mta/mtacertReplaceMe.cer
+-rwxrwxrwx       13 2021-10-27 /etc/certs/mta/mtakeyReplaceMe.bin
+-rwxrwxrwx      858 2021-10-27 /etc/certs/mta/tcomlabs_tst_service_provider_root.cer
+-r-xr-xr-x      180 2021-10-27 /etc/check_reboot_for_update.sh
+-rwxrwxrwx    20584 2021-10-27 /etc/config
+lrwxrwxrwx       12 2021-10-27 /etc/default -> /var/default
+lrwxrwxrwx       16 2021-10-27 /etc/default.0 -> /etc/default.049
+lrwxrwxrwx       15 2021-10-27 /etc/default.0.lgi -> /etc/default.99
+drwxr-xr-x       44 2021-10-27 /etc/default.0234
+-rw-r--r--        3 2021-10-27 /etc/default.0234/Country_iso
+-rw-r--r--        6 2021-10-27 /etc/default.0234/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0255
+-rw-r--r--        3 2021-10-27 /etc/default.0255/Country_iso
+-rw-r--r--        6 2021-10-27 /etc/default.0255/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0256
+-rw-r--r--        3 2021-10-27 /etc/default.0256/Country_iso
+-rw-r--r--        6 2021-10-27 /etc/default.0256/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0264
+-rw-r--r--        3 2021-10-27 /etc/default.0264/Country_iso
+-rw-r--r--       44 2021-10-27 /etc/default.0264/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.027
+-rw-r--r--        3 2021-10-27 /etc/default.027/Country_iso
+-rw-r--r--        6 2021-10-27 /etc/default.027/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.030
+-rw-r--r--        3 2021-10-27 /etc/default.030/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.030/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.031
+-rw-r--r--        3 2021-10-27 /etc/default.031/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.031/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.032
+-rw-r--r--        3 2021-10-27 /etc/default.032/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.032/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.033
+-rw-r--r--        3 2021-10-27 /etc/default.033/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.033/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.034
+-rw-r--r--        3 2021-10-27 /etc/default.034/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.034/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0351
+-rw-r--r--        3 2021-10-27 /etc/default.0351/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0351/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0352
+-rw-r--r--        3 2021-10-27 /etc/default.0352/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0352/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0353
+-rw-r--r--        3 2021-10-27 /etc/default.0353/Country_iso
+-rw-r--r--       44 2021-10-27 /etc/default.0353/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0357
+-rw-r--r--        3 2021-10-27 /etc/default.0357/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0357/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0358
+-rw-r--r--        3 2021-10-27 /etc/default.0358/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0358/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.036
+-rw-r--r--        3 2021-10-27 /etc/default.036/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.036/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0371
+-rw-r--r--        3 2021-10-27 /etc/default.0371/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0371/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0372
+-rw-r--r--        3 2021-10-27 /etc/default.0372/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0372/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0376
+-rw-r--r--        3 2021-10-27 /etc/default.0376/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0376/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0382
+-rw-r--r--        3 2021-10-27 /etc/default.0382/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0382/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0385
+-rw-r--r--        3 2021-10-27 /etc/default.0385/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0385/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0386
+-rw-r--r--        3 2021-10-27 /etc/default.0386/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0386/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0387
+-rw-r--r--        3 2021-10-27 /etc/default.0387/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0387/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0389
+-rw-r--r--        3 2021-10-27 /etc/default.0389/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0389/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.039
+-rw-r--r--        3 2021-10-27 /etc/default.039/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.039/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.041
+-rw-r--r--        3 2021-10-27 /etc/default.041/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.041/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0420
+-rw-r--r--        3 2021-10-27 /etc/default.0420/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0420/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0421
+-rw-r--r--        3 2021-10-27 /etc/default.0421/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.0421/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.043
+-rw-r--r--        3 2021-10-27 /etc/default.043/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.043/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.044
+-rw-r--r--        3 2021-10-27 /etc/default.044/Country_iso
+-rw-r--r--       44 2021-10-27 /etc/default.044/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.045
+-rw-r--r--        3 2021-10-27 /etc/default.045/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.045/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.046
+-rw-r--r--        3 2021-10-27 /etc/default.046/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.046/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.047
+-rw-r--r--        3 2021-10-27 /etc/default.047/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.047/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.048
+-rw-r--r--        3 2021-10-27 /etc/default.048/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.048/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.049
+-rw-r--r--        3 2021-10-27 /etc/default.049/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.049/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.054
+-rw-r--r--        3 2021-10-27 /etc/default.054/Country_iso
+-rw-r--r--        6 2021-10-27 /etc/default.054/TZ
+drwxrwxrwx       58 2021-10-27 /etc/default.061
+-rwxrwxrwx        3 2021-10-27 /etc/default.061/Country_iso
+-rwxrwxrwx       46 2021-10-27 /etc/default.061/TZ
+drwxrwxrwx       48 2021-10-27 /etc/default.061/TZ_ext
+lrwxrwxrwx       16 2021-10-27 /etc/default.061/TZ_ext/.default -> Australia/Sydney
+drwxrwxrwx       88 2021-10-27 /etc/default.061/TZ_ext/Australia
+drwxrwxrwx       69 2021-10-27 /etc/default.061/TZ_ext/Australia/Adelaide
+-rwxrwxrwx       86 2021-10-27 /etc/default.061/TZ_ext/Australia/Adelaide/TZ_Info
+-rwxrwxrwx       31 2021-10-27 /etc/default.061/TZ_ext/Australia/Adelaide/TZ_String
+-rwxrwxrwx        6 2021-10-27 /etc/default.061/TZ_ext/Australia/Adelaide/TZ_stringtabid
+drwxrwxrwx       69 2021-10-27 /etc/default.061/TZ_ext/Australia/Brisbane
+-rwxrwxrwx       95 2021-10-27 /etc/default.061/TZ_ext/Australia/Brisbane/TZ_Info
+-rwxrwxrwx        8 2021-10-27 /etc/default.061/TZ_ext/Australia/Brisbane/TZ_String
+-rwxrwxrwx        6 2021-10-27 /etc/default.061/TZ_ext/Australia/Brisbane/TZ_stringtabid
+drwxrwxrwx       69 2021-10-27 /etc/default.061/TZ_ext/Australia/Darwin
+-rwxrwxrwx       36 2021-10-27 /etc/default.061/TZ_ext/Australia/Darwin/TZ_Info
+-rwxrwxrwx       10 2021-10-27 /etc/default.061/TZ_ext/Australia/Darwin/TZ_String
+-rwxrwxrwx        6 2021-10-27 /etc/default.061/TZ_ext/Australia/Darwin/TZ_stringtabid
+drwxrwxrwx       69 2021-10-27 /etc/default.061/TZ_ext/Australia/Perth
+-rwxrwxrwx       51 2021-10-27 /etc/default.061/TZ_ext/Australia/Perth/TZ_Info
+-rwxrwxrwx        7 2021-10-27 /etc/default.061/TZ_ext/Australia/Perth/TZ_String
+-rwxrwxrwx        6 2021-10-27 /etc/default.061/TZ_ext/Australia/Perth/TZ_stringtabid
+drwxrwxrwx       89 2021-10-27 /etc/default.061/TZ_ext/Australia/Sydney
+-rwxrwxrwx      162 2021-10-27 /etc/default.061/TZ_ext/Australia/Sydney/TZ_Info
+-rwxrwxrwx       29 2021-10-27 /etc/default.061/TZ_ext/Australia/Sydney/TZ_String
+-rwxrwxrwx        0 2021-10-27 /etc/default.061/TZ_ext/Australia/Sydney/TZ_isDefault
+-rwxrwxrwx        6 2021-10-27 /etc/default.061/TZ_ext/Australia/Sydney/TZ_stringtabid
+drwxr-xr-x       44 2021-10-27 /etc/default.064
+-rw-r--r--        3 2021-10-27 /etc/default.064/Country_iso
+-rw-r--r--       47 2021-10-27 /etc/default.064/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.066
+-rw-r--r--        3 2021-10-27 /etc/default.066/Country_iso
+-rw-r--r--        6 2021-10-27 /etc/default.066/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.0972
+-rw-r--r--        3 2021-10-27 /etc/default.0972/Country_iso
+-rw-r--r--        6 2021-10-27 /etc/default.0972/TZ
+drwxr-xr-x       44 2021-10-27 /etc/default.99
+-rw-r--r--        0 2021-10-27 /etc/default.99/Country_iso
+-rw-r--r--       45 2021-10-27 /etc/default.99/TZ
+drwxr-xr-x       60 2021-10-27 /etc/default.Fritz_Box_HW233a
+drwxr-xr-x     1504 2021-10-27 /etc/default.Fritz_Box_HW233a/avm
+-r-xr-xr-x     3729 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/ar7.cfg
+-r-xr-xr-x    29638 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/dot_root_ca.pem
+-r-xr-xr-x        1 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/dvb.cfg
+lrwxrwxrwx       26 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers -> ../../../var/tmp/providers
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0234.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0255.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0256.tar
+-r-xr-xr-x    92160 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0264.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-027.tar
+-r-xr-xr-x    81920 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-030.tar
+-r-xr-xr-x   430080 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-031.tar
+-r-xr-xr-x   174080 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-032.tar
+-r-xr-xr-x   102400 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-034.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0351.tar
+-r-xr-xr-x   501760 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0352.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0353.tar
+-r-xr-xr-x   133120 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0357.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0358.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-036.tar
+-r-xr-xr-x    71680 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0372.tar
+-r-xr-xr-x   174080 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0385.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0386.tar
+-r-xr-xr-x    92160 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0389.tar
+-r-xr-xr-x   409600 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-039.tar
+-r-xr-xr-x   112640 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-041.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0420.tar
+-r-xr-xr-x   245760 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-043.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-044.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-045.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-046.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-047.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-048.tar
+-r-xr-xr-x   491520 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-049.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-061.tar
+-r-xr-xr-x   153600 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-064.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-0972.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/providers-99.tar
+-r-xr-xr-x    27590 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/root_ca.pem
+-r-xr-xr-x     5253 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/root_ca_mnet.pem
+-r-xr-xr-x        1 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/stat.cfg
+-r-xr-xr-x     4382 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/tr064.lua
+-r-xr-xr-x      172 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/tr069.cfg
+drwxr-xr-x     1568 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp
+-r-xr-xr-x      293 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/any.xml
+-r-xr-xr-x      544 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/avmnexusSCPD.xml
+-r-xr-xr-x     1113 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/avmnexusdesc-template.xml
+lrwxrwxrwx       36 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/avmnexusdesc.xml -> ../../../../var/tmp/avmnexusdesc.xml
+-r-xr-xr-x     8179 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/calllist.lua
+drwxr-xr-x       64 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/cgi-bin
+lrwxrwxrwx       28 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/cgi-bin/firmwarecfg -> /usr/www/cgi-bin/firmwarecfg
+lrwxrwxrwx       23 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/cgi-bin/luacgi -> /usr/www/cgi-bin/luacgi
+lrwxrwxrwx       25 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/cgi-bin/tr064cgi -> /usr/www/cgi-bin/tr064cgi
+-r-xr-xr-x     4991 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/deviceconfigSCPD.xml
+-r-xr-xr-x     3680 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/devicedectlist.lua
+-r-xr-xr-x     4237 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/devicehostlist.lua
+-r-xr-xr-x     4007 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/deviceinfoSCPD.xml
+-r-xr-xr-x     1263 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/download.lua
+-r-xr-xr-x     2848 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/ethifconfigSCPD.xml
+-r-xr-xr-x     1355 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/fboxSCPD.xml
+-r-xr-xr-x     1109 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/fboxdesc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/fboxdesc.xml -> ../../../../var/tmp/fboxdesc.xml
+-r-xr-xr-x     2599 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/filelinklist.lua
+-r-xr-xr-x     9555 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/hostsSCPD.xml
+-r-xr-xr-x    19339 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igd2connSCPD.xml
+-r-xr-xr-x     3583 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igd2desc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igd2desc.xml -> ../../../../var/tmp/igd2desc.xml
+-r-xr-xr-x     5426 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igd2ipv6fwcSCPD.xml
+-r-xr-xr-x    14813 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igdconnSCPD.xml
+-r-xr-xr-x     3546 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igddesc-template.xml
+lrwxrwxrwx       31 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igddesc.xml -> ../../../../var/tmp/igddesc.xml
+-r-xr-xr-x     4130 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igddslSCPD.xml
+-r-xr-xr-x     9791 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/igdicfgSCPD.xml
+-r-xr-xr-x     1101 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/l2tpv3-template.xml
+lrwxrwxrwx       30 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/l2tpv3.xml -> ../../../../var/tmp/l2tpv3.xml
+-r-xr-xr-x      989 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/l2tpv3SCPD.xml
+-r-xr-xr-x     3283 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/lanconfigsecuritySCPD.xml
+-r-xr-xr-x     6255 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/lanhostconfigmgmSCPD.xml
+-r-xr-xr-x     7947 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/layer3forwardingSCPD.xml
+-r-xr-xr-x      991 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/ligd.gif
+-r-xr-xr-x     1332 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/meshlist.lua
+-r-xr-xr-x     6016 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/mgmsrvSCPD.xml
+-r-xr-xr-x     4841 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/phonebook.lua
+-r-xr-xr-x     3685 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/satipSCPD.xml
+-r-xr-xr-x     1083 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/satipdesc-template.xml
+lrwxrwxrwx       33 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/satipdesc.xml -> ../../../../var/tmp/satipdesc.xml
+-r-xr-xr-x     3020 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/tamcalllist.lua
+-r-xr-xr-x     2863 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/timeSCPD.xml
+-r-xr-xr-x    10044 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/tr64desc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/tr64desc.xml -> ../../../../var/tmp/tr64desc.xml
+lrwxrwxrwx       30 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/upnpwebsrv -> ../../../../var/tmp/upnpwebsrv
+-r-xr-xr-x     8996 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/userifSCPD.xml
+-r-xr-xr-x     6568 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/wancommonifconfigSCPD.xml
+-r-xr-xr-x    15806 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/wandslifconfigSCPD.xml
+-r-xr-xr-x     6110 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/wandsllinkconfigSCPD.xml
+-r-xr-xr-x      548 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/wanethlinkconfigSCPD.xml
+-r-xr-xr-x    15086 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/wanipconnSCPD.xml
+-r-xr-xr-x    21580 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/wanpppconnSCPD.xml
+-r-xr-xr-x    30565 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/wlanconfigSCPD.xml
+-r-xr-xr-x     3465 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/wlandevicelist.lua
+-r-xr-xr-x    21801 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_appsetupSCPD.xml
+-r-xr-xr-x     1805 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_authSCPD.xml
+-r-xr-xr-x    18618 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_contactSCPD.xml
+-r-xr-xr-x     6823 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_myfritzSCPD.xml
+-r-xr-xr-x     6030 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_remoteSCPD.xml
+-r-xr-xr-x     3176 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_speedtestSCPD.xml
+-r-xr-xr-x     4580 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_storageSCPD.xml
+-r-xr-xr-x     5229 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_tamSCPD.xml
+-r-xr-xr-x     1150 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_upnpSCPD.xml
+-r-xr-xr-x    34672 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_voipSCPD.xml
+-r-xr-xr-x     2047 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/upnp/x_webdavSCPD.xml
+lrwxrwxrwx       31 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers -> ../../../var/tmp/voip_providers
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-030.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-031.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-034.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-0352.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-0357.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-0389.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-039.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-041.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-0421.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-043.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-047.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-048.tar
+-r-xr-xr-x   163840 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-049.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-066.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/avm/voip_providers-99.tar
+drwxr-xr-x     1473 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg
+-r-xr-xr-x     3723 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/ar7.cfg
+-r-xr-xr-x    29638 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/dot_root_ca.pem
+-r-xr-xr-x        1 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/dvb.cfg
+lrwxrwxrwx       26 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers -> ../../../var/tmp/providers
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0234.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0255.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0256.tar
+-r-xr-xr-x    92160 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0264.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-027.tar
+-r-xr-xr-x    81920 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-030.tar
+-r-xr-xr-x   430080 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-031.tar
+-r-xr-xr-x   174080 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-032.tar
+-r-xr-xr-x   102400 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-034.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0351.tar
+-r-xr-xr-x   501760 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0352.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0353.tar
+-r-xr-xr-x   133120 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0357.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0358.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-036.tar
+-r-xr-xr-x    71680 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0372.tar
+-r-xr-xr-x   174080 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0385.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0386.tar
+-r-xr-xr-x    92160 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0389.tar
+-r-xr-xr-x   409600 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-039.tar
+-r-xr-xr-x   112640 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-041.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0420.tar
+-r-xr-xr-x   245760 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-043.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-044.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-045.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-046.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-047.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-048.tar
+-r-xr-xr-x   491520 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-049.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-061.tar
+-r-xr-xr-x   153600 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-064.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-0972.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/providers-99.tar
+-r-xr-xr-x        1 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/stat.cfg
+-r-xr-xr-x     4382 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/tr064.lua
+-r-xr-xr-x      172 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/tr069.cfg
+drwxr-xr-x     1580 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp
+-r-xr-xr-x      293 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/any.xml
+-r-xr-xr-x      544 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/avmnexusSCPD.xml
+-r-xr-xr-x     1113 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/avmnexusdesc-template.xml
+lrwxrwxrwx       36 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/avmnexusdesc.xml -> ../../../../var/tmp/avmnexusdesc.xml
+-r-xr-xr-x     8179 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/calllist.lua
+drwxr-xr-x       64 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/cgi-bin
+lrwxrwxrwx       28 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/cgi-bin/firmwarecfg -> /usr/www/cgi-bin/firmwarecfg
+lrwxrwxrwx       23 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/cgi-bin/luacgi -> /usr/www/cgi-bin/luacgi
+lrwxrwxrwx       25 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/cgi-bin/tr064cgi -> /usr/www/cgi-bin/tr064cgi
+-r-xr-xr-x     4991 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/deviceconfigSCPD.xml
+-r-xr-xr-x     3680 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/devicedectlist.lua
+-r-xr-xr-x     4237 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/devicehostlist.lua
+-r-xr-xr-x     4007 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/deviceinfoSCPD.xml
+-r-xr-xr-x     1263 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/download.lua
+-r-xr-xr-x     2848 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/ethifconfigSCPD.xml
+-r-xr-xr-x     1355 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/fboxSCPD.xml
+-r-xr-xr-x     1109 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/fboxdesc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/fboxdesc.xml -> ../../../../var/tmp/fboxdesc.xml
+-r-xr-xr-x     2599 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/filelinklist.lua
+-r-xr-xr-x     9555 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/hostsSCPD.xml
+-r-xr-xr-x    19339 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igd2connSCPD.xml
+-r-xr-xr-x     3583 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igd2desc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igd2desc.xml -> ../../../../var/tmp/igd2desc.xml
+-r-xr-xr-x     5426 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igd2ipv6fwcSCPD.xml
+-r-xr-xr-x    14813 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igdconnSCPD.xml
+-r-xr-xr-x     3546 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igddesc-template.xml
+lrwxrwxrwx       31 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igddesc.xml -> ../../../../var/tmp/igddesc.xml
+-r-xr-xr-x     4130 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igddslSCPD.xml
+-r-xr-xr-x     9791 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/igdicfgSCPD.xml
+-r-xr-xr-x     1101 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/l2tpv3-template.xml
+lrwxrwxrwx       30 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/l2tpv3.xml -> ../../../../var/tmp/l2tpv3.xml
+-r-xr-xr-x      989 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/l2tpv3SCPD.xml
+-r-xr-xr-x     3283 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/lanconfigsecuritySCPD.xml
+-r-xr-xr-x     6255 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/lanhostconfigmgmSCPD.xml
+-r-xr-xr-x     7947 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/layer3forwardingSCPD.xml
+-r-xr-xr-x      991 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/ligd.gif
+-r-xr-xr-x     1332 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/meshlist.lua
+-r-xr-xr-x     6016 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/mgmsrvSCPD.xml
+-r-xr-xr-x     4841 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/phonebook.lua
+-r-xr-xr-x     3685 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/satipSCPD.xml
+-r-xr-xr-x     1083 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/satipdesc-template.xml
+lrwxrwxrwx       33 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/satipdesc.xml -> ../../../../var/tmp/satipdesc.xml
+-r-xr-xr-x     3020 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/tamcalllist.lua
+-r-xr-xr-x     2863 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/timeSCPD.xml
+-r-xr-xr-x    10044 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/tr64desc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/tr64desc.xml -> ../../../../var/tmp/tr64desc.xml
+lrwxrwxrwx       30 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/upnpwebsrv -> ../../../../var/tmp/upnpwebsrv
+-r-xr-xr-x     8996 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/userifSCPD.xml
+-r-xr-xr-x     6568 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/wancommonifconfigSCPD.xml
+-r-xr-xr-x    15806 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/wandslifconfigSCPD.xml
+-r-xr-xr-x     6110 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/wandsllinkconfigSCPD.xml
+-r-xr-xr-x      548 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/wanethlinkconfigSCPD.xml
+-r-xr-xr-x    15086 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/wanipconnSCPD.xml
+-r-xr-xr-x    21580 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/wanpppconnSCPD.xml
+-r-xr-xr-x    30565 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/wlanconfigSCPD.xml
+-r-xr-xr-x     3465 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/wlandevicelist.lua
+-r-xr-xr-x    21801 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_appsetupSCPD.xml
+-r-xr-xr-x     1805 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_authSCPD.xml
+-r-xr-xr-x    18618 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_contactSCPD.xml
+-r-xr-xr-x     6823 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_myfritzSCPD.xml
+-r-xr-xr-x     6030 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_remoteSCPD.xml
+-r-xr-xr-x     3176 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_speedtestSCPD.xml
+-r-xr-xr-x     4580 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_storageSCPD.xml
+-r-xr-xr-x     5229 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_tamSCPD.xml
+-r-xr-xr-x     1150 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_upnpSCPD.xml
+-r-xr-xr-x    34672 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_voipSCPD.xml
+-r-xr-xr-x     2047 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/upnp/x_webdavSCPD.xml
+lrwxrwxrwx       31 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers -> ../../../var/tmp/voip_providers
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-030.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-031.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-034.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-0352.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-0357.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-0389.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-039.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-041.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-0421.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-043.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-047.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-048.tar
+-r-xr-xr-x   163840 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-049.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-066.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/kdg/voip_providers-99.tar
+drwxr-xr-x     1461 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi
+-r-xr-xr-x     2904 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/ar7.cfg
+-r-xr-xr-x    29638 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/dot_root_ca.pem
+-r-xr-xr-x        1 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/dvb.cfg
+lrwxrwxrwx       26 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers -> ../../../var/tmp/providers
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0234.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0255.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0256.tar
+-r-xr-xr-x    92160 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0264.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-027.tar
+-r-xr-xr-x    81920 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-030.tar
+-r-xr-xr-x   430080 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-031.tar
+-r-xr-xr-x   174080 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-032.tar
+-r-xr-xr-x   102400 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-034.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0351.tar
+-r-xr-xr-x   501760 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0352.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0353.tar
+-r-xr-xr-x   133120 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0357.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0358.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-036.tar
+-r-xr-xr-x    71680 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0372.tar
+-r-xr-xr-x   174080 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0385.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0386.tar
+-r-xr-xr-x    92160 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0389.tar
+-r-xr-xr-x   409600 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-039.tar
+-r-xr-xr-x   112640 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-041.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0420.tar
+-r-xr-xr-x   245760 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-043.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-044.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-045.tar
+-r-xr-xr-x    51200 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-046.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-047.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-048.tar
+-r-xr-xr-x   491520 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-049.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-061.tar
+-r-xr-xr-x   153600 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-064.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-0972.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/providers-99.tar
+-r-xr-xr-x        1 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/stat.cfg
+-r-xr-xr-x     4382 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/tr064.lua
+-r-xr-xr-x      172 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/tr069.cfg
+drwxr-xr-x     1568 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp
+-r-xr-xr-x      293 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/any.xml
+-r-xr-xr-x      544 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/avmnexusSCPD.xml
+-r-xr-xr-x     1113 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/avmnexusdesc-template.xml
+lrwxrwxrwx       36 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/avmnexusdesc.xml -> ../../../../var/tmp/avmnexusdesc.xml
+-r-xr-xr-x     8179 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/calllist.lua
+drwxr-xr-x       64 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/cgi-bin
+lrwxrwxrwx       28 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/cgi-bin/firmwarecfg -> /usr/www/cgi-bin/firmwarecfg
+lrwxrwxrwx       23 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/cgi-bin/luacgi -> /usr/www/cgi-bin/luacgi
+lrwxrwxrwx       25 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/cgi-bin/tr064cgi -> /usr/www/cgi-bin/tr064cgi
+-r-xr-xr-x     4991 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/deviceconfigSCPD.xml
+-r-xr-xr-x     3680 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/devicedectlist.lua
+-r-xr-xr-x     4237 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/devicehostlist.lua
+-r-xr-xr-x     4007 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/deviceinfoSCPD.xml
+-r-xr-xr-x     1263 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/download.lua
+-r-xr-xr-x     2848 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/ethifconfigSCPD.xml
+-r-xr-xr-x     1355 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/fboxSCPD.xml
+-r-xr-xr-x     1109 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/fboxdesc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/fboxdesc.xml -> ../../../../var/tmp/fboxdesc.xml
+-r-xr-xr-x     2599 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/filelinklist.lua
+-r-xr-xr-x     9555 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/hostsSCPD.xml
+-r-xr-xr-x    19339 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igd2connSCPD.xml
+-r-xr-xr-x     3583 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igd2desc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igd2desc.xml -> ../../../../var/tmp/igd2desc.xml
+-r-xr-xr-x     5426 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igd2ipv6fwcSCPD.xml
+-r-xr-xr-x    14813 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igdconnSCPD.xml
+-r-xr-xr-x     3546 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igddesc-template.xml
+lrwxrwxrwx       31 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igddesc.xml -> ../../../../var/tmp/igddesc.xml
+-r-xr-xr-x     4130 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igddslSCPD.xml
+-r-xr-xr-x     9791 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/igdicfgSCPD.xml
+-r-xr-xr-x     1101 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/l2tpv3-template.xml
+lrwxrwxrwx       30 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/l2tpv3.xml -> ../../../../var/tmp/l2tpv3.xml
+-r-xr-xr-x      989 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/l2tpv3SCPD.xml
+-r-xr-xr-x     3283 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/lanconfigsecuritySCPD.xml
+-r-xr-xr-x     6255 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/lanhostconfigmgmSCPD.xml
+-r-xr-xr-x     7947 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/layer3forwardingSCPD.xml
+-r-xr-xr-x      991 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/ligd.gif
+-r-xr-xr-x     1332 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/meshlist.lua
+-r-xr-xr-x     6016 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/mgmsrvSCPD.xml
+-r-xr-xr-x     4841 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/phonebook.lua
+-r-xr-xr-x     3685 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/satipSCPD.xml
+-r-xr-xr-x     1083 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/satipdesc-template.xml
+lrwxrwxrwx       33 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/satipdesc.xml -> ../../../../var/tmp/satipdesc.xml
+-r-xr-xr-x     3020 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/tamcalllist.lua
+-r-xr-xr-x     2863 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/timeSCPD.xml
+-r-xr-xr-x    10044 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/tr64desc-template.xml
+lrwxrwxrwx       32 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/tr64desc.xml -> ../../../../var/tmp/tr64desc.xml
+lrwxrwxrwx       30 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/upnpwebsrv -> ../../../../var/tmp/upnpwebsrv
+-r-xr-xr-x     8996 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/userifSCPD.xml
+-r-xr-xr-x     6568 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/wancommonifconfigSCPD.xml
+-r-xr-xr-x    15806 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/wandslifconfigSCPD.xml
+-r-xr-xr-x     6110 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/wandsllinkconfigSCPD.xml
+-r-xr-xr-x      548 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/wanethlinkconfigSCPD.xml
+-r-xr-xr-x    15086 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/wanipconnSCPD.xml
+-r-xr-xr-x    21580 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/wanpppconnSCPD.xml
+-r-xr-xr-x    30565 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/wlanconfigSCPD.xml
+-r-xr-xr-x     3465 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/wlandevicelist.lua
+-r-xr-xr-x    21801 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_appsetupSCPD.xml
+-r-xr-xr-x     1805 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_authSCPD.xml
+-r-xr-xr-x    18618 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_contactSCPD.xml
+-r-xr-xr-x     6823 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_myfritzSCPD.xml
+-r-xr-xr-x     6030 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_remoteSCPD.xml
+-r-xr-xr-x     3176 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_speedtestSCPD.xml
+-r-xr-xr-x     4580 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_storageSCPD.xml
+-r-xr-xr-x     5229 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_tamSCPD.xml
+-r-xr-xr-x     1150 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_upnpSCPD.xml
+-r-xr-xr-x    34672 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_voipSCPD.xml
+-r-xr-xr-x     2047 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/upnp/x_webdavSCPD.xml
+lrwxrwxrwx       31 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers -> ../../../var/tmp/voip_providers
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-030.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-031.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-034.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-0352.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-0357.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-0389.tar
+-r-xr-xr-x    61440 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-039.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-041.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-0421.tar
+-r-xr-xr-x    40960 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-043.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-047.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-048.tar
+-r-xr-xr-x   163840 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-049.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-066.tar
+-r-xr-xr-x    30720 2021-10-27 /etc/default.Fritz_Box_HW233a/lgi/voip_providers-99.tar
+-rw-r--r--       12 2021-10-27 /etc/default.language
+-rw-r--r--       12 2021-10-27 /etc/default.language.lgi
+drwxr-xr-x       33 2021-10-27 /etc/devnodes.d
+-rw-r--r--      503 2021-10-27 /etc/devnodes.d/nodes.conf
+drwxr-xr-x       52 2021-10-27 /etc/docsis
+-rwxrwxrwx     8704 2021-10-27 /etc/docsis/docsucal5.tar
+drwxr-xr-x      184 2021-10-27 /etc/docsis/security
+-rwxrwxrwx     1350 2021-10-27 /etc/docsis/security/CableLabs_Device_CA_03_Cert.cer
+-rwxrwxrwx     1479 2021-10-27 /etc/docsis/security/CableLabs_Root_CA_01.cer
+-rwxrwxrwx     1013 2021-10-27 /etc/docsis/security/euro_mfg_cert.cer
+-rwxrwxrwx      270 2021-10-27 /etc/docsis/security/euro_root_pub_key.bin
+-rwxrwxrwx     1013 2021-10-27 /etc/docsis/security/mfg_cert.cer
+-rwxrwxrwx      270 2021-10-27 /etc/docsis/security/root_pub_key.bin
+-r-xr-xr-x      639 2021-10-27 /etc/ewnw_devfiles.sh
+drwxr-xr-x       34 2021-10-27 /etc/factoryreset-noremove.d
+-rwxrwxrwx       51 2021-10-27 /etc/factoryreset-noremove.d/nvram-armp7
+-rw-r--r--       12 2021-10-27 /etc/fallback.language
+-rwxrwxrwx    90609 2021-10-27 /etc/feature_db.ini
+-rw-r--r--      214 2021-10-27 /etc/fstab
+lrwxrwxrwx       16 2021-10-27 /etc/group -> ../var/tmp/group
+-rw-r--r--       17 2021-10-27 /etc/host.conf
+lrwxrwxrwx       16 2021-10-27 /etc/hosts -> ../var/tmp/hosts
+drwxr-xr-x      584 2021-10-27 /etc/init.d
+-rwxr-xr-x     2567 2021-10-27 /etc/init.d/E16-filesystem-update
+-rwxrwxrwx      367 2021-10-27 /etc/init.d/E40-avmipc
+-rwxrwxrwx      288 2021-10-27 /etc/init.d/E41-pumaglued
+-rwxr-xr-x       26 2021-10-27 /etc/init.d/E46-kpid
+-rwxrwxrwx       31 2021-10-27 /etc/init.d/S02-led
+-r-xr-xr-x        0 2021-10-27 /etc/init.d/S09-rtc
+-rwxr-xr-x      372 2021-10-27 /etc/init.d/S10-html
+-r-xr-xr-x      264 2021-10-27 /etc/init.d/S11-piglet
+-rwxr-xr-x      261 2021-10-27 /etc/init.d/S17-capi
+-rwxr-xr-x     2907 2021-10-27 /etc/init.d/rc.capi_config.sh
+-rwxrwxrwx      296 2021-10-27 /etc/init.d/rc.chrony
+-rwxrwxrwx    23201 2021-10-27 /etc/init.d/rc.conf
+-rwxr-xr-x    13733 2021-10-27 /etc/init.d/rc.config_def.sh
+-rwxr-xr-x     1012 2021-10-27 /etc/init.d/rc.configspace-v2
+-rwxr-xr-x     2752 2021-10-27 /etc/init.d/rc.core_sync.sh
+-rwxr-xr-x     5174 2021-10-27 /etc/init.d/rc.mount.sh
+-rwxrwxrwx    12749 2021-10-27 /etc/init.d/rc.net
+-rwxrwxrwx     4252 2021-10-27 /etc/init.d/rc.ptest.release
+-rwxr-xr-x     2341 2021-10-27 /etc/init.d/rc.ptest.release.prenet
+-rwxrwxrwx    10866 2021-10-27 /etc/init.d/rc.ptest.sh
+-rwxr-xr-x     1035 2021-10-27 /etc/init.d/rc.puma7-partitions.sh
+-rwxr-xr-x       10 2021-10-27 /etc/init.d/rc.tam.sh
+-rwxr-xr-x     6635 2021-10-27 /etc/init.d/rc.tffs.sh
+-rwxrwxrwx      776 2021-10-27 /etc/init.d/rcS
+-rwxrwxrwx      485 2021-10-27 /etc/init.d/setup-extra-lan0.sh
+-rwxrwxrwx      313 2021-10-27 /etc/init.d/setup-muxdriver-arm.sh
+-rwxrwxrwx      300 2021-10-27 /etc/init.d/start-avm-arm.sh
+-rwxr-xr-x      165 2021-10-27 /etc/inittab
+-rwxrwxrwx        0 2021-10-27 /etc/lsddb_default.ini
+drwxr-xr-x       97 2021-10-27 /etc/lua
+-rwxrwxrwx     1299 2021-10-27 /etc/lua/boxhelper.lua
+-rwxrwxrwx     2197 2021-10-27 /etc/lua/sip.lua
+-rwxrwxrwx     1905 2021-10-27 /etc/lua/sipcheck.lua
+-rwxrwxrwx       99 2021-10-27 /etc/lua/snmp_sip_clean.lua
+-r-xr-xr-x      737 2021-10-27 /etc/mime.cfg
+-rw-rw-rw-      846 2021-10-27 /etc/mke2fs.conf
+drwxr-xr-x      130 2021-10-27 /etc/mmc
+drwxr-xr-x      116 2021-10-27 /etc/mmc/PS7000
+drwxr-xr-x       65 2021-10-27 /etc/mmc/PS7000/phison_fw
+-rwxrwxrwx    37579 2021-10-27 /etc/mmc/PS7000/phison_fw/34_A.BIN
+-rwxrwxrwx   123392 2021-10-27 /etc/mmc/PS7000/phison_fw/34_B.BIN
+-rwxrwxrwx      346 2021-10-27 /etc/mmc/PS7000/phison_fw/phison.cfg
+-rwxrwxrwx      953 2021-10-27 /etc/mmc/PS7000/read_image_version.sh
+-rwxrwxrwx      115 2021-10-27 /etc/mmc/PS7000/read_mmc_fw_version.sh
+-rwxrwxrwx     1252 2021-10-27 /etc/mmc/PS7000/upgrade_mmc_fw.sh
+drwxr-xr-x      116 2021-10-27 /etc/mmc/PS8211
+drwxr-xr-x       89 2021-10-27 /etc/mmc/PS8211/phison_fw
+-rwxrwxrwx    82432 2021-10-27 /etc/mmc/PS8211/phison_fw/PS8211_SLC_BFW_A.BIN
+-rwxrwxrwx   213504 2021-10-27 /etc/mmc/PS8211/phison_fw/PS8211_SLC_BFW_B.BIN
+-rwxrwxrwx      368 2021-10-27 /etc/mmc/PS8211/phison_fw/phison.cfg
+-rwxrwxrwx      953 2021-10-27 /etc/mmc/PS8211/read_image_version.sh
+-rwxrwxrwx      115 2021-10-27 /etc/mmc/PS8211/read_mmc_fw_version.sh
+-rwxrwxrwx      984 2021-10-27 /etc/mmc/PS8211/upgrade_mmc_fw.sh
+-rwxrwxrwx     1999 2021-10-27 /etc/mmc/mmc_auto_settings.sh
+-rwxrwxrwx     2748 2021-10-27 /etc/mmc/mmc_auto_upgrade.sh
+-rwxrwxrwx      326 2021-10-27 /etc/mmc/mmc_settings_default.cfg
+drwxr-xr-x        3 2021-10-27 /etc/modprobe.d
+drwxr-xr-x       32 2021-10-27 /etc/modules-load.d
+-rw-r--r--        5 2021-10-27 /etc/modules-load.d/swap.conf
+lrwxrwxrwx       14 2021-10-27 /etc/mtab -> ../proc/mounts
+-rwxrwxrwx      767 2021-10-27 /etc/netconfig
+-rw-r--r--      226 2021-10-27 /etc/nsswitch.conf
+drwxr-xr-x       39 2021-10-27 /etc/onlinechanged
+-rwxrwxrwx      296 2021-10-27 /etc/onlinechanged/send_crashreport
+lrwxrwxrwx       17 2021-10-27 /etc/passwd -> ../var/tmp/passwd
+drwxr-xr-x       39 2021-10-27 /etc/power_manager
+drwxr-xr-x       47 2021-10-27 /etc/power_manager/pmsrv
+-rwxrwxrwx      694 2021-10-27 /etc/power_manager/pmsrv/pmsrv_default_config.ini
+drwxr-xr-x      199 2021-10-27 /etc/power_manager/rce
+-rwxrwxrwx       39 2021-10-27 /etc/power_manager/rce/on_bbu_reset_done_event.sh
+-rwxrwxrwx       37 2021-10-27 /etc/power_manager/rce/on_freq_complete_event.sh
+-rwxrwxrwx      681 2021-10-27 /etc/power_manager/rce/on_power_state_event.sh
+-rwxrwxrwx       53 2021-10-27 /etc/power_manager/rce/on_rce_status_event.sh
+-rwxrwxrwx      360 2021-10-27 /etc/power_manager/rce/on_rswarn_event.sh
+-rwxrwxrwx      390 2021-10-27 /etc/power_manager/rce/rce_default_config.ini
+drwxr-xr-x        3 2021-10-27 /etc/pp_on_atom
+-rwxr-xr-x     3076 2021-10-27 /etc/profile
+-rw-r--r--     1595 2021-10-27 /etc/protocols
+-r-xr-xr-x     1692 2021-10-27 /etc/puma6_helper.sh
+lrwxrwxrwx       22 2021-10-27 /etc/resolv.conf -> ../var/tmp/resolv.conf
+drwxr-xr-x      974 2021-10-27 /etc/scripts
+-rwxrwxrwx        0 2021-10-27 /etc/scripts/bbu.pcd
+lrwxrwxrwx       24 2021-10-27 /etc/scripts/docsis.pcd -> /var/volatile/docsis.pcd
+-rwxrwxrwx    40078 2021-10-27 /etc/scripts/docsis_active.pcd
+-rwxrwxrwx     1017 2021-10-27 /etc/scripts/docsis_check.sh
+-rwxrwxrwx     3062 2021-10-27 /etc/scripts/docsis_checkcalib.sh
+-rwxrwxrwx     3870 2021-10-27 /etc/scripts/docsis_inactive.pcd
+-rwxrwxrwx     1763 2021-10-27 /etc/scripts/docsis_testmode.pcd
+-rwxrwxrwx     2512 2021-10-27 /etc/scripts/dsdk.pcd
+-rwxrwxrwx       41 2021-10-27 /etc/scripts/dsdk_sys_startup.sh
+-rwxrwxrwx        0 2021-10-27 /etc/scripts/dtp.pcd
+-rwxrwxrwx        0 2021-10-27 /etc/scripts/health_monitor_docsis_agent.pcd
+-rwxrwxrwx      602 2021-10-27 /etc/scripts/kcmdline.sh
+-rwxrwxrwx      512 2021-10-27 /etc/scripts/memcfg_check.sh
+-rwxrwxrwx      944 2021-10-27 /etc/scripts/os_hrd.pcd
+-rwxrwxrwx    11146 2021-10-27 /etc/scripts/pacm.pcd
+-rwxrwxrwx     1572 2021-10-27 /etc/scripts/pacm_check.sh
+-rwxrwxrwx     1251 2021-10-27 /etc/scripts/pacm_commands.sh
+-rwxrwxrwx      504 2021-10-27 /etc/scripts/pacm_setup.sh
+-rwxrwxrwx      983 2021-10-27 /etc/scripts/pacm_vendor.pcd
+-rwxrwxrwx     7224 2021-10-27 /etc/scripts/pm.pcd
+-rwxrwxrwx     1976 2021-10-27 /etc/scripts/pm_list_plugins.sh
+-rwxrwxrwx     3080 2021-10-27 /etc/scripts/predocsis_null.pcd
+-rwxrwxrwx     2504 2021-10-27 /etc/scripts/puma7_rpc.pcd
+-rwxrwxrwx     5938 2021-10-27 /etc/scripts/puma_docsis.pcd
+-rwxrwxrwx     1014 2021-10-27 /etc/scripts/puma_kernel_params.sh
+-rwxrwxrwx     1350 2021-10-27 /etc/scripts/puma_ppd.sh
+-rwxrwxrwx      408 2021-10-27 /etc/scripts/puma_setup.sh
+-rwxrwxrwx     1943 2021-10-27 /etc/scripts/puma_startup.sh
+-rwxrwxrwx     5463 2021-10-27 /etc/scripts/puma_system.pcd
+-rwxrwxrwx      557 2021-10-27 /etc/scripts/puma_validity.sh
+-rwxrwxrwx      279 2021-10-27 /etc/scripts/start_cli.sh
+drwxr-xr-x      101 2021-10-27 /etc/scripts/startup
+-rwxrwxrwx       41 2021-10-27 /etc/scripts/startup/avm-dsdk_sys_startup.sh
+-rwxrwxrwx      222 2021-10-27 /etc/scripts/startup/avm-vsdk_sys_startup.sh
+-rwxrwxrwx      560 2021-10-27 /etc/scripts/startup/sys_nostartup.sh
+-rwxrwxrwx     1018 2021-10-27 /etc/scripts/sys_check.sh
+-rwxrwxrwx      654 2021-10-27 /etc/scripts/sys_setup.sh
+lrwxrwxrwx       31 2021-10-27 /etc/scripts/sys_startup.sh -> startup/avm-vsdk_sys_startup.sh
+-rwxrwxrwx      417 2021-10-27 /etc/scripts/sys_startup_dbg.sh
+-rwxrwxrwx     8051 2021-10-27 /etc/scripts/system.pcd
+-rwxrwxrwx      293 2021-10-27 /etc/scripts/testmode.pcd
+-rwxrwxrwx        0 2021-10-27 /etc/scripts/us_noise_analyzer.pcd
+-rwxrwxrwx     3462 2021-10-27 /etc/scripts/vendor.pcd
+-rwxrwxrwx        0 2021-10-27 /etc/scripts/vfe.pcd
+-rwxrwxrwx     1869 2021-10-27 /etc/scripts/vfe_mgr.pcd
+-rwxrwxrwx     2605 2021-10-27 /etc/scripts/vsdk.pcd
+-rwxrwxrwx      293 2021-10-27 /etc/scripts/vsdk_sys_startup.sh
+-rw-r--r--       34 2021-10-27 /etc/securetty
+-rw-r--r--     2038 2021-10-27 /etc/services
+lrwxrwxrwx       17 2021-10-27 /etc/shadow -> ../var/tmp/shadow
+-rw-r--r--       17 2021-10-27 /etc/shells
+-rwxrwxrwx    17069 2021-10-27 /etc/snmp_cm_nv.txt
+-rwxrwxrwx    11591 2021-10-27 /etc/snmp_cm_nv_atp.txt
+-rwxrwxrwx    10986 2021-10-27 /etc/snmp_cm_nv_nmstrap.txt
+-rwxrwxrwx    10972 2021-10-27 /etc/snmp_cm_nv_notif.txt
+-rwxrwxrwx    11979 2021-10-27 /etc/snmp_cm_nv_production.txt
+-rwxrwxrwx    17982 2021-10-27 /etc/snmp_cm_nv_test.txt
+-rwxrwxrwx    10722 2021-10-27 /etc/snmp_mta_nv.txt
+drwxr-xr-x       51 2021-10-27 /etc/sysctl.d
+-rw-r--r--      159 2021-10-27 /etc/sysctl.d/nand.conf
+-rw-r--r--      458 2021-10-27 /etc/sysctl.d/sysctl.conf
+-rwxrwxrwx      326 2021-10-27 /etc/sysctl_mem.conf
+-r-xr-xr-x     2652 2021-10-27 /etc/term.sh
+drwxr-xr-x       30 2021-10-27 /etc/terminal-colors.d
+lrwxrwxrwx        9 2021-10-27 /etc/terminal-colors.d/disable -> /dev/null
+drwxr-xr-x       30 2021-10-27 /etc/udev
+drwxr-xr-x      113 2021-10-27 /etc/udev/rules.d
+-rw-r--r--       64 2021-10-27 /etc/udev/rules.d/10-console.rules
+-rwxrwxrwx     1014 2021-10-27 /etc/udev/rules.d/99-disk-by-partname.rules
+-rwxrwxrwx     2728 2021-10-27 /etc/udev/rules.d/docsis.rules
+-rwxrwxrwx      235 2021-10-27 /etc/udev/rules.d/hw_mbox.rules
+-r-xr-xr-x     1074 2021-10-27 /etc/version
+drwxr-xr-x     6911 2021-10-27 /lib
+-rwxrwxrwx   159536 2021-10-27 /lib/ld-2.28.so
+lrwxrwxrwx       10 2021-10-27 /lib/ld-linux.so.3 -> ld-2.28.so
+lrwxrwxrwx        7 2021-10-27 /lib/ld.so.1 -> libc.so
+-rwxrwxrwx  6432748 2021-10-27 /lib/liball_docsis.so
+lrwxrwxrwx       18 2021-10-27 /lib/libar7cfg.so -> libar7cfg.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libar7cfg.so.1 -> libar7cfg.so.1.0.0
+-rwxrwxrwx   398084 2021-10-27 /lib/libar7cfg.so.1.0.0
+-rw-rw-rw-    60758 2021-10-27 /lib/libatomic.a
+lrwxrwxrwx       18 2021-10-27 /lib/libatomic.so -> libatomic.so.1.1.0
+lrwxrwxrwx       18 2021-10-27 /lib/libatomic.so.1 -> libatomic.so.1.1.0
+-rwxrwxrwx    13516 2021-10-27 /lib/libatomic.so.1.1.0
+-rwxrwxrwx    13584 2021-10-27 /lib/libavm_docsis_control.so
+-rwxrwxrwx    41756 2021-10-27 /lib/libavm_docsis_qos.so
+-rwxrwxrwx    30184 2021-10-27 /lib/libavm_docsis_stats.so
+lrwxrwxrwx       21 2021-10-27 /lib/libavm_event.so -> libavm_event.so.1.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libavm_event.so.1 -> libavm_event.so.1.0.0
+-rwxrwxrwx     9528 2021-10-27 /lib/libavm_event.so.1.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libavmauth.so -> libavmauth.so.1.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libavmauth.so.1 -> libavmauth.so.1.0.0
+-rwxrwxrwx    30592 2021-10-27 /lib/libavmauth.so.1.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libavmcipher.so -> libavmcipher.so.0.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libavmcipher.so.0 -> libavmcipher.so.0.0.0
+-rwxrwxrwx    42644 2021-10-27 /lib/libavmcipher.so.0.0.0
+lrwxrwxrwx       34 2021-10-27 /lib/libavmcppterminatehandler.so -> libavmcppterminatehandler.so.1.0.0
+lrwxrwxrwx       34 2021-10-27 /lib/libavmcppterminatehandler.so.1 -> libavmcppterminatehandler.so.1.0.0
+lrwxrwxrwx       20 2021-10-27 /lib/libavmcsock.so -> libavmcsock.so.2.0.0
+lrwxrwxrwx       20 2021-10-27 /lib/libavmcsock.so.2 -> libavmcsock.so.2.0.0
+-rwxrwxrwx   475688 2021-10-27 /lib/libavmcsock.so.2.0.0
+lrwxrwxrwx       22 2021-10-27 /lib/libavmfbstate.so -> libavmfbstate.so.1.0.0
+lrwxrwxrwx       22 2021-10-27 /lib/libavmfbstate.so.1 -> libavmfbstate.so.1.0.0
+-rwxrwxrwx    26520 2021-10-27 /lib/libavmfbstate.so.1.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libavmhmac.so -> libavmhmac.so.2.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libavmhmac.so.2 -> libavmhmac.so.2.0.0
+-rwxrwxrwx    26192 2021-10-27 /lib/libavmhmac.so.2.0.0
+lrwxrwxrwx       23 2021-10-27 /lib/libavmluautils.so -> libavmluautils.so.0.0.0
+lrwxrwxrwx       23 2021-10-27 /lib/libavmluautils.so.0 -> libavmluautils.so.0.0.0
+lrwxrwxrwx       24 2021-10-27 /lib/libavmpacmstate.so -> libavmpacmstate.so.1.0.0
+lrwxrwxrwx       24 2021-10-27 /lib/libavmpacmstate.so.1 -> libavmpacmstate.so.1.0.0
+-rwxrwxrwx    14928 2021-10-27 /lib/libavmpacmstate.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libavmpcp.so -> libavmpcp.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libavmpcp.so.1 -> libavmpcp.so.1.0.0
+-rwxrwxrwx   102808 2021-10-27 /lib/libavmpcp.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libavmrpc.so -> libavmrpc.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libavmrpc.so.1 -> libavmrpc.so.1.0.0
+-r-xr-xr-x    37228 2021-10-27 /lib/libavmrpc.so.1.0.0
+lrwxrwxrwx       20 2021-10-27 /lib/libavmssl.so -> ./libavmssl.so.2.0.0
+lrwxrwxrwx       20 2021-10-27 /lib/libavmssl.so.2 -> ./libavmssl.so.2.0.0
+-r-xr-xr-x    26640 2021-10-27 /lib/libavmssl.so.2.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libbacktrace.so -> libbacktrace.so.1.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libbacktrace.so.1 -> libbacktrace.so.1.0.0
+-rwxrwxrwx    22016 2021-10-27 /lib/libbacktrace.so.1.0.0
+lrwxrwxrwx       17 2021-10-27 /lib/libblkid.so.1 -> libblkid.so.1.1.0
+-rwxrwxrwx   248608 2021-10-27 /lib/libblkid.so.1.1.0
+lrwxrwxrwx       18 2021-10-27 /lib/libboxlib.so -> libboxlib.so.0.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libboxlib.so.0 -> libboxlib.so.0.0.0
+-rwxrwxrwx   133640 2021-10-27 /lib/libboxlib.so.0.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libboxnotify.so -> libboxnotify.so.1.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libboxnotify.so.1 -> libboxnotify.so.1.0.0
+lrwxrwxrwx       26 2021-10-27 /lib/libboxnotifycsock.so -> libboxnotifycsock.so.1.0.0
+lrwxrwxrwx       26 2021-10-27 /lib/libboxnotifycsock.so.1 -> libboxnotifycsock.so.1.0.0
+-rwxrwxrwx  1258980 2021-10-27 /lib/libc-2.28.so
+lrwxrwxrwx       12 2021-10-27 /lib/libc.so.6 -> libc-2.28.so
+-rwxrwxrwx   125198 2021-10-27 /lib/libcares.a
+-rwxrwxrwx     1124 2021-10-27 /lib/libcares.la
+lrwxrwxrwx       17 2021-10-27 /lib/libcares.so -> libcares.so.2.3.0
+lrwxrwxrwx       17 2021-10-27 /lib/libcares.so.2 -> libcares.so.2.3.0
+-rwxrwxrwx    74296 2021-10-27 /lib/libcares.so.2.3.0
+-rwxrwxrwx   117460 2021-10-27 /lib/libcli_core.so
+lrwxrwxrwx       14 2021-10-27 /lib/libcm.so -> libcm.so.0.0.0
+lrwxrwxrwx       14 2021-10-27 /lib/libcm.so.0 -> libcm.so.0.0.0
+-rwxrwxrwx    38688 2021-10-27 /lib/libcm.so.0.0.0
+-rwxrwxrwx    30136 2021-10-27 /lib/libcrypt-2.28.so
+lrwxrwxrwx       16 2021-10-27 /lib/libcrypt.so.1 -> libcrypt-2.28.so
+lrwxrwxrwx       18 2021-10-27 /lib/libcrypto.so -> ./libcrypto.so.1.1
+-r-xr-xr-x  1430588 2021-10-27 /lib/libcrypto.so.1.1
+-rwxrwxrwx  1316836 2021-10-27 /lib/libcrypto_docsis.so
+-rwxrwxrwx     9652 2021-10-27 /lib/libdl-2.28.so
+lrwxrwxrwx       13 2021-10-27 /lib/libdl.so.2 -> libdl-2.28.so
+-rwxrwxrwx  2058252 2021-10-27 /lib/libdocsis_cli.so
+-rwxrwxrwx    12472 2021-10-27 /lib/libdocsis_cli_plugin.so
+-rwxrwxrwx   177548 2021-10-27 /lib/libdocsis_dhcp4plg.so
+-rwxrwxrwx    71588 2021-10-27 /lib/libdocsis_logger_plugin.so
+-rwxrwxrwx    33428 2021-10-27 /lib/libdocsis_shmdb_init_plugin.so
+-rwxrwxrwx    51824 2021-10-27 /lib/libdocsis_todplg.so
+-rwxrwxrwx    92784 2021-10-27 /lib/libdocsisinfo.so
+lrwxrwxrwx       26 2021-10-27 /lib/libdocsisinfodata.so -> libdocsisinfodata.so.0.0.0
+lrwxrwxrwx       26 2021-10-27 /lib/libdocsisinfodata.so.0 -> libdocsisinfodata.so.0.0.0
+-rwxrwxrwx    30940 2021-10-27 /lib/libdocsisinfodata.so.0.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libdputil.so -> libdputil.so.2.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libdputil.so.2 -> libdputil.so.2.0.0
+-rwxrwxrwx   106944 2021-10-27 /lib/libdputil.so.2.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libewnwlinux.so -> libewnwlinux.so.2.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libewnwlinux.so.2 -> libewnwlinux.so.2.0.0
+-rwxrwxrwx   133968 2021-10-27 /lib/libewnwlinux.so.2.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libewnwnet.so -> libewnwnet.so.0.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libewnwnet.so.0 -> libewnwnet.so.0.0.0
+-rwxrwxrwx   103968 2021-10-27 /lib/libewnwnet.so.0.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libfbpbook.so -> libfbpbook.so.1.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libfbpbook.so.1 -> libfbpbook.so.1.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libfwsign.so.0 -> /./lib/libfwsign.so
+-rw-rw-rw-      132 2021-10-27 /lib/libgcc_s.so
+-rw-rw-rw-   124512 2021-10-27 /lib/libgcc_s.so.1
+-rwxrwxrwx    15284 2021-10-27 /lib/libgen_ipc.so
+-rwxrwxrwx   748488 2021-10-27 /lib/libhal_mxl_odin_srv.so
+-rwxrwxrwx   215068 2021-10-27 /lib/libhw_mbox_api.so
+-rwxrwxrwx    22540 2021-10-27 /lib/libhw_mbox_menu.so
+-rwxrwxrwx    13592 2021-10-27 /lib/libiniparser.a
+-rwxrwxrwx    30396 2021-10-27 /lib/libipc_plugin_api.so
+-rwxrwxrwx    70216 2021-10-27 /lib/libitstore_api.so
+-rwxrwxrwx   317300 2021-10-27 /lib/libkerb.so
+lrwxrwxrwx       23 2021-10-27 /lib/libled2.so.2 -> /./lib/libled2.so.2.2.0
+lrwxrwxrwx       23 2021-10-27 /lib/libled2.so.2.2 -> /./lib/libled2.so.2.2.0
+-r-xr-xr-x     5404 2021-10-27 /lib/libled2.so.2.2.0
+-rwxrwxrwx    18528 2021-10-27 /lib/liblogger_ldplugin.so
+lrwxrwxrwx       15 2021-10-27 /lib/liblua.so -> liblua.so.1.4.1
+lrwxrwxrwx       15 2021-10-27 /lib/liblua.so.1 -> liblua.so.1.4.1
+-rwxrwxrwx   141496 2021-10-27 /lib/liblua.so.1.4.1
+lrwxrwxrwx       18 2021-10-27 /lib/libluadvb.so -> libluadvb.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libluadvb.so.1 -> libluadvb.so.1.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libluatextdb.so -> libluatextdb.so.1.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libluatextdb.so.1 -> libluatextdb.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libluaxml.so -> libluaxml.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libluaxml.so.1 -> libluaxml.so.1.0.0
+-rwxrwxrwx   664984 2021-10-27 /lib/libm-2.28.so
+lrwxrwxrwx       12 2021-10-27 /lib/libm.so.6 -> libm-2.28.so
+lrwxrwxrwx       22 2021-10-27 /lib/libmaildparse.so -> libmaildparse.so.1.0.0
+lrwxrwxrwx       22 2021-10-27 /lib/libmaildparse.so.1 -> libmaildparse.so.1.0.0
+lrwxrwxrwx       15 2021-10-27 /lib/libmaillib.so -> libmaillib.so.2
+lrwxrwxrwx       19 2021-10-27 /lib/libmaillib.so.2 -> libmaillib.so.2.0.0
+lrwxrwxrwx       16 2021-10-27 /lib/libmxml.so -> libmxml.so.1.0.0
+lrwxrwxrwx       16 2021-10-27 /lib/libmxml.so.1 -> libmxml.so.1.0.0
+-rwxrwxrwx    42928 2021-10-27 /lib/libmxml.so.1.0.0
+-rwxrwxrwx   150352 2021-10-27 /lib/libnetstats.so
+-rwxrwxrwx    71464 2021-10-27 /lib/libnsl-2.28.so
+lrwxrwxrwx       14 2021-10-27 /lib/libnsl.so.1 -> libnsl-2.28.so
+-rwxrwxrwx    17864 2021-10-27 /lib/libnss_dns-2.28.so
+lrwxrwxrwx       18 2021-10-27 /lib/libnss_dns.so.2 -> libnss_dns-2.28.so
+-rwxrwxrwx    38420 2021-10-27 /lib/libnss_files-2.28.so
+lrwxrwxrwx       20 2021-10-27 /lib/libnss_files.so.2 -> libnss_files-2.28.so
+-rwxrwxrwx   212684 2021-10-27 /lib/libpacm_cfm.so
+-rwxrwxrwx   285200 2021-10-27 /lib/libpacm_cli.so
+-rwxrwxrwx    12452 2021-10-27 /lib/libpacm_cli_plugin.so
+-rwxrwxrwx   160268 2021-10-27 /lib/libpacm_dhcp_common_plugin.so
+-rwxrwxrwx    53128 2021-10-27 /lib/libpacm_dhcp_initiator.so
+-rwxrwxrwx   222032 2021-10-27 /lib/libpacm_dhcp_plugin.so
+-rwxrwxrwx    28424 2021-10-27 /lib/libpacm_dns_util.so
+-rwxrwxrwx    13160 2021-10-27 /lib/libpacm_event_util.so
+-rwxrwxrwx    11380 2021-10-27 /lib/libpacm_logger_plugin.so
+-rwxrwxrwx    80888 2021-10-27 /lib/libpacm_mtacontrol_util.so
+-rwxrwxrwx   228256 2021-10-27 /lib/libpacm_prov_util.so
+-rwxrwxrwx   193700 2021-10-27 /lib/libpacm_sec_util.so
+-rwxrwxrwx    74212 2021-10-27 /lib/libpacm_shmdb_init_plugin.so
+-rwxrwxrwx   123056 2021-10-27 /lib/libpacm_snmp_util.so
+-rwxrwxrwx    70392 2021-10-27 /lib/libpacm_util.so
+-rwxrwxrwx   101940 2021-10-27 /lib/libpacm_voim.so
+-rwxrwxrwx    73660 2021-10-27 /lib/libpce_ds.so
+-rwxrwxrwx    27932 2021-10-27 /lib/libpce_modphy.so
+-rwxrwxrwx     7432 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_1_0.a
+-rwxrwxrwx     1268 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_1_0.la
+-rwxrwxrwx    10588 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_1_0.so
+-rwxrwxrwx     7432 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_1_1.a
+-rwxrwxrwx     1268 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_1_1.la
+-rwxrwxrwx    10588 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_1_1.so
+-rwxrwxrwx     7432 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_2_0.a
+-rwxrwxrwx     1268 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_2_0.la
+-rwxrwxrwx    10588 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_2_0.so
+-rwxrwxrwx     7432 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_0.a
+-rwxrwxrwx     1268 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_0.la
+-rwxrwxrwx    10588 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_0.so
+-rwxrwxrwx     7432 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_1_swt_2_5.a
+-rwxrwxrwx     1324 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_1_swt_2_5.la
+-rwxrwxrwx    10584 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_1_swt_2_5.so
+-rwxrwxrwx     7436 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_1_swt_3_5.a
+-rwxrwxrwx     1324 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_1_swt_3_5.la
+-rwxrwxrwx    10588 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_1_swt_3_5.so
+-rwxrwxrwx     7424 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_x_two_swt.a
+-rwxrwxrwx     1324 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_x_two_swt.la
+-rwxrwxrwx    10576 2021-10-27 /lib/libpce_plugin_lan_cgp_rev_3_x_two_swt.so
+-rwxrwxrwx     6330 2021-10-27 /lib/libpce_plugin_lan_pp_on_atom.a
+-rwxrwxrwx     1261 2021-10-27 /lib/libpce_plugin_lan_pp_on_atom.la
+-rwxrwxrwx     9616 2021-10-27 /lib/libpce_plugin_lan_pp_on_atom.so
+-rwxrwxrwx    44008 2021-10-27 /lib/libpce_us.so
+-rwxrwxrwx    35964 2021-10-27 /lib/libpm_plugin_docsis.so
+-rwxrwxrwx    10584 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_1_0.a
+-rwxrwxrwx     1261 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_1_0.la
+-rwxrwxrwx    14692 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_1_0.so
+-rwxrwxrwx    10584 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_1_1.a
+-rwxrwxrwx     1261 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_1_1.la
+-rwxrwxrwx    14692 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_1_1.so
+-rwxrwxrwx    10584 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_2_0.a
+-rwxrwxrwx     1261 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_2_0.la
+-rwxrwxrwx    14692 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_2_0.so
+-rwxrwxrwx    10584 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_0.a
+-rwxrwxrwx     1261 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_0.la
+-rwxrwxrwx    14692 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_0.so
+-rwxrwxrwx     9072 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_1.a
+-rwxrwxrwx     1261 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_1.la
+-rwxrwxrwx    14448 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_1.so
+-rwxrwxrwx     9088 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_x_two_swt.a
+-rwxrwxrwx     1317 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_x_two_swt.la
+-rwxrwxrwx    14456 2021-10-27 /lib/libpm_plugin_lan_cgp_rev_3_x_two_swt.so
+-rwxrwxrwx    27600 2021-10-27 /lib/libpm_plugin_pacm.so
+-rwxrwxrwx    42420 2021-10-27 /lib/libpms_api.so
+lrwxrwxrwx       19 2021-10-27 /lib/libpop3lib.so -> libpop3lib.so.1.0.0
+lrwxrwxrwx       19 2021-10-27 /lib/libpop3lib.so.1 -> libpop3lib.so.1.0.0
+-rwxrwxrwx   130064 2021-10-27 /lib/libpthread-2.28.so
+lrwxrwxrwx       18 2021-10-27 /lib/libpthread.so.0 -> libpthread-2.28.so
+lrwxrwxrwx       21 2021-10-27 /lib/libpumacmflt.so -> libpumacmflt.so.1.0.0
+lrwxrwxrwx       21 2021-10-27 /lib/libpumacmflt.so.1 -> libpumacmflt.so.1.0.0
+-rwxrwxrwx     5392 2021-10-27 /lib/libpumacmflt.so.1.0.0
+-rwxrwxrwx   174696 2021-10-27 /lib/librce.so
+-rwxrwxrwx    71360 2021-10-27 /lib/libresolv-2.28.so
+lrwxrwxrwx       17 2021-10-27 /lib/libresolv.so.2 -> libresolv-2.28.so
+-rwxrwxrwx    14760 2021-10-27 /lib/librollback.so
+-rwxrwxrwx    26480 2021-10-27 /lib/librt-2.28.so
+lrwxrwxrwx       13 2021-10-27 /lib/librt.so.1 -> librt-2.28.so
+lrwxrwxrwx       16 2021-10-27 /lib/libslab.so -> libslab.so.2.0.0
+lrwxrwxrwx       16 2021-10-27 /lib/libslab.so.2 -> libslab.so.2.0.0
+lrwxrwxrwx       17 2021-10-27 /lib/libslibc.so -> libslibc.so.0.9.3
+-rwxrwxrwx   130720 2021-10-27 /lib/libslibc.so.0.9.3
+-rwxrwxrwx   116452 2021-10-27 /lib/libsme.so
+lrwxrwxrwx       15 2021-10-27 /lib/libssl.so -> ./libssl.so.1.1
+-r-xr-xr-x   389976 2021-10-27 /lib/libssl.so.1.1
+-rwxr-xr-x     8304 2021-10-27 /lib/libsvctl.so
+lrwxrwxrwx       16 2021-10-27 /lib/libtffs.so -> libtffs.so.1.0.0
+lrwxrwxrwx       16 2021-10-27 /lib/libtffs.so.1 -> libtffs.so.1.0.0
+-rwxrwxrwx     5404 2021-10-27 /lib/libtffs.so.1.0.0
+-rwxrwxrwx   149316 2021-10-27 /lib/libti_dhcp6c.so
+-rwxrwxrwx    79808 2021-10-27 /lib/libti_sme.so
+-rwxrwxrwx  1642892 2021-10-27 /lib/libticc.so
+lrwxrwxrwx       25 2021-10-27 /lib/libtiinterpreter.so -> libtiinterpreter.so.0.0.0
+lrwxrwxrwx       25 2021-10-27 /lib/libtiinterpreter.so.0 -> libtiinterpreter.so.0.0.0
+-r-xr-xr-x    76080 2021-10-27 /lib/libtiinterpreter.so.0.0.0
+-rwxrwxrwx   258944 2021-10-27 /lib/libtirpc.a
+-rwxrwxrwx     1134 2021-10-27 /lib/libtirpc.la
+lrwxrwxrwx       17 2021-10-27 /lib/libtirpc.so -> libtirpc.so.3.0.0
+lrwxrwxrwx       17 2021-10-27 /lib/libtirpc.so.3 -> libtirpc.so.3.0.0
+-rwxrwxrwx   168852 2021-10-27 /lib/libtirpc.so.3.0.0
+-rwxrwxrwx   206844 2021-10-27 /lib/libtlp.so
+lrwxrwxrwx       16 2021-10-27 /lib/libudev.so.1 -> libudev.so.1.6.3
+-rwxrwxrwx   104552 2021-10-27 /lib/libudev.so.1.6.3
+-rwxrwxrwx    27004 2021-10-27 /lib/libudhcp4_ipc_plugin.so
+-rwxrwxrwx    12660 2021-10-27 /lib/libudhcpplugin.so
+-rwxrwxrwx  2739144 2021-10-27 /lib/libusnmp.so
+lrwxrwxrwx       16 2021-10-27 /lib/libuuid.so.1 -> libuuid.so.1.3.0
+-rwxrwxrwx    22068 2021-10-27 /lib/libuuid.so.1.3.0
+-rwxrwxrwx    19580 2021-10-27 /lib/libvendor_util.so
+-rwxrwxrwx    10732 2021-10-27 /lib/libvoice_logger_plugin.so
+lrwxrwxrwx       15 2021-10-27 /lib/libwdt.so -> libwdt.so.1.0.0
+lrwxrwxrwx       15 2021-10-27 /lib/libwdt.so.1 -> libwdt.so.1.0.0
+-rwxrwxrwx     5428 2021-10-27 /lib/libwdt.so.1.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libwebsrv.so -> libwebsrv.so.2.0.0
+lrwxrwxrwx       18 2021-10-27 /lib/libwebsrv.so.2 -> libwebsrv.so.2.0.0
+-rwxrwxrwx   173220 2021-10-27 /lib/libwebsrv.so.2.0.0
+drwxr-xr-x       88 2021-10-27 /lib/modules
+drwxr-xr-x      311 2021-10-27 /lib/modules/4.9.250
+drwxr-xr-x       49 2021-10-27 /lib/modules/4.9.250/drivers
+drwxr-xr-x      126 2021-10-27 /lib/modules/4.9.250/drivers/char
+-rwxrwxrwx    50856 2021-10-27 /lib/modules/4.9.250/drivers/char/docsis_management.ko
+-rwxrwxrwx    57560 2021-10-27 /lib/modules/4.9.250/drivers/char/kintr.ko
+-rwxrwxrwx     6168 2021-10-27 /lib/modules/4.9.250/drivers/char/rce-drv.ko
+-rwxrwxrwx    16032 2021-10-27 /lib/modules/4.9.250/drivers/char/soc_if_driver.ko
+-rwxrwxrwx     6928 2021-10-27 /lib/modules/4.9.250/drivers/char/us_pdsp_driver.ko
+drwxr-xr-x       33 2021-10-27 /lib/modules/4.9.250/drivers/mux
+-rwxrwxrwx    11236 2021-10-27 /lib/modules/4.9.250/drivers/mux/mux_drv.ko
+drwxr-xr-x      152 2021-10-27 /lib/modules/4.9.250/drivers/net
+-rwxrwxrwx     9464 2021-10-27 /lib/modules/4.9.250/drivers/net/avalanche_cnid.ko
+-rwxrwxrwx     8740 2021-10-27 /lib/modules/4.9.250/drivers/net/b2b_drv.ko
+-rwxrwxrwx   136824 2021-10-27 /lib/modules/4.9.250/drivers/net/docsis_bridge.ko
+-rwxrwxrwx    31832 2021-10-27 /lib/modules/4.9.250/drivers/net/docsis_fltr_class.ko
+-rwxrwxrwx    10068 2021-10-27 /lib/modules/4.9.250/drivers/net/docsis_pp.ko
+-rwxrwxrwx     9476 2021-10-27 /lib/modules/4.9.250/drivers/net/edocsis_mod.ko
+drwxr-xr-x       46 2021-10-27 /lib/modules/4.9.250/kernel
+drwxr-xr-x       78 2021-10-27 /lib/modules/4.9.250/kernel/drivers
+drwxr-xr-x       36 2021-10-27 /lib/modules/4.9.250/kernel/drivers/avm
+-r-xr-xr-x    14788 2021-10-27 /lib/modules/4.9.250/kernel/drivers/avm/cprocfsmod.ko
+drwxr-xr-x       61 2021-10-27 /lib/modules/4.9.250/kernel/drivers/char
+-rwxrwxrwx     7616 2021-10-27 /lib/modules/4.9.250/kernel/drivers/char/led_module.ko
+drwxr-xr-x       33 2021-10-27 /lib/modules/4.9.250/kernel/drivers/char/ubik2
+-rw-r--r--   218152 2021-10-27 /lib/modules/4.9.250/kernel/drivers/char/ubik2/pcmlink.ko
+drwxr-xr-x       41 2021-10-27 /lib/modules/4.9.250/kernel/drivers/net
+drwxr-xr-x       36 2021-10-27 /lib/modules/4.9.250/kernel/drivers/net/datapipe
+-rwxrwxrwx    41448 2021-10-27 /lib/modules/4.9.250/kernel/drivers/net/datapipe/dpd_netdev.ko
+drwxr-xr-x       69 2021-10-27 /lib/modules/4.9.250/kernel/drivers/net/pp
+-rwxrwxrwx    10544 2021-10-27 /lib/modules/4.9.250/kernel/drivers/net/pp/hil_drv.ko
+-rwxrwxrwx    19212 2021-10-27 /lib/modules/4.9.250/kernel/drivers/net/pp/pdsp_drv.ko
+-rwxrwxrwx   246316 2021-10-27 /lib/modules/4.9.250/kernel/drivers/net/pp/pp_drv.ko
+drwxr-xr-x       35 2021-10-27 /lib/modules/4.9.250/kernel/drivers/pumacmflt
+-r-xr-xr-x    13628 2021-10-27 /lib/modules/4.9.250/kernel/drivers/pumacmflt/pumacmflt.ko
+drwxr-xr-x       32 2021-10-27 /lib/modules/4.9.250/kernel/platform
+-rwxrwxrwx     4244 2021-10-27 /lib/modules/4.9.250/kernel/platform/halacc.ko
+-rw-r--r--       45 2021-10-27 /lib/modules/4.9.250/modules.alias
+-rw-r--r--       12 2021-10-27 /lib/modules/4.9.250/modules.alias.bin
+-rwxrwxrwx     3909 2021-10-27 /lib/modules/4.9.250/modules.builtin
+-rw-r--r--     5729 2021-10-27 /lib/modules/4.9.250/modules.builtin.bin
+-rw-r--r--      879 2021-10-27 /lib/modules/4.9.250/modules.dep
+-rw-r--r--     1511 2021-10-27 /lib/modules/4.9.250/modules.dep.bin
+-rw-r--r--        0 2021-10-27 /lib/modules/4.9.250/modules.devname
+-rwxrwxrwx      180 2021-10-27 /lib/modules/4.9.250/modules.order
+-rw-r--r--       55 2021-10-27 /lib/modules/4.9.250/modules.softdep
+-rw-r--r--     9249 2021-10-27 /lib/modules/4.9.250/modules.symbols
+-rw-r--r--    11634 2021-10-27 /lib/modules/4.9.250/modules.symbols.bin
+-r-xr-xr-x   155163 2021-10-27 /lib/modules/c55fw.hex
+lrwxrwxrwx        7 2021-10-27 /lib/modules/current-version -> 4.9.250
+-rw-r--r--      319 2021-10-27 /lib/modules/pm_info.in
+drwxr-xr-x       53 2021-10-27 /lib/pkgconfig
+-rwxrwxrwx      711 2021-10-27 /lib/pkgconfig/libcares.pc
+-rwxrwxrwx      406 2021-10-27 /lib/pkgconfig/libtirpc.pc
+drwxr-xr-x        3 2021-10-27 /lib/supportdata.d
+drwxr-xr-x       29 2021-10-27 /lib/systemd
+drwxr-xr-x      688 2021-10-27 /lib/systemd/system
+-rw-r--r--      131 2021-10-27 /lib/systemd/system/apparmor.service
+-rw-r--r--      154 2021-10-27 /lib/systemd/system/capi-config.service
+-rw-r--r--      127 2021-10-27 /lib/systemd/system/capi.service
+-rw-r--r--      133 2021-10-27 /lib/systemd/system/config.service
+-rw-r--r--      131 2021-10-27 /lib/systemd/system/debug.service
+-rw-r--r--      137 2021-10-27 /lib/systemd/system/devnodes.service
+-rw-r--r--      121 2021-10-27 /lib/systemd/system/disable_ipv6.service
+-rw-r--r--      159 2021-10-27 /lib/systemd/system/docsis.service
+-rw-r--r--      176 2021-10-27 /lib/systemd/system/docsisinfod.service
+-rw-r--r--      131 2021-10-27 /lib/systemd/system/environment.service
+-rw-r--r--       64 2021-10-27 /lib/systemd/system/environment.target
+-rw-r--r--      141 2021-10-27 /lib/systemd/system/flash-update.service
+-rw-r--r--       84 2021-10-27 /lib/systemd/system/kmod.target
+-rw-r--r--       82 2021-10-27 /lib/systemd/system/local-fs.target
+-rw-r--r--      145 2021-10-27 /lib/systemd/system/modules-load.service
+-rw-r--r--       38 2021-10-27 /lib/systemd/system/multi-user.target
+-rw-r--r--      158 2021-10-27 /lib/systemd/system/oemcheck.service
+-rw-r--r--      126 2021-10-27 /lib/systemd/system/psupport-init-prenet.service
+-rw-r--r--      167 2021-10-27 /lib/systemd/system/ptest_release.service
+-rw-r--r--      133 2021-10-27 /lib/systemd/system/rekey.service
+-rw-r--r--      128 2021-10-27 /lib/systemd/system/swap.service
+-rw-r--r--      133 2021-10-27 /lib/systemd/system/sysctl.service
+-rw-r--r--        7 2021-10-27 /lib/systemd/system/sysinit.target
+-rw-r--r--      113 2021-10-27 /lib/systemd/system/tffs.service
+-rw-r--r--      103 2021-10-27 /lib/systemd/system/udev.service
+-rw-r--r--      147 2021-10-27 /lib/systemd/system/udevadm.service
+-rw-r--r--       64 2021-10-27 /lib/systemd/system/update.target
+-rw-r--r--      135 2021-10-27 /lib/systemd/system/watchdog.service
+drwxr-xr-x       45 2021-10-27 /lib/udev
+drwxr-xr-x      156 2021-10-27 /lib/udev/rules.d
+-rw-rw-rw-     3376 2021-10-27 /lib/udev/rules.d/50-udev-default.rules
+-rw-rw-rw-     2768 2021-10-27 /lib/udev/rules.d/60-persistent-input.rules
+-rw-rw-rw-     1190 2021-10-27 /lib/udev/rules.d/60-serial.rules
+-rw-rw-rw-      452 2021-10-27 /lib/udev/rules.d/75-net-description.rules
+-rw-rw-rw-      618 2021-10-27 /lib/udev/rules.d/80-drivers.rules
+-rwxrwxrwx    76252 2021-10-27 /lib/udev/scsi_id
+drwxr-xr-x        3 2021-10-27 /mnt
+lrwxrwxrwx       19 2021-10-27 /nohup.out -> ./var/tmp/nohup.out
+drwxr-xr-x        3 2021-10-27 /nvram
+drwxr-xr-x        3 2021-10-27 /proc
+lrwxrwxrwx        9 2021-10-27 /run -> ./var/run
+drwxr-xr-x      652 2021-10-27 /sbin
+lrwxrwxrwx       14 2021-10-27 /sbin/arp -> ../bin/busybox
+-rwxr-xr-x     5608 2021-10-27 /sbin/avm_watchdog
+-rwxrwxrwx    22020 2021-10-27 /sbin/blkdiscard
+-rwxrwxrwx    67584 2021-10-27 /sbin/blkid
+-rwxrwxrwx    63268 2021-10-27 /sbin/bridge
+-rwxrwxrwx    63180 2021-10-27 /sbin/chronyc
+-rwxrwxrwx   170164 2021-10-27 /sbin/chronyd
+-rwxrwxrwx    34912 2021-10-27 /sbin/dvbipcd
+-rwxrwxrwx   244008 2021-10-27 /sbin/e2fsck
+-rwxrwxrwx       28 2021-10-27 /sbin/eventadd
+lrwxrwxrwx        6 2021-10-27 /sbin/fsck.ext2 -> e2fsck
+lrwxrwxrwx        6 2021-10-27 /sbin/fsck.ext3 -> e2fsck
+lrwxrwxrwx        6 2021-10-27 /sbin/fsck.ext4 -> e2fsck
+lrwxrwxrwx       14 2021-10-27 /sbin/halt -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/ifconfig -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/init -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/insmod -> ../bin/busybox
+-rwxrwxrwx   370996 2021-10-27 /sbin/ip
+-rwxr-xr-x     9784 2021-10-27 /sbin/kpid
+lrwxrwxrwx       14 2021-10-27 /sbin/lsmod -> ../bin/busybox
+-rwxrwxrwx   100696 2021-10-27 /sbin/mke2fs
+-rwxrwxrwx     9624 2021-10-27 /sbin/mkfs
+lrwxrwxrwx        6 2021-10-27 /sbin/mkfs.ext2 -> mke2fs
+lrwxrwxrwx        6 2021-10-27 /sbin/mkfs.ext3 -> mke2fs
+lrwxrwxrwx        6 2021-10-27 /sbin/mkfs.ext4 -> mke2fs
+lrwxrwxrwx       14 2021-10-27 /sbin/modprobe -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/pivot_root -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/poweroff -> ../bin/busybox
+-rwxrwxrwx    10612 2021-10-27 /sbin/puma_update_notify
+-rwxrwxrwx    36572 2021-10-27 /sbin/pumaglued
+-rwxr-xr-x       54 2021-10-27 /sbin/reboot
+lrwxrwxrwx       14 2021-10-27 /sbin/rmmod -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/route -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/setconsole -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/switch_root -> ../bin/busybox
+lrwxrwxrwx       14 2021-10-27 /sbin/sysctl -> ../bin/busybox
+-rwxrwxrwx   302492 2021-10-27 /sbin/tc
+-rwxrwxrwx    18836 2021-10-27 /sbin/ti_todc
+-rwxrwxrwx    51596 2021-10-27 /sbin/ti_udhcpc
+lrwxrwxrwx       16 2021-10-27 /sbin/udevadm -> /usr/bin/udevadm
+-rwxrwxrwx   227712 2021-10-27 /sbin/udevd
+lrwxrwxrwx       14 2021-10-27 /sbin/vconfig -> ../bin/busybox
+drwxr-xr-x        3 2021-10-27 /sys
+lrwxrwxrwx        9 2021-10-27 /tmp -> ./var/tmp
+drwxr-xr-x       85 2021-10-27 /usr
+drwxr-xr-x     1094 2021-10-27 /usr/bin
+lrwxrwxrwx       17 2021-10-27 /usr/bin/[ -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/[[ -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/ar -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/basename -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/bunzip2 -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/bzip2 -> ../../bin/busybox
+-rwxrwxrwx     5544 2021-10-27 /usr/bin/checkempty
+-rwxrwxrwx       74 2021-10-27 /usr/bin/checkperformance
+lrwxrwxrwx       17 2021-10-27 /usr/bin/cmp -> ../../bin/busybox
+-rwxrwxrwx      548 2021-10-27 /usr/bin/configd_pin.xml
+-rwxrwxrwx    14012 2021-10-27 /usr/bin/ctlmgr_ctl
+lrwxrwxrwx       17 2021-10-27 /usr/bin/cut -> ../../bin/busybox
+-rwxr-xr-x     5584 2021-10-27 /usr/bin/detach
+-rwxrwxrwx    13760 2021-10-27 /usr/bin/dhrystone
+lrwxrwxrwx       17 2021-10-27 /usr/bin/dirname -> ../../bin/busybox
+-rwxrwxrwx      548 2021-10-27 /usr/bin/docsis_lifetest.sh
+lrwxrwxrwx       17 2021-10-27 /usr/bin/du -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/env -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/expr -> ../../bin/busybox
+-rwxrwxrwx      531 2021-10-27 /usr/bin/finalize.sh
+lrwxrwxrwx       17 2021-10-27 /usr/bin/find -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/free -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/ftpget -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/ftpput -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/fuser -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/head -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/id -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/killall -> ../../bin/busybox
+-rwxrwxrwx    15013 2021-10-27 /usr/bin/library.sh
+lrwxrwxrwx       17 2021-10-27 /usr/bin/logname -> ../../bin/busybox
+-rwxrwxrwx      548 2021-10-27 /usr/bin/lte_lifetest.sh
+lrwxrwxrwx       17 2021-10-27 /usr/bin/md5sum -> ../../bin/busybox
+-rwxr-xr-x      136 2021-10-27 /usr/bin/mkconfigfile
+lrwxrwxrwx       17 2021-10-27 /usr/bin/mkfifo -> ../../bin/busybox
+-rwxrwxrwx    37308 2021-10-27 /usr/bin/ncp
+lrwxrwxrwx       17 2021-10-27 /usr/bin/nohup -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/nslookup -> ../../bin/busybox
+-rwxr-xr-x      163 2021-10-27 /usr/bin/nvi
+lrwxrwxrwx       17 2021-10-27 /usr/bin/od -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/passwd -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/printf -> ../../bin/busybox
+-rwxrwxrwx     2803 2021-10-27 /usr/bin/ptest-waitForNetwork.sh
+-rwxrwxrwx   194564 2021-10-27 /usr/bin/ptestd
+lrwxrwxrwx       17 2021-10-27 /usr/bin/readlink -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/realpath -> ../../bin/busybox
+-rwxrwxrwx     9620 2021-10-27 /usr/bin/renice
+lrwxrwxrwx       17 2021-10-27 /usr/bin/reset -> ../../bin/busybox
+-rwxrwxrwx    13864 2021-10-27 /usr/bin/rpc
+lrwxrwxrwx       17 2021-10-27 /usr/bin/seq -> ../../bin/busybox
+-rwxr-xr-x     2160 2021-10-27 /usr/bin/setcountry
+-rwxr-xr-x      575 2021-10-27 /usr/bin/setlanguage
+lrwxrwxrwx       17 2021-10-27 /usr/bin/sort -> ../../bin/busybox
+-rwxr-xr-x     1141 2021-10-27 /usr/bin/system_status
+lrwxrwxrwx       17 2021-10-27 /usr/bin/tail -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/tee -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/test -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/tftp -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/time -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/top -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/tr -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/traceroute -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/traceroute6 -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/tty -> ../../bin/busybox
+-rwxrwxrwx   239960 2021-10-27 /usr/bin/udevadm
+lrwxrwxrwx       17 2021-10-27 /usr/bin/uniq -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/unzip -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/uptime -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/users -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/w -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/wc -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/wget -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/who -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/whoami -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/xargs -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/xxd -> ../../bin/busybox
+lrwxrwxrwx       17 2021-10-27 /usr/bin/yes -> ../../bin/busybox
+drwxr-xr-x      755 2021-10-27 /usr/lib
+drwxr-xr-x       93 2021-10-27 /usr/lib/gconv
+-rwxrwxrwx    12336 2021-10-27 /usr/lib/gconv/ISO8859-1.so
+-rwxrwxrwx    12436 2021-10-27 /usr/lib/gconv/ISO8859-2.so
+-rwxrwxrwx    16560 2021-10-27 /usr/lib/gconv/UTF-16.so
+-rw-rw-rw-    56352 2021-10-27 /usr/lib/gconv/gconv-modules
+lrwxrwxrwx       27 2021-10-27 /usr/lib/libblkid.so -> ../../lib/libblkid.so.1.1.0
+lrwxrwxrwx       15 2021-10-27 /usr/lib/libbsd.so -> libbsd.so.0.9.1
+lrwxrwxrwx       15 2021-10-27 /usr/lib/libbsd.so.0 -> libbsd.so.0.9.1
+-rwxrwxrwx    88204 2021-10-27 /usr/lib/libbsd.so.0.9.1
+-rw-rw-rw-      240 2021-10-27 /usr/lib/libc.so
+lrwxrwxrwx       11 2021-10-27 /usr/lib/libcap.so -> libcap.so.2
+lrwxrwxrwx       14 2021-10-27 /usr/lib/libcap.so.2 -> libcap.so.2.25
+-rw-rw-rw-    13816 2021-10-27 /usr/lib/libcap.so.2.25
+lrwxrwxrwx       15 2021-10-27 /usr/lib/libcom_err.so -> libcom_err.so.2
+lrwxrwxrwx       17 2021-10-27 /usr/lib/libcom_err.so.2 -> libcom_err.so.2.1
+-rwxrwxrwx     9620 2021-10-27 /usr/lib/libcom_err.so.2.1
+lrwxrwxrwx       23 2021-10-27 /usr/lib/libcrypt.so -> ../../lib/libcrypt.so.1
+lrwxrwxrwx       20 2021-10-27 /usr/lib/libdl.so -> ../../lib/libdl.so.2
+lrwxrwxrwx       11 2021-10-27 /usr/lib/libe2p.so -> libe2p.so.2
+lrwxrwxrwx       13 2021-10-27 /usr/lib/libe2p.so.2 -> libe2p.so.2.3
+-rwxrwxrwx    27040 2021-10-27 /usr/lib/libe2p.so.2.3
+lrwxrwxrwx       14 2021-10-27 /usr/lib/libext2fs.so -> libext2fs.so.2
+lrwxrwxrwx       16 2021-10-27 /usr/lib/libext2fs.so.2 -> libext2fs.so.2.4
+-rwxrwxrwx   327468 2021-10-27 /usr/lib/libext2fs.so.2.4
+lrwxrwxrwx       16 2021-10-27 /usr/lib/libkmod.so -> libkmod.so.2.3.3
+lrwxrwxrwx       16 2021-10-27 /usr/lib/libkmod.so.2 -> libkmod.so.2.3.3
+-rwxrwxrwx    59088 2021-10-27 /usr/lib/libkmod.so.2.3.3
+lrwxrwxrwx       15 2021-10-27 /usr/lib/libncurses.so -> libncurses.so.6
+lrwxrwxrwx       17 2021-10-27 /usr/lib/libncurses.so.6 -> libncurses.so.6.1
+-rwxrwxrwx   208088 2021-10-27 /usr/lib/libncurses.so.6.1
+lrwxrwxrwx       25 2021-10-27 /usr/lib/libnss_dns.so -> ../../lib/libnss_dns.so.2
+lrwxrwxrwx       27 2021-10-27 /usr/lib/libnss_files.so -> ../../lib/libnss_files.so.2
+lrwxrwxrwx       25 2021-10-27 /usr/lib/libpthread.so -> ../../lib/libpthread.so.0
+lrwxrwxrwx       19 2021-10-27 /usr/lib/libstdc++.so -> libstdc++.so.6.0.21
+lrwxrwxrwx       19 2021-10-27 /usr/lib/libstdc++.so.6 -> libstdc++.so.6.0.21
+-rwxrwxrwx   984804 2021-10-27 /usr/lib/libstdc++.so.6.0.21
+lrwxrwxrwx       26 2021-10-27 /usr/lib/libuuid.so -> ../../lib/libuuid.so.1.3.0
+lrwxrwxrwx       14 2021-10-27 /usr/lib/libz.so -> libz.so.1.2.11
+lrwxrwxrwx       14 2021-10-27 /usr/lib/libz.so.1 -> libz.so.1.2.11
+-rwxrwxrwx    75272 2021-10-27 /usr/lib/libz.so.1.2.11
+drwxr-xr-x     2285 2021-10-27 /usr/sbin
+-rwxrwxrwx   153600 2021-10-27 /usr/sbin/FwUpstreamDocsis2_D.bin
+-rwxrwxrwx   131072 2021-10-27 /usr/sbin/FwUpstreamDocsis2_I.bin
+-rwxrwxrwx   153600 2021-10-27 /usr/sbin/FwUpstreamDocsis3_D.bin
+-rwxrwxrwx   131072 2021-10-27 /usr/sbin/FwUpstreamDocsis3_I.bin
+-rwxrwxrwx    89719 2021-10-27 /usr/sbin/MxL_ODIN_FW.mbin
+lrwxrwxrwx       17 2021-10-27 /usr/sbin/arping -> ../../bin/busybox
+lrwxrwxrwx       13 2021-10-27 /usr/sbin/avm_uimg_update -> docsis_dl_box
+-rwxrwxrwx    51192 2021-10-27 /usr/sbin/avmpacmstated
+-rwxrwxrwx   146628 2021-10-27 /usr/sbin/bpi_auth
+-rwxrwxrwx    92128 2021-10-27 /usr/sbin/bpi_sa_map
+-rwxrwxrwx   123124 2021-10-27 /usr/sbin/bpi_tek
+lrwxrwxrwx       17 2021-10-27 /usr/sbin/brctl -> ../../bin/busybox
+-rwxrwxrwx    80488 2021-10-27 /usr/sbin/cable_init
+-rwxrwxrwx    20044 2021-10-27 /usr/sbin/cc_init_once
+lrwxrwxrwx       17 2021-10-27 /usr/sbin/chroot -> ../../bin/busybox
+-rwxrwxrwx   356472 2021-10-27 /usr/sbin/cli
+-rwxrwxrwx      363 2021-10-27 /usr/sbin/cli_mem.sh
+-rwxrwxrwx      402 2021-10-27 /usr/sbin/cli_net.sh
+-rwxrwxrwx   135520 2021-10-27 /usr/sbin/cm_status
+-rwxrwxrwx   136672 2021-10-27 /usr/sbin/cma
+lrwxrwxrwx       13 2021-10-27 /usr/sbin/cmdl -> docsis_dl_box
+-rwxrwxrwx    13600 2021-10-27 /usr/sbin/dbridge_init
+lrwxrwxrwx       13 2021-10-27 /usr/sbin/ddl -> docsis_dl_box
+-rwxrwxrwx   717600 2021-10-27 /usr/sbin/dispatcher
+lrwxrwxrwx       10 2021-10-27 /usr/sbin/dl -> upgradebox
+-rwxrwxrwx  1078992 2021-10-27 /usr/sbin/dmg_provisioning
+-rwxrwxrwx    36000 2021-10-27 /usr/sbin/docsis_bootdebug
+-rwxrwxrwx    59360 2021-10-27 /usr/sbin/docsis_config_to_text
+-rwxrwxrwx    39380 2021-10-27 /usr/sbin/docsis_dl_box
+-rwxrwxrwx    50420 2021-10-27 /usr/sbin/docsis_hw_status
+-rwxrwxrwx    56856 2021-10-27 /usr/sbin/docsis_init_once
+-rwxrwxrwx   931128 2021-10-27 /usr/sbin/docsis_mac_driver
+-rwxrwxrwx   506036 2021-10-27 /usr/sbin/docsis_mac_manager
+-rwxrwxrwx   107928 2021-10-27 /usr/sbin/docsis_service_manager
+-rwxrwxrwx    18308 2021-10-27 /usr/sbin/docsis_startstop
+-rwxrwxrwx   168968 2021-10-27 /usr/sbin/docsis_ti_dhcp6c
+-rwxrwxrwx   334868 2021-10-27 /usr/sbin/downstream_manager
+-rwxrwxrwx   104460 2021-10-27 /usr/sbin/edocsis
+-rwxrwxrwx   128240 2021-10-27 /usr/sbin/energy_manager_app
+-rwxrwxrwx    99152 2021-10-27 /usr/sbin/eventmgr_cm
+-rwxrwxrwx    68792 2021-10-27 /usr/sbin/gim
+-rwxrwxrwx    61336 2021-10-27 /usr/sbin/gptimer
+-rwxrwxrwx    42920 2021-10-27 /usr/sbin/hal_event_mbox
+-rwxrwxrwx    55140 2021-10-27 /usr/sbin/hal_hsif_mgr
+-rwxrwxrwx    80660 2021-10-27 /usr/sbin/hal_phy_cpu_app
+-rwxrwxrwx    54520 2021-10-27 /usr/sbin/hal_phy_ds_lock_monitor
+-rwxrwxrwx   183156 2021-10-27 /usr/sbin/hal_tuner_mgr
+-rwxrwxrwx    48464 2021-10-27 /usr/sbin/hal_vfe_mgr
+-rwxrwxrwx    20928 2021-10-27 /usr/sbin/hw_mbox_app
+-rwxrwxrwx    51900 2021-10-27 /usr/sbin/iccctl
+lrwxrwxrwx       17 2021-10-27 /usr/sbin/inetd -> ../../bin/busybox
+-rwxrwxrwx    55484 2021-10-27 /usr/sbin/intel_dns_app
+-rwxrwxrwx     8664 2021-10-27 /usr/sbin/ipc_plugin_app
+lrwxrwxrwx       17 2021-10-27 /usr/sbin/killall5 -> ../../bin/busybox
+-rwxrwxrwx    99804 2021-10-27 /usr/sbin/lan_init
+-rwxrwxrwx    13320 2021-10-27 /usr/sbin/ledcfg
+-rwxrwxrwx   102656 2021-10-27 /usr/sbin/logger
+-rwxrwxrwx    29704 2021-10-27 /usr/sbin/mac_addr_db_init
+-rwxrwxrwx    32488 2021-10-27 /usr/sbin/memory_monitor
+-rwxrwxrwx   121312 2021-10-27 /usr/sbin/mlx
+-rwxrwxrwx    44224 2021-10-27 /usr/sbin/mptint
+-rwxrwxrwx    30180 2021-10-27 /usr/sbin/nanddump
+-rwxrwxrwx    39336 2021-10-27 /usr/sbin/nvread
+lrwxrwxrwx        6 2021-10-27 /usr/sbin/nvtst -> nvread
+-rwxrwxrwx   107688 2021-10-27 /usr/sbin/ofdm_mer_monitor
+-rwxrwxrwx    50048 2021-10-27 /usr/sbin/ofdm_sw_pll
+-rwxrwxrwx   196068 2021-10-27 /usr/sbin/opt
+-rwxrwxrwx    68880 2021-10-27 /usr/sbin/pacm_doim
+-rwxrwxrwx   136756 2021-10-27 /usr/sbin/pacm_event_mgr
+-rwxrwxrwx    91468 2021-10-27 /usr/sbin/pacm_init
+-rwxrwxrwx   398688 2021-10-27 /usr/sbin/pacm_mta_control
+-rwxrwxrwx   473160 2021-10-27 /usr/sbin/pacm_security
+-rwxrwxrwx  1065608 2021-10-27 /usr/sbin/pacm_snmp_agent
+-rwxrwxrwx    29384 2021-10-27 /usr/sbin/pacm_tftp
+-rwxrwxrwx   195040 2021-10-27 /usr/sbin/pacm_ti_dhcp6c
+-rwxrwxrwx    94188 2021-10-27 /usr/sbin/pacm_vendor_app
+-rwxrwxrwx   248000 2021-10-27 /usr/sbin/pcd
+-rwxrwxrwx   116608 2021-10-27 /usr/sbin/pcdparser
+-rwxrwxrwx    45732 2021-10-27 /usr/sbin/pce_adapter
+-rwxrwxrwx    77308 2021-10-27 /usr/sbin/pce_app
+-rwxrwxrwx   144456 2021-10-27 /usr/sbin/phison
+-rwxrwxrwx     7744 2021-10-27 /usr/sbin/phy_cpu_Data.bin
+-rwxrwxrwx   130896 2021-10-27 /usr/sbin/phy_cpu_Instruction.bin
+-rwxrwxrwx    14304 2021-10-27 /usr/sbin/pm_init_app
+lrwxrwxrwx        5 2021-10-27 /usr/sbin/pms -> pmsrv
+-rwxrwxrwx   203248 2021-10-27 /usr/sbin/pmsrv
+-rwxrwxrwx   405800 2021-10-27 /usr/sbin/pnm
+-rwxrwxrwx    26204 2021-10-27 /usr/sbin/production_data
+-rwxrwxrwx     2117 2021-10-27 /usr/sbin/productionmode
+-rwxrwxrwx    40044 2021-10-27 /usr/sbin/puma_startup_rdkb
+-rwxrwxrwx   115044 2021-10-27 /usr/sbin/qos_dsx_sm
+-rwxrwxrwx    27568 2021-10-27 /usr/sbin/rce
+lrwxrwxrwx        3 2021-10-27 /usr/sbin/rced -> rce
+lrwxrwxrwx        3 2021-10-27 /usr/sbin/reboot_request -> rce
+-rwxrwxrwx    26844 2021-10-27 /usr/sbin/regs
+-rwxrwxrwx    14164 2021-10-27 /usr/sbin/resetcvcaccess
+-rwxrwxrwx    38400 2021-10-27 /usr/sbin/rpc_ifconfig
+-rwxrwxrwx    77480 2021-10-27 /usr/sbin/rpc_management_server
+-rwxrwxrwx    53116 2021-10-27 /usr/sbin/rpcbind
+-rwxrwxrwx     7404 2021-10-27 /usr/sbin/runall
+-rwxrwxrwx    19912 2021-10-27 /usr/sbin/setstartup
+-rwxrwxrwx    25748 2021-10-27 /usr/sbin/shmdb_init_app
+-rwxrwxrwx    15656 2021-10-27 /usr/sbin/showcmlog
+-rwxrwxrwx       39 2021-10-27 /usr/sbin/showdocsisinfo
+-rwxrwxrwx    39780 2021-10-27 /usr/sbin/showdqos
+-rwxrwxrwx    14684 2021-10-27 /usr/sbin/showpacmlog
+-rwxrwxrwx    25464 2021-10-27 /usr/sbin/showpacmstate
+-rwxrwxrwx  2191580 2021-10-27 /usr/sbin/snmp_agent_cm
+-rwxrwxrwx    30456 2021-10-27 /usr/sbin/snmpcmd
+lrwxrwxrwx       13 2021-10-27 /usr/sbin/swdl2 -> docsis_dl_box
+-rwxrwxrwx    41704 2021-10-27 /usr/sbin/testHalRng
+-rwxrwxrwx     1634 2021-10-27 /usr/sbin/testmode
+-rwxrwxrwx    19224 2021-10-27 /usr/sbin/tuner_init
+lrwxrwxrwx       10 2021-10-27 /usr/sbin/ul -> upgradebox
+lrwxrwxrwx       10 2021-10-27 /usr/sbin/update -> upgradebox
+-rwxrwxrwx    30336 2021-10-27 /usr/sbin/upgradebox
+-rwxrwxrwx   221608 2021-10-27 /usr/sbin/upstream_manager
+-rwxrwxrwx    32112 2021-10-27 /usr/sbin/upstream_manager_1q
+-rwxrwxrwx    19616 2021-10-27 /usr/sbin/watchdog_rt
+drwxr-xr-x       29 2021-10-27 /usr/share
+drwxr-xr-x       47 2021-10-27 /usr/share/ctlmgr
+lrwxrwxrwx       29 2021-10-27 /usr/share/ctlmgr/libavm_docsis_manager.so -> /lib/libavm_docsis_manager.so
+drwxr-xr-x       30 2021-10-27 /usr/www
+drwxr-xr-x       36 2021-10-27 /usr/www/cgi-bin
+lrwxrwxrwx       22 2021-10-27 /usr/www/cgi-bin/system_status -> /usr/bin/system_status
+drwxr-xr-x        3 2021-10-27 /var
+-rw-r--r--    30720 2021-10-27 /var.tar

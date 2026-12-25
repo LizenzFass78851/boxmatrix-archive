@@ -1,0 +1,2072 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Netlink-Sockets - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Netlink-Sockets","wgTitle":"Netlink-Sockets","wgCurRevisionId":135962,"wgRevisionId":135962,"wgArticleId":70140,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Netlink-Sockets","wgRelevantArticleId":70140,"wgRequestId":"aOm4vaUgyBVojrdk1z-fOQAAAAo","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@16c4ev9",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Netlink-Sockets" href="../../w/index.php?title=Special:ExportRDF/Netlink-Sockets&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Netlink-Sockets rootpage-Netlink-Sockets skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Netlink-Sockets</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/System" title="System">System</a> &gt;&gt; Netlink-Sockets</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__qa24f8114078f/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q17f0ef780d68/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q9cc13b778f99/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q6e7693ede9a2/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qdad4f94158f5/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__qf97ef8caa666/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><b><a href="../../wiki/System" title="System">System</a></b>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Linux-Devices" title="Linux-Devices">Devices</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Filesystems" title="Linux-Filesystems">Filesystems</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Partitions" title="Linux-Partitions">Partitions</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Sockets" title="Linux-Sockets">Sockets</a>
+</td>
+<td align="left"><a class="mw-selflink selflink">Netlink</a>
+</td>
+<td align="left"><a href="../../wiki/Named-Pipes" title="Named-Pipes">Pipes</a>
+</td>
+<td align="left"><a href="../../wiki/Network-Interfaces" title="Network-Interfaces">Interfaces</a>
+</td>
+<td align="left"><a href="../../wiki/Network-Bridges" title="Network-Bridges">Bridges</a>
+</td>
+<td align="left"><a href="../../wiki/Network-Ports" title="Network-Ports">Ports</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Events" title="AVM-Events">Events</a>
+</td>
+<td align="left"><a href="../../wiki/Event-Sources" title="Event-Sources">Sources</a>
+</td>
+<td align="left"><a href="../../wiki/Event-Sinks" title="Event-Sinks">Sinks</a>
+</td>
+<td align="left"><a href="../../wiki/AVMIPC-Datastore" title="AVMIPC-Datastore">AVMIPC</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Processes" title="Linux-Processes">Processes</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Watchdogs" title="AVM-Watchdogs">Watchdogs</a>
+</td>
+<td align="left"><a href="../../wiki/Memory-Info" title="Memory-Info">Memory</a>
+</td>
+<td align="left"><a href="../../wiki/Slab-Info" title="Slab-Info">Slab</a>
+</td>
+<td align="left"><a href="../../wiki/Vmalloc-Info" title="Vmalloc-Info">Vmalloc</a>
+</td>
+<td align="left"><a href="../../wiki/Proc-Filesystem" title="Proc-Filesystem">ProcFS</a>
+</td>
+<td align="left"><a href="../../wiki/Sys-Filesystem" title="Sys-Filesystem">SysFS</a>
+</td>
+<td align="right"><a href="../../wiki/System-Research" title="System-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Netlink sockets are similar to <a href="../../wiki/Linux-Sockets" title="Linux-Sockets">Linux-Sockets</a> just they are not files in the filesystem so they don't have names. They only could be identified by the PID of the owner process, which is 0 for <code>&lt;kernel&gt;</code> internal sockets. <a href="../../wiki/Linux-Sockets" title="Linux-Sockets">Linux-Sockets</a> rely on a running filessystem so they are used for communication between userspace processes. Netlink sockets don't have any dependency to devices, filesystems or network stacks, so they work at any time and could be used in kernel and userspace and between both.
+<p>Netlink sockets are grouped into protocol families for different purposes, which have names and could be listed here. For the dependencies the name of the owner process PID could be gathered for sockets of each family. This is not safe since these PIDs need to be unique and only the first socket created by a process can inherit its PID, further sockets of the same process get random unique IDs. These unresolvable dependencies are marked <code>&lt;unknown&gt;</code>.
+</p><p>While <a href="../../wiki/Linux-Sockets" title="Linux-Sockets">Linux-Sockets</a> can only unicast (one socket at each end) netlink sockets can additionally multicast. This is handled by a bitmask of up to 32 multicasting groups per family, each bit representing one group. <code>0x0</code> means unicasting, <code>0xffffffff</code> means all 32 groups of the same family (not recommended). Multicasting is mainly used for <a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a> rtnetlink sockets, where all bits are defined, and for <a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a> sockets, which do not have defined bits and may even vary across probes. That is why <a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a> provided a lookup function in recent firmware. Enough info to start a <a href="#Netlink-Groups">Netlink-Groups</a> section.
+</p>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Netlink-Sockets">Netlink-Sockets</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit&amp;section=1" title="Edit section: Netlink-Sockets">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><b>Goto:   <a href="#Netlink-Families">Netlink-Families</a>  -  <a href="#Netlink-Groups">Netlink-Groups</a>  -  <a href="#FRITZ.21OS">FRITZ!OS</a>  -  <a href="#TODO">TODO</a></b>
+</p>
+<h3><span class="mw-headline" id="Netlink-Families">Netlink-Families</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit&amp;section=2" title="Edit section: Netlink-Families">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Daily updated index of all netlink families found scanning <b><a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a></b> probes. Last update: 2025-05-26 04:05 GMT.<br>
+The label <code>(netlink)</code> in the <code>Netlink-Family</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective family. Click the column header to sort by this number.<br><b>This list only covers netlink families found in <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> *so far*.</b> This list may grow with more <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a> probes.<br>
+Families 23-31 are custom families which could be created by the <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernel</a> function <code>netlink_kernel_create</code>, see <span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../2019-02-07/implementing-a-new-custom-netlink-family-protocol/index.html" target="_blank">here</a></span>,
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Netlink-Family
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Subscribers
+</th>
+<th>Groups
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><span id="N"></span><b><a href="../../wiki/Property:NETLINK_AUDIT" title="Property:NETLINK AUDIT">NETLINK_AUDIT</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">5.20 - <b>7.90</b>
+</td>
+<td>Kernel part of the Linux Audit Subsystem (#9)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_CONNECTOR" title="Property:NETLINK CONNECTOR">NETLINK_CONNECTOR</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>TODO (#11)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_CRYPTO" title="Property:NETLINK CRYPTO">NETLINK_CRYPTO</a></b>
+</td>
+<td style="text-align:center;">17
+</td>
+<td style="text-align:center;">6.87 - <b>7.90</b>
+</td>
+<td>Send configuration to or request ciphers from the Kernel Crypto API (#21)
+</td>
+<td>(kernel) (0x0), <a href="../../wiki/wland" title="wland">wland</a> (0x1)
+</td>
+<td>0x0, 0x1
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_DM" title="Property:NETLINK DM">NETLINK_DM</a></b>
+</td>
+<td style="text-align:center;">21
+</td>
+<td style="text-align:center;">5.04 - <b>7.90</b>
+</td>
+<td>Events from the Linux Device-Mapper Framework (#17)
+</td>
+<td>(kernel) (0x0), (unknown) (0x0), <a href="../../wiki/dispatcher" title="dispatcher">dispatcher</a> (0x0), <a href="../../wiki/wland" title="wland">wland</a> (0x1)
+</td>
+<td>0x0, 0x1
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_ECRYPTFS" title="Property:NETLINK ECRYPTFS">NETLINK_ECRYPTFS</a></b>
+</td>
+<td style="text-align:center;">16
+</td>
+<td style="text-align:center;">6.87 - <b>7.90</b>
+</td>
+<td>Enterprise Cryptographic Filesystem file open events (#19)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FAMILY_23" title="Property:NETLINK FAMILY 23">NETLINK_FAMILY_23</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>TODO (#23)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FAMILY_24" title="Property:NETLINK FAMILY 24">NETLINK_FAMILY_24</a></b>
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">7.01 - <b>7.90</b>
+</td>
+<td>TODO (#24)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FAMILY_25" title="Property:NETLINK FAMILY 25">NETLINK_FAMILY_25</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.17 - <b>7.51</b>
+</td>
+<td>TODO (#25)
+</td>
+<td>(kernel) (0x0), <a href="../../wiki/ssk" title="ssk">ssk</a> (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FAMILY_28" title="Property:NETLINK FAMILY 28">NETLINK_FAMILY_28</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>TODO (#28)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FAMILY_29" title="Property:NETLINK FAMILY 29">NETLINK_FAMILY_29</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">7.01 - <b>7.90</b>
+</td>
+<td>TODO (#29)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FAMILY_30" title="Property:NETLINK FAMILY 30">NETLINK_FAMILY_30</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.17 - <b>7.51</b>
+</td>
+<td>TODO (#30)
+</td>
+<td>(kernel) (0x0), (unknown) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FAMILY_31" title="Property:NETLINK FAMILY 31">NETLINK_FAMILY_31</a></b>
+</td>
+<td style="text-align:center;">17
+</td>
+<td style="text-align:center;">6.04 - <b>7.90</b>
+</td>
+<td>TODO (#31)
+</td>
+<td>(kernel) (0x0), (unknown) (0x0), (unknown) (0x1), <a href="../../wiki/hspotap" title="hspotap">hspotap</a> (0x0), <a href="../../wiki/wland" title="wland">wland</a> (0x0), <a href="../../wiki/wland" title="wland">wland</a> (0x1), <a href="../../wiki/wlmngr2" title="wlmngr2">wlmngr2</a> (0x0), <a href="../../wiki/wps_monitor" title="wps monitor">wps_monitor</a> (0x0)
+</td>
+<td>0x0, 0x1
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FIB_LOOKUP" title="Property:NETLINK FIB LOOKUP">NETLINK_FIB_LOOKUP</a></b>
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">4.33 - <b>7.90</b>
+</td>
+<td>Kernel Forwarding Information Base (FIB) lookup (#10)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_FIREWALL" title="Property:NETLINK FIREWALL">NETLINK_FIREWALL</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">4.33 - 6.55
+</td>
+<td>Transport IPv4 packets from netfilter to user space (#3)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_GENERIC" title="Property:NETLINK GENERIC">NETLINK_GENERIC</a></b>
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">5.04 - <b>7.90</b>
+</td>
+<td>Generic Netlink (genetlink) family for simplified netlink usage (#16)
+</td>
+<td>(kernel) (0x0), (unknown) (0x0), (unknown) (0x1e0), (unknown) (0x2), (unknown) (0x20), (unknown) (0x3c0), (unknown) (0x3e0), (unknown) (0x40), (unknown) (0x8000), (unknown) (0x8001), (unknown) (0x8004), (unknown) (0x8008), (unknown) (0xFFFFFFFF), <a href="../../wiki/avmike" title="avmike">avmike</a> (0x8008), <a href="../../wiki/cloudmsgd" title="cloudmsgd">cloudmsgd</a> (0x8008), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a> (0x8001), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a> (0x8004), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a> (0x8008), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a> (0x8010), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a> (0xFFFFFFFF), <a href="../../wiki/dsld" title="dsld">dsld</a> (0x8008), <a href="../../wiki/dsld" title="dsld">dsld</a> (0x8010), <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a> (0x8000), <a href="../../wiki/multid" title="multid">multid</a> (0x8001), <a href="../../wiki/multid" title="multid">multid</a> (0x8004), <a href="../../wiki/multid" title="multid">multid</a> (0x8008), <a href="../../wiki/multid" title="multid">multid</a> (0x8010), <a href="../../wiki/multid" title="multid">multid</a> (0xFFFFFFFF), <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a> (0x8000), <a href="../../wiki/pcpd" title="pcpd">pcpd</a> (0x8001), <a href="../../wiki/pcpd" title="pcpd">pcpd</a> (0x8004), <a href="../../wiki/pcpd" title="pcpd">pcpd</a> (0x8008), <a href="../../wiki/pcpd" title="pcpd">pcpd</a> (0x8010), <a href="../../wiki/pcpd" title="pcpd">pcpd</a> (0xFFFFFFFF), <a href="../../wiki/voipd" title="voipd">voipd</a> (0x8008), <a href="../../wiki/voipd" title="voipd">voipd</a> (0x8010), <a href="../../wiki/vpnd" title="vpnd">vpnd</a> (0x8008), <a href="../../wiki/vpnd" title="vpnd">vpnd</a> (0x8010)
+</td>
+<td>0x0, 0x1e0, 0x2, 0x20, 0x3c0, 0x3e0, 0x40, 0x8000, 0x8001, 0x8004, 0x8008, 0x8010, 0xFFFFFFFF
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_KOBJECT_UEVENT" title="Property:NETLINK KOBJECT UEVENT">NETLINK_KOBJECT_UEVENT</a></b>
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">4.33 - <b>7.90</b>
+</td>
+<td>Kernel messages to userspace (#15)
+</td>
+<td>(kernel) (0x0), (unknown) (0x0), (unknown) (0x1), <a href="../../wiki/alw_zb_gw_app" class="mw-redirect" title="alw zb gw app">alw_zb_gw_app</a> (0x2), <a href="../../wiki/udevd" title="udevd">udevd</a> (0x0), <a href="../../wiki/udevd" title="udevd">udevd</a> (0x1)
+</td>
+<td>0x0, 0x1, 0x2
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_NETFILTER" title="Property:NETLINK NETFILTER">NETLINK_NETFILTER</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.17 - <b>7.51</b>
+</td>
+<td>TODO (#12)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_RDMA" title="Property:NETLINK RDMA">NETLINK_RDMA</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.29 - <b>7.39</b>
+</td>
+<td>Infiniband Remote Direct Memory Access (RDMA) packets (#20)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_ROUTE" title="Property:NETLINK ROUTE">NETLINK_ROUTE</a></b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">4.07 - <b>7.90</b>
+</td>
+<td>Communication channel between routing dæmons and the kernel packet forwarding (#0)
+</td>
+<td>(kernel) (0x0), (unknown) (0x0), (unknown) (0x1), (unknown) (0x11), (unknown) (0x3), (unknown) (0x4), (unknown) (0x41), (unknown) (0x440), (unknown) (0x550), (unknown) (0x551), (unknown) (0x55b), <a href="../../wiki/aha" title="aha">aha</a> (0x551), <a href="../../wiki/aha" title="aha">aha</a> (0x55b), <a href="../../wiki/avmipc_remote_link" title="avmipc remote link">avmipc_remote_link</a> (0x55b), <a href="../../wiki/avmnexusd" title="avmnexusd">avmnexusd</a> (0x55b), <a href="../../wiki/cableinfo" title="cableinfo">cableinfo</a> (0x55b), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a> (0x551), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a> (0x55b), <a href="../../wiki/ddnsd" title="ddnsd">ddnsd</a> (0x55b), <a href="../../wiki/deviceinfod" title="deviceinfod">deviceinfod</a> (0x55b), <a href="../../wiki/dsld" title="dsld">dsld</a> (0x551), <a href="../../wiki/dsld" title="dsld">dsld</a> (0x55b), <a href="../../wiki/hostapd" title="hostapd">hostapd</a> (0x1), <a href="../../wiki/igdd" title="igdd">igdd</a> (0x551), <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a> (0x551), <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a> (0x55b), <a href="../../wiki/latencyd" title="latencyd">latencyd</a> (0x55b), <a href="../../wiki/multid" title="multid">multid</a> (0x200055b), <a href="../../wiki/multid" title="multid">multid</a> (0x200055f), <a href="../../wiki/multid" title="multid">multid</a> (0x551), <a href="../../wiki/multid" title="multid">multid</a> (0x55b), <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a> (0x55b), <a href="../../wiki/pcpd" title="pcpd">pcpd</a> (0x551), <a href="../../wiki/pcpd" title="pcpd">pcpd</a> (0x55b), <a href="../../wiki/psetd" title="psetd">psetd</a> (0x55b), <a href="../../wiki/pumaglued" title="pumaglued">pumaglued</a> (0x55b), <a href="../../wiki/rextd" title="rextd">rextd</a> (0x200055b), <a href="../../wiki/rextd" title="rextd">rextd</a> (0x55b), <a href="../../wiki/ssk" title="ssk">ssk</a> (0x1), <a href="../../wiki/upnpd" title="upnpd">upnpd</a> (0x551), <a href="../../wiki/upnpd" title="upnpd">upnpd</a> (0x55b), <a href="../../wiki/upnpdevd" title="upnpdevd">upnpdevd</a> (0x551), <a href="../../wiki/usermand" title="usermand">usermand</a> (0x55b), <a href="../../wiki/voipd" title="voipd">voipd</a> (0x551), <a href="../../wiki/voipd" title="voipd">voipd</a> (0x55b), <a href="../../wiki/vpnd" title="vpnd">vpnd</a> (0x55b), <a href="../../wiki/wland" title="wland">wland</a> (0x1), <a href="../../wiki/wland" title="wland">wland</a> (0x3), <a href="../../wiki/wpa_supplicant" title="wpa supplicant">wpa_supplicant</a> (0x1), <a href="../../wiki/wsdd" title="wsdd">wsdd</a> (0x55b)
+</td>
+<td>0x0, 0x1, 0x11, 0x200055b, 0x200055f, 0x3, 0x4, 0x41, 0x440, 0x550, 0x551, 0x55b
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_SMC" title="Property:NETLINK SMC">NETLINK_SMC</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>Monitoring of Shared Memory Communications over RDMA (SMC-R) and RoCE (#22)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_SOCK_DIAG" title="Property:NETLINK SOCK DIAG">NETLINK_SOCK_DIAG</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">4.07 - <b>7.90</b>
+</td>
+<td>Query information about sockets of various protocol families (#4)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_USERSOCK" title="Property:NETLINK USERSOCK">NETLINK_USERSOCK</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">4.07 - <b>7.90</b>
+</td>
+<td>User mode socket protocols (#2)
+</td>
+<td>(kernel) (0x0), (unknown) (0x0), <a href="../../wiki/oamd" title="oamd">oamd</a> (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NETLINK_XFRM" title="Property:NETLINK XFRM">NETLINK_XFRM</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">7.17 - <b>7.90</b>
+</td>
+<td>Packet Transform (<a href="../../w/index.php?title=IPsec&amp;action=edit&amp;redlink=1" class="new" title="IPsec (page does not exist)">IPsec</a>) (#6)
+</td>
+<td>(kernel) (0x0)
+</td>
+<td>0x0
+</td>
+<td style="text-align:center;">Family
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><th scope="row" colspan="8">23 netlink families
+</th></tr></tbody></table><h3><span class="mw-headline" id="Netlink-Groups">Netlink-Groups</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit&amp;section=3" title="Edit section: Netlink-Groups">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Daily updated index of all multicasting groups found scanning <b><a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a></b> probes. Last update: 2025-05-26 04:05 GMT.<br>
+The label <code>(nlgroup)</code> in the <code>Netlink-Group</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective group. Click the column header to sort by this number.<br><b>This list only covers netlink groups found in <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> *so far*.</b> This list likely grows with more <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a> probes.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Netlink-Group
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Description
+</th>
+<th>Subscribers
+</th>
+<th>Family
+</th>
+<th>Type
+</th>
+<th>Origin
+</th></tr><tr><td><span id="A"></span><b><a href="../../wiki/Property:AVMGGRP_ACPI_EVENT" title="Property:AVMGGRP ACPI EVENT">AVMGGRP_ACPI_EVENT</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.29 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td>-
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_BOND" title="Property:AVMGGRP BOND">AVMGGRP_BOND</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.39 - <b>7.58</b>
+</td>
+<td>Interface of the Ethernet Channel Bonding Driver <a href="../../wiki/bonding.ko" class="mw-redirect" title="bonding.ko">bonding.ko</a>
+</td>
+<td>(kernel)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_CNSS_GENL" title="Property:AVMGGRP CNSS GENL">AVMGGRP_CNSS_GENL</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.39 - <b>7.58</b>
+</td>
+<td>Interface to the <a href="../../wiki/Qualcomm" class="mw-redirect" title="Qualcomm">Qualcomm</a> ConNectivity SubSystem <a href="../../wiki/cnssdaemon" title="cnssdaemon">cnssdaemon</a>.
+</td>
+<td>-
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_ETH_DRV_NOTIFY" title="Property:AVMGGRP ETH DRV NOTIFY">AVMGGRP_ETH_DRV_NOTIFY</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.39 - <b>7.90</b>
+</td>
+<td>Interface of the Intel ethernet driver <a href="../../wiki/ltq_eth_drv_xrx500.ko" class="mw-redirect" title="ltq eth drv xrx500.ko">ltq_eth_drv_xrx500.ko</a>
+</td>
+<td>(unknown), -, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_GENETLINK_ALL" title="Property:AVMGGRP GENETLINK ALL">AVMGGRP_GENETLINK_ALL</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - 6.88
+</td>
+<td>Hackish way to subscribe to all genetlink groups
+</td>
+<td>(unknown), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_L2TP" title="Property:AVMGGRP L2TP">AVMGGRP_L2TP</a></b>
+</td>
+<td style="text-align:center;">21
+</td>
+<td style="text-align:center;">7.01 - <b>7.90</b>
+</td>
+<td>Interface of the <a href="../../w/index.php?title=L2TP&amp;action=edit&amp;redlink=1" class="new" title="L2TP (page does not exist)">L2TP</a> tunneling server <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>
+</td>
+<td>(kernel), (unknown), -, <a href="../../wiki/avmike" title="avmike">avmike</a>, <a href="../../wiki/cloudmsgd" title="cloudmsgd">cloudmsgd</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_MTLK_WLS_CONFIG" title="Property:AVMGGRP MTLK WLS CONFIG">AVMGGRP_MTLK_WLS_CONFIG</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.29 - <b>7.39</b>
+</td>
+<td>Interface of the <a href="../../w/index.php?title=Metalink&amp;action=edit&amp;redlink=1" class="new" title="Metalink (page does not exist)">Metalink</a> <a href="../../w/index.php?title=Intel&amp;action=edit&amp;redlink=1" class="new" title="Intel (page does not exist)">Intel</a> WAV driver <a href="../../wiki/mtlk.ko" class="mw-redirect" title="mtlk.ko">mtlk.ko</a> / <a href="../../wiki/mtlkroot.ko" class="mw-redirect" title="mtlkroot.ko">mtlkroot.ko</a>
+</td>
+<td>-
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_NL80211_CONFIG" title="Property:AVMGGRP NL80211 CONFIG">AVMGGRP_NL80211_CONFIG</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.29 - <b>7.58</b>
+</td>
+<td><a href="../../w/index.php?title=nl80211&amp;action=edit&amp;redlink=1" class="new" title="nl80211 (page does not exist)">nl80211</a> interface to the <a href="../../wiki/cfg80211.ko" class="mw-redirect" title="cfg80211.ko">cfg80211.ko</a> <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td>(unknown), -
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_NLCTRL_NOTIFY" title="Property:AVMGGRP NLCTRL NOTIFY">AVMGGRP_NLCTRL_NOTIFY</a></b>
+</td>
+<td style="text-align:center;">21
+</td>
+<td style="text-align:center;">7.01 - <b>7.90</b>
+</td>
+<td>Notification about changes in subscribed genetlink groups
+</td>
+<td>(unknown), -, <a href="../../wiki/avmike" title="avmike">avmike</a>, <a href="../../wiki/cloudmsgd" title="cloudmsgd">cloudmsgd</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_PCP_ANNOUNCE" title="Property:AVMGGRP PCP ANNOUNCE">AVMGGRP_PCP_ANNOUNCE</a></b>
+</td>
+<td style="text-align:center;">18
+</td>
+<td style="text-align:center;">7.01 - <b>7.90</b>
+</td>
+<td>Interface of the <a href="../../w/index.php?title=PCP&amp;action=edit&amp;redlink=1" class="new" title="PCP (page does not exist)">PCP</a> management library <a href="../../wiki/libavmpcp.so" class="mw-redirect" title="libavmpcp.so">libavmpcp.so</a>
+</td>
+<td>(unknown), -
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_SEG6" title="Property:AVMGGRP SEG6">AVMGGRP_SEG6</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td>(kernel)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_SWITCH" title="Property:AVMGGRP SWITCH">AVMGGRP_SWITCH</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">7.29 - <b>7.58</b>
+</td>
+<td>TODO
+</td>
+<td>(kernel)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_TCP_METRICS" title="Property:AVMGGRP TCP METRICS">AVMGGRP_TCP_METRICS</a></b>
+</td>
+<td style="text-align:center;">19
+</td>
+<td style="text-align:center;">7.01 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>(kernel)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_THERMAL_EVENT" title="Property:AVMGGRP THERMAL EVENT">AVMGGRP_THERMAL_EVENT</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown), -, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_UNKNOWN_0001" title="Property:AVMGGRP UNKNOWN 0001">AVMGGRP_UNKNOWN_0001</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.29 - <b>7.30</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown), <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_UNKNOWN_0002" title="Property:AVMGGRP UNKNOWN 0002">AVMGGRP_UNKNOWN_0002</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_UNKNOWN_0008" title="Property:AVMGGRP UNKNOWN 0008">AVMGGRP_UNKNOWN_0008</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown), <a href="../../wiki/avmike" title="avmike">avmike</a>, <a href="../../wiki/cloudmsgd" title="cloudmsgd">cloudmsgd</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_UNKNOWN_0040" title="Property:AVMGGRP UNKNOWN 0040">AVMGGRP_UNKNOWN_0040</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_UNKNOWN_0080" title="Property:AVMGGRP UNKNOWN 0080">AVMGGRP_UNKNOWN_0080</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_UNKNOWN_0100" title="Property:AVMGGRP UNKNOWN 0100">AVMGGRP_UNKNOWN_0100</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.29 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_UNKNOWN_0200" title="Property:AVMGGRP UNKNOWN 0200">AVMGGRP_UNKNOWN_0200</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.29 - <b>7.39</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_VRX_TC_NOTIFY" title="Property:AVMGGRP VRX TC NOTIFY">AVMGGRP_VRX_TC_NOTIFY</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>Interface of the Intel SmartPHY PCIe EP/ACA Driver <a href="../../wiki/vrx518_tc.ko" class="mw-redirect" title="vrx518 tc.ko">vrx518_tc.ko</a>.
+</td>
+<td>(kernel)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AVMGGRP_WIREGUARD" title="Property:AVMGGRP WIREGUARD">AVMGGRP_WIREGUARD</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>Interface of the <a href="../../w/index.php?title=Wireguard&amp;action=edit&amp;redlink=1" class="new" title="Wireguard (page does not exist)">Wireguard</a> VPN driver <a href="../../wiki/wireguard.ko" class="mw-redirect" title="wireguard.ko">wireguard.ko</a>
+</td>
+<td>(kernel)
+</td>
+<td><a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="K"></span><b><a href="../../wiki/Property:KOBJGRP_UEVENT_MC1" title="Property:KOBJGRP UEVENT MC1">KOBJGRP_UEVENT_MC1</a></b>
+</td>
+<td style="text-align:center;">27
+</td>
+<td style="text-align:center;">5.04 - <b>7.90</b>
+</td>
+<td>Netlink uevent multicasting group 1
+</td>
+<td>(unknown), <a href="../../wiki/udevd" title="udevd">udevd</a>
+</td>
+<td><a href="../../wiki/NETLINK_KOBJECT_UEVENT" class="mw-redirect" title="NETLINK KOBJECT UEVENT">NETLINK_KOBJECT_UEVENT</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:KOBJGRP_UEVENT_MC2" title="Property:KOBJGRP UEVENT MC2">KOBJGRP_UEVENT_MC2</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.57 - <b>7.58</b>
+</td>
+<td>Netlink uevent multicasting group 2
+</td>
+<td><a href="../../wiki/alw_zb_gw_app" class="mw-redirect" title="alw zb gw app">alw_zb_gw_app</a>
+</td>
+<td><a href="../../wiki/NETLINK_KOBJECT_UEVENT" class="mw-redirect" title="NETLINK KOBJECT UEVENT">NETLINK_KOBJECT_UEVENT</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:KOBJGRP_UEVENT_UNI" title="Property:KOBJGRP UEVENT UNI">KOBJGRP_UEVENT_UNI</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>Unicast uevent socket access
+</td>
+<td>
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><span id="N"></span><b><a href="../../wiki/Property:NLCRGRP_CRYPTO_MC1" title="Property:NLCRGRP CRYPTO MC1">NLCRGRP_CRYPTO_MC1</a></b>
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>Netlink Crypto API multicasting group 1
+</td>
+<td><a href="../../wiki/wland" title="wland">wland</a>
+</td>
+<td><a href="../../wiki/NETLINK_CRYPTO" class="mw-redirect" title="NETLINK CRYPTO">NETLINK_CRYPTO</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NLDMGRP_DEVMAP_MC1" title="Property:NLDMGRP DEVMAP MC1">NLDMGRP_DEVMAP_MC1</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.87 - <b>7.31</b>
+</td>
+<td>Netlink Device-Mapper multicasting group 1
+</td>
+<td><a href="../../wiki/wland" title="wland">wland</a>
+</td>
+<td><a href="../../wiki/NETLINK_DM" class="mw-redirect" title="NETLINK DM">NETLINK_DM</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:NLGRP_FAMILY31_MC1" title="Property:NLGRP FAMILY31 MC1">NLGRP_FAMILY31_MC1</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.17 - <b>7.58</b>
+</td>
+<td>TODO
+</td>
+<td>(unknown), <a href="../../wiki/wland" title="wland">wland</a>
+</td>
+<td><a href="../../wiki/NETLINK_FAMILY_31" class="mw-redirect" title="NETLINK FAMILY 31">NETLINK_FAMILY_31</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><span id="R"></span><b><a href="../../wiki/Property:RTMGRP_IPV4_IFADD" title="Property:RTMGRP IPV4 IFADD">RTMGRP_IPV4_IFADD</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">4.72 - <b>7.90</b>
+</td>
+<td><a href="../../wiki/IPv4" class="mw-redirect" title="IPv4">IPv4</a> address change of a <a href="../../wiki/Network-Interface" class="mw-redirect" title="Network-Interface">Network-Interface</a>
+</td>
+<td>(unknown), <a href="../../wiki/aha" title="aha">aha</a>, <a href="../../wiki/avmipc_remote_link" title="avmipc remote link">avmipc_remote_link</a>, <a href="../../wiki/avmnexusd" title="avmnexusd">avmnexusd</a>, <a href="../../wiki/cableinfo" title="cableinfo">cableinfo</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/ddnsd" title="ddnsd">ddnsd</a>, <a href="../../wiki/deviceinfod" title="deviceinfod">deviceinfod</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/igdd" title="igdd">igdd</a>, <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>, <a href="../../wiki/latencyd" title="latencyd">latencyd</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/psetd" title="psetd">psetd</a>, <a href="../../wiki/pumaglued" title="pumaglued">pumaglued</a>, <a href="../../wiki/rextd" title="rextd">rextd</a>, <a href="../../wiki/upnpd" title="upnpd">upnpd</a>, <a href="../../wiki/upnpdevd" title="upnpdevd">upnpdevd</a>, <a href="../../wiki/usermand" title="usermand">usermand</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>, <a href="../../wiki/wsdd" title="wsdd">wsdd</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:RTMGRP_IPV4_ROUTE" title="Property:RTMGRP IPV4 ROUTE">RTMGRP_IPV4_ROUTE</a></b>
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">4.33 - <b>7.90</b>
+</td>
+<td><a href="../../wiki/IPv4" class="mw-redirect" title="IPv4">IPv4</a> Routing Table change
+</td>
+<td>(unknown), <a href="../../wiki/aha" title="aha">aha</a>, <a href="../../wiki/avmipc_remote_link" title="avmipc remote link">avmipc_remote_link</a>, <a href="../../wiki/avmnexusd" title="avmnexusd">avmnexusd</a>, <a href="../../wiki/cableinfo" title="cableinfo">cableinfo</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/ddnsd" title="ddnsd">ddnsd</a>, <a href="../../wiki/deviceinfod" title="deviceinfod">deviceinfod</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/igdd" title="igdd">igdd</a>, <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>, <a href="../../wiki/latencyd" title="latencyd">latencyd</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/psetd" title="psetd">psetd</a>, <a href="../../wiki/pumaglued" title="pumaglued">pumaglued</a>, <a href="../../wiki/rextd" title="rextd">rextd</a>, <a href="../../wiki/upnpd" title="upnpd">upnpd</a>, <a href="../../wiki/upnpdevd" title="upnpdevd">upnpdevd</a>, <a href="../../wiki/usermand" title="usermand">usermand</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>, <a href="../../wiki/wsdd" title="wsdd">wsdd</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:RTMGRP_IPV6_IFADDR" title="Property:RTMGRP IPV6 IFADDR">RTMGRP_IPV6_IFADDR</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">4.72 - <b>7.90</b>
+</td>
+<td><a href="../../w/index.php?title=IPv6&amp;action=edit&amp;redlink=1" class="new" title="IPv6 (page does not exist)">IPv6</a> address change of a <a href="../../wiki/Network-Interface" class="mw-redirect" title="Network-Interface">Network-Interface</a>
+</td>
+<td>(unknown), <a href="../../wiki/aha" title="aha">aha</a>, <a href="../../wiki/avmipc_remote_link" title="avmipc remote link">avmipc_remote_link</a>, <a href="../../wiki/avmnexusd" title="avmnexusd">avmnexusd</a>, <a href="../../wiki/cableinfo" title="cableinfo">cableinfo</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/ddnsd" title="ddnsd">ddnsd</a>, <a href="../../wiki/deviceinfod" title="deviceinfod">deviceinfod</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/igdd" title="igdd">igdd</a>, <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>, <a href="../../wiki/latencyd" title="latencyd">latencyd</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/psetd" title="psetd">psetd</a>, <a href="../../wiki/pumaglued" title="pumaglued">pumaglued</a>, <a href="../../wiki/rextd" title="rextd">rextd</a>, <a href="../../wiki/upnpd" title="upnpd">upnpd</a>, <a href="../../wiki/upnpdevd" title="upnpdevd">upnpdevd</a>, <a href="../../wiki/usermand" title="usermand">usermand</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>, <a href="../../wiki/wsdd" title="wsdd">wsdd</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:RTMGRP_IPV6_ROUTE" title="Property:RTMGRP IPV6 ROUTE">RTMGRP_IPV6_ROUTE</a></b>
+</td>
+<td style="text-align:center;">31
+</td>
+<td style="text-align:center;">4.72 - <b>7.90</b>
+</td>
+<td><a href="../../w/index.php?title=IPv6&amp;action=edit&amp;redlink=1" class="new" title="IPv6 (page does not exist)">IPv6</a> Routing Table change
+</td>
+<td>(unknown), <a href="../../wiki/aha" title="aha">aha</a>, <a href="../../wiki/avmipc_remote_link" title="avmipc remote link">avmipc_remote_link</a>, <a href="../../wiki/avmnexusd" title="avmnexusd">avmnexusd</a>, <a href="../../wiki/cableinfo" title="cableinfo">cableinfo</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/ddnsd" title="ddnsd">ddnsd</a>, <a href="../../wiki/deviceinfod" title="deviceinfod">deviceinfod</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/igdd" title="igdd">igdd</a>, <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>, <a href="../../wiki/latencyd" title="latencyd">latencyd</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/psetd" title="psetd">psetd</a>, <a href="../../wiki/pumaglued" title="pumaglued">pumaglued</a>, <a href="../../wiki/rextd" title="rextd">rextd</a>, <a href="../../wiki/upnpd" title="upnpd">upnpd</a>, <a href="../../wiki/upnpdevd" title="upnpdevd">upnpdevd</a>, <a href="../../wiki/usermand" title="usermand">usermand</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>, <a href="../../wiki/wsdd" title="wsdd">wsdd</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:RTMGRP_LINK" title="Property:RTMGRP LINK">RTMGRP_LINK</a></b>
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">4.33 - <b>7.90</b>
+</td>
+<td>Creation / deletion or up / down change of a <a href="../../wiki/Network-Interface" class="mw-redirect" title="Network-Interface">Network-Interface</a>.
+</td>
+<td>(unknown), <a href="../../wiki/aha" title="aha">aha</a>, <a href="../../wiki/avmipc_remote_link" title="avmipc remote link">avmipc_remote_link</a>, <a href="../../wiki/avmnexusd" title="avmnexusd">avmnexusd</a>, <a href="../../wiki/cableinfo" title="cableinfo">cableinfo</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/ddnsd" title="ddnsd">ddnsd</a>, <a href="../../wiki/deviceinfod" title="deviceinfod">deviceinfod</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/hostapd" title="hostapd">hostapd</a>, <a href="../../wiki/igdd" title="igdd">igdd</a>, <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>, <a href="../../wiki/latencyd" title="latencyd">latencyd</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/psetd" title="psetd">psetd</a>, <a href="../../wiki/pumaglued" title="pumaglued">pumaglued</a>, <a href="../../wiki/rextd" title="rextd">rextd</a>, <a href="../../wiki/ssk" title="ssk">ssk</a>, <a href="../../wiki/upnpd" title="upnpd">upnpd</a>, <a href="../../wiki/upnpdevd" title="upnpdevd">upnpdevd</a>, <a href="../../wiki/usermand" title="usermand">usermand</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>, <a href="../../wiki/wland" title="wland">wland</a>, <a href="../../wiki/wpa_supplicant" title="wpa supplicant">wpa_supplicant</a>, <a href="../../wiki/wsdd" title="wsdd">wsdd</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:RTMGRP_MDB" title="Property:RTMGRP MDB">RTMGRP_MDB</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">7.39 - <b>7.90</b>
+</td>
+<td>Multicast Group Database change
+</td>
+<td><a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/rextd" title="rextd">rextd</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:RTMGRP_NEIGH" title="Property:RTMGRP NEIGH">RTMGRP_NEIGH</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.29 - <b>7.90</b>
+</td>
+<td>Neighbor Table / <a href="../../wiki/ARP" class="mw-redirect" title="ARP">ARP</a> table for <a href="../../wiki/IPv4" class="mw-redirect" title="IPv4">IPv4</a> change
+</td>
+<td>(unknown), <a href="../../wiki/multid" title="multid">multid</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:RTMGRP_NOTIFY" title="Property:RTMGRP NOTIFY">RTMGRP_NOTIFY</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">7.01 - <b>7.90</b>
+</td>
+<td>Enable notification about changes in subscribed rtnetlink groups
+</td>
+<td>(unknown), <a href="../../wiki/aha" title="aha">aha</a>, <a href="../../wiki/avmipc_remote_link" title="avmipc remote link">avmipc_remote_link</a>, <a href="../../wiki/avmnexusd" title="avmnexusd">avmnexusd</a>, <a href="../../wiki/cableinfo" title="cableinfo">cableinfo</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/ddnsd" title="ddnsd">ddnsd</a>, <a href="../../wiki/deviceinfod" title="deviceinfod">deviceinfod</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>, <a href="../../wiki/latencyd" title="latencyd">latencyd</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/psetd" title="psetd">psetd</a>, <a href="../../wiki/pumaglued" title="pumaglued">pumaglued</a>, <a href="../../wiki/rextd" title="rextd">rextd</a>, <a href="../../wiki/upnpd" title="upnpd">upnpd</a>, <a href="../../wiki/usermand" title="usermand">usermand</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>, <a href="../../wiki/wland" title="wland">wland</a>, <a href="../../wiki/wsdd" title="wsdd">wsdd</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:RTMGRP_TC" title="Property:RTMGRP TC">RTMGRP_TC</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">7.01 - <b>7.90</b>
+</td>
+<td>Packet Scheduler Traffic Control change
+</td>
+<td>(unknown), <a href="../../wiki/aha" title="aha">aha</a>, <a href="../../wiki/avmipc_remote_link" title="avmipc remote link">avmipc_remote_link</a>, <a href="../../wiki/avmnexusd" title="avmnexusd">avmnexusd</a>, <a href="../../wiki/cableinfo" title="cableinfo">cableinfo</a>, <a href="../../wiki/ctlmgr" title="ctlmgr">ctlmgr</a>, <a href="../../wiki/ddnsd" title="ddnsd">ddnsd</a>, <a href="../../wiki/deviceinfod" title="deviceinfod">deviceinfod</a>, <a href="../../wiki/dsld" title="dsld">dsld</a>, <a href="../../wiki/l2tpv3d" title="l2tpv3d">l2tpv3d</a>, <a href="../../wiki/latencyd" title="latencyd">latencyd</a>, <a href="../../wiki/multid" title="multid">multid</a>, <a href="../../wiki/nltest" class="mw-redirect" title="nltest">nltest</a>, <a href="../../wiki/pcpd" title="pcpd">pcpd</a>, <a href="../../wiki/psetd" title="psetd">psetd</a>, <a href="../../wiki/pumaglued" title="pumaglued">pumaglued</a>, <a href="../../wiki/rextd" title="rextd">rextd</a>, <a href="../../wiki/upnpd" title="upnpd">upnpd</a>, <a href="../../wiki/usermand" title="usermand">usermand</a>, <a href="../../wiki/voipd" title="voipd">voipd</a>, <a href="../../wiki/vpnd" title="vpnd">vpnd</a>, <a href="../../wiki/wsdd" title="wsdd">wsdd</a>
+</td>
+<td><a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a>
+</td>
+<td style="text-align:center;">Group
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><th scope="row" colspan="8">38 netlink multicasting groups
+</th></tr></tbody></table><h2><span id="FRITZ!OS"></span><span class="mw-headline" id="FRITZ.21OS">FRITZ!OS</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit&amp;section=4" title="Edit section: FRITZ!OS">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<h3><span class="mw-headline" id="procfs">procfs</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit&amp;section=5" title="Edit section: procfs">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>There's a procfs interface to netlink at: 
+</p>
+<pre>/proc/net/netlink
+/proc/&lt;pid&gt;/net/netlink            # pid may be 'self'
+/proc/&lt;pid&gt;/task/&lt;id&gt;/net/netlink
+</pre>
+<p>These all contain the same table, the list of all netlink sockets in the system.
+</p>
+<pre>root@fritz0:/var/mod/root# <a href="../../wiki/cat" class="mw-redirect" title="cat">cat</a> /proc/net/netlink
+
+sk       Eth Pid        Groups   Rmem     Wmem     Dump     Locks     Drops     Inode
+...
+cee61100 0   1816       0000055b 0        0        0        2         0         7473    
+...
+ce62bfc0 0   3022784190 00000000 0        0        0        2         0         2002    
+</pre>
+<p>From line 2682+ in <b><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../torvalds/linux/blob/master/net/netlink/af_netlink.c#2682" target="_blank">net/netlink/af_netlink.c</a></span></b> (<span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../torvalds/linux/blame/master/net/netlink/af_netlink.c" target="_blank">blame</a></span>, <span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../torvalds/linux/raw/master/net/netlink/af_netlink.c" target="_blank">raw</a></span>):
+</p>
+<pre>seq_printf(seq, "%pK %-3d %-10u %08x %-8d %-8d %-5d %-8d %-8u %-8lu\n",
+
+  s,                                     # sk      Address of the socket structure
+  s-&gt;sk_protocol,                        # Eth     Bit number of the <a href="#Netlink-Families">Netlink-Family</a>
+  nlk-&gt;portid,                           # Pid     Port id, &lt;pid&gt; or random number
+  nlk-&gt;groups ? (u32)nlk-&gt;groups[0] : 0, # Groups  Bit mask of subscribed <a href="#Netlink-Groups">Netlink-Groups</a>
+  sk_rmem_alloc_get(s),                  # Rmem
+  sk_wmem_alloc_get(s),                  # Wmem
+  nlk-&gt;cb_running,                       # Dump
+  refcount_read(&amp;s-&gt;sk_refcnt),          # Locks
+  atomic_read(&amp;s-&gt;sk_drops),             # Drops
+  sock_i_ino(s)                          # Inode
+</pre>
+<p>In <b><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../torvalds/linux/blob/master/net/netlink/af_netlink.h" target="_blank">net/netlink/af_netlink.h</a></span></b> (<span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../torvalds/linux/blame/master/net/netlink/af_netlink.h" target="_blank">blame</a></span>, <span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../torvalds/linux/raw/master/net/netlink/af_netlink.h" target="_blank">raw</a></span>) the <code>portid</code> is defined unsigned <code>u32</code>. It is printed <code>%-10u</code>. <code>0xFFFFFFFF</code> is <br><code>4,294,967,295</code>, a 10 digit number. Normally <code>portid</code> is the PID of the process owning the socket, but it may as well be<br>
+a huge number,
+</p>
+<h3><span class="mw-headline" id="libewnwlinux">libewnwlinux</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit&amp;section=6" title="Edit section: libewnwlinux">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>See the <a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a> article.
+</p>
+<h3><span class="mw-headline" id="libnl">libnl</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit&amp;section=7" title="Edit section: libnl">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>In fw 7.14 <a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a> started to add the <a href="../../wiki/libnl-3.so" class="mw-redirect" title="libnl-3.so">libnl-3.so</a> netlink socket <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> suite to <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>.<br>
+It includes a set or libraries to handle different socket families, and is mainly used by third party commands.
+</p>
+<ul><li><a href="../../wiki/libnl-3.so" class="mw-redirect" title="libnl-3.so">libnl-3.so</a>   -   Netlink Core <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+<ul><li><a href="../../wiki/libnl-cli-3.so" class="mw-redirect" title="libnl-cli-3.so">libnl-cli-3.so</a>   -   Command Line Interface <a href="../../w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a></li>
+<li><a href="../../wiki/libnl-genl-3.so" class="mw-redirect" title="libnl-genl-3.so">libnl-genl-3.so</a>   -   Generic Netlink   -   <a href="../../wiki/NETLINK_GENERIC" class="mw-redirect" title="NETLINK GENERIC">NETLINK_GENERIC</a></li>
+<li><a href="../../wiki/libnl-idiag-3.so" class="mw-redirect" title="libnl-idiag-3.so">libnl-idiag-3.so</a>   -   Inet / Sock Diag   -   <a href="../../wiki/NETLINK_SOCK_DIAG" class="mw-redirect" title="NETLINK SOCK DIAG">NETLINK_SOCK_DIAG</a></li>
+<li><a href="../../wiki/libnl-nf-3.so" class="mw-redirect" title="libnl-nf-3.so">libnl-nf-3.so</a>   -   Netfilter   -   <a href="../../wiki/NETLINK_NETFILTER" class="mw-redirect" title="NETLINK NETFILTER">NETLINK_NETFILTER</a></li>
+<li><a href="../../wiki/libnl-route-3.so" class="mw-redirect" title="libnl-route-3.so">libnl-route-3.so</a>   -    Routing Family   -   <a href="../../wiki/NETLINK_ROUTE" class="mw-redirect" title="NETLINK ROUTE">NETLINK_ROUTE</a></li>
+<li><a href="../../wiki/libnl-xfrm-3.so" class="mw-redirect" title="libnl-xfrm-3.so">libnl-xfrm-3.so</a>   -   Packet Transform (<a href="../../w/index.php?title=IPsec&amp;action=edit&amp;redlink=1" class="new" title="IPsec (page does not exist)">IPsec</a>)   -   <a href="../../wiki/NETLINK_XFRM" class="mw-redirect" title="NETLINK XFRM">NETLINK_XFRM</a></li></ul></li></ul><p>See also the <b><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../~tgr/libnl/index.html" target="_blank">Netlink Protocol Library Suite (libnl)</a></span></b> docs.
+</p>
+<h2><span class="mw-headline" id="TODO">TODO</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit&amp;section=8" title="Edit section: TODO">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Find more details about these families:
+</p>
+<ul><li><a href="../../wiki/NETLINK_USERSOCK" class="mw-redirect" title="NETLINK USERSOCK">NETLINK_USERSOCK</a></li>
+<li><a href="../../wiki/NETLINK_FAMILY_23" class="mw-redirect" title="NETLINK FAMILY 23">NETLINK_FAMILY_23</a></li>
+<li><a href="../../wiki/NETLINK_FAMILY_24" class="mw-redirect" title="NETLINK FAMILY 24">NETLINK_FAMILY_24</a></li>
+<li><a href="../../wiki/NETLINK_FAMILY_25" class="mw-redirect" title="NETLINK FAMILY 25">NETLINK_FAMILY_25</a></li>
+<li><a href="../../wiki/NETLINK_FAMILY_28" class="mw-redirect" title="NETLINK FAMILY 28">NETLINK_FAMILY_28</a></li>
+<li><a href="../../wiki/NETLINK_FAMILY_29" class="mw-redirect" title="NETLINK FAMILY 29">NETLINK_FAMILY_29</a></li>
+<li><a href="../../wiki/NETLINK_FAMILY_30" class="mw-redirect" title="NETLINK FAMILY 30">NETLINK_FAMILY_30</a></li>
+<li><a href="../../wiki/NETLINK_FAMILY_31" class="mw-redirect" title="NETLINK FAMILY 31">NETLINK_FAMILY_31</a></li></ul><p>Find more details about these groups:
+</p>
+<ul><li><a href="../../wiki/AVMGGRP_UNKNOWN_0001" class="mw-redirect" title="AVMGGRP UNKNOWN 0001">AVMGGRP_UNKNOWN_0001</a></li>
+<li><a href="../../wiki/AVMGGRP_UNKNOWN_0008" class="mw-redirect" title="AVMGGRP UNKNOWN 0008">AVMGGRP_UNKNOWN_0008</a></li>
+<li><a href="../../wiki/AVMGGRP_UNKNOWN_0040" class="mw-redirect" title="AVMGGRP UNKNOWN 0040">AVMGGRP_UNKNOWN_0040</a></li>
+<li><a href="../../wiki/AVMGGRP_UNKNOWN_0080" class="mw-redirect" title="AVMGGRP UNKNOWN 0080">AVMGGRP_UNKNOWN_0080</a></li>
+<li><a href="../../wiki/AVMGGRP_UNKNOWN_0100" class="mw-redirect" title="AVMGGRP UNKNOWN 0100">AVMGGRP_UNKNOWN_0100</a></li>
+<li><a href="../../wiki/AVMGGRP_UNKNOWN_0200" class="mw-redirect" title="AVMGGRP UNKNOWN 0200">AVMGGRP_UNKNOWN_0200</a></li>
+<li><a href="../../wiki/NLGRP_FAMILY31_MC1" class="mw-redirect" title="NLGRP FAMILY31 MC1">NLGRP_FAMILY31_MC1</a></li></ul><p class="mw-empty-elt">
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__qe09a636d20de.php">https://boxmatrix.info/w/index.php?title=Netlink-Sockets&amp;oldid=135962</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Category</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Netlink-2DSockets" title="Special:Browse/:Netlink-2DSockets">Netlink-Sockets</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Netlink-Sockets" title="Special:ExportRDF/Netlink-Sockets">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../w/index.php?title=Property:Netlink-Families&amp;action=edit&amp;redlink=1" class="new" title="Property:Netlink-Families (page does not exist)">Netlink-Families</a></td><td class="smwprops">23  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Netlink-2DFamilies/23" title="Special:SearchByProperty/:Netlink-2DFamilies/23">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../w/index.php?title=Property:Netlink-Groups&amp;action=edit&amp;redlink=1" class="new" title="Property:Netlink-Groups (page does not exist)">Netlink-Groups</a></td><td class="smwprops">38  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Netlink-2DGroups/38" title="Special:SearchByProperty/:Netlink-2DGroups/38">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Netlink-Sockets" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Netlink-Sockets&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Netlink-Sockets&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Netlink-Sockets&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Netlink-Sockets" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Netlink-Sockets" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Netlink-Sockets" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Netlink-Sockets&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Netlink-Sockets&amp;oldid=135962" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Netlink-Sockets&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Netlink-2DSockets" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 11 October 2025, at 03:54.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.04},"limitreport":{"cputime":"0.566","walltime":"1.781","ppvisitednodes":{"value":12606,"limit":1000000},"ppgeneratednodes":{"value":15939,"limit":1000000},"postexpandincludesize":{"value":158201,"limit":4194304},"templateargumentsize":{"value":24723,"limit":4194304},"expansiondepth":{"value":6,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00% 1046.887      1 -total"," 61.42%  643.030      1 Template:get_collisions"," 31.91%  334.039    918 Template:collision"," 15.65%  163.881     38 Template:netlink_group","  7.64%   79.931     23 Template:netlink_family","  3.72%   38.970      2 Template:scanned_supportdata2","  3.09%   32.354      2 Template:updated","  1.93%   20.213      1 Template:Navi-System-Section","  1.58%   16.547      2 Template:linuxsrc","  1.44%   15.091      1 Template:Navi"]},"cachereport":{"timestamp":"20251010084811","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":295});});</script></body></html>

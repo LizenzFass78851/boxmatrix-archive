@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>core.ko - Kernel-Modules - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:core.ko","wgTitle":"core.ko","wgCurRevisionId":159205,"wgRevisionId":159205,"wgArticleId":81798,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Kernel-Modules","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:core.ko","wgRelevantArticleId":81798,"wgRequestId":"aHXUGJwpHy0bTba1er5W1QAAAA8","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@180cf8m",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="core.ko - TODO (todo) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:core.ko" href="/w/index.php?title=Special:ExportRDF/Property:core.ko&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_core_ko rootpage-Property_core_ko skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 04:07, 15 July 2025" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:core.ko</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; core.ko</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Acore.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Acore.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Acore.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Acore.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Acore.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Acore.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><b><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a></b>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Module">Kernel-Module</span></h2><p>
+Note that Kernel 2.4 and builtin <code>*.o</code> modules have been renamed to <code>*.ko</code> for an easier comparison.</p><p id="wikiseod50d"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>core.ko</b>    -   type</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22core.ko%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22core.ko%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22core.ko%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22core.ko%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22core.ko%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22core.ko%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: <br>Lab+Rel:
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size:    -   Firmware:
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">TODO (todo)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><p><b>   </b>
+</p><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this module. Last update: 2025-05-26 06:16 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_AMAZON_S&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG AMAZON S (page does not exist)">CONFIG_AMAZON_S</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_AMAZON_SE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG AMAZON SE (page does not exist)">CONFIG_AMAZON_SE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_AR10" title="Property:CONFIG AR10">CONFIG_AR10</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87
+</td>
+<td>AR10 Family (<a href="/wiki/core.ko" title="core.ko">core.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_AR7&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG AR7 (page does not exist)">CONFIG_AR7</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_AR9" title="Property:CONFIG AR9">CONFIG_AR9</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.50
+</td>
+<td>AR9 Family (<a href="/wiki/avm_bcu.ko" class="mw-redirect" title="avm bcu.ko">avm_bcu.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_ARCH_OMAP&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG ARCH OMAP (page does not exist)">CONFIG_ARCH_OMAP</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_AVM_ENHANCED" title="Property:CONFIG AVM ENHANCED">CONFIG_AVM_ENHANCED</a></b>
+</td>
+<td style="text-align:center;">48
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td>AVM collection of various enhanced kernel-features (<a href="/wiki/avm_cpu_temperature.ko" class="mw-redirect" title="avm cpu temperature.ko">avm_cpu_temperature.ko</a>, <a href="/wiki/avm_dma.ko" class="mw-redirect" title="avm dma.ko">avm_dma.ko</a>, <a href="/wiki/avm_kernel_config.ko" class="mw-redirect" title="avm kernel config.ko">avm_kernel_config.ko</a>, <a href="/wiki/avm_led.ko" class="mw-redirect" title="avm led.ko">avm_led.ko</a>, <a href="/wiki/avm_mtd.ko" class="mw-redirect" title="avm mtd.ko">avm_mtd.ko</a>, <a href="/wiki/avm_mtd_notifier.ko" class="mw-redirect" title="avm mtd notifier.ko">avm_mtd_notifier.ko</a>, <a href="/wiki/avm_mtd_of_parser.ko" class="mw-redirect" title="avm mtd of parser.ko">avm_mtd_of_parser.ko</a>, <a href="/wiki/avm_mtd_rename_fw.ko" class="mw-redirect" title="avm mtd rename fw.ko">avm_mtd_rename_fw.ko</a>, <a href="/wiki/avm_mtd_rootfs.ko" class="mw-redirect" title="avm mtd rootfs.ko">avm_mtd_rootfs.ko</a>, <a href="/wiki/avm_watch.ko" class="mw-redirect" title="avm watch.ko">avm_watch.ko</a>, <a href="/wiki/avm_writeprotect.ko" class="mw-redirect" title="avm writeprotect.ko">avm_writeprotect.ko</a>, <a href="/wiki/bthelper.ko" class="mw-redirect" title="bthelper.ko">bthelper.ko</a>, <a href="/wiki/bug_table.ko" class="mw-redirect" title="bug table.ko">bug_table.ko</a>, <a href="/wiki/check_cpu_features.ko" class="mw-redirect" title="check cpu features.ko">check_cpu_features.ko</a>, <a href="/wiki/clk.ko" class="mw-redirect" title="clk.ko">clk.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/env.ko" class="mw-redirect" title="env.ko">env.ko</a>, <a href="/wiki/expression.ko" class="mw-redirect" title="expression.ko">expression.ko</a>, <a href="/wiki/kernelmem_module.ko" class="mw-redirect" title="kernelmem module.ko">kernelmem_module.ko</a>, <a href="/wiki/kseg0_module.ko" class="mw-redirect" title="kseg0 module.ko">kseg0_module.ko</a>, <a href="/wiki/lantiq-gic-timer.ko" class="mw-redirect" title="lantiq-gic-timer.ko">lantiq-gic-timer.ko</a>, <a href="/wiki/lantiq-tdm.ko" class="mw-redirect" title="lantiq-tdm.ko">lantiq-tdm.ko</a>, <a href="/wiki/msm_dectuart.ko" class="mw-redirect" title="msm dectuart.ko">msm_dectuart.ko</a>, <a href="/wiki/nmi_enh.ko" class="mw-redirect" title="nmi enh.ko">nmi_enh.ko</a>, <a href="/wiki/puma_c55codemem.ko" class="mw-redirect" title="puma c55codemem.ko">puma_c55codemem.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_BASLER_EXCITE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG BASLER EXCITE (page does not exist)">CONFIG_BASLER_EXCITE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_BCM47XX&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG BCM47XX (page does not exist)">CONFIG_BCM47XX</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_BCM63XX&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG BCM63XX (page does not exist)">CONFIG_BCM63XX</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_BLOCK" title="Property:CONFIG BLOCK">CONFIG_BLOCK</a></b>
+</td>
+<td style="text-align:center;">60
+</td>
+<td style="text-align:center;">4.76 - <b>8.00</b>
+</td>
+<td>Enable the block layer (<a href="/wiki/badblocks.ko" class="mw-redirect" title="badblocks.ko">badblocks.ko</a>, <a href="/wiki/bio.ko" class="mw-redirect" title="bio.ko">bio.ko</a>, <a href="/wiki/biomerge.ko" class="mw-redirect" title="biomerge.ko">biomerge.ko</a>, <a href="/wiki/blk-barrier.ko" class="mw-redirect" title="blk-barrier.ko">blk-barrier.ko</a>, <a href="/wiki/blk-core.ko" class="mw-redirect" title="blk-core.ko">blk-core.ko</a>, <a href="/wiki/blk-exec.ko" class="mw-redirect" title="blk-exec.ko">blk-exec.ko</a>, <a href="/wiki/blk-flush.ko" class="mw-redirect" title="blk-flush.ko">blk-flush.ko</a>, <a href="/wiki/blk-ioc.ko" class="mw-redirect" title="blk-ioc.ko">blk-ioc.ko</a>, <a href="/wiki/blk-iopoll.ko" class="mw-redirect" title="blk-iopoll.ko">blk-iopoll.ko</a>, <a href="/wiki/blk-lib.ko" class="mw-redirect" title="blk-lib.ko">blk-lib.ko</a>, <a href="/wiki/blk-map.ko" class="mw-redirect" title="blk-map.ko">blk-map.ko</a>, <a href="/wiki/blk-merge.ko" class="mw-redirect" title="blk-merge.ko">blk-merge.ko</a>, <a href="/wiki/blk-mq-cpu.ko" class="mw-redirect" title="blk-mq-cpu.ko">blk-mq-cpu.ko</a>, <a href="/wiki/blk-mq-cpumap.ko" class="mw-redirect" title="blk-mq-cpumap.ko">blk-mq-cpumap.ko</a>, <a href="/wiki/blk-mq-sched.ko" class="mw-redirect" title="blk-mq-sched.ko">blk-mq-sched.ko</a>, <a href="/wiki/blk-mq-sysfs.ko" class="mw-redirect" title="blk-mq-sysfs.ko">blk-mq-sysfs.ko</a>, <a href="/wiki/blk-mq-tag.ko" class="mw-redirect" title="blk-mq-tag.ko">blk-mq-tag.ko</a>, <a href="/wiki/blk-mq.ko" class="mw-redirect" title="blk-mq.ko">blk-mq.ko</a>, <a href="/wiki/blk-settings.ko" class="mw-redirect" title="blk-settings.ko">blk-settings.ko</a>, <a href="/wiki/blk-softirq.ko" class="mw-redirect" title="blk-softirq.ko">blk-softirq.ko</a>, <a href="/wiki/blk-sysfs.ko" class="mw-redirect" title="blk-sysfs.ko">blk-sysfs.ko</a>, <a href="/wiki/blk-tag.ko" class="mw-redirect" title="blk-tag.ko">blk-tag.ko</a>, <a href="/wiki/blk-timeout.ko" class="mw-redirect" title="blk-timeout.ko">blk-timeout.ko</a>, <a href="/wiki/check.ko" class="mw-redirect" title="check.ko">check.ko</a>, <a href="/wiki/cmd-filter.ko" class="mw-redirect" title="cmd-filter.ko">cmd-filter.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/elevator.ko" class="mw-redirect" title="elevator.ko">elevator.ko</a>, <a href="/wiki/genhd.ko" class="mw-redirect" title="genhd.ko">genhd.ko</a>, <a href="/wiki/ioctl.ko" class="mw-redirect" title="ioctl.ko">ioctl.ko</a>, <a href="/wiki/ioprio.ko" class="mw-redirect" title="ioprio.ko">ioprio.ko</a>, <a href="/wiki/ll_rw_blk.ko" class="mw-redirect" title="ll rw blk.ko">ll_rw_blk.ko</a>, <a href="/wiki/mmc_core.ko" class="mw-redirect" title="mmc core.ko">mmc_core.ko</a>, <a href="/wiki/partition-generic.ko" class="mw-redirect" title="partition-generic.ko">partition-generic.ko</a>, <a href="/wiki/scsi_ioctl.ko" class="mw-redirect" title="scsi ioctl.ko">scsi_ioctl.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_BUILTIN_DTB&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG BUILTIN DTB (page does not exist)">CONFIG_BUILTIN_DTB</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_C2PORT&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG C2PORT (page does not exist)">CONFIG_C2PORT</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_CASIO_E55&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG CASIO E55 (page does not exist)">CONFIG_CASIO_E55</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_CPU_CAVIUM_OCTEON&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG CPU CAVIUM OCTEON (page does not exist)">CONFIG_CPU_CAVIUM_OCTEON</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_CPU_SUP_AMD" title="Property:CONFIG CPU SUP AMD">CONFIG_CPU_SUP_AMD</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>Support AMD processors (<a href="/wiki/amd.ko" class="mw-redirect" title="amd.ko">amd.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/iommu.ko" class="mw-redirect" title="iommu.ko">iommu.ko</a>, <a href="/wiki/perf_event_amd.ko" class="mw-redirect" title="perf event amd.ko">perf_event_amd.ko</a>, <a href="/wiki/perf_event_amd_iommu.ko" class="mw-redirect" title="perf event amd iommu.ko">perf_event_amd_iommu.ko</a>, <a href="/wiki/perf_event_amd_uncore.ko" class="mw-redirect" title="perf event amd uncore.ko">perf_event_amd_uncore.ko</a>, <a href="/wiki/perf_event_msr.ko" class="mw-redirect" title="perf event msr.ko">perf_event_msr.ko</a>, <a href="/wiki/uncore.ko" class="mw-redirect" title="uncore.ko">uncore.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_CPU_SUP_INTEL" title="Property:CONFIG CPU SUP INTEL">CONFIG_CPU_SUP_INTEL</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>Support Intel processors (<a href="/wiki/bts.ko" class="mw-redirect" title="bts.ko">bts.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/cqm.ko" class="mw-redirect" title="cqm.ko">cqm.ko</a>, <a href="/wiki/ds.ko" class="mw-redirect" title="ds.ko">ds.ko</a>, <a href="/wiki/intel.ko" class="mw-redirect" title="intel.ko">intel.ko</a>, <a href="/wiki/knc.ko" class="mw-redirect" title="knc.ko">knc.ko</a>, <a href="/wiki/lbr.ko" class="mw-redirect" title="lbr.ko">lbr.ko</a>, <a href="/wiki/msr.ko" class="mw-redirect" title="msr.ko">msr.ko</a>, <a href="/wiki/p4.ko" class="mw-redirect" title="p4.ko">p4.ko</a>, <a href="/wiki/p6.ko" class="mw-redirect" title="p6.ko">p6.ko</a>, <a href="/wiki/perf_event_intel.ko" class="mw-redirect" title="perf event intel.ko">perf_event_intel.ko</a>, <a href="/wiki/perf_event_intel_bts.ko" class="mw-redirect" title="perf event intel bts.ko">perf_event_intel_bts.ko</a>, <a href="/wiki/perf_event_intel_cqm.ko" class="mw-redirect" title="perf event intel cqm.ko">perf_event_intel_cqm.ko</a>, <a href="/wiki/perf_event_intel_cstate.ko" class="mw-redirect" title="perf event intel cstate.ko">perf_event_intel_cstate.ko</a>, <a href="/wiki/perf_event_intel_ds.ko" class="mw-redirect" title="perf event intel ds.ko">perf_event_intel_ds.ko</a>, <a href="/wiki/perf_event_intel_lbr.ko" class="mw-redirect" title="perf event intel lbr.ko">perf_event_intel_lbr.ko</a>, <a href="/wiki/perf_event_intel_pt.ko" class="mw-redirect" title="perf event intel pt.ko">perf_event_intel_pt.ko</a>, <a href="/wiki/perf_event_intel_rapl.ko" class="mw-redirect" title="perf event intel rapl.ko">perf_event_intel_rapl.ko</a>, <a href="/wiki/perf_event_intel_uncore.ko" class="mw-redirect" title="perf event intel uncore.ko">perf_event_intel_uncore.ko</a>, <a href="/wiki/perf_event_knc.ko" class="mw-redirect" title="perf event knc.ko">perf_event_knc.ko</a>, <a href="/wiki/perf_event_msr.ko" class="mw-redirect" title="perf event msr.ko">perf_event_msr.ko</a>, <a href="/wiki/perf_event_p4.ko" class="mw-redirect" title="perf event p4.ko">perf_event_p4.ko</a>, <a href="/wiki/perf_event_p6.ko" class="mw-redirect" title="perf event p6.ko">perf_event_p6.ko</a>, <a href="/wiki/pt.ko" class="mw-redirect" title="pt.ko">pt.ko</a>, <a href="/wiki/tsx.ko" class="mw-redirect" title="tsx.ko">tsx.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_DAMON&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG DAMON (page does not exist)">CONFIG_DAMON</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_DANUBE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG DANUBE (page does not exist)">CONFIG_DANUBE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_DDB5074&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG DDB5074 (page does not exist)">CONFIG_DDB5074</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_DDB5476&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG DDB5476 (page does not exist)">CONFIG_DDB5476</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_DDB5477&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG DDB5477 (page does not exist)">CONFIG_DDB5477</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_DDB5XXX_COMMON&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG DDB5XXX COMMON (page does not exist)">CONFIG_DDB5XXX_COMMON</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_EMMA2RH&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG EMMA2RH (page does not exist)">CONFIG_EMMA2RH</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_FPE_FASTFPE" title="Property:CONFIG FPE FASTFPE">CONFIG_FPE_FASTFPE</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">5.25 - <b>8.00</b>
+</td>
+<td>FastFPE math emulation (EXPERIMENTAL) (<a href="/wiki/core.ko" title="core.ko">core.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_FPE_NWFPE" title="Property:CONFIG FPE NWFPE">CONFIG_FPE_NWFPE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">5.25
+</td>
+<td>NWFPE math emulation (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/nwfpe.ko" class="mw-redirect" title="nwfpe.ko">nwfpe.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_HN1&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG HN1 (page does not exist)">CONFIG_HN1</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_HW_RANDOM" title="Property:CONFIG HW RANDOM">CONFIG_HW_RANDOM</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">4.76 - <b>8.00</b>
+</td>
+<td>Hardware Random Number Generator Core support (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/hw_random.ko" class="mw-redirect" title="hw random.ko">hw_random.ko</a>, <a href="/wiki/rng-core.ko" class="mw-redirect" title="rng-core.ko">rng-core.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_IA32_EMULATION&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG IA32 EMULATION (page does not exist)">CONFIG_IA32_EMULATION</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_IBM_WORKPAD&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG IBM WORKPAD (page does not exist)">CONFIG_IBM_WORKPAD</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_IO_URING&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG IO URING (page does not exist)">CONFIG_IO_URING</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_ITE_BOARD_GEN&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG ITE BOARD GEN (page does not exist)">CONFIG_ITE_BOARD_GEN</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_KFENCE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG KFENCE (page does not exist)">CONFIG_KFENCE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_KPROBES" title="Property:CONFIG KPROBES">CONFIG_KPROBES</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">5.25 - <b>7.29</b>
+</td>
+<td>Kernel Probes (Kprobes) - trap at any kernel address and execute a callback function (<a href="/wiki/actions-arm.ko" class="mw-redirect" title="actions-arm.ko">actions-arm.ko</a>, <a href="/wiki/actions-common.ko" class="mw-redirect" title="actions-common.ko">actions-common.ko</a>, <a href="/wiki/actions-thumb.ko" class="mw-redirect" title="actions-thumb.ko">actions-thumb.ko</a>, <a href="/wiki/checkers-arm.ko" class="mw-redirect" title="checkers-arm.ko">checkers-arm.ko</a>, <a href="/wiki/checkers-common.ko" class="mw-redirect" title="checkers-common.ko">checkers-common.ko</a>, <a href="/wiki/checkers-thumb.ko" class="mw-redirect" title="checkers-thumb.ko">checkers-thumb.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/decode-arm.ko" class="mw-redirect" title="decode-arm.ko">decode-arm.ko</a>, <a href="/wiki/decode-thumb.ko" class="mw-redirect" title="decode-thumb.ko">decode-thumb.ko</a>, <a href="/wiki/decode.ko" class="mw-redirect" title="decode.ko">decode.ko</a>, <a href="/wiki/insn.ko" class="mw-redirect" title="insn.ko">insn.ko</a>, <a href="/wiki/kprobes-arm.ko" class="mw-redirect" title="kprobes-arm.ko">kprobes-arm.ko</a>, <a href="/wiki/kprobes-common.ko" class="mw-redirect" title="kprobes-common.ko">kprobes-common.ko</a>, <a href="/wiki/kprobes-decode.ko" class="mw-redirect" title="kprobes-decode.ko">kprobes-decode.ko</a>, <a href="/wiki/kprobes-thumb.ko" class="mw-redirect" title="kprobes-thumb.ko">kprobes-thumb.ko</a>, <a href="/wiki/kprobes.ko" class="mw-redirect" title="kprobes.ko">kprobes.ko</a>, <a href="/wiki/patch.ko" class="mw-redirect" title="patch.ko">patch.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_KVM" title="Property:CONFIG KVM">CONFIG_KVM</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td>Kernel-based Virtual Machine (KVM) support (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/kvm.ko" class="mw-redirect" title="kvm.ko">kvm.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_KVM_ARM_HOST&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG KVM ARM HOST (page does not exist)">CONFIG_KVM_ARM_HOST</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_LASAT&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG LASAT (page does not exist)">CONFIG_LASAT</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_LEMOTE_FULONG&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG LEMOTE FULONG (page does not exist)">CONFIG_LEMOTE_FULONG</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_LGUEST_GUEST&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG LGUEST GUEST (page does not exist)">CONFIG_LGUEST_GUEST</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_AR7100&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH AR7100 (page does not exist)">CONFIG_MACH_AR7100</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_AR7240&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH AR7240 (page does not exist)">CONFIG_MACH_AR7240</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_MACH_AR724x" title="Property:CONFIG MACH AR724x">CONFIG_MACH_AR724x</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.30
+</td>
+<td>Support for Atheros ar724x based board (<a href="/wiki/724x.ko" class="mw-redirect" title="724x.ko">724x.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/fixup-ath.ko" class="mw-redirect" title="fixup-ath.ko">fixup-ath.ko</a>, <a href="/wiki/ops-ath.ko" class="mw-redirect" title="ops-ath.ko">ops-ath.ko</a>, <a href="/wiki/pci-ar7240.ko" class="mw-redirect" title="pci-ar7240.ko">pci-ar7240.ko</a>, <a href="/wiki/pci-ath.ko" class="mw-redirect" title="pci-ath.ko">pci-ath.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_AR933x&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH AR933x (page does not exist)">CONFIG_MACH_AR933x</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_AR934x&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH AR934x (page does not exist)">CONFIG_MACH_AR934x</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_DECSTATION&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH DECSTATION (page does not exist)">CONFIG_MACH_DECSTATION</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_MACH_FUSIV_MIPS32" title="Property:CONFIG MACH FUSIV MIPS32">CONFIG_MACH_FUSIV_MIPS32</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td>Fusiv MIPS32 Core (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/ikan6850.ko" class="mw-redirect" title="ikan6850.ko">ikan6850.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_JAZZ&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH JAZZ (page does not exist)">CONFIG_MACH_JAZZ</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_LOONGSON&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH LOONGSON (page does not exist)">CONFIG_MACH_LOONGSON</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_QCA953x&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH QCA953x (page does not exist)">CONFIG_MACH_QCA953x</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_MACH_QCA955x" title="Property:CONFIG MACH QCA955x">CONFIG_MACH_QCA955x</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>Support for Atheros QCA955x based board (<a href="/wiki/955x.ko" class="mw-redirect" title="955x.ko">955x.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/fixup-ath.ko" class="mw-redirect" title="fixup-ath.ko">fixup-ath.ko</a>, <a href="/wiki/ops-ath.ko" class="mw-redirect" title="ops-ath.ko">ops-ath.ko</a>, <a href="/wiki/otp.ko" class="mw-redirect" title="otp.ko">otp.ko</a>, <a href="/wiki/pci-ath.ko" class="mw-redirect" title="pci-ath.ko">pci-ath.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_MACH_QCA956x" title="Property:CONFIG MACH QCA956x">CONFIG_MACH_QCA956x</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.50 - 6.83
+</td>
+<td>Support for Atheros QCA956x based board (<a href="/wiki/956x.ko" class="mw-redirect" title="956x.ko">956x.ko</a>, <a href="/wiki/avmnet_ar8326_wan.ko" class="mw-redirect" title="avmnet ar8326 wan.ko">avmnet_ar8326_wan.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/fixup-ath.ko" class="mw-redirect" title="fixup-ath.ko">fixup-ath.ko</a>, <a href="/wiki/ops-ath.ko" class="mw-redirect" title="ops-ath.ko">ops-ath.ko</a>, <a href="/wiki/pci-ath.ko" class="mw-redirect" title="pci-ath.ko">pci-ath.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_TX39XX&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH TX39XX (page does not exist)">CONFIG_MACH_TX39XX</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_TX49XX&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH TX49XX (page does not exist)">CONFIG_MACH_TX49XX</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MACH_VR41XX&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MACH VR41XX (page does not exist)">CONFIG_MACH_VR41XX</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MARKEINS&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MARKEINS (page does not exist)">CONFIG_MARKEINS</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIKROTIK_RB532&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIKROTIK RB532 (page does not exist)">CONFIG_MIKROTIK_RB532</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_AR7&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS AR7 (page does not exist)">CONFIG_MIPS_AR7</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_ATLAS&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS ATLAS (page does not exist)">CONFIG_MIPS_ATLAS</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_MIPS_BOARDS_GEN" title="Property:CONFIG MIPS BOARDS GEN">CONFIG_MIPS_BOARDS_GEN</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">4.74 - 6.06
+</td>
+<td>MIPS evaluation boards generic support (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/irq-msc01.ko" class="mw-redirect" title="irq-msc01.ko">irq-msc01.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_BOSPORUS&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS BOSPORUS (page does not exist)">CONFIG_MIPS_BOSPORUS</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_COBALT&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS COBALT (page does not exist)">CONFIG_MIPS_COBALT</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_DB1000&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS DB1000 (page does not exist)">CONFIG_MIPS_DB1000</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_DB1100&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS DB1100 (page does not exist)">CONFIG_MIPS_DB1100</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_DB1200&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS DB1200 (page does not exist)">CONFIG_MIPS_DB1200</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_DB1500&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS DB1500 (page does not exist)">CONFIG_MIPS_DB1500</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_DB1550&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS DB1550 (page does not exist)">CONFIG_MIPS_DB1550</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_EV64120&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS EV64120 (page does not exist)">CONFIG_MIPS_EV64120</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_EV96100&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS EV96100 (page does not exist)">CONFIG_MIPS_EV96100</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_ITE8172&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS ITE8172 (page does not exist)">CONFIG_MIPS_ITE8172</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_IVR&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS IVR (page does not exist)">CONFIG_MIPS_IVR</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_MALTA&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS MALTA (page does not exist)">CONFIG_MIPS_MALTA</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_MIRAGE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS MIRAGE (page does not exist)">CONFIG_MIPS_MIRAGE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_MIPS_OHIO" title="Property:CONFIG MIPS OHIO">CONFIG_MIPS_OHIO</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.01 - 4.87
+</td>
+<td>Support for the AVM Board family using the OHIO CPU (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/ti_sangam.ko" class="mw-redirect" title="ti sangam.ko">ti_sangam.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_PB1000&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS PB1000 (page does not exist)">CONFIG_MIPS_PB1000</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_PB1100&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS PB1100 (page does not exist)">CONFIG_MIPS_PB1100</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_PB1200&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS PB1200 (page does not exist)">CONFIG_MIPS_PB1200</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_PB1500&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS PB1500 (page does not exist)">CONFIG_MIPS_PB1500</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_PB1550&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS PB1550 (page does not exist)">CONFIG_MIPS_PB1550</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_SEAD&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS SEAD (page does not exist)">CONFIG_MIPS_SEAD</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MIPS_SIM&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MIPS SIM (page does not exist)">CONFIG_MIPS_SIM</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_MIPS_UR8" title="Property:CONFIG MIPS UR8">CONFIG_MIPS_UR8</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">4.78 - 6.06
+</td>
+<td>Texas Instruments UR8 Machine selection (<a href="/wiki/ar7wdt_hw_26.ko" class="mw-redirect" title="ar7wdt hw 26.ko">ar7wdt_hw_26.ko</a>, <a href="/wiki/avm.ko" class="mw-redirect" title="avm.ko">avm.ko</a>, <a href="/wiki/core.ko" title="core.ko">core.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MOMENCO_JAGUAR_ATX&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MOMENCO JAGUAR ATX (page does not exist)">CONFIG_MOMENCO_JAGUAR_ATX</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MOMENCO_OCELOT&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MOMENCO OCELOT (page does not exist)">CONFIG_MOMENCO_OCELOT</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MOMENCO_OCELOT_3&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MOMENCO OCELOT 3 (page does not exist)">CONFIG_MOMENCO_OCELOT_3</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MOMENCO_OCELOT_C&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MOMENCO OCELOT C (page does not exist)">CONFIG_MOMENCO_OCELOT_C</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_MOMENCO_OCELOT_G&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG MOMENCO OCELOT G (page does not exist)">CONFIG_MOMENCO_OCELOT_G</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_NEC_CMBVR4133&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG NEC CMBVR4133 (page does not exist)">CONFIG_NEC_CMBVR4133</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_NEC_MARKEINS&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG NEC MARKEINS (page does not exist)">CONFIG_NEC_MARKEINS</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_NEC_OSPREY&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG NEC OSPREY (page does not exist)">CONFIG_NEC_OSPREY</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_PINCTRL" title="Property:CONFIG PINCTRL">CONFIG_PINCTRL</a></b>
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td>Core interface to the pinctrl subsystem (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/devicetree.ko" class="mw-redirect" title="devicetree.ko">devicetree.ko</a>, <a href="/wiki/pinctrl-utils.ko" class="mw-redirect" title="pinctrl-utils.ko">pinctrl-utils.ko</a>, <a href="/wiki/pinctrl.ko" class="mw-redirect" title="pinctrl.ko">pinctrl.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_PINCTRL_SH_PFC&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG PINCTRL SH PFC (page does not exist)">CONFIG_PINCTRL_SH_PFC</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_PLAT_IOP&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG PLAT IOP (page does not exist)">CONFIG_PLAT_IOP</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_PMC_MSP&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG PMC MSP (page does not exist)">CONFIG_PMC_MSP</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_PMC_YOSEMITE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG PMC YOSEMITE (page does not exist)">CONFIG_PMC_YOSEMITE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_PWM" title="Property:CONFIG PWM">CONFIG_PWM</a></b>
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>Pulse-Width Modulation (PWM) Support (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/hui.ko" class="mw-redirect" title="hui.ko">hui.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_QEMU&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG QEMU (page does not exist)">CONFIG_QEMU</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_REGULATOR" title="Property:CONFIG REGULATOR">CONFIG_REGULATOR</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td>Voltage and Current Regulator Support (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/devres.ko" class="mw-redirect" title="devres.ko">devres.ko</a>, <a href="/wiki/fixed-helper.ko" class="mw-redirect" title="fixed-helper.ko">fixed-helper.ko</a>, <a href="/wiki/helpers.ko" class="mw-redirect" title="helpers.ko">helpers.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_RESET_CONTROLLER" title="Property:CONFIG RESET CONTROLLER">CONFIG_RESET_CONTROLLER</a></b>
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td>Reset Controller Support (<a href="/wiki/core.ko" title="core.ko">core.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SGI_IP22&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SGI IP22 (page does not exist)">CONFIG_SGI_IP22</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SGI_IP27&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SGI IP27 (page does not exist)">CONFIG_SGI_IP27</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SGI_IP28&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SGI IP28 (page does not exist)">CONFIG_SGI_IP28</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SGI_IP32&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SGI IP32 (page does not exist)">CONFIG_SGI_IP32</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_BCM112X&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE BCM112X (page does not exist)">CONFIG_SIBYTE_BCM112X</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_BCM1x55&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE BCM1x55 (page does not exist)">CONFIG_SIBYTE_BCM1x55</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_BCM1x80&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE BCM1x80 (page does not exist)">CONFIG_SIBYTE_BCM1x80</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_BIGSUR&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE BIGSUR (page does not exist)">CONFIG_SIBYTE_BIGSUR</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_CARMEL&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE CARMEL (page does not exist)">CONFIG_SIBYTE_CARMEL</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_CRHINE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE CRHINE (page does not exist)">CONFIG_SIBYTE_CRHINE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_CRHONE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE CRHONE (page does not exist)">CONFIG_SIBYTE_CRHONE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_RHONE&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE RHONE (page does not exist)">CONFIG_SIBYTE_RHONE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_SB1250&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE SB1250 (page does not exist)">CONFIG_SIBYTE_SB1250</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_SENTOSA&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE SENTOSA (page does not exist)">CONFIG_SIBYTE_SENTOSA</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SIBYTE_SWARM&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SIBYTE SWARM (page does not exist)">CONFIG_SIBYTE_SWARM</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SNI_RM&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SNI RM (page does not exist)">CONFIG_SNI_RM</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SNI_RM200_PCI&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SNI RM200 PCI (page does not exist)">CONFIG_SNI_RM200_PCI</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SOC_AU1X00&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SOC AU1X00 (page does not exist)">CONFIG_SOC_AU1X00</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SOC_EMMA&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SOC EMMA (page does not exist)">CONFIG_SOC_EMMA</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SOC_EMMA2RH&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SOC EMMA2RH (page does not exist)">CONFIG_SOC_EMMA2RH</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SOC_PNX833X&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SOC PNX833X (page does not exist)">CONFIG_SOC_PNX833X</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_SOC_PNX8550&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG SOC PNX8550 (page does not exist)">CONFIG_SOC_PNX8550</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_TANBAC_TB0226&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG TANBAC TB0226 (page does not exist)">CONFIG_TANBAC_TB0226</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_TANBAC_TB0229&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG TANBAC TB0229 (page does not exist)">CONFIG_TANBAC_TB0229</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_TOSHIBA_JMR3927&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG TOSHIBA JMR3927 (page does not exist)">CONFIG_TOSHIBA_JMR3927</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_TOSHIBA_RBTX4927&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG TOSHIBA RBTX4927 (page does not exist)">CONFIG_TOSHIBA_RBTX4927</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_TOSHIBA_RBTX4938&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG TOSHIBA RBTX4938 (page does not exist)">CONFIG_TOSHIBA_RBTX4938</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_TOSHIBA_RBTX4939&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG TOSHIBA RBTX4939 (page does not exist)">CONFIG_TOSHIBA_RBTX4939</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_UPROBES&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG UPROBES (page does not exist)">CONFIG_UPROBES</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_VDSO" title="Property:CONFIG VDSO">CONFIG_VDSO</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>Enable VDSO for acceleration of some system calls (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/vdso.ko" class="mw-redirect" title="vdso.ko">vdso.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_VFP" title="Property:CONFIG VFP">CONFIG_VFP</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">5.25 - <b>8.00</b>
+</td>
+<td>VFP-format floating point maths (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/vfp.ko" class="mw-redirect" title="vfp.ko">vfp.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_VICTOR_MPC30X&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG VICTOR MPC30X (page does not exist)">CONFIG_VICTOR_MPC30X</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_VR9" title="Property:CONFIG VR9">CONFIG_VR9</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">5.06 - <b>7.29</b>
+</td>
+<td>VR9 Family (<a href="/wiki/core.ko" title="core.ko">core.ko</a>, <a href="/wiki/xhci-hcd.ko" class="mw-redirect" title="xhci-hcd.ko">xhci-hcd.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_WR_PPMC&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG WR PPMC (page does not exist)">CONFIG_WR_PPMC</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_X86_CPU_RESCTRL&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG X86 CPU RESCTRL (page does not exist)">CONFIG_X86_CPU_RESCTRL</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_X86_ES7000&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG X86 ES7000 (page does not exist)">CONFIG_X86_ES7000</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_X86_GENERICARCH&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG X86 GENERICARCH (page does not exist)">CONFIG_X86_GENERICARCH</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_XEN&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG XEN (page does not exist)">CONFIG_XEN</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/w/index.php?title=Property:CONFIG_ZAO_CAPCELLA&amp;action=edit&amp;redlink=1" class="new" title="Property:CONFIG ZAO CAPCELLA (page does not exist)">CONFIG_ZAO_CAPCELLA</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td></tr><tr><th scope="row" colspan="7">137 dependencies for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this module for each model. Last update: 2025-05-26 04:32 GMT.<br><b>Showing all models using this module.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom/rtl)</code> label in the <code>Model</code> column shows which <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> is meant for <a href="/wiki/Multi-Linux" class="mw-redirect" title="Multi-Linux">Multi-Linux</a> models.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><th scope="row" colspan="4">0 models use this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this module. Last update: 2025-05-26 06:16 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><th scope="row" colspan="2">0 symbols for this module
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="core.ko#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:core.ko" title="Property:core.ko">Property:core.ko</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:core.ko&amp;oldid=159205">https://boxmatrix.info/w/index.php?title=Property:core.ko&amp;oldid=159205</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Kernel-Modules&amp;action=edit&amp;redlink=1" class="new" title="Category:Kernel-Modules (page does not exist)">Kernel-Modules</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:core.ko">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:core.ko&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:core.ko&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:core.ko&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Acore.ko" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:core.ko" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:core.ko" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:core.ko&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:core.ko&amp;oldid=159205" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:core.ko&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:core.ko" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="/wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="/wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="/wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 8 April 2023, at 15:41.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.266","walltime":"0.740","ppvisitednodes":{"value":4973,"limit":1000000},"ppgeneratednodes":{"value":9550,"limit":1000000},"postexpandincludesize":{"value":155524,"limit":4194304},"templateargumentsize":{"value":11565,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1457,"limit":5000000},"timingprofile":["100.00%  525.100      1 -total","100.00%  525.100      1 Template:KernelModule"," 99.72%  523.651      1 Template:Command"," 54.01%  283.623    137 Template:dependency"," 12.01%   63.083      1 Template:sb","  3.15%   16.559      3 Template:updated","  2.56%   13.439      1 Template:show_collision","  2.51%   13.206      1 Template:Navi","  2.13%   11.175      1 Template:pl","  2.02%   10.610      1 Template:seo"]},"cachereport":{"timestamp":"20250715040754","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":2256});});</script></body></html>

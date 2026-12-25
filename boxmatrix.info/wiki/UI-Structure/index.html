@@ -1,0 +1,4645 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>UI-Structure - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"UI-Structure","wgTitle":"UI-Structure","wgCurRevisionId":98424,"wgRevisionId":98424,"wgArticleId":52458,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"UI-Structure","wgRelevantArticleId":52458,"wgRequestId":"aVPmN0qF2OcZWcRi4ly1pQAAACQ","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0tr4773",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="UI-Structure" href="../../w/index.php?title=Special:ExportRDF/UI-Structure&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-UI-Structure rootpage-UI-Structure skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">UI-Structure</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Webinterface" title="Webinterface">Webinterface</a> &gt;&gt; UI-Structure</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__qc0f99a91fb2c/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q9e678af9f01f/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__qfa4be089a089/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__qf6c692f6154d/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q105011fdcb48/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__qcf5a1acc2aaa/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><b><a href="../../wiki/Webinterface" title="Webinterface">Webif</a></b>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a class="mw-selflink selflink">UI-Structure</a>
+</td>
+<td align="left"><a href="../../wiki/UI-Modules" title="UI-Modules">UI-Modules</a>
+</td>
+<td align="left"><a href="../../wiki/HTML-Files" title="HTML-Files">HTML-Files</a>
+</td>
+<td align="left"><a href="../../wiki/XML-Files" title="XML-Files">XML-Files</a>
+</td>
+<td align="left"><a href="../../wiki/RESTAPI-Scripts" title="RESTAPI-Scripts">REST-API</a>
+</td>
+<td align="left"><a href="../../wiki/Lua-Scripts" title="Lua-Scripts">Lua-Scripts</a>
+</td>
+<td align="left"><a href="../../wiki/Javascript" title="Javascript">Javascript</a>
+</td>
+<td align="left"><a href="../../wiki/Browser-Check" title="Browser-Check">Browser</a>
+</td>
+<td align="left"><a href="../../wiki/SSI-Files" title="SSI-Files">SSI-Files</a>
+</td>
+<td align="left"><a href="../../wiki/SSI-Directives" title="SSI-Directives">SSI-Directives</a>
+</td>
+<td align="left"><a href="../../wiki/HTML-Text" title="HTML-Text">HTML-Text</a>
+</td>
+<td align="left"><a href="../../wiki/Event-Text" title="Event-Text">Event-Text</a>
+</td>
+<td align="left"><a href="../../wiki/Help-Pages" title="Help-Pages">Help-Pages</a>
+</td>
+<td align="left"><a href="../../wiki/CSS-Files" title="CSS-Files">CSS-Files</a>
+</td>
+<td align="center"><a href="../../wiki/Graphics" title="Graphics">Graphics</a>
+</td>
+<td align="right"><a href="../../wiki/Webif-Research" title="Webif-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Structure of the Webinterface as it appears in the Menu and in <a href="../../w/index.php?title=Contents&amp;action=edit&amp;redlink=1" class="new" title="Contents (page does not exist)">Contents</a>. Each section will have an article with explanation how it works. This is a difficult task, since nothing changed more with time than the Webinterface.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="UI-Structure">UI-Structure</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=UI-Structure&amp;action=edit&amp;section=1" title="Edit section: UI-Structure">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Baustelle.png" class="image" title="WIP"><img alt="WIP" src="../../w/images/thumb/a/ad/Baustelle.png/48px-Baustelle.png" width="48" height="42" srcset="/w/images/thumb/a/ad/Baustelle.png/72px-Baustelle.png 1.5x, /w/images/thumb/a/ad/Baustelle.png/96px-Baustelle.png 2x"></a></div></td>
+<td><big><big>This is currently being created and is unfinished, come back frequently to see it evolve!<br>This message will be removed once it's finished.</big></big>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="UI-History">UI-History</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=UI-Structure&amp;action=edit&amp;section=2" title="Edit section: UI-History">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>This section collects methods how to distinguish between the numerous generations of the Webinterface and to detect them.<br>
+Note that firmware ranges and generations overlap since AVM did not change the UI for all models simultaneously.<br><b>This is work in progress and still partially wrong!</b>
+</p>
+<h3><span class="mw-headline" id="Generation_HTML">Generation HTML</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=UI-Structure&amp;action=edit&amp;section=3" title="Edit section: Generation HTML">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Starting with the first known firmware (1.63) AVM used <b><a href="../../wiki/index.html" class="mw-redirect" title="index.html">index.html</a></b> for the <a href="../../w/index.php?title=Document-Root&amp;action=edit&amp;redlink=1" class="new" title="Document-Root (page does not exist)">Document-Root</a> and <b><a href="../../wiki/home.html" class="mw-redirect" title="home.html">home.html</a></b> for the <a href="../../w/index.php?title=Overview&amp;action=edit&amp;redlink=1" class="new" title="Overview (page does not exist)">Overview</a>.<br>
+All UI sections are <b><a href="../../wiki/HTML-Files" title="HTML-Files">HTML-Files</a></b> piped through the <b><a href="../../wiki/webcm" class="mw-redirect" title="webcm">webcm</a></b> CGI interpreter to process <a href="../../wiki/SSI-Directives" title="SSI-Directives">SSI-Directives</a>.<br>
+The request method used is <b><code>HTTP GET</code></b>, besides saving changes and file I/O like firmware update which uses <b><code>HTTP POST</code></b>.<br>
+Two generations of the menu system are used, here called <b><code>Menu1</code></b> and <b><code>Menu2</code></b>.<br><b><a href="../../wiki/menu1.html" class="mw-redirect" title="menu1.html">menu1.html</a> / <a href="../../wiki/menu1.def" class="mw-redirect" title="menu1.def">menu1.def</a></b> were <b>used in firmware 1.63 - 3.37</b> and are an excellent detector for the <b><code>Menu1</code></b> era.<br><b><a href="../../wiki/menu2.html" class="mw-redirect" title="menu2.html">menu2.html</a> / <a href="../../wiki/menu2.def" class="mw-redirect" title="menu2.def">menu2.def</a></b> were <b>introduced in firmware 3.23 / 3.24</b> and are a detector for the start of the <b><code>Menu2</code></b> era.<br><b><a href="../../wiki/menu2.html" class="mw-redirect" title="menu2.html">menu2.html</a> / <a href="../../wiki/menu2.def" class="mw-redirect" title="menu2.def">menu2.def</a></b> were <b>used until firmware 5.57</b>, overlapping the LUAMIX era.<br></p>
+<h3><span class="mw-headline" id="Generation_LUAMIX">Generation LUAMIX</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=UI-Structure&amp;action=edit&amp;section=4" title="Edit section: Generation LUAMIX">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>With the introduction of Lua AVM used <b><a href="../../wiki/index.lua" class="mw-redirect" title="index.lua">index.lua</a></b> for the <a href="../../w/index.php?title=Document-Root&amp;action=edit&amp;redlink=1" class="new" title="Document-Root (page does not exist)">Document-Root</a> and a bit later <b><a href="../../wiki/home.lua" class="mw-redirect" title="home.lua">home.lua</a></b> for the <a href="../../w/index.php?title=Overview&amp;action=edit&amp;redlink=1" class="new" title="Overview (page does not exist)">Overview</a>.<br>
+Some UI sections are <b><a href="../../wiki/Lua-Scripts" title="Lua-Scripts">Lua-Scripts</a></b> piped through the <b><a href="../../wiki/luacgi" title="luacgi">luacgi</a></b> interpreter, some stay <b><a href="../../wiki/HTML-Files" title="HTML-Files">HTML-Files</a></b> piped through <b><a href="../../wiki/webcm" class="mw-redirect" title="webcm">webcm</a></b>.<br>
+The request method used is <b><code>HTTP GET</code></b>, besides saving changes and file I/O like firmware update which uses <b><code>HTTP POST</code></b>.<br><b><a href="../../wiki/index.lua" class="mw-redirect" title="index.lua">index.lua</a></b> was <b>introduced in firmware 4.80</b> and is an excellent detector for the start of the LUAMIX era.<br><b><a href="../../wiki/menu.lua" class="mw-redirect" title="menu.lua">menu.lua</a> / <a href="../../wiki/menu_data.lua" class="mw-redirect" title="menu data.lua">menu_data.lua</a></b> were <b>introduced in firmware 4.85</b> and represent the start of the <b><code>LuaMenu</code></b> era.<br><b><a href="../../wiki/webcm" class="mw-redirect" title="webcm">webcm</a></b> was <b>used until firmware 7.19</b> and is an excellent detector for the end of the LUAMIX era.<br></p>
+<h3><span class="mw-headline" id="Generation_LUA">Generation LUA</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=UI-Structure&amp;action=edit&amp;section=5" title="Edit section: Generation LUA">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>TODO
+</p>
+<h3><span class="mw-headline" id="Generation_XHR">Generation XHR</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=UI-Structure&amp;action=edit&amp;section=6" title="Edit section: Generation XHR">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>The current Webinterface is pretty complicated. It uses a mix of HTTP GET and POST requests and XML HTTP requests (xhr). Most pages are called by an initial xhr POST to <a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a> with arguments naming the <code>page</code> and <code>lang</code> to be requested. The argument <code>xhr=1</code> marks the request type and <code>xhrId=first</code> marks the initial request for pages which refresh themselves. The response is JSON mostly, sometimes HTML. Subsequent refreshes are xhr GET xhr requests to <a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a> or the section specific Lua page,  with <code>xhr=1</code>, <code>useajax=1</code>, the <code>page</code> in question and the data to refresh i.e. <code>xhrId=all</code>. The result is JSON.
+</p>
+<h2><span class="mw-headline" id="UI-Sections">UI-Sections</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=UI-Structure&amp;action=edit&amp;section=7" title="Edit section: UI-Sections">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><b>Goto:   <a href="#Document-Root">Document-Root</a>   -   <a href="#Overview">Overview</a>   -   <a href="#Internet">Internet</a>   -   <a href="#Telephony">Telephony</a>   -   <a href="#Home-Network">Home-Network</a>   -   <a href="#WLAN">WLAN</a>   -   <a href="#Smart-Home">Smart-Home</a>   -   <a href="#DVB-C">DVB-C</a>   -   <a href="#Diagnostics">Diagnostics</a>   -   <a href="#System">System</a>   -   <a href="#Wizards">Wizards</a>   -   <a href="#Service">Service</a>   -   <a href="#Extras">Extras</a></b></p>
+<p>The <code>Section / Page</code> column lists the english name of a menu entry or a tab, sometimes slightly modified to be more self explaining.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Section / Page
+</th>
+<th>HTML fw
+</th>
+<th>HTML-File
+</th>
+<th>Lua fw
+</th>
+<th>Lua-Script
+</th>
+<th>XHR fw
+</th>
+<th>T
+</th>
+<th>M
+</th>
+<th>Script
+</th>
+<th>Arg
+</th>
+<th>R
+</th></tr><tr><td><span id="Document-Root"><b><a href="../../w/index.php?title=Document-Root&amp;action=edit&amp;redlink=1" class="new" title="Document-Root (page does not exist)">Document-Root</a></b></span>
+</td>
+<td style="text-align:center;">1.63 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/index.html" class="mw-redirect" title="index.html">index.html</a>
+</td>
+<td style="text-align:center;">4.80 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/index.lua" class="mw-redirect" title="index.lua">index.lua</a>
+</td>
+<td style="text-align:center;">4.80 - <b>7.25</b>
+</td>
+<td style="text-align:center;">http
+</td>
+<td style="text-align:center;">get
+</td>
+<td><a href="../../wiki/index.lua" class="mw-redirect" title="index.lua">index.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Document-Root&amp;action=edit&amp;redlink=1" class="new" title="Document-Root (page does not exist)">Document-Root</a>
+</td>
+<td style="text-align:center;">1.63 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/index.html" class="mw-redirect" title="index.html">index.html</a>
+</td>
+<td style="text-align:center;">4.80 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/index.lua" class="mw-redirect" title="index.lua">index.lua</a>
+</td>
+<td style="text-align:center;">4.80 - <b>7.25</b>
+</td>
+<td style="text-align:center;">http
+</td>
+<td style="text-align:center;">get
+</td>
+<td><a href="../../wiki/index.lua" class="mw-redirect" title="index.lua">index.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Login&amp;action=edit&amp;redlink=1" class="new" title="Login (page does not exist)">Login</a>
+</td>
+<td style="text-align:center;">1.120 - 5.54<br>1.120 - 5.57
+</td>
+<td><a href="../../wiki/logincheck.html" class="mw-redirect" title="logincheck.html">logincheck.html</a><br><a href="../../wiki/login.html" class="mw-redirect" title="login.html">login.html</a>
+</td>
+<td style="text-align:center;">4.85 - 6.35<br>4.85 - <b>7.25</b><br>4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/logincheck.lua" class="mw-redirect" title="logincheck.lua">logincheck.lua</a><br><a href="../../wiki/no_password.lua" class="mw-redirect" title="no password.lua">no_password.lua</a><br><a href="../../wiki/login.lua" class="mw-redirect" title="login.lua">login.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/login.lua" class="mw-redirect" title="login.lua">login.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Forgot-Password&amp;action=edit&amp;redlink=1" class="new" title="Forgot-Password (page does not exist)">Forgot-Password</a>
+</td>
+<td style="text-align:center;">1.120 - 5.54
+</td>
+<td><a href="../../wiki/vergessen.html" class="mw-redirect" title="vergessen.html">vergessen.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td><a href="../../wiki/vergessen.lua" class="mw-redirect" title="vergessen.lua">vergessen.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.15</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/vergessen.lua" class="mw-redirect" title="vergessen.lua">vergessen.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=ISP-Wizard&amp;action=edit&amp;redlink=1" class="new" title="ISP-Wizard (page does not exist)">ISP-Wizard</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/tr069startcode.lua" class="mw-redirect" title="tr069startcode.lua">tr069startcode.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/tr069startcode.lua" class="mw-redirect" title="tr069startcode.lua">tr069startcode.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=First-Wizard&amp;action=edit&amp;redlink=1" class="new" title="First-Wizard (page does not exist)">First-Wizard</a>
+</td>
+<td style="text-align:center;">3.23 - 4.49<br>3.61 - 5.54
+</td>
+<td><a href="../../wiki/first0.html" class="mw-redirect" title="first0.html">first0.html</a><br><a href="../../wiki/direkt.html" class="mw-redirect" title="direkt.html">direkt.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/first.lua" class="mw-redirect" title="first.lua">first.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/first.lua" class="mw-redirect" title="first.lua">first.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="Overview"><b><a href="../../w/index.php?title=Overview&amp;action=edit&amp;redlink=1" class="new" title="Overview (page does not exist)">Overview</a></b></span>
+</td>
+<td style="text-align:center;">1.63 - 5.27
+</td>
+<td><a href="../../wiki/home.html" class="mw-redirect" title="home.html">home.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/home.lua" class="mw-redirect" title="home.lua">home.lua</a>
+</td>
+<td style="text-align:center;">1.63 - <b>7.25</b><br>6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">http<br>xhr
+</td>
+<td style="text-align:center;">get<br>post
+</td>
+<td><a href="../../wiki/home.js" class="mw-redirect" title="home.js">home.js</a><br><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;"> - <br>overview
+</td>
+<td style="text-align:center;">js<br>json
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Overview&amp;action=edit&amp;redlink=1" class="new" title="Overview (page does not exist)">Overview</a>
+</td>
+<td style="text-align:center;">1.63 - 5.27
+</td>
+<td><a href="../../wiki/home.html" class="mw-redirect" title="home.html">home.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/home.lua" class="mw-redirect" title="home.lua">home.lua</a>
+</td>
+<td style="text-align:center;">1.63 - <b>7.25</b><br>6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">http<br>xhr
+</td>
+<td style="text-align:center;">get<br>post
+</td>
+<td><a href="../../wiki/home.js" class="mw-redirect" title="home.js">home.js</a><br><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;"> - <br>overview
+</td>
+<td style="text-align:center;">js<br>json
+</td></tr><tr><td><span id="Internet"><b><a href="../../w/index.php?title=Internet&amp;action=edit&amp;redlink=1" class="new" title="Internet (page does not exist)">Internet</a></b></span>
+</td>
+<td style="text-align:center;">1.133 - 5.27
+</td>
+<td><a href="../../wiki/inetstat.html" class="mw-redirect" title="inetstat.html">inetstat.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/inetstat_monitor.lua" class="mw-redirect" title="inetstat monitor.lua">inetstat_monitor.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/inetstat_monitor.lua" class="mw-redirect" title="inetstat monitor.lua">inetstat_monitor.lua</a>
+</td>
+<td style="text-align:center;">netMoni<br> - 
+</td>
+<td style="text-align:center;">html<br>html
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Online-Monitor&amp;action=edit&amp;redlink=1" class="new" title="Online-Monitor (page does not exist)">Online-Monitor</a>
+</td>
+<td style="text-align:center;">1.133 - 5.27
+</td>
+<td><a href="../../wiki/inetstat.html" class="mw-redirect" title="inetstat.html">inetstat.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/inetstat_monitor.lua" class="mw-redirect" title="inetstat monitor.lua">inetstat_monitor.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/inetstat_monitor.lua" class="mw-redirect" title="inetstat monitor.lua">inetstat_monitor.lua</a>
+</td>
+<td style="text-align:center;">netMoni<br> - 
+</td>
+<td style="text-align:center;">html<br>html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Online-Monitor&amp;action=edit&amp;redlink=1" class="new" title="Online-Monitor (page does not exist)">Online-Monitor</a>
+</td>
+<td style="text-align:center;">1.133 - 5.27
+</td>
+<td><a href="../../wiki/inetstat.html" class="mw-redirect" title="inetstat.html">inetstat.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/inetstat_monitor.lua" class="mw-redirect" title="inetstat monitor.lua">inetstat_monitor.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/inetstat_monitor.lua" class="mw-redirect" title="inetstat monitor.lua">inetstat_monitor.lua</a>
+</td>
+<td style="text-align:center;">netMoni<br> - 
+</td>
+<td style="text-align:center;">html<br>html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Online-Meter&amp;action=edit&amp;redlink=1" class="new" title="Online-Meter (page does not exist)">Online-Meter</a>
+</td>
+<td style="text-align:center;">3.23 - 5.27
+</td>
+<td><a href="../../wiki/budget.html" class="mw-redirect" title="budget.html">budget.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/inetstat_counter.lua" class="mw-redirect" title="inetstat counter.lua">inetstat_counter.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">netCnt
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Account-Information&amp;action=edit&amp;redlink=1" class="new" title="Account-Information (page does not exist)">Account-Information</a>
+</td>
+<td style="text-align:center;">1.63 - 5.27<br>4.85 - 5.25
+</td>
+<td><a href="../../wiki/pppoe.html" class="mw-redirect" title="pppoe.html">pppoe.html</a><br><a href="../../wiki/docsis.html" class="mw-redirect" title="docsis.html">docsis.html</a>
+</td>
+<td style="text-align:center;">5.07 - <b>7.25</b><br>6.03 - <b>7.25</b><br>6.51 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/internet_settings.lua" class="mw-redirect" title="internet settings.lua">internet_settings.lua</a><br><a href="../../wiki/docsis_settings.lua" class="mw-redirect" title="docsis settings.lua">docsis_settings.lua</a><br><a href="../../wiki/fiber_settings.lua" class="mw-redirect" title="fiber settings.lua">fiber_settings.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.07 - <b>7.25</b><br>6.35 - <b>7.25</b><br>6.03 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr<br>xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get<br>post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/internet_settings.lua" class="mw-redirect" title="internet settings.lua">internet_settings.lua</a><br><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/docsis_settings.lua" class="mw-redirect" title="docsis settings.lua">docsis_settings.lua</a>
+</td>
+<td style="text-align:center;">cred<br> - <br>docSet<br> - 
+</td>
+<td style="text-align:center;">html<br>json<br>html<br>json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Internet-Connection&amp;action=edit&amp;redlink=1" class="new" title="Internet-Connection (page does not exist)">Internet-Connection</a>
+</td>
+<td style="text-align:center;">1.63 - 5.27<br>4.85 - 5.25
+</td>
+<td><a href="../../wiki/pppoe.html" class="mw-redirect" title="pppoe.html">pppoe.html</a><br><a href="../../wiki/docsis.html" class="mw-redirect" title="docsis.html">docsis.html</a>
+</td>
+<td style="text-align:center;">5.07 - <b>7.25</b><br>6.03 - <b>7.25</b><br>6.51 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/internet_settings.lua" class="mw-redirect" title="internet settings.lua">internet_settings.lua</a><br><a href="../../wiki/docsis_settings.lua" class="mw-redirect" title="docsis settings.lua">docsis_settings.lua</a><br><a href="../../wiki/fiber_settings.lua" class="mw-redirect" title="fiber settings.lua">fiber_settings.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.07 - <b>7.25</b><br>6.35 - <b>7.25</b><br>6.03 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr<br>xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get<br>post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/internet_settings.lua" class="mw-redirect" title="internet settings.lua">internet_settings.lua</a><br><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/docsis_settings.lua" class="mw-redirect" title="docsis settings.lua">docsis_settings.lua</a>
+</td>
+<td style="text-align:center;">cred<br> - <br>docSet<br> - 
+</td>
+<td style="text-align:center;">html<br>json<br>html<br>json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=IPv6-Settings&amp;action=edit&amp;redlink=1" class="new" title="IPv6-Settings (page does not exist)">IPv6-Settings</a>
+</td>
+<td style="text-align:center;">4.80 - 5.54
+</td>
+<td><a href="../../wiki/ipv6.html" class="mw-redirect" title="ipv6.html">ipv6.html</a>
+</td>
+<td style="text-align:center;">4.86 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/ipv6.lua" class="mw-redirect" title="ipv6.lua">ipv6.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">ipv6
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=LISP-Settings&amp;action=edit&amp;redlink=1" class="new" title="LISP-Settings (page does not exist)">LISP-Settings</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.51 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/lisp.lua" class="mw-redirect" title="lisp.lua">lisp.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">lisp
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Provider-Services&amp;action=edit&amp;redlink=1" class="new" title="Provider-Services (page does not exist)">Provider-Services</a>
+</td>
+<td style="text-align:center;">4.85 - 5.27
+</td>
+<td><a href="../../wiki/tr06x.html" class="mw-redirect" title="tr06x.html">tr06x.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/providerservices.lua" class="mw-redirect" title="providerservices.lua">providerservices.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">provServ
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=AVM-Services&amp;action=edit&amp;redlink=1" class="new" title="AVM-Services (page does not exist)">AVM-Services</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.09 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/services.lua" class="mw-redirect" title="services.lua">services.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">rootServices
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=LAN-Bridge&amp;action=edit&amp;redlink=1" class="new" title="LAN-Bridge (page does not exist)">LAN-Bridge</a>
+</td>
+<td style="text-align:center;">1.63 - 4.28
+</td>
+<td><a href="../../wiki/bridge.html" class="mw-redirect" title="bridge.html">bridge.html</a>
+</td>
+<td style="text-align:center;">6.03 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/lanbridges.lua" class="mw-redirect" title="lanbridges.lua">lanbridges.lua</a>
+</td>
+<td style="text-align:center;">todo
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../w/index.php?title=todo&amp;action=edit&amp;redlink=1" class="new" title="todo (page does not exist)">todo</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DNS-Server&amp;action=edit&amp;redlink=1" class="new" title="DNS-Server (page does not exist)">DNS-Server</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.98 - <b>7.25</b><br>5.07 - <b>7.24</b>
+</td>
+<td><a href="../../wiki/dnsserver.lua" class="mw-redirect" title="dnsserver.lua">dnsserver.lua</a><br><a href="../../wiki/dns_server_enh.lua" class="mw-redirect" title="dns server enh.lua">dns_server_enh.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">dnsSrv
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Mobile-Network&amp;action=edit&amp;redlink=1" class="new" title="Mobile-Network (page does not exist)">Mobile-Network</a>
+</td>
+<td style="text-align:center;">4.63 - 5.54
+</td>
+<td><a href="../../wiki/gsm.html" class="mw-redirect" title="gsm.html">gsm.html</a>
+</td>
+<td style="text-align:center;">5.06 - <b>7.25</b><br>5.53 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/umts.lua" class="mw-redirect" title="umts.lua">umts.lua</a><br><a href="../../wiki/umts_settings.lua" class="mw-redirect" title="umts settings.lua">umts_settings.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.53 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/umts_settings.lua" class="mw-redirect" title="umts settings.lua">umts_settings.lua</a>
+</td>
+<td style="text-align:center;">mobile<br> - 
+</td>
+<td style="text-align:center;">html<br>html
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Filters&amp;action=edit&amp;redlink=1" class="new" title="Filters (page does not exist)">Filters</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.56 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/kids_userlist.lua" class="mw-redirect" title="kids userlist.lua">kids_userlist.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">kidLis
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Parental-Controls&amp;action=edit&amp;redlink=1" class="new" title="Parental-Controls (page does not exist)">Parental-Controls</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.56 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/kids_userlist.lua" class="mw-redirect" title="kids userlist.lua">kids_userlist.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">kidLis
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Access-Profiles&amp;action=edit&amp;redlink=1" class="new" title="Access-Profiles (page does not exist)">Access-Profiles</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.56 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/kids_profilelist.lua" class="mw-redirect" title="kids profilelist.lua">kids_profilelist.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">kidPro
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Prioritization&amp;action=edit&amp;redlink=1" class="new" title="Prioritization (page does not exist)">Prioritization</a>
+</td>
+<td style="text-align:center;">4.48 - 5.27
+</td>
+<td><a href="../../wiki/trafficprio.html" class="mw-redirect" title="trafficprio.html">trafficprio.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/trafficprio.lua" class="mw-redirect" title="trafficprio.lua">trafficprio.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">trafprio
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Client-Lists&amp;action=edit&amp;redlink=1" class="new" title="Client-Lists (page does not exist)">Client-Lists</a>
+</td>
+<td style="text-align:center;">4.57 - 5.27
+</td>
+<td><a href="../../wiki/trafficappl.html" class="mw-redirect" title="trafficappl.html">trafficappl.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.19</b>
+</td>
+<td><a href="../../wiki/trafficappl.lua" class="mw-redirect" title="trafficappl.lua">trafficappl.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">trafapp
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Permit-Access&amp;action=edit&amp;redlink=1" class="new" title="Permit-Access (page does not exist)">Permit-Access</a>
+</td>
+<td style="text-align:center;">1.120 - 5.27
+</td>
+<td><a href="../../wiki/portfw.html" class="mw-redirect" title="portfw.html">portfw.html</a>
+</td>
+<td style="text-align:center;">5.09 - 6.110<br>5.06 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/port_fw.lua" class="mw-redirect" title="port fw.lua">port_fw.lua</a><br><a href="../../wiki/ports.lua" class="mw-redirect" title="ports.lua">ports.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">portoverview
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=MyFRITZ!-Sharing&amp;action=edit&amp;redlink=1" class="new" title="MyFRITZ!-Sharing (page does not exist)">MyFRITZ!-Sharing</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.58 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/myfritz_access.lua" class="mw-redirect" title="myfritz access.lua">myfritz_access.lua</a>
+</td>
+<td style="text-align:center;">todo
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../w/index.php?title=todo&amp;action=edit&amp;redlink=1" class="new" title="todo (page does not exist)">todo</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Port-Sharing&amp;action=edit&amp;redlink=1" class="new" title="Port-Sharing (page does not exist)">Port-Sharing</a>
+</td>
+<td style="text-align:center;">1.120 - 5.27
+</td>
+<td><a href="../../wiki/portfw.html" class="mw-redirect" title="portfw.html">portfw.html</a>
+</td>
+<td style="text-align:center;">5.09 - 6.110<br>5.06 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/port_fw.lua" class="mw-redirect" title="port fw.lua">port_fw.lua</a><br><a href="../../wiki/ports.lua" class="mw-redirect" title="ports.lua">ports.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">portoverview
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Storage-Sharing&amp;action=edit&amp;redlink=1" class="new" title="Storage-Sharing (page does not exist)">Storage-Sharing</a>
+</td>
+<td style="text-align:center;">4.55 - 5.06
+</td>
+<td><a href="../../wiki/usbdisk_freigabe.html" class="mw-redirect" title="usbdisk freigabe.html">usbdisk_freigabe.html</a>
+</td>
+<td style="text-align:center;">5.05 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/usbdisk_freigabe.lua" class="mw-redirect" title="usbdisk freigabe.lua">usbdisk_freigabe.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">shareUSB
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=FRITZ!Box-Services&amp;action=edit&amp;redlink=1" class="new" title="FRITZ!Box-Services (page does not exist)">FRITZ!Box-Services</a>
+</td>
+<td style="text-align:center;">4.38 - 5.08
+</td>
+<td><a href="../../wiki/remote_https.html" class="mw-redirect" title="remote https.html">remote_https.html</a>
+</td>
+<td style="text-align:center;">5.09 - 5.24<br>5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fboxservices.lua" class="mw-redirect" title="fboxservices.lua">fboxservices.lua</a><br><a href="../../wiki/remote_https.lua" class="mw-redirect" title="remote https.lua">remote_https.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">remoteHttps
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DynDNS-Account&amp;action=edit&amp;redlink=1" class="new" title="DynDNS-Account (page does not exist)">DynDNS-Account</a>
+</td>
+<td style="text-align:center;">3.23 - 5.09<br>4.71 - 5.09
+</td>
+<td><a href="../../wiki/dyndns.html" class="mw-redirect" title="dyndns.html">dyndns.html</a><br><a href="../../wiki/internet_dyndns.html" class="mw-redirect" title="internet dyndns.html">internet_dyndns.html</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dyn_dns.lua" class="mw-redirect" title="dyn dns.lua">dyn_dns.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">dyndns
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=VPN-Settings&amp;action=edit&amp;redlink=1" class="new" title="VPN-Settings (page does not exist)">VPN-Settings</a>
+</td>
+<td style="text-align:center;">4.22 - 5.09
+</td>
+<td><a href="../../wiki/vpn.html" class="mw-redirect" title="vpn.html">vpn.html</a>
+</td>
+<td style="text-align:center;">5.05 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/vpn.lua" class="mw-redirect" title="vpn.lua">vpn.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">shareVpn
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=IPv6-Sharing&amp;action=edit&amp;redlink=1" class="new" title="IPv6-Sharing (page does not exist)">IPv6-Sharing</a>
+</td>
+<td style="text-align:center;">4.80 - 5.54
+</td>
+<td><a href="../../wiki/ipv6_tab.html" class="mw-redirect" title="ipv6 tab.html">ipv6_tab.html</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td><a href="../../wiki/ipv6_fw.lua" class="mw-redirect" title="ipv6 fw.lua">ipv6_fw.lua</a>
+</td>
+<td style="text-align:center;">todo
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../w/index.php?title=todo&amp;action=edit&amp;redlink=1" class="new" title="todo (page does not exist)">todo</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=MyFRITZ!-Account&amp;action=edit&amp;redlink=1" class="new" title="MyFRITZ!-Account (page does not exist)">MyFRITZ!-Account</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.07 - 6.110<br>6.54 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/myfritz.lua" title="myfritz.lua">myfritz.lua</a><br><a href="../../wiki/myfritzAccount.lua" class="mw-redirect" title="myfritzAccount.lua">myfritzAccount.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">mfSet
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>    * <a href="../../w/index.php?title=DSL-Information&amp;action=edit&amp;redlink=1" class="new" title="DSL-Information (page does not exist)">DSL-Information</a>
+</td>
+<td style="text-align:center;">1.63 - 5.24
+</td>
+<td><a href="../../wiki/overview.html" class="mw-redirect" title="overview.html">overview.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dsl_overview.lua" class="mw-redirect" title="dsl overview.lua">dsl_overview.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">dslOv
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DSL-Overview&amp;action=edit&amp;redlink=1" class="new" title="DSL-Overview (page does not exist)">DSL-Overview</a>
+</td>
+<td style="text-align:center;">1.63 - 5.24
+</td>
+<td><a href="../../wiki/overview.html" class="mw-redirect" title="overview.html">overview.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dsl_overview.lua" class="mw-redirect" title="dsl overview.lua">dsl_overview.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">dslOv
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DSL-Properties&amp;action=edit&amp;redlink=1" class="new" title="DSL-Properties (page does not exist)">DSL-Properties</a>
+</td>
+<td style="text-align:center;">1.63 - 5.24
+</td>
+<td><a href="../../wiki/adsl.html" class="mw-redirect" title="adsl.html">adsl.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dsl_stats_tab.lua" class="mw-redirect" title="dsl stats tab.lua">dsl_stats_tab.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/dsl_stats_tab.lua" class="mw-redirect" title="dsl stats tab.lua">dsl_stats_tab.lua</a>
+</td>
+<td style="text-align:center;">dslStat<br> - 
+</td>
+<td style="text-align:center;">html<br>html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DSL-Spectrum&amp;action=edit&amp;redlink=1" class="new" title="DSL-Spectrum (page does not exist)">DSL-Spectrum</a>
+</td>
+<td style="text-align:center;">1.63 - 5.24
+</td>
+<td><a href="../../wiki/bits.html" class="mw-redirect" title="bits.html">bits.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dsl_spectrum.lua" class="mw-redirect" title="dsl spectrum.lua">dsl_spectrum.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/dsl_spectrum.lua" class="mw-redirect" title="dsl spectrum.lua">dsl_spectrum.lua</a>
+</td>
+<td style="text-align:center;">dslSpec<br> - 
+</td>
+<td style="text-align:center;">html<br>json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=VDSL-Profile&amp;action=edit&amp;redlink=1" class="new" title="VDSL-Profile (page does not exist)">VDSL-Profile</a>
+</td>
+<td style="text-align:center;">4.70 - 5.24
+</td>
+<td><a href="../../wiki/vdsl_profile.html" class="mw-redirect" title="vdsl profile.html">vdsl_profile.html</a>
+</td>
+<td style="text-align:center;">5.27 - 6.35
+</td>
+<td><a href="../../wiki/vdsl_profile.lua" class="mw-redirect" title="vdsl profile.lua">vdsl_profile.lua</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DSL-Statistics&amp;action=edit&amp;redlink=1" class="new" title="DSL-Statistics (page does not exist)">DSL-Statistics</a>
+</td>
+<td style="text-align:center;">1.63 - 5.24
+</td>
+<td><a href="../../wiki/atm.html" class="mw-redirect" title="atm.html">atm.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dsl_stats_graph.lua" class="mw-redirect" title="dsl stats graph.lua">dsl_stats_graph.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b><br>5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr<br>xhr
+</td>
+<td style="text-align:center;">post<br>get
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a><br><a href="../../wiki/dsl_stats_graph.lua" class="mw-redirect" title="dsl stats graph.lua">dsl_stats_graph.lua</a>
+</td>
+<td style="text-align:center;">dslGraph<br> - 
+</td>
+<td style="text-align:center;">html<br>json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DSL-Settings&amp;action=edit&amp;redlink=1" class="new" title="DSL-Settings (page does not exist)">DSL-Settings</a>
+</td>
+<td style="text-align:center;">4.56 - 5.24
+</td>
+<td><a href="../../wiki/dslsnrset.html" class="mw-redirect" title="dslsnrset.html">dslsnrset.html</a>
+</td>
+<td style="text-align:center;">5.07 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dsl_line_settings.lua" class="mw-redirect" title="dsl line settings.lua">dsl_line_settings.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">dslSet
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DSL-Feedback&amp;action=edit&amp;redlink=1" class="new" title="DSL-Feedback (page does not exist)">DSL-Feedback</a>
+</td>
+<td style="text-align:center;">4.52 - 5.54
+</td>
+<td><a href="../../wiki/feedback.html" class="mw-redirect" title="feedback.html">feedback.html</a>
+</td>
+<td style="text-align:center;">5.07 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dsl_feedback.lua" class="mw-redirect" title="dsl feedback.lua">dsl_feedback.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">dslFeed
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Cable-Information&amp;action=edit&amp;redlink=1" class="new" title="Cable-Information (page does not exist)">Cable-Information</a>
+</td>
+<td style="text-align:center;">4.85 - 5.25
+</td>
+<td><a href="../../wiki/docsis_tabs.html" class="mw-redirect" title="docsis tabs.html">docsis_tabs.html</a>
+</td>
+<td style="text-align:center;">6.03 - <b>7.19</b>
+</td>
+<td><a href="../../wiki/docsis_overview.lua" class="mw-redirect" title="docsis overview.lua">docsis_overview.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">docOv
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Cable-Overview&amp;action=edit&amp;redlink=1" class="new" title="Cable-Overview (page does not exist)">Cable-Overview</a>
+</td>
+<td style="text-align:center;">4.85 - 5.25
+</td>
+<td><a href="../../wiki/docsis_tabs.html" class="mw-redirect" title="docsis tabs.html">docsis_tabs.html</a>
+</td>
+<td style="text-align:center;">6.03 - <b>7.19</b>
+</td>
+<td><a href="../../wiki/docsis_overview.lua" class="mw-redirect" title="docsis overview.lua">docsis_overview.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">docOv
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Cable-Channels&amp;action=edit&amp;redlink=1" class="new" title="Cable-Channels (page does not exist)">Cable-Channels</a>
+</td>
+<td style="text-align:center;">4.85 - 4.92
+</td>
+<td><a href="../../wiki/docsis_info.html" class="mw-redirect" title="docsis info.html">docsis_info.html</a>
+</td>
+<td style="text-align:center;">5.05 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/docsis_info.lua" class="mw-redirect" title="docsis info.lua">docsis_info.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">docInfo
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Cable-Statistics&amp;action=edit&amp;redlink=1" class="new" title="Cable-Statistics (page does not exist)">Cable-Statistics</a>
+</td>
+<td style="text-align:center;">4.85 - 4.92
+</td>
+<td><a href="../../wiki/docsis_stats.html" class="mw-redirect" title="docsis stats.html">docsis_stats.html</a>
+</td>
+<td style="text-align:center;">5.05 - <b>7.19</b>
+</td>
+<td><a href="../../wiki/docsis_stats.lua" class="mw-redirect" title="docsis stats.lua">docsis_stats.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">docStat
+</td>
+<td style="text-align:center;">json
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Cable-Settings&amp;action=edit&amp;redlink=1" class="new" title="Cable-Settings (page does not exist)">Cable-Settings</a>
+</td>
+<td style="text-align:center;">4.85 - 4.92
+</td>
+<td><a href="../../wiki/docsis_options.html" class="mw-redirect" title="docsis options.html">docsis_options.html</a>
+</td>
+<td style="text-align:center;">5.05 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/docsis_options.lua" class="mw-redirect" title="docsis options.lua">docsis_options.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;">xhr
+</td>
+<td style="text-align:center;">post
+</td>
+<td><a href="../../wiki/data.lua" class="mw-redirect" title="data.lua">data.lua</a>
+</td>
+<td style="text-align:center;">docOpt
+</td>
+<td style="text-align:center;">html
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Cable-Info&amp;action=edit&amp;redlink=1" class="new" title="Cable-Info (page does not exist)">Cable-Info</a>
+</td>
+<td style="text-align:center;">4.85 - 4.92
+</td>
+<td><a href="../../wiki/docsis_log.html" class="mw-redirect" title="docsis log.html">docsis_log.html</a>
+</td>
+<td style="text-align:center;">5.05 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/docsis_log.lua" class="mw-redirect" title="docsis log.lua">docsis_log.lua</a>
+</td>
+<td style="text-align:center;">todo
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../w/index.php?title=todo&amp;action=edit&amp;redlink=1" class="new" title="todo (page does not exist)">todo</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="Telephony"><b><a href="../../w/index.php?title=Telephony&amp;action=edit&amp;redlink=1" class="new" title="Telephony (page does not exist)">Telephony</a></b></span>
+</td>
+<td style="text-align:center;">1.133 - 5.27
+</td>
+<td><a href="../../wiki/foncalls.html" class="mw-redirect" title="foncalls.html">foncalls.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/foncalls_list.lua" class="mw-redirect" title="foncalls list.lua">foncalls_list.lua</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/foncalls_list.lua" class="mw-redirect" title="foncalls list.lua">foncalls_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Phone-Calls&amp;action=edit&amp;redlink=1" class="new" title="Phone-Calls (page does not exist)">Phone-Calls</a>
+</td>
+<td style="text-align:center;">1.133 - 5.27
+</td>
+<td><a href="../../wiki/foncalls.html" class="mw-redirect" title="foncalls.html">foncalls.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/foncalls_list.lua" class="mw-redirect" title="foncalls list.lua">foncalls_list.lua</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/foncalls_list.lua" class="mw-redirect" title="foncalls list.lua">foncalls_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Call-List&amp;action=edit&amp;redlink=1" class="new" title="Call-List (page does not exist)">Call-List</a>
+</td>
+<td style="text-align:center;">1.133 - 5.27
+</td>
+<td><a href="../../wiki/foncalls.html" class="mw-redirect" title="foncalls.html">foncalls.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/foncalls_list.lua" class="mw-redirect" title="foncalls list.lua">foncalls_list.lua</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/foncalls_list.lua" class="mw-redirect" title="foncalls list.lua">foncalls_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Click2Dial-Phone&amp;action=edit&amp;redlink=1" class="new" title="Click2Dial-Phone (page does not exist)">Click2Dial-Phone</a>
+</td>
+<td style="text-align:center;">4.05 - 5.54
+</td>
+<td><a href="../../wiki/dial.html" class="mw-redirect" title="dial.html">dial.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dial_foncalls.lua" class="mw-redirect" title="dial foncalls.lua">dial_foncalls.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dial_foncalls.lua" class="mw-redirect" title="dial foncalls.lua">dial_foncalls.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Answering-Machine&amp;action=edit&amp;redlink=1" class="new" title="Answering-Machine (page does not exist)">Answering-Machine</a>
+</td>
+<td style="text-align:center;">4.27 - 5.57
+</td>
+<td><a href="../../wiki/tam.html" class="mw-redirect" title="tam.html">tam.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/tam_list.lua" class="mw-redirect" title="tam list.lua">tam_list.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/tam_list.lua" class="mw-redirect" title="tam list.lua">tam_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Telephone-Book&amp;action=edit&amp;redlink=1" class="new" title="Telephone-Book (page does not exist)">Telephone-Book</a>
+</td>
+<td style="text-align:center;">4.03 - 5.27
+</td>
+<td><a href="../../wiki/fonbuch.html" class="mw-redirect" title="fonbuch.html">fonbuch.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fonbook_list.lua" class="mw-redirect" title="fonbook list.lua">fonbook_list.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fonbook_list.lua" class="mw-redirect" title="fonbook list.lua">fonbook_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Telephone-Book&amp;action=edit&amp;redlink=1" class="new" title="Telephone-Book (page does not exist)">Telephone-Book</a>
+</td>
+<td style="text-align:center;">4.03 - 5.27
+</td>
+<td><a href="../../wiki/fonbuch.html" class="mw-redirect" title="fonbuch.html">fonbuch.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fonbook_list.lua" class="mw-redirect" title="fonbook list.lua">fonbook_list.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fonbook_list.lua" class="mw-redirect" title="fonbook list.lua">fonbook_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Internal-Numbers&amp;action=edit&amp;redlink=1" class="new" title="Internal-Numbers (page does not exist)">Internal-Numbers</a>
+</td>
+<td style="text-align:center;">4.63 - 5.27
+</td>
+<td><a href="../../wiki/fonintern.html" class="mw-redirect" title="fonintern.html">fonintern.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fonbook_intern.lua" class="mw-redirect" title="fonbook intern.lua">fonbook_intern.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fonbook_intern.lua" class="mw-redirect" title="fonbook intern.lua">fonbook_intern.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Click2Dial-Phonebook&amp;action=edit&amp;redlink=1" class="new" title="Click2Dial-Phonebook (page does not exist)">Click2Dial-Phonebook</a>
+</td>
+<td style="text-align:center;">4.05 - 5.54
+</td>
+<td><a href="../../wiki/dialbuch.html" class="mw-redirect" title="dialbuch.html">dialbuch.html</a>
+</td>
+<td style="text-align:center;">5.51 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dial_fonbook.lua" class="mw-redirect" title="dial fonbook.lua">dial_fonbook.lua</a>
+</td>
+<td style="text-align:center;">5.51 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dial_fonbook.lua" class="mw-redirect" title="dial fonbook.lua">dial_fonbook.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Alarm&amp;action=edit&amp;redlink=1" class="new" title="Alarm (page does not exist)">Alarm</a>
+</td>
+<td style="text-align:center;">3.73 - 5.27
+</td>
+<td><a href="../../wiki/wecker.html" class="mw-redirect" title="wecker.html">wecker.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/alarm.lua" class="mw-redirect" title="alarm.lua">alarm.lua</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/alarm.lua" class="mw-redirect" title="alarm.lua">alarm.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Alarm-1&amp;action=edit&amp;redlink=1" class="new" title="Alarm-1 (page does not exist)">Alarm-1</a>
+</td>
+<td style="text-align:center;">3.73 - 5.27
+</td>
+<td><a href="../../wiki/wecker.html" class="mw-redirect" title="wecker.html">wecker.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/alarm.lua" class="mw-redirect" title="alarm.lua">alarm.lua</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/alarm.lua" class="mw-redirect" title="alarm.lua">alarm.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Alarm-2&amp;action=edit&amp;redlink=1" class="new" title="Alarm-2 (page does not exist)">Alarm-2</a>
+</td>
+<td style="text-align:center;">3.73 - 5.27
+</td>
+<td><a href="../../wiki/wecker.html" class="mw-redirect" title="wecker.html">wecker.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/alarm.lua" class="mw-redirect" title="alarm.lua">alarm.lua</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/alarm.lua" class="mw-redirect" title="alarm.lua">alarm.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Alarm-3&amp;action=edit&amp;redlink=1" class="new" title="Alarm-3 (page does not exist)">Alarm-3</a>
+</td>
+<td style="text-align:center;">3.73 - 5.27
+</td>
+<td><a href="../../wiki/wecker.html" class="mw-redirect" title="wecker.html">wecker.html</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/alarm.lua" class="mw-redirect" title="alarm.lua">alarm.lua</a>
+</td>
+<td style="text-align:center;">5.24 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/alarm.lua" class="mw-redirect" title="alarm.lua">alarm.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../wiki/Fax" class="mw-redirect" title="Fax">Fax</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fax_send.lua" class="mw-redirect" title="fax send.lua">fax_send.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fax_send.lua" class="mw-redirect" title="fax send.lua">fax_send.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Send-Fax&amp;action=edit&amp;redlink=1" class="new" title="Send-Fax (page does not exist)">Send-Fax</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fax_send.lua" class="mw-redirect" title="fax send.lua">fax_send.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fax_send.lua" class="mw-redirect" title="fax send.lua">fax_send.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Settings&amp;action=edit&amp;redlink=1" class="new" title="Settings (page does not exist)">Settings</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fax_option.lua" class="mw-redirect" title="fax option.lua">fax_option.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fax_option.lua" class="mw-redirect" title="fax option.lua">fax_option.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Call-Handling&amp;action=edit&amp;redlink=1" class="new" title="Call-Handling (page does not exist)">Call-Handling</a>
+</td>
+<td style="text-align:center;">4.05 - 5.27
+</td>
+<td><a href="../../wiki/sperre.html" class="mw-redirect" title="sperre.html">sperre.html</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/sperre.lua" class="mw-redirect" title="sperre.lua">sperre.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/sperre.lua" class="mw-redirect" title="sperre.lua">sperre.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Call-Blocks&amp;action=edit&amp;redlink=1" class="new" title="Call-Blocks (page does not exist)">Call-Blocks</a>
+</td>
+<td style="text-align:center;">4.05 - 5.27
+</td>
+<td><a href="../../wiki/sperre.html" class="mw-redirect" title="sperre.html">sperre.html</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/sperre.lua" class="mw-redirect" title="sperre.lua">sperre.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/sperre.lua" class="mw-redirect" title="sperre.lua">sperre.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Call-Diversion&amp;action=edit&amp;redlink=1" class="new" title="Call-Diversion (page does not exist)">Call-Diversion</a>
+</td>
+<td style="text-align:center;">4.05 - 5.27
+</td>
+<td><a href="../../wiki/rulall.html" class="mw-redirect" title="rulall.html">rulall.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/rul_list.lua" class="mw-redirect" title="rul list.lua">rul_list.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/rul_list.lua" class="mw-redirect" title="rul list.lua">rul_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Call-Through&amp;action=edit&amp;redlink=1" class="new" title="Call-Through (page does not exist)">Call-Through</a>
+</td>
+<td style="text-align:center;">4.05 - 5.27
+</td>
+<td><a href="../../wiki/durchwahl.html" class="mw-redirect" title="durchwahl.html">durchwahl.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/callthrough.lua" class="mw-redirect" title="callthrough.lua">callthrough.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/callthrough.lua" class="mw-redirect" title="callthrough.lua">callthrough.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Dialing-Rules&amp;action=edit&amp;redlink=1" class="new" title="Dialing-Rules (page does not exist)">Dialing-Rules</a>
+</td>
+<td style="text-align:center;">1.120 - 5.54
+</td>
+<td><a href="../../wiki/routing.html" class="mw-redirect" title="routing.html">routing.html</a>
+</td>
+<td style="text-align:center;">5.50 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dialrul_list.lua" class="mw-redirect" title="dialrul list.lua">dialrul_list.lua</a>
+</td>
+<td style="text-align:center;">5.50 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dialrul_list.lua" class="mw-redirect" title="dialrul list.lua">dialrul_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Provider-Prefixes&amp;action=edit&amp;redlink=1" class="new" title="Provider-Prefixes (page does not exist)">Provider-Prefixes</a>
+</td>
+<td style="text-align:center;">3.64 - 5.54
+</td>
+<td><a href="../../wiki/vorwahl.html" class="mw-redirect" title="vorwahl.html">vorwahl.html</a>
+</td>
+<td style="text-align:center;">5.50 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dialrul_provider.lua" class="mw-redirect" title="dialrul provider.lua">dialrul_provider.lua</a>
+</td>
+<td style="text-align:center;">5.50 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dialrul_provider.lua" class="mw-redirect" title="dialrul provider.lua">dialrul_provider.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Telephony-Devices&amp;action=edit&amp;redlink=1" class="new" title="Telephony-Devices (page does not exist)">Telephony-Devices</a>
+</td>
+<td style="text-align:center;">4.28 - 5.27
+</td>
+<td><a href="../../wiki/fondevices.html" class="mw-redirect" title="fondevices.html">fondevices.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fondevices_list.lua" class="mw-redirect" title="fondevices list.lua">fondevices_list.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fondevices_list.lua" class="mw-redirect" title="fondevices list.lua">fondevices_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Device-Overview&amp;action=edit&amp;redlink=1" class="new" title="Device-Overview (page does not exist)">Device-Overview</a>
+</td>
+<td style="text-align:center;">4.28 - 5.27
+</td>
+<td><a href="../../wiki/fondevices.html" class="mw-redirect" title="fondevices.html">fondevices.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fondevices_list.lua" class="mw-redirect" title="fondevices list.lua">fondevices_list.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fondevices_list.lua" class="mw-redirect" title="fondevices list.lua">fondevices_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../wiki/Email" title="Email">Email</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>        * <a href="../../wiki/RSS-Feeds" title="RSS-Feeds">RSS-Feeds</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/rss.lua" class="mw-redirect" title="rss.lua">rss.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/rss.lua" class="mw-redirect" title="rss.lua">rss.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Web-Radio%2BPodcast&amp;action=edit&amp;redlink=1" class="new" title="Web-Radio+Podcast (page does not exist)">Web-Radio+Podcast</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.53 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/radiopodcast.lua" class="mw-redirect" title="radiopodcast.lua">radiopodcast.lua</a>
+</td>
+<td style="text-align:center;">5.53 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/radiopodcast.lua" class="mw-redirect" title="radiopodcast.lua">radiopodcast.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Live-Image&amp;action=edit&amp;redlink=1" class="new" title="Live-Image (page does not exist)">Live-Image</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.29 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/liveimg.lua" class="mw-redirect" title="liveimg.lua">liveimg.lua</a>
+</td>
+<td style="text-align:center;">6.29 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/liveimg.lua" class="mw-redirect" title="liveimg.lua">liveimg.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Telephone-Numbers&amp;action=edit&amp;redlink=1" class="new" title="Telephone-Numbers (page does not exist)">Telephone-Numbers</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.07 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fon_num_list.lua" class="mw-redirect" title="fon num list.lua">fon_num_list.lua</a>
+</td>
+<td style="text-align:center;">5.07 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fon_num_list.lua" class="mw-redirect" title="fon num list.lua">fon_num_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Telephone-Numbers&amp;action=edit&amp;redlink=1" class="new" title="Telephone-Numbers (page does not exist)">Telephone-Numbers</a>
+</td>
+<td style="text-align:center;">1.120 - 5.09<br>3.23 - 5.09
+</td>
+<td><a href="../../wiki/msn.html" class="mw-redirect" title="msn.html">msn.html</a><br><a href="../../wiki/siplist.html" class="mw-redirect" title="siplist.html">siplist.html</a>
+</td>
+<td style="text-align:center;">5.07 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/fon_num_list.lua" class="mw-redirect" title="fon num list.lua">fon_num_list.lua</a>
+</td>
+<td style="text-align:center;">5.07 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fon_num_list.lua" class="mw-redirect" title="fon num list.lua">fon_num_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Line-Settings&amp;action=edit&amp;redlink=1" class="new" title="Line-Settings (page does not exist)">Line-Settings</a>
+</td>
+<td style="text-align:center;">3.73 - 5.27
+</td>
+<td><a href="../../wiki/sipoptionen.html" class="mw-redirect" title="sipoptionen.html">sipoptionen.html</a>
+</td>
+<td style="text-align:center;">5.27 - 6.64
+</td>
+<td><a href="../../wiki/sip_option.lua" class="mw-redirect" title="sip option.lua">sip_option.lua</a>
+</td>
+<td style="text-align:center;">5.27 - 6.64
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/sip_option.lua" class="mw-redirect" title="sip option.lua">sip_option.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Voice-Transmission&amp;action=edit&amp;redlink=1" class="new" title="Voice-Transmission (page does not exist)">Voice-Transmission</a>
+</td>
+<td style="text-align:center;">4.22 - 5.54
+</td>
+<td><a href="../../wiki/quality.html" class="mw-redirect" title="quality.html">quality.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/sip_quality.lua" class="mw-redirect" title="sip quality.lua">sip_quality.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/sip_quality.lua" class="mw-redirect" title="sip quality.lua">sip_quality.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=DECT&amp;action=edit&amp;redlink=1" class="new" title="DECT (page does not exist)">DECT</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dect_settings.lua" class="mw-redirect" title="dect settings.lua">dect_settings.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dect_settings.lua" class="mw-redirect" title="dect settings.lua">dect_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DECT-Handsets&amp;action=edit&amp;redlink=1" class="new" title="DECT-Handsets (page does not exist)">DECT-Handsets</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">4.47 - 5.27
+</td>
+<td><a href="../../wiki/handset.html" class="mw-redirect" title="handset.html">handset.html</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DECT-BaseStation&amp;action=edit&amp;redlink=1" class="new" title="DECT-BaseStation (page does not exist)">DECT-BaseStation</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dect_settings.lua" class="mw-redirect" title="dect settings.lua">dect_settings.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dect_settings.lua" class="mw-redirect" title="dect settings.lua">dect_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DECT-Monitor&amp;action=edit&amp;redlink=1" class="new" title="DECT-Monitor (page does not exist)">DECT-Monitor</a>
+</td>
+<td style="text-align:center;">4.59 - 5.54
+</td>
+<td><a href="../../wiki/dectmoni.html" class="mw-redirect" title="dectmoni.html">dectmoni.html</a>
+</td>
+<td style="text-align:center;">5.50 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dect_moni.lua" class="mw-redirect" title="dect moni.lua">dect_moni.lua</a>
+</td>
+<td style="text-align:center;">5.50 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dect_moni.lua" class="mw-redirect" title="dect moni.lua">dect_moni.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DECT-DetailedInfo&amp;action=edit&amp;redlink=1" class="new" title="DECT-DetailedInfo (page does not exist)">DECT-DetailedInfo</a>
+</td>
+<td style="text-align:center;">4.74 - 5.54
+</td>
+<td><a href="../../wiki/dectmoni_ex.html" class="mw-redirect" title="dectmoni ex.html">dectmoni_ex.html</a>
+</td>
+<td style="text-align:center;">5.05 - 5.54<br>5.50 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dectmoni_ex.lua" class="mw-redirect" title="dectmoni ex.lua">dectmoni_ex.lua</a><br><a href="../../wiki/dect_moni_ex.lua" class="mw-redirect" title="dect moni ex.lua">dect_moni_ex.lua</a>
+</td>
+<td style="text-align:center;">5.05 - 5.54
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dectmoni_ex.lua" class="mw-redirect" title="dectmoni ex.lua">dectmoni_ex.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Web-Services&amp;action=edit&amp;redlink=1" class="new" title="Web-Services (page does not exist)">Web-Services</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.53 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/radiopodcast.lua" class="mw-redirect" title="radiopodcast.lua">radiopodcast.lua</a>
+</td>
+<td style="text-align:center;">5.53 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/radiopodcast.lua" class="mw-redirect" title="radiopodcast.lua">radiopodcast.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DECT-Repeater&amp;action=edit&amp;redlink=1" class="new" title="DECT-Repeater (page does not exist)">DECT-Repeater</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/dect_repeater.lua" class="mw-redirect" title="dect repeater.lua">dect_repeater.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/dect_repeater.lua" class="mw-redirect" title="dect repeater.lua">dect_repeater.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="Home-Network"><b><a href="../../w/index.php?title=Home-Network&amp;action=edit&amp;redlink=1" class="new" title="Home-Network (page does not exist)">Home-Network</a></b></span>
+</td>
+<td style="text-align:center;">3.23 - 4.99
+</td>
+<td><a href="../../wiki/net.html" class="mw-redirect" title="net.html">net.html</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td><a href="../../wiki/network_user_devices.lua" class="mw-redirect" title="network user devices.lua">network_user_devices.lua</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/network_user_devices.lua" class="mw-redirect" title="network user devices.lua">network_user_devices.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../wiki/Mesh" title="Mesh">Mesh</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;"><b>7.19</b>
+</td>
+<td><a href="../../wiki/meshviewer.lua" class="mw-redirect" title="meshviewer.lua">meshviewer.lua</a>
+</td>
+<td style="text-align:center;"><b>7.19</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/meshviewer.lua" class="mw-redirect" title="meshviewer.lua">meshviewer.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Mesh-Overview&amp;action=edit&amp;redlink=1" class="new" title="Mesh-Overview (page does not exist)">Mesh-Overview</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;"><b>7.19</b>
+</td>
+<td><a href="../../wiki/meshviewer.lua" class="mw-redirect" title="meshviewer.lua">meshviewer.lua</a>
+</td>
+<td style="text-align:center;"><b>7.19</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/meshviewer.lua" class="mw-redirect" title="meshviewer.lua">meshviewer.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Mesh-Settings&amp;action=edit&amp;redlink=1" class="new" title="Mesh-Settings (page does not exist)">Mesh-Settings</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.98 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/mesh_settings.lua" class="mw-redirect" title="mesh settings.lua">mesh_settings.lua</a>
+</td>
+<td style="text-align:center;">6.98 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/mesh_settings.lua" class="mw-redirect" title="mesh settings.lua">mesh_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Network&amp;action=edit&amp;redlink=1" class="new" title="Network (page does not exist)">Network</a>
+</td>
+<td style="text-align:center;">3.23 - 4.99
+</td>
+<td><a href="../../wiki/net.html" class="mw-redirect" title="net.html">net.html</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td><a href="../../wiki/network_user_devices.lua" class="mw-redirect" title="network user devices.lua">network_user_devices.lua</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/network_user_devices.lua" class="mw-redirect" title="network user devices.lua">network_user_devices.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Network-Devices&amp;action=edit&amp;redlink=1" class="new" title="Network-Devices (page does not exist)">Network-Devices</a>
+</td>
+<td style="text-align:center;">3.23 - 4.99
+</td>
+<td><a href="../../wiki/net.html" class="mw-redirect" title="net.html">net.html</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td><a href="../../wiki/network_user_devices.lua" class="mw-redirect" title="network user devices.lua">network_user_devices.lua</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/network_user_devices.lua" class="mw-redirect" title="network user devices.lua">network_user_devices.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Network-Settings&amp;action=edit&amp;redlink=1" class="new" title="Network-Settings (page does not exist)">Network-Settings</a>
+</td>
+<td style="text-align:center;">3.23 - 4.99
+</td>
+<td><a href="../../wiki/net.html" class="mw-redirect" title="net.html">net.html</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td><a href="../../wiki/network_settings.lua" class="mw-redirect" title="network settings.lua">network_settings.lua</a>
+</td>
+<td style="text-align:center;">4.86 - 6.110
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/network_settings.lua" class="mw-redirect" title="network settings.lua">network_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../wiki/USB-Storage" class="mw-redirect" title="USB-Storage">USB-Storage</a>
+</td>
+<td style="text-align:center;">1.135 - 4.99<br>3.63 - 4.99
+</td>
+<td><a href="../../wiki/status.html" class="mw-redirect" title="status.html">status.html</a><br><a href="../../wiki/usbdisk.html" class="mw-redirect" title="usbdisk.html">usbdisk.html</a>
+</td>
+<td style="text-align:center;">5.01 - <b>7.15</b>
+</td>
+<td><a href="../../wiki/show_usb_devices.lua" class="mw-redirect" title="show usb devices.lua">show_usb_devices.lua</a>
+</td>
+<td style="text-align:center;">5.01 - <b>7.15</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/show_usb_devices.lua" class="mw-redirect" title="show usb devices.lua">show_usb_devices.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=USB.Devices&amp;action=edit&amp;redlink=1" class="new" title="USB.Devices (page does not exist)">USB.Devices</a>
+</td>
+<td style="text-align:center;">1.135 - 4.99<br>3.63 - 4.99
+</td>
+<td><a href="../../wiki/status.html" class="mw-redirect" title="status.html">status.html</a><br><a href="../../wiki/usbdisk.html" class="mw-redirect" title="usbdisk.html">usbdisk.html</a>
+</td>
+<td style="text-align:center;">5.01 - <b>7.15</b>
+</td>
+<td><a href="../../wiki/show_usb_devices.lua" class="mw-redirect" title="show usb devices.lua">show_usb_devices.lua</a>
+</td>
+<td style="text-align:center;">5.01 - <b>7.15</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/show_usb_devices.lua" class="mw-redirect" title="show usb devices.lua">show_usb_devices.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=USB-Settings&amp;action=edit&amp;redlink=1" class="new" title="USB-Settings (page does not exist)">USB-Settings</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.56 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/usb_mode.lua" class="mw-redirect" title="usb mode.lua">usb_mode.lua</a>
+</td>
+<td style="text-align:center;">5.56 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/usb_mode.lua" class="mw-redirect" title="usb mode.lua">usb_mode.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=USB-Remote&amp;action=edit&amp;redlink=1" class="new" title="USB-Remote (page does not exist)">USB-Remote</a>
+</td>
+<td style="text-align:center;">1.135 - 4.99
+</td>
+<td><a href="../../wiki/status.html" class="mw-redirect" title="status.html">status.html</a>
+</td>
+<td style="text-align:center;">5.01 - <b>7.15</b>
+</td>
+<td><a href="../../wiki/usb_remote_settings.lua" class="mw-redirect" title="usb remote settings.lua">usb_remote_settings.lua</a>
+</td>
+<td style="text-align:center;">5.01 - <b>7.15</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/usb_remote_settings.lua" class="mw-redirect" title="usb remote settings.lua">usb_remote_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Media-Server&amp;action=edit&amp;redlink=1" class="new" title="Media-Server (page does not exist)">Media-Server</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.54 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/media_settings.lua" class="mw-redirect" title="media settings.lua">media_settings.lua</a>
+</td>
+<td style="text-align:center;">5.54 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/media_settings.lua" class="mw-redirect" title="media settings.lua">media_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Media-Settings&amp;action=edit&amp;redlink=1" class="new" title="Media-Settings (page does not exist)">Media-Settings</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.54 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/media_settings.lua" class="mw-redirect" title="media settings.lua">media_settings.lua</a>
+</td>
+<td style="text-align:center;">5.54 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/media_settings.lua" class="mw-redirect" title="media settings.lua">media_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Web-Radio&amp;action=edit&amp;redlink=1" class="new" title="Web-Radio (page does not exist)">Web-Radio</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/internetradio.lua" class="mw-redirect" title="internetradio.lua">internetradio.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/internetradio.lua" class="mw-redirect" title="internetradio.lua">internetradio.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Podcast&amp;action=edit&amp;redlink=1" class="new" title="Podcast (page does not exist)">Podcast</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/podcast.lua" class="mw-redirect" title="podcast.lua">podcast.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/podcast.lua" class="mw-redirect" title="podcast.lua">podcast.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=FRITZ!Box-Name&amp;action=edit&amp;redlink=1" class="new" title="FRITZ!Box-Name (page does not exist)">FRITZ!Box-Name</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.07 - 6.35
+</td>
+<td><a href="../../wiki/fritz_name.lua" class="mw-redirect" title="fritz name.lua">fritz_name.lua</a>
+</td>
+<td style="text-align:center;">5.07 - 6.35
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/fritz_name.lua" class="mw-redirect" title="fritz name.lua">fritz_name.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="WLAN"><b><a href="../../w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a></b></span>
+</td>
+<td style="text-align:center;">4.03 - 5.09
+</td>
+<td><a href="../../wiki/wlan.html" class="mw-redirect" title="wlan.html">wlan.html</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/wlan_settings.lua" class="mw-redirect" title="wlan settings.lua">wlan_settings.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/wlan_settings.lua" class="mw-redirect" title="wlan settings.lua">wlan_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=WLAN-Settings&amp;action=edit&amp;redlink=1" class="new" title="WLAN-Settings (page does not exist)">WLAN-Settings</a>
+</td>
+<td style="text-align:center;">4.03 - 5.09
+</td>
+<td><a href="../../wiki/wlan.html" class="mw-redirect" title="wlan.html">wlan.html</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/wlan_settings.lua" class="mw-redirect" title="wlan settings.lua">wlan_settings.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/wlan_settings.lua" class="mw-redirect" title="wlan settings.lua">wlan_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=WLAN-Channel&amp;action=edit&amp;redlink=1" class="new" title="WLAN-Channel (page does not exist)">WLAN-Channel</a>
+</td>
+<td style="text-align:center;">1.120 - 5.27
+</td>
+<td><a href="../../wiki/common.html" class="mw-redirect" title="common.html">common.html</a>
+</td>
+<td style="text-align:center;">5.04 - 6.35
+</td>
+<td><a href="../../wiki/radiochannel.lua" class="mw-redirect" title="radiochannel.lua">radiochannel.lua</a>
+</td>
+<td style="text-align:center;">5.04 - 6.35
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/radiochannel.lua" class="mw-redirect" title="radiochannel.lua">radiochannel.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=WLAN-Security&amp;action=edit&amp;redlink=1" class="new" title="WLAN-Security (page does not exist)">WLAN-Security</a>
+</td>
+<td style="text-align:center;">1.120 - 5.09<br>1.120 - 5.09<br>1.120 - 5.09<br>3.56 - 4.99
+</td>
+<td><a href="../../wiki/encrypt0.html" class="mw-redirect" title="encrypt0.html">encrypt0.html</a><br><a href="../../wiki/encrypt1.html" class="mw-redirect" title="encrypt1.html">encrypt1.html</a><br><a href="../../wiki/encrypt2.html" class="mw-redirect" title="encrypt2.html">encrypt2.html</a><br><a href="../../wiki/encrypt3.html" class="mw-redirect" title="encrypt3.html">encrypt3.html</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/encrypt.lua" class="mw-redirect" title="encrypt.lua">encrypt.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/encrypt.lua" class="mw-redirect" title="encrypt.lua">encrypt.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=WLAN-Encryption&amp;action=edit&amp;redlink=1" class="new" title="WLAN-Encryption (page does not exist)">WLAN-Encryption</a>
+</td>
+<td style="text-align:center;">1.120 - 5.09<br>1.120 - 5.09<br>1.120 - 5.09<br>3.56 - 4.99
+</td>
+<td><a href="../../wiki/encrypt0.html" class="mw-redirect" title="encrypt0.html">encrypt0.html</a><br><a href="../../wiki/encrypt1.html" class="mw-redirect" title="encrypt1.html">encrypt1.html</a><br><a href="../../wiki/encrypt2.html" class="mw-redirect" title="encrypt2.html">encrypt2.html</a><br><a href="../../wiki/encrypt3.html" class="mw-redirect" title="encrypt3.html">encrypt3.html</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/encrypt.lua" class="mw-redirect" title="encrypt.lua">encrypt.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/encrypt.lua" class="mw-redirect" title="encrypt.lua">encrypt.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=WPS-QuickConnection&amp;action=edit&amp;redlink=1" class="new" title="WPS-QuickConnection (page does not exist)">WPS-QuickConnection</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/wps.lua" class="mw-redirect" title="wps.lua">wps.lua</a>
+</td>
+<td style="text-align:center;">5.04 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/wps.lua" class="mw-redirect" title="wps.lua">wps.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=WLAN-Schedule&amp;action=edit&amp;redlink=1" class="new" title="WLAN-Schedule (page does not exist)">WLAN-Schedule</a>
+</td>
+<td style="text-align:center;">3.85 - 5.09
+</td>
+<td><a href="../../wiki/nacht.html" class="mw-redirect" title="nacht.html">nacht.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/wlan_night.lua" class="mw-redirect" title="wlan night.lua">wlan_night.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/wlan_night.lua" class="mw-redirect" title="wlan night.lua">wlan_night.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=WLAN-GuestAccess&amp;action=edit&amp;redlink=1" class="new" title="WLAN-GuestAccess (page does not exist)">WLAN-GuestAccess</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/guest_access.lua" class="mw-redirect" title="guest access.lua">guest_access.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/guest_access.lua" class="mw-redirect" title="guest access.lua">guest_access.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=WDS-Repeater&amp;action=edit&amp;redlink=1" class="new" title="WDS-Repeater (page does not exist)">WDS-Repeater</a>
+</td>
+<td style="text-align:center;">3.73 - 5.09
+</td>
+<td><a href="../../wiki/wds.html" class="mw-redirect" title="wds.html">wds.html</a>
+</td>
+<td style="text-align:center;">5.01 - 6.85<br>5.29 - 6.110
+</td>
+<td><a href="../../wiki/wds.lua" class="mw-redirect" title="wds.lua">wds.lua</a><br><a href="../../wiki/wds2.lua" class="mw-redirect" title="wds2.lua">wds2.lua</a>
+</td>
+<td style="text-align:center;">5.01 - 6.85
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/wds.lua" class="mw-redirect" title="wds.lua">wds.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Mesh-Repeater&amp;action=edit&amp;redlink=1" class="new" title="Mesh-Repeater (page does not exist)">Mesh-Repeater</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.98 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/mesh_settings_wlan.lua" class="mw-redirect" title="mesh settings wlan.lua">mesh_settings_wlan.lua</a>
+</td>
+<td style="text-align:center;">6.98 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/mesh_settings_wlan.lua" class="mw-redirect" title="mesh settings wlan.lua">mesh_settings_wlan.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=WLAN-Feedback&amp;action=edit&amp;redlink=1" class="new" title="WLAN-Feedback (page does not exist)">WLAN-Feedback</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.98 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/wlan_feedback.lua" class="mw-redirect" title="wlan feedback.lua">wlan_feedback.lua</a>
+</td>
+<td style="text-align:center;">6.98 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/wlan_feedback.lua" class="mw-redirect" title="wlan feedback.lua">wlan_feedback.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="Smart-Home"><b><a href="../../w/index.php?title=Smart-Home&amp;action=edit&amp;redlink=1" class="new" title="Smart-Home (page does not exist)">Smart-Home</a></b></span>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">7.19 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/devices.lua" class="mw-redirect" title="devices.lua">devices.lua</a>
+</td>
+<td style="text-align:center;">7.19 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/devices.lua" class="mw-redirect" title="devices.lua">devices.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Device-Management&amp;action=edit&amp;redlink=1" class="new" title="Device-Management (page does not exist)">Device-Management</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">7.19 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/devices.lua" class="mw-redirect" title="devices.lua">devices.lua</a>
+</td>
+<td style="text-align:center;">7.19 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/devices.lua" class="mw-redirect" title="devices.lua">devices.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Groups-and-Templates&amp;action=edit&amp;redlink=1" class="new" title="Groups-and-Templates (page does not exist)">Groups-and-Templates</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">7.19 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/organize.lua" class="mw-redirect" title="organize.lua">organize.lua</a>
+</td>
+<td style="text-align:center;">7.19 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/organize.lua" class="mw-redirect" title="organize.lua">organize.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Operation&amp;action=edit&amp;redlink=1" class="new" title="Operation (page does not exist)">Operation</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">7.19 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/control.lua" class="mw-redirect" title="control.lua">control.lua</a>
+</td>
+<td style="text-align:center;">7.19 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/control.lua" class="mw-redirect" title="control.lua">control.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="DVB-C"><b><a href="../../wiki/DVB-C" class="mw-redirect" title="DVB-C">DVB-C</a></b></span>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>    * <a href="../../wiki/Live-TV" class="mw-redirect" title="Live-TV">Live-TV</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.12 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/tuner.lua" class="mw-redirect" title="tuner.lua">tuner.lua</a>
+</td>
+<td style="text-align:center;">6.12 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/tuner.lua" class="mw-redirect" title="tuner.lua">tuner.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Channel-Search&amp;action=edit&amp;redlink=1" class="new" title="Channel-Search (page does not exist)">Channel-Search</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/settings.lua" class="mw-redirect" title="settings.lua">settings.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/settings.lua" class="mw-redirect" title="settings.lua">settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Channel-List&amp;action=edit&amp;redlink=1" class="new" title="Channel-List (page does not exist)">Channel-List</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>        * <a href="../../w/index.php?title=SD-TV&amp;action=edit&amp;redlink=1" class="new" title="SD-TV (page does not exist)">SD-TV</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.36 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/tvsd.lua" class="mw-redirect" title="tvsd.lua">tvsd.lua</a>
+</td>
+<td style="text-align:center;">6.36 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/tvsd.lua" class="mw-redirect" title="tvsd.lua">tvsd.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=HD-TV&amp;action=edit&amp;redlink=1" class="new" title="HD-TV (page does not exist)">HD-TV</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.36 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/tvhd.lua" class="mw-redirect" title="tvhd.lua">tvhd.lua</a>
+</td>
+<td style="text-align:center;">6.36 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/tvhd.lua" class="mw-redirect" title="tvhd.lua">tvhd.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=DVB-Radio&amp;action=edit&amp;redlink=1" class="new" title="DVB-Radio (page does not exist)">DVB-Radio</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.53 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/radio.lua" class="mw-redirect" title="radio.lua">radio.lua</a>
+</td>
+<td style="text-align:center;">5.53 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/radio.lua" class="mw-redirect" title="radio.lua">radio.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=DVB-Spectrum&amp;action=edit&amp;redlink=1" class="new" title="DVB-Spectrum (page does not exist)">DVB-Spectrum</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.12 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/signal.lua" class="mw-redirect" title="signal.lua">signal.lua</a>
+</td>
+<td style="text-align:center;">6.12 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/signal.lua" class="mw-redirect" title="signal.lua">signal.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="Diagnostics"><b><a href="../../w/index.php?title=Diagnostics&amp;action=edit&amp;redlink=1" class="new" title="Diagnostics (page does not exist)">Diagnostics</a></b></span>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Function&amp;action=edit&amp;redlink=1" class="new" title="Function (page does not exist)">Function</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.55 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/diagnosis.lua" class="mw-redirect" title="diagnosis.lua">diagnosis.lua</a>
+</td>
+<td style="text-align:center;">5.55 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/diagnosis.lua" class="mw-redirect" title="diagnosis.lua">diagnosis.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Security&amp;action=edit&amp;redlink=1" class="new" title="Security (page does not exist)">Security</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/security.lua" title="security.lua">security.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/security.lua" title="security.lua">security.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="System"><b><a href="../../wiki/System" title="System">System</a></b></span>
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td><a href="../../wiki/syslog.html" class="mw-redirect" title="syslog.html">syslog.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/syslog.lua" class="mw-redirect" title="syslog.lua">syslog.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/syslog.lua" class="mw-redirect" title="syslog.lua">syslog.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Event-Log&amp;action=edit&amp;redlink=1" class="new" title="Event-Log (page does not exist)">Event-Log</a>
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td><a href="../../wiki/syslog.html" class="mw-redirect" title="syslog.html">syslog.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/syslog.lua" class="mw-redirect" title="syslog.lua">syslog.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/syslog.lua" class="mw-redirect" title="syslog.lua">syslog.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Energy-Monitor&amp;action=edit&amp;redlink=1" class="new" title="Energy-Monitor (page does not exist)">Energy-Monitor</a>
+</td>
+<td style="text-align:center;">4.28 - 4.99
+</td>
+<td><a href="../../wiki/energy.html" class="mw-redirect" title="energy.html">energy.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/energy.lua" class="mw-redirect" title="energy.lua">energy.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/energy.lua" class="mw-redirect" title="energy.lua">energy.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Power-Consumption&amp;action=edit&amp;redlink=1" class="new" title="Power-Consumption (page does not exist)">Power-Consumption</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/energy.lua" class="mw-redirect" title="energy.lua">energy.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/energy.lua" class="mw-redirect" title="energy.lua">energy.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Statistics&amp;action=edit&amp;redlink=1" class="new" title="Statistics (page does not exist)">Statistics</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/ecostat.lua" class="mw-redirect" title="ecostat.lua">ecostat.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/ecostat.lua" class="mw-redirect" title="ecostat.lua">ecostat.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Push-Service&amp;action=edit&amp;redlink=1" class="new" title="Push-Service (page does not exist)">Push-Service</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.55 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/push_list.lua" class="mw-redirect" title="push list.lua">push_list.lua</a>
+</td>
+<td style="text-align:center;">5.55 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/push_list.lua" class="mw-redirect" title="push list.lua">push_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Push-Services&amp;action=edit&amp;redlink=1" class="new" title="Push-Services (page does not exist)">Push-Services</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.55 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/push_list.lua" class="mw-redirect" title="push list.lua">push_list.lua</a>
+</td>
+<td style="text-align:center;">5.55 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/push_list.lua" class="mw-redirect" title="push list.lua">push_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Sender&amp;action=edit&amp;redlink=1" class="new" title="Sender (page does not exist)">Sender</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.55 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/push_account.lua" class="mw-redirect" title="push account.lua">push_account.lua</a>
+</td>
+<td style="text-align:center;">5.55 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/push_account.lua" class="mw-redirect" title="push account.lua">push_account.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=FRITZ!Box-Users&amp;action=edit&amp;redlink=1" class="new" title="FRITZ!Box-Users (page does not exist)">FRITZ!Box-Users</a>
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td><a href="../../wiki/user.html" class="mw-redirect" title="user.html">user.html</a>
+</td>
+<td style="text-align:center;">5.29 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/boxuser_list.lua" class="mw-redirect" title="boxuser list.lua">boxuser_list.lua</a>
+</td>
+<td style="text-align:center;">5.29 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/boxuser_list.lua" class="mw-redirect" title="boxuser list.lua">boxuser_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=User&amp;action=edit&amp;redlink=1" class="new" title="User (page does not exist)">User</a>
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td><a href="../../wiki/user.html" class="mw-redirect" title="user.html">user.html</a>
+</td>
+<td style="text-align:center;">5.29 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/boxuser_list.lua" class="mw-redirect" title="boxuser list.lua">boxuser_list.lua</a>
+</td>
+<td style="text-align:center;">5.29 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/boxuser_list.lua" class="mw-redirect" title="boxuser list.lua">boxuser_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Login-to-the-Home-Network&amp;action=edit&amp;redlink=1" class="new" title="Login-to-the-Home-Network (page does not exist)">Login-to-the-Home-Network</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.29 - <b>7.24</b>
+</td>
+<td><a href="../../wiki/boxuser_settings.lua" class="mw-redirect" title="boxuser settings.lua">boxuser_settings.lua</a>
+</td>
+<td style="text-align:center;">5.29 - <b>7.24</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/boxuser_settings.lua" class="mw-redirect" title="boxuser settings.lua">boxuser_settings.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Apps&amp;action=edit&amp;redlink=1" class="new" title="Apps (page does not exist)">Apps</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/apps_list.lua" class="mw-redirect" title="apps list.lua">apps_list.lua</a>
+</td>
+<td style="text-align:center;">6.35 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/apps_list.lua" class="mw-redirect" title="apps list.lua">apps_list.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Buttons%2BLEDs&amp;action=edit&amp;redlink=1" class="new" title="Buttons+LEDs (page does not exist)">Buttons+LEDs</a>
+</td>
+<td style="text-align:center;">4.03 - 4.99
+</td>
+<td><a href="../../wiki/infoled.html" class="mw-redirect" title="infoled.html">infoled.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/infoled.lua" class="mw-redirect" title="infoled.lua">infoled.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/infoled.lua" class="mw-redirect" title="infoled.lua">infoled.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Info-Display&amp;action=edit&amp;redlink=1" class="new" title="Info-Display (page does not exist)">Info-Display</a>
+</td>
+<td style="text-align:center;">4.03 - 4.99
+</td>
+<td><a href="../../wiki/infoled.html" class="mw-redirect" title="infoled.html">infoled.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/infoled.lua" class="mw-redirect" title="infoled.lua">infoled.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/infoled.lua" class="mw-redirect" title="infoled.lua">infoled.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=LED-Display&amp;action=edit&amp;redlink=1" class="new" title="LED-Display (page does not exist)">LED-Display</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.01 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/led_display.lua" class="mw-redirect" title="led display.lua">led_display.lua</a>
+</td>
+<td style="text-align:center;">5.01 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/led_display.lua" class="mw-redirect" title="led display.lua">led_display.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Keylock&amp;action=edit&amp;redlink=1" class="new" title="Keylock (page does not exist)">Keylock</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.53 - <b>7.15</b>
+</td>
+<td><a href="../../wiki/keylock.lua" class="mw-redirect" title="keylock.lua">keylock.lua</a>
+</td>
+<td style="text-align:center;">5.53 - <b>7.15</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/keylock.lua" class="mw-redirect" title="keylock.lua">keylock.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Region%2BLanguage&amp;action=edit&amp;redlink=1" class="new" title="Region+Language (page does not exist)">Region+Language</a>
+</td>
+<td style="text-align:center;">3.42 - 5.27
+</td>
+<td><a href="../../wiki/language.html" class="mw-redirect" title="language.html">language.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/language.lua" class="mw-redirect" title="language.lua">language.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/language.lua" class="mw-redirect" title="language.lua">language.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Language-Settings&amp;action=edit&amp;redlink=1" class="new" title="Language-Settings (page does not exist)">Language-Settings</a>
+</td>
+<td style="text-align:center;">3.42 - 5.27
+</td>
+<td><a href="../../wiki/language.html" class="mw-redirect" title="language.html">language.html</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/language.lua" class="mw-redirect" title="language.lua">language.lua</a>
+</td>
+<td style="text-align:center;">5.27 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/language.lua" class="mw-redirect" title="language.lua">language.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Regional-Options&amp;action=edit&amp;redlink=1" class="new" title="Regional-Options (page does not exist)">Regional-Options</a>
+</td>
+<td style="text-align:center;">3.93 - 4.38
+</td>
+<td><a href="../../wiki/country.html" class="mw-redirect" title="country.html">country.html</a>
+</td>
+<td style="text-align:center;">5.50 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/country_prefix.lua" class="mw-redirect" title="country prefix.lua">country_prefix.lua</a>
+</td>
+<td style="text-align:center;">5.50 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/country_prefix.lua" class="mw-redirect" title="country prefix.lua">country_prefix.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Time-Zone&amp;action=edit&amp;redlink=1" class="new" title="Time-Zone (page does not exist)">Time-Zone</a>
+</td>
+<td style="text-align:center;">4.17 - 5.24
+</td>
+<td><a href="../../wiki/timeZone.html" class="mw-redirect" title="timeZone.html">timeZone.html</a>
+</td>
+<td style="text-align:center;">5.29 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/timezone.lua" class="mw-redirect" title="timezone.lua">timezone.lua</a>
+</td>
+<td style="text-align:center;">5.29 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/timezone.lua" class="mw-redirect" title="timezone.lua">timezone.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Backup&amp;action=edit&amp;redlink=1" class="new" title="Backup (page does not exist)">Backup</a>
+</td>
+<td style="text-align:center;">3.61 - 4.99
+</td>
+<td><a href="../../wiki/imexport.html" class="mw-redirect" title="imexport.html">imexport.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/export.lua" class="mw-redirect" title="export.lua">export.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/export.lua" class="mw-redirect" title="export.lua">export.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Save&amp;action=edit&amp;redlink=1" class="new" title="Save (page does not exist)">Save</a>
+</td>
+<td style="text-align:center;">3.61 - 4.99
+</td>
+<td><a href="../../wiki/imexport.html" class="mw-redirect" title="imexport.html">imexport.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/export.lua" class="mw-redirect" title="export.lua">export.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/export.lua" class="mw-redirect" title="export.lua">export.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Restore&amp;action=edit&amp;redlink=1" class="new" title="Restore (page does not exist)">Restore</a>
+</td>
+<td style="text-align:center;">3.61 - 4.99
+</td>
+<td><a href="../../wiki/imexport.html" class="mw-redirect" title="imexport.html">imexport.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/import.lua" class="mw-redirect" title="import.lua">import.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/import.lua" class="mw-redirect" title="import.lua">import.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Restart&amp;action=edit&amp;redlink=1" class="new" title="Restart (page does not exist)">Restart</a>
+</td>
+<td style="text-align:center;">3.23 - 4.99
+</td>
+<td><a href="../../wiki/reset.html" class="mw-redirect" title="reset.html">reset.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/reboot.lua" class="mw-redirect" title="reboot.lua">reboot.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/reboot.lua" class="mw-redirect" title="reboot.lua">reboot.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Factory-Settings&amp;action=edit&amp;redlink=1" class="new" title="Factory-Settings (page does not exist)">Factory-Settings</a>
+</td>
+<td style="text-align:center;">3.23 - 4.99
+</td>
+<td><a href="../../wiki/reset.html" class="mw-redirect" title="reset.html">reset.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/defaults.lua" class="mw-redirect" title="defaults.lua">defaults.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/defaults.lua" class="mw-redirect" title="defaults.lua">defaults.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Update&amp;action=edit&amp;redlink=1" class="new" title="Update (page does not exist)">Update</a>
+</td>
+<td style="text-align:center;">1.63 - 5.54
+</td>
+<td><a href="../../wiki/update.html" class="mw-redirect" title="update.html">update.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/update.lua" title="update.lua">update.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/update.lua" title="update.lua">update.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=FRITZ!OS-Version&amp;action=edit&amp;redlink=1" class="new" title="FRITZ!OS-Version (page does not exist)">FRITZ!OS-Version</a>
+</td>
+<td style="text-align:center;">1.63 - 5.54
+</td>
+<td><a href="../../wiki/update.html" class="mw-redirect" title="update.html">update.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/update.lua" title="update.lua">update.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/update.lua" title="update.lua">update.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=Auto-Update&amp;action=edit&amp;redlink=1" class="new" title="Auto-Update (page does not exist)">Auto-Update</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">6.10 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/update_auto.lua" class="mw-redirect" title="update auto.lua">update_auto.lua</a>
+</td>
+<td style="text-align:center;">6.10 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/update_auto.lua" class="mw-redirect" title="update auto.lua">update_auto.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>        * <a href="../../w/index.php?title=FRITZ!OS-File&amp;action=edit&amp;redlink=1" class="new" title="FRITZ!OS-File (page does not exist)">FRITZ!OS-File</a>
+</td>
+<td style="text-align:center;">1.63 - 5.54
+</td>
+<td><a href="../../wiki/update.html" class="mw-redirect" title="update.html">update.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/update_file.lua" class="mw-redirect" title="update file.lua">update_file.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/update_file.lua" class="mw-redirect" title="update file.lua">update_file.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="Wizards"><b><a href="../../w/index.php?title=Wizards&amp;action=edit&amp;redlink=1" class="new" title="Wizards (page does not exist)">Wizards</a></b></span>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Wizards&amp;action=edit&amp;redlink=1" class="new" title="Wizards (page does not exist)">Wizards</a>
+</td>
+<td style="text-align:center;">1.63 - 5.27
+</td>
+<td><a href="../../wiki/home.html" class="mw-redirect" title="home.html">home.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/home.lua" class="mw-redirect" title="home.lua">home.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/home.lua" class="mw-redirect" title="home.lua">home.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="Service"><b><a href="../../w/index.php?title=Service&amp;action=edit&amp;redlink=1" class="new" title="Service (page does not exist)">Service</a></b></span>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>    * <a href="../../w/index.php?title=FRITZ!Box-Support&amp;action=edit&amp;redlink=1" class="new" title="FRITZ!Box-Support (page does not exist)">FRITZ!Box-Support</a>
+</td>
+<td style="text-align:center;">4.03 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/support.html" class="mw-redirect" title="support.html">support.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/support.lua" class="mw-redirect" title="support.lua">support.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/support.lua" class="mw-redirect" title="support.lua">support.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=AVM-Services&amp;action=edit&amp;redlink=1" class="new" title="AVM-Services (page does not exist)">AVM-Services</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">5.09 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/services.lua" class="mw-redirect" title="services.lua">services.lua</a>
+</td>
+<td style="text-align:center;">5.09 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/services.lua" class="mw-redirect" title="services.lua">services.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td><span id="Extras"><b><a href="../../w/index.php?title=Extras&amp;action=edit&amp;redlink=1" class="new" title="Extras (page does not exist)">Extras</a></b></span>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>    * <a href="../../w/index.php?title=View&amp;action=edit&amp;redlink=1" class="new" title="View (page does not exist)">View</a>
+</td>
+<td style="text-align:center;">3.42 - 4.99
+</td>
+<td><a href="../../wiki/expert.html" class="mw-redirect" title="expert.html">expert.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/expert.lua" class="mw-redirect" title="expert.lua">expert.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/expert.lua" class="mw-redirect" title="expert.lua">expert.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Contents&amp;action=edit&amp;redlink=1" class="new" title="Contents (page does not exist)">Contents</a>
+</td>
+<td style="text-align:center;">4.44 - 5.55
+</td>
+<td><a href="../../wiki/sitemap.html" class="mw-redirect" title="sitemap.html">sitemap.html</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/sitemap.lua" class="mw-redirect" title="sitemap.lua">sitemap.lua</a>
+</td>
+<td style="text-align:center;">4.85 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/sitemap.lua" class="mw-redirect" title="sitemap.lua">sitemap.lua</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Manual&amp;action=edit&amp;redlink=1" class="new" title="Manual (page does not exist)">Manual</a>
+</td>
+<td style="text-align:center;">5.09 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/CONFIG_MANUAL_URL" class="mw-redirect" title="CONFIG MANUAL URL">CONFIG_MANUAL_URL</a>
+</td>
+<td style="text-align:center;">5.09 - <b>7.25</b>
+</td>
+<td><a href="../../wiki/CONFIG_MANUAL_URL" class="mw-redirect" title="CONFIG MANUAL URL">CONFIG_MANUAL_URL</a>
+</td>
+<td style="text-align:center;">5.09 - <b>7.25</b>
+</td>
+<td style="text-align:center;"> 
+</td>
+<td style="text-align:center;"> 
+</td>
+<td><a href="../../wiki/CONFIG_MANUAL_URL" class="mw-redirect" title="CONFIG MANUAL URL">CONFIG_MANUAL_URL</a>
+</td>
+<td style="text-align:center;"> - 
+</td>
+<td style="text-align:center;"> 
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Downloads&amp;action=edit&amp;redlink=1" class="new" title="Downloads (page does not exist)">Downloads</a>
+</td>
+<td style="text-align:center;">4.28 - 5.54
+</td>
+<td><a href="../../wiki/extern.html" class="mw-redirect" title="extern.html">extern.html</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td>    * <a href="../../w/index.php?title=Legal-Notice&amp;action=edit&amp;redlink=1" class="new" title="Legal-Notice (page does not exist)">Legal-Notice</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td></tr><tr><th scope="row" colspan="11">170 UI sections
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__qac1ea97d3ef2.php">https://boxmatrix.info/w/index.php?title=UI-Structure&amp;oldid=98424</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Category</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:UI-2DStructure" title="Special:Browse/:UI-2DStructure">UI-Structure</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/UI-Structure" title="Special:ExportRDF/UI-Structure">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:UI-Sections" title="Property:UI-Sections">UI-Sections</a></td><td class="smwprops">170  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:UI-2DSections/170" title="Special:SearchByProperty/:UI-2DSections/170">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/UI-Structure" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:UI-Structure&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=UI-Structure&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=UI-Structure&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=UI-Structure" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-What-happened.3F"><a href="../../wiki/Project:What_happened">What happened?</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-Random-property"><a href="../../wiki/Special:Random/Property">Random property</a></li><li id="n-Random-image"><a href="../../wiki/Special:Random/Image">Random image</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Accessibility"><a href="../../wiki/Project:Accessibility">Accessibility</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-Upload-file"><a href="../../wiki/Special:Upload">Upload file</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 3 April 2021, at 17:20.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.149},"limitreport":{"cputime":"0.730","walltime":"0.958","ppvisitednodes":{"value":15722,"limit":1000000},"ppgeneratednodes":{"value":23769,"limit":1000000},"postexpandincludesize":{"value":254081,"limit":4194304},"templateargumentsize":{"value":43754,"limit":4194304},"expansiondepth":{"value":6,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%  502.019      1 -total"," 55.59%  279.050      1 Template:get_collisions"," 29.66%  148.920    918 Template:collision"," 26.06%  130.820    170 Template:ui_section","  2.30%   11.559      1 Template:Navi-Webif-Section","  1.44%    7.219      1 Template:Navi","  0.60%    3.014      1 Template:smw","  0.55%    2.774      1 Template:Navi-Sections","  0.53%    2.676      1 Template:Navi-Webif-Sections","  0.51%    2.559      1 Template:translate"]},"cachereport":{"timestamp":"20251230144824","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1442});});</script></body></html>

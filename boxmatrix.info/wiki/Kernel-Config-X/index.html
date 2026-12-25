@@ -1,0 +1,2288 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Kernel-Config-X - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Kernel-Config-X","wgTitle":"Kernel-Config-X","wgCurRevisionId":159169,"wgRevisionId":159169,"wgArticleId":81792,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Kernel-Config-X","wgRelevantArticleId":81792,"wgRequestId":"Z5YCum6NzXtcgybSxljCGAAAAAM","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.cite.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1o8fd9q",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.cite.a11y","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.cite.styles%7Cmediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Kernel-Config-X" href="../../w/index.php?title=Special:ExportRDF/Kernel-Config-X&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Kernel-Config-X rootpage-Kernel-Config-X skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Kernel-Config-X</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Environment" title="Environment">Environment</a> &gt;&gt; Kernel-Config-X</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q9440b915c872/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qd512099035a0/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q43cb27cbe3ec/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q7847f8b7447f/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qc5dda4e85ee9/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q6f6a39fa9d88/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><b><a href="../../wiki/Environment" title="Environment">Environment</a></b>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Bootloader-Environment" title="Bootloader-Environment">Bootloader-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Bootloader-Brandings" title="Bootloader-Brandings">Brandings</a>
+</td>
+<td align="left"><a href="../../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Environment" title="Linux-Environment">Linux-Env</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Environment" title="AVM-Environment">AVM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Config-Environment" title="Config-Environment">Config-Env</a>
+</td>
+<td align="left"><a href="../../wiki/CGI-Environment" title="CGI-Environment">CGI-Env</a>
+</td>
+<td align="left"><a href="../../wiki/WebCM-Environment" title="WebCM-Environment">WebCM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Cfg</a>
+</td>
+<td align="right"><a href="../../wiki/Environment-Research" title="Environment-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Similar to the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which stores compile options to build <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> the Kernel-Config stores compile options to build the respective Kernel. Unlike the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which is accessible as shell variables there is no direct way to access the Kernel-Config. However, there's a nice mechanism called <code>IKCONFIG</code> (Included Kernel-Config, <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a>)<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> which permits to embed the compressed Kernel-Config in the kernel binary. <code>IKCONFIG</code> can be located in the decompressed kernel binary by its signatures and can be accessed from the running kernel at <code>/proc/<a href="../../wiki/config.gz" class="mw-redirect" title="config.gz">config.gz</a></code>, if <a href="../../wiki/CONFIG_IKCONFIG_PROC" class="mw-redirect" title="CONFIG IKCONFIG PROC">CONFIG_IKCONFIG_PROC</a> is enabled. Unfortunately AVM only uses this feature for nearly 40 models. Thanks! Enough to create this section, but not representing all current <a href="../../wiki/Box-Models" title="Box-Models">Box-Models</a>.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Config">Kernel-Config</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:Kernel-Config-Char&amp;action=edit&amp;section=T-1" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><b><big><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Config</a> variables starting with 'CONFIG_X'</big></b>
+</p>
+<p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a href="../../wiki/Kernel-Config-F" title="Kernel-Config-F">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a href="../../wiki/Kernel-Config-L" title="Kernel-Config-L">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a href="../../wiki/Kernel-Config-Q" title="Kernel-Config-Q">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a href="../../wiki/Kernel-Config-V" title="Kernel-Config-V">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a class="mw-selflink selflink">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p>
+<p><b>Dear AVM:</b> Please activate <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a> for all kernels and <a href="../../wiki/modules.builtin" class="mw-redirect" title="modules.builtin">modules.builtin</a> (ascii) in rootfs to help developers. Thanks!</p>
+<p>Daily updated index of all kernel config variables found scanning <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> . Last update: 2025-01-26 05:06 GMT.<br>
+The label <code>(kerncfg)</code> in the <code>Variable</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective variable. Click the column header to sort by this number.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Variable
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Value
+</th>
+<th>Description
+</th>
+<th>Kernel
+</th>
+<th>Origin
+</th></tr><tr><td><span id="X"></span><b><a href="../../wiki/Property:CONFIG_X509_CERTIFICATE_PARSER" title="Property:CONFIG X509 CERTIFICATE PARSER">CONFIG_X509_CERTIFICATE_PARSER</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>X.509 certificate parser (<a href="../../wiki/x509_key_parser.ko" class="mw-redirect" title="x509 key parser.ko">x509_key_parser.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86" title="Property:CONFIG X86">CONFIG_X86</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for the X86 platform (<a href="../../wiki/acpi.ko" class="mw-redirect" title="acpi.ko">acpi.ko</a>, <a href="../../wiki/ar7wdt_hw_wdtremote.ko" class="mw-redirect" title="ar7wdt hw wdtremote.ko">ar7wdt_hw_wdtremote.ko</a>, <a href="../../wiki/arch_x86_profile.ko" class="mw-redirect" title="arch x86 profile.ko">arch_x86_profile.ko</a>, <a href="../../wiki/avm.ko" class="mw-redirect" title="avm.ko">avm.ko</a>, <a href="../../wiki/blacklist.ko" class="mw-redirect" title="blacklist.ko">blacklist.ko</a>, <a href="../../wiki/checkpoint_proc.ko" class="mw-redirect" title="checkpoint proc.ko">checkpoint_proc.ko</a>, <a href="../../wiki/fallback.ko" class="mw-redirect" title="fallback.ko">fallback.ko</a>, <a href="../../wiki/profiling.ko" class="mw-redirect" title="profiling.ko">profiling.ko</a>, <a href="../../wiki/raid6_pq.ko" class="mw-redirect" title="raid6 pq.ko">raid6_pq.ko</a>, <a href="../../wiki/setup-bus.ko" class="mw-redirect" title="setup-bus.ko">setup-bus.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_16BIT" title="Property:CONFIG X86 16BIT">CONFIG_X86_16BIT</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable support for 16-bit segments
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_32" title="Property:CONFIG X86 32">CONFIG_X86_32</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 32-bit support (<a href="../../wiki/amd.ko" class="mw-redirect" title="amd.ko">amd.ko</a>, <a href="../../wiki/bugs.ko" class="mw-redirect" title="bugs.ko">bugs.ko</a>, <a href="../../wiki/centaur.ko" class="mw-redirect" title="centaur.ko">centaur.ko</a>, <a href="../../wiki/cmpxchg.ko" class="mw-redirect" title="cmpxchg.ko">cmpxchg.ko</a>, <a href="../../wiki/cyrix.ko" class="mw-redirect" title="cyrix.ko">cyrix.ko</a>, <a href="../../wiki/doublefault_32.ko" class="mw-redirect" title="doublefault 32.ko">doublefault_32.ko</a>, <a href="../../wiki/i386_ksyms_32.ko" class="mw-redirect" title="i386 ksyms 32.ko">i386_ksyms_32.ko</a>, <a href="../../wiki/iomap_32.ko" class="mw-redirect" title="iomap 32.ko">iomap_32.ko</a>, <a href="../../wiki/k7.ko" class="mw-redirect" title="k7.ko">k7.ko</a>, <a href="../../wiki/p4.ko" class="mw-redirect" title="p4.ko">p4.ko</a>, <a href="../../wiki/p5.ko" class="mw-redirect" title="p5.ko">p5.ko</a>, <a href="../../wiki/p6.ko" class="mw-redirect" title="p6.ko">p6.ko</a>, <a href="../../wiki/pgtable_32.ko" class="mw-redirect" title="pgtable 32.ko">pgtable_32.ko</a>, <a href="../../wiki/probe_roms_32.ko" class="mw-redirect" title="probe roms 32.ko">probe_roms_32.ko</a>, <a href="../../wiki/reboot_32.ko" class="mw-redirect" title="reboot 32.ko">reboot_32.ko</a>, <a href="../../wiki/sys_i386_32.ko" class="mw-redirect" title="sys i386 32.ko">sys_i386_32.ko</a>, <a href="../../wiki/tls.ko" class="mw-redirect" title="tls.ko">tls.ko</a>, <a href="../../wiki/winchip.ko" class="mw-redirect" title="winchip.ko">winchip.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_32_LAZY_GS" title="Property:CONFIG X86 32 LAZY GS">CONFIG_X86_32_LAZY_GS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lazy X86 32-bit user gs save/restore
+</td>
+<td>2.6.39.4 - 4.9.250
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_32_SMP" title="Property:CONFIG X86 32 SMP">CONFIG_X86_32_SMP</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 32-bit SMP support (<a href="../../wiki/smpcommon.ko" class="mw-redirect" title="smpcommon.ko">smpcommon.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_ACPI_CPUFREQ" title="Property:CONFIG X86 ACPI CPUFREQ">CONFIG_X86_ACPI_CPUFREQ</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>ACPI Processor P-States driver (<a href="../../wiki/acpi-cpufreq.ko" class="mw-redirect" title="acpi-cpufreq.ko">acpi-cpufreq.ko</a>, <a href="../../wiki/mperf.ko" class="mw-redirect" title="mperf.ko">mperf.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_ACPI_CPUFREQ_CPB" title="Property:CONFIG X86 ACPI CPUFREQ CPB">CONFIG_X86_ACPI_CPUFREQ_CPB</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Legacy cpb sysfs knob support for AMD CPUs
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_AVALANCHE_SOC" title="Property:CONFIG X86 AVALANCHE SOC">CONFIG_X86_AVALANCHE_SOC</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Architecture is an ATOM enhanced Puma SoC (also set on ARM side)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_BOOTPARAM_MEMORY_CORRUPTION_CHECK" title="Property:CONFIG X86 BOOTPARAM MEMORY CORRUPTION CHECK">CONFIG_X86_BOOTPARAM_MEMORY_CORRUPTION_CHECK</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Set the default setting of memory_corruption_check
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_BSWAP" title="Property:CONFIG X86 BSWAP">CONFIG_X86_BSWAP</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU supports the BSWAP instruction (Byte Swap, reversing the bytes of a register)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_CHECK_BIOS_CORRUPTION" title="Property:CONFIG X86 CHECK BIOS CORRUPTION">CONFIG_X86_CHECK_BIOS_CORRUPTION</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Check for low memory corruption (<a href="../../wiki/check.ko" class="mw-redirect" title="check.ko">check.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_CMOV" title="Property:CONFIG X86 CMOV">CONFIG_X86_CMOV</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU supports BSWAP the CMOV instruction (Conditional Move)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_CMPXCHG" title="Property:CONFIG X86 CMPXCHG">CONFIG_X86_CMPXCHG</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU supports the CMPXCHG instruction (Compare and Exchange)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_CMPXCHG64" title="Property:CONFIG X86 CMPXCHG64">CONFIG_X86_CMPXCHG64</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU supports 64-bit CMPXCHG instruction (Compare and Exchange)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_CPUID" title="Property:CONFIG X86 CPUID">CONFIG_X86_CPUID</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>/dev/cpu/*/cpuid - CPU information support (<a href="../../wiki/cpuid.ko" class="mw-redirect" title="cpuid.ko">cpuid.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_DEBUGCTLMSR" title="Property:CONFIG X86 DEBUGCTLMSR">CONFIG_X86_DEBUGCTLMSR</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU supports the DEBUGCTLMSR register
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_DEBUG_FPU" title="Property:CONFIG X86 DEBUG FPU">CONFIG_X86_DEBUG_FPU</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Debug the x86 FPU code
+</td>
+<td>4.9.175 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_ESPFIX32" title="Property:CONFIG X86 ESPFIX32">CONFIG_X86_ESPFIX32</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Prevent IRET leaking upper 16 stack pointer bits on 32-bit kernels
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_EXTENDED_PLATFORM" title="Property:CONFIG X86 EXTENDED PLATFORM">CONFIG_X86_EXTENDED_PLATFORM</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for extended (non-PC) x86 platforms
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_FAST_FEATURE_TESTS" title="Property:CONFIG X86 FAST FEATURE TESTS">CONFIG_X86_FAST_FEATURE_TESTS</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.57</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Fast CPU feature tests
+</td>
+<td>4.9.175 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_FEATURE_NAMES" title="Property:CONFIG X86 FEATURE NAMES">CONFIG_X86_FEATURE_NAMES</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Processor feature human-readable names (<a href="../../wiki/capflags.ko" class="mw-redirect" title="capflags.ko">capflags.ko</a>, <a href="../../wiki/powerflags.ko" class="mw-redirect" title="powerflags.ko">powerflags.ko</a>)
+</td>
+<td>4.9.175 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_GENERIC" title="Property:CONFIG X86 GENERIC">CONFIG_X86_GENERIC</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Generic x86 support
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_HT" title="Property:CONFIG X86 HT">CONFIG_X86_HT</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.04 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU supports Hyperthreading
+</td>
+<td>2.6.39.4 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_INTEL_CE2700" title="Property:CONFIG X86 INTEL CE2700">CONFIG_X86_INTEL_CE2700</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Intel CE2700 Platform Support (<a href="../../wiki/intel-ce2700.ko" class="mw-redirect" title="intel-ce2700.ko">intel-ce2700.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_INTEL_LPSS" title="Property:CONFIG X86 INTEL LPSS">CONFIG_X86_INTEL_LPSS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Intel Low Power Subsystem Support (<a href="../../wiki/acpi.ko" class="mw-redirect" title="acpi.ko">acpi.ko</a>, <a href="../../wiki/clk-x86-lpss.ko" class="mw-redirect" title="clk-x86-lpss.ko">clk-x86-lpss.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_INTEL_PSTATE" title="Property:CONFIG X86 INTEL PSTATE">CONFIG_X86_INTEL_PSTATE</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Intel P state control (<a href="../../wiki/intel_pstate.ko" class="mw-redirect" title="intel pstate.ko">intel_pstate.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_INTEL_TSX_MODE_OFF" title="Property:CONFIG X86 INTEL TSX MODE OFF">CONFIG_X86_INTEL_TSX_MODE_OFF</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.24 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Disable Intel Transactional Synchronization Extensions (TSX) if possible
+</td>
+<td>4.9.240 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_INTEL_USERCOPY" title="Property:CONFIG X86 INTEL USERCOPY">CONFIG_X86_INTEL_USERCOPY</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Optimized assembler usercopy
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_INTERNODE_CACHE_SHIFT" title="Property:CONFIG X86 INTERNODE CACHE SHIFT">CONFIG_X86_INTERNODE_CACHE_SHIFT</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td>Bits to shift an 1 left to get the internode cache size in bytes
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_INVLPG" title="Property:CONFIG X86 INVLPG">CONFIG_X86_INVLPG</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU supports the INVLPG instruction (Invalidate TLB Entries)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_IO_APIC" title="Property:CONFIG X86 IO APIC">CONFIG_X86_IO_APIC</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Intel IO-APIC support for multi-Pentium hosts (<a href="../../wiki/earlyquirk.ko" class="mw-redirect" title="earlyquirk.ko">earlyquirk.ko</a>, <a href="../../wiki/io_apic.ko" class="mw-redirect" title="io apic.ko">io_apic.ko</a>, <a href="../../wiki/oprofile.ko" class="mw-redirect" title="oprofile.ko">oprofile.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_L1_CACHE_SHIFT" title="Property:CONFIG X86 L1 CACHE SHIFT">CONFIG_X86_L1_CACHE_SHIFT</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td>Bits to shift an 1 left to get the L1 cache size in bytes
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_LOCAL_APIC" title="Property:CONFIG X86 LOCAL APIC">CONFIG_X86_LOCAL_APIC</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Intel Local APIC support (<a href="../../wiki/apic.ko" class="mw-redirect" title="apic.ko">apic.ko</a>, <a href="../../wiki/apic_common.ko" class="mw-redirect" title="apic common.ko">apic_common.ko</a>, <a href="../../wiki/apic_noop.ko" class="mw-redirect" title="apic noop.ko">apic_noop.ko</a>, <a href="../../wiki/ibs.ko" class="mw-redirect" title="ibs.ko">ibs.ko</a>, <a href="../../wiki/ipi.ko" class="mw-redirect" title="ipi.ko">ipi.ko</a>, <a href="../../wiki/mpparse.ko" class="mw-redirect" title="mpparse.ko">mpparse.ko</a>, <a href="../../wiki/msr.ko" class="mw-redirect" title="msr.ko">msr.ko</a>, <a href="../../wiki/nmi.ko" class="mw-redirect" title="nmi.ko">nmi.ko</a>, <a href="../../wiki/oprofile.ko" class="mw-redirect" title="oprofile.ko">oprofile.ko</a>, <a href="../../wiki/perf_event_amd_ibs.ko" class="mw-redirect" title="perf event amd ibs.ko">perf_event_amd_ibs.ko</a>, <a href="../../wiki/perfctr-watchdog.ko" class="mw-redirect" title="perfctr-watchdog.ko">perfctr-watchdog.ko</a>, <a href="../../wiki/vector.ko" class="mw-redirect" title="vector.ko">vector.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_MCE" title="Property:CONFIG X86 MCE">CONFIG_X86_MCE</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Machine Check Exception / overheating reporting
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_MCE_INTEL" title="Property:CONFIG X86 MCE INTEL">CONFIG_X86_MCE_INTEL</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for intel specific MCE features such as the thermal monitor (<a href="../../wiki/intel.ko" class="mw-redirect" title="intel.ko">intel.ko</a>, <a href="../../wiki/mce_intel.ko" class="mw-redirect" title="mce intel.ko">mce_intel.ko</a>, <a href="../../wiki/mce_intel_64.ko" class="mw-redirect" title="mce intel 64.ko">mce_intel_64.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_MCE_THRESHOLD" title="Property:CONFIG X86 MCE THRESHOLD">CONFIG_X86_MCE_THRESHOLD</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Intel PUMA7 AVALANCHE support]
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_MINIMUM_CPU_FAMILY" title="Property:CONFIG X86 MINIMUM CPU FAMILY">CONFIG_X86_MINIMUM_CPU_FAMILY</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">5, 6
+</td>
+<td>Minimum X86 CPU family for cpucheck
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_MPPARSE" title="Property:CONFIG X86 MPPARSE">CONFIG_X86_MPPARSE</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable MPS table (<a href="../../wiki/mpparse.ko" class="mw-redirect" title="mpparse.ko">mpparse.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_MSR" title="Property:CONFIG X86 MSR">CONFIG_X86_MSR</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>/dev/cpu/*/msr - Model-specific register support (<a href="../../wiki/msr.ko" class="mw-redirect" title="msr.ko">msr.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_NEED_RELOCS" title="Property:CONFIG X86 NEED RELOCS">CONFIG_X86_NEED_RELOCS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 needs relocation info in vmlinux
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_PAE" title="Property:CONFIG X86 PAE">CONFIG_X86_PAE</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.04 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PAE (Physical Address Extension) Support
+</td>
+<td>2.6.39.4 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_PAT" title="Property:CONFIG X86 PAT">CONFIG_X86_PAT</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Handle caching attributes in page tables (PAT) (<a href="../../wiki/pat_rbtree.ko" class="mw-redirect" title="pat rbtree.ko">pat_rbtree.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_PCC_CPUFREQ" title="Property:CONFIG X86 PCC CPUFREQ">CONFIG_X86_PCC_CPUFREQ</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Processor Clocking Control interface driver (<a href="../../wiki/pcc-cpufreq.ko" class="mw-redirect" title="pcc-cpufreq.ko">pcc-cpufreq.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_PKG_TEMP_THERMAL" title="Property:CONFIG X86 PKG TEMP THERMAL">CONFIG_X86_PKG_TEMP_THERMAL</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 package temperature thermal driver (<a href="../../wiki/x86_pkg_temp_thermal.ko" class="mw-redirect" title="x86 pkg temp thermal.ko">x86_pkg_temp_thermal.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_PLATFORM_DEVICES" title="Property:CONFIG X86 PLATFORM DEVICES">CONFIG_X86_PLATFORM_DEVICES</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 Platform Specific Device Drivers
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_PM_TIMER" title="Property:CONFIG X86 PM TIMER">CONFIG_X86_PM_TIMER</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Power Management Timer Support (<a href="../../wiki/acpi_pm.ko" class="mw-redirect" title="acpi pm.ko">acpi_pm.ko</a>, <a href="../../wiki/pmtimer_64.ko" class="mw-redirect" title="pmtimer 64.ko">pmtimer_64.ko</a>, <a href="../../wiki/timer_pm.ko" class="mw-redirect" title="timer pm.ko">timer_pm.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_POPAD_OK" title="Property:CONFIG X86 POPAD OK">CONFIG_X86_POPAD_OK</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU does not suffer the popad bug
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_PUMA7" title="Property:CONFIG X86 PUMA7">CONFIG_X86_PUMA7</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Puma7 Architecture Support (<a href="../../wiki/puma7-stub.ko" class="mw-redirect" title="puma7-stub.ko">puma7-stub.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_REBOOTFIXUPS" title="Property:CONFIG X86 REBOOTFIXUPS">CONFIG_X86_REBOOTFIXUPS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable X86 board specific fixups for reboot (<a href="../../wiki/reboot_fixups.ko" class="mw-redirect" title="reboot fixups.ko">reboot_fixups.ko</a>, <a href="../../wiki/reboot_fixups_32.ko" class="mw-redirect" title="reboot fixups 32.ko">reboot_fixups_32.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_REROUTE_FOR_BROKEN_BOOT_IRQS" title="Property:CONFIG X86 REROUTE FOR BROKEN BOOT IRQS">CONFIG_X86_REROUTE_FOR_BROKEN_BOOT_IRQS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Reroute for broken boot IRQs
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_RESERVE_LOW" title="Property:CONFIG X86 RESERVE LOW">CONFIG_X86_RESERVE_LOW</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td style="text-align:center;">4, 64
+</td>
+<td>Amount of low memory, in kilobytes, to reserve for the BIOS
+</td>
+<td>2.6.39.4 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_SMAP" title="Property:CONFIG X86 SMAP">CONFIG_X86_SMAP</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable Supervisor Mode Access Prevention (SMAP)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_SUPPORTS_MEMORY_FAILURE" title="Property:CONFIG X86 SUPPORTS MEMORY FAILURE">CONFIG_X86_SUPPORTS_MEMORY_FAILURE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Intel Media SOC Gen3 support]
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_SYSFB" title="Property:CONFIG X86 SYSFB">CONFIG_X86_SYSFB</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Mark VGA/VBE/EFI FB as generic system framebuffer (<a href="../../wiki/sysfb_simplefb.ko" class="mw-redirect" title="sysfb simplefb.ko">sysfb_simplefb.ko</a>)
+</td>
+<td>3.12.59 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_THERMAL_VECTOR" title="Property:CONFIG X86 THERMAL VECTOR">CONFIG_X86_THERMAL_VECTOR</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Thermal throttle event support (<a href="../../wiki/therm_throt.ko" class="mw-redirect" title="therm throt.ko">therm_throt.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_TSC" title="Property:CONFIG X86 TSC">CONFIG_X86_TSC</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Tracing clocks support (<a href="../../wiki/trace_clock.ko" class="mw-redirect" title="trace clock.ko">trace_clock.ko</a>, <a href="../../wiki/tsc_sync.ko" class="mw-redirect" title="tsc sync.ko">tsc_sync.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_UMIP" title="Property:CONFIG X86 UMIP">CONFIG_X86_UMIP</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>User Mode Instruction Prevention (<a href="../../wiki/umip.ko" class="mw-redirect" title="umip.ko">umip.ko</a>)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_UP_APIC_MSI" title="Property:CONFIG X86 UP APIC MSI">CONFIG_X86_UP_APIC_MSI</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Intel PUMA7 AVALANCHE support]
+</td>
+<td>3.12.59 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_USE_PPRO_CHECKSUM" title="Property:CONFIG X86 USE PPRO CHECKSUM">CONFIG_X86_USE_PPRO_CHECKSUM</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Intel PUMA7 AVALANCHE support]
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_VERBOSE_BOOTUP" title="Property:CONFIG X86 VERBOSE BOOTUP">CONFIG_X86_VERBOSE_BOOTUP</a></b>
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable verbose x86 bootup info messages
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_VMX_FEATURE_NAMES" title="Property:CONFIG X86 VMX FEATURE NAMES">CONFIG_X86_VMX_FEATURE_NAMES</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_WP_WORKS_OK" title="Property:CONFIG X86 WP WORKS OK">CONFIG_X86_WP_WORKS_OK</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU handles writing to pages while in supervisor mode properly
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_X86_XADD" title="Property:CONFIG X86 XADD">CONFIG_X86_XADD</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>X86 CPU supports the XADD instruction (Exchange and Add)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XARRAY_MULTI" title="Property:CONFIG XARRAY MULTI">CONFIG_XARRAY_MULTI</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support entries which occupy multiple consecutive indices in the XArray
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XBAR_LE" title="Property:CONFIG XBAR LE">CONFIG_XBAR_LE</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.21 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Crossbar Word Level Little Endian Support in Big Endian CPU
+</td>
+<td>4.9.218 - 4.9.276
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM" title="Property:CONFIG XFRM">CONFIG_XFRM</a></b>
+</td>
+<td style="text-align:center;">41
+</td>
+<td style="text-align:center;">4.86 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Packet transformation framework core (<a href="../../wiki/flow.ko" class="mw-redirect" title="flow.ko">flow.ko</a>, <a href="../../wiki/ipv6.ko" class="mw-redirect" title="ipv6.ko">ipv6.ko</a>, <a href="../../wiki/xfrm4_input.ko" class="mw-redirect" title="xfrm4 input.ko">xfrm4_input.ko</a>, <a href="../../wiki/xfrm4_output.ko" class="mw-redirect" title="xfrm4 output.ko">xfrm4_output.ko</a>, <a href="../../wiki/xfrm4_policy.ko" class="mw-redirect" title="xfrm4 policy.ko">xfrm4_policy.ko</a>, <a href="../../wiki/xfrm4_protocol.ko" class="mw-redirect" title="xfrm4 protocol.ko">xfrm4_protocol.ko</a>, <a href="../../wiki/xfrm4_state.ko" class="mw-redirect" title="xfrm4 state.ko">xfrm4_state.ko</a>, <a href="../../wiki/xfrm_algo.ko" class="mw-redirect" title="xfrm algo.ko">xfrm_algo.ko</a>, <a href="../../wiki/xfrm_device.ko" class="mw-redirect" title="xfrm device.ko">xfrm_device.ko</a>, <a href="../../wiki/xfrm_hash.ko" class="mw-redirect" title="xfrm hash.ko">xfrm_hash.ko</a>, <a href="../../wiki/xfrm_input.ko" class="mw-redirect" title="xfrm input.ko">xfrm_input.ko</a>, <a href="../../wiki/xfrm_output.ko" class="mw-redirect" title="xfrm output.ko">xfrm_output.ko</a>, <a href="../../wiki/xfrm_policy.ko" class="mw-redirect" title="xfrm policy.ko">xfrm_policy.ko</a>, <a href="../../wiki/xfrm_replay.ko" class="mw-redirect" title="xfrm replay.ko">xfrm_replay.ko</a>, <a href="../../wiki/xfrm_state.ko" class="mw-redirect" title="xfrm state.ko">xfrm_state.ko</a>, <a href="../../wiki/xfrm_sysctl.ko" class="mw-redirect" title="xfrm sysctl.ko">xfrm_sysctl.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_AH" title="Property:CONFIG XFRM AH">CONFIG_XFRM_AH</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td><a href="../../w/index.php?title=XFRM_ALGO&amp;action=edit&amp;redlink=1" class="new" title="XFRM ALGO (page does not exist)">XFRM_ALGO</a> with AH encryption and authentication algorithms
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_ALGO" title="Property:CONFIG XFRM ALGO">CONFIG_XFRM_ALGO</a></b>
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Transformation algorithm interface (<a href="../../wiki/xfrm_algo.ko" class="mw-redirect" title="xfrm algo.ko">xfrm_algo.ko</a>)
+</td>
+<td>3.10.12 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_ESP" title="Property:CONFIG XFRM ESP">CONFIG_XFRM_ESP</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td><a href="../../w/index.php?title=XFRM_ALGO&amp;action=edit&amp;redlink=1" class="new" title="XFRM ALGO (page does not exist)">XFRM_ALGO</a> with ESP encryption and authentication algorithms
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_INTERFACE" title="Property:CONFIG XFRM INTERFACE">CONFIG_XFRM_INTERFACE</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Transformation virtual interface (<a href="../../wiki/xfrm_interface.ko" class="mw-redirect" title="xfrm interface.ko">xfrm_interface.ko</a>)
+</td>
+<td>4.4.60 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_IPCOMP" title="Property:CONFIG XFRM IPCOMP">CONFIG_XFRM_IPCOMP</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>IP Payload Compression Protocol (IPComp) - RFC3173 (<a href="../../wiki/xfrm_ipcomp.ko" class="mw-redirect" title="xfrm ipcomp.ko">xfrm_ipcomp.ko</a>)
+</td>
+<td>3.10.12 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_MIGRATE" title="Property:CONFIG XFRM MIGRATE">CONFIG_XFRM_MIGRATE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Transformation migrate database
+</td>
+<td>4.19.183
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_STATISTICS" title="Property:CONFIG XFRM STATISTICS">CONFIG_XFRM_STATISTICS</a></b>
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Transformation statistics (<a href="../../wiki/xfrm_proc.ko" class="mw-redirect" title="xfrm proc.ko">xfrm_proc.ko</a>)
+</td>
+<td>4.4.60 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_SUB_POLICY" title="Property:CONFIG XFRM SUB POLICY">CONFIG_XFRM_SUB_POLICY</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Transformation sub policy support
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFRM_USER" title="Property:CONFIG XFRM USER">CONFIG_XFRM_USER</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Transformation user configuration interface (<a href="../../wiki/xfrm_user.ko" class="mw-redirect" title="xfrm user.ko">xfrm_user.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFS_FS" title="Property:CONFIG XFS FS">CONFIG_XFS_FS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>XFS filesystem support (<a href="../../wiki/xfs.ko" class="mw-redirect" title="xfs.ko">xfs.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFS_POSIX_ACL" title="Property:CONFIG XFS POSIX ACL">CONFIG_XFS_POSIX_ACL</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>XFS POSIX ACL support (<a href="../../wiki/xfs.ko" class="mw-redirect" title="xfs.ko">xfs.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XFS_QUOTA" title="Property:CONFIG XFS QUOTA">CONFIG_XFS_QUOTA</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>XFS Quota support (<a href="../../wiki/xfs.ko" class="mw-redirect" title="xfs.ko">xfs.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XGMII_PWR_CTRL" title="Property:CONFIG XGMII PWR CTRL">CONFIG_XGMII_PWR_CTRL</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>R/SGMII interface power control driver (<a href="../../wiki/xgmii-power-control.ko" class="mw-redirect" title="xgmii-power-control.ko">xgmii-power-control.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XOR_BLOCKS" title="Property:CONFIG XOR BLOCKS">CONFIG_XOR_BLOCKS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>XOR Multiple Devices support (<a href="../../wiki/xor-neon.ko" class="mw-redirect" title="xor-neon.ko">xor-neon.ko</a>, <a href="../../wiki/xor.ko" class="mw-redirect" title="xor.ko">xor.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XPS" title="Property:CONFIG XPS">CONFIG_XPS</a></b>
+</td>
+<td style="text-align:center;">35
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Transmit Packet Steering support
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XRX500_CPUFREQ" title="Property:CONFIG XRX500 CPUFREQ">CONFIG_XRX500_CPUFREQ</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>XRX500 CPUFreq Driver (<a href="../../wiki/xrx500-cpufreq.ko" class="mw-redirect" title="xrx500-cpufreq.ko">xrx500-cpufreq.ko</a>)
+</td>
+<td>4.9.161 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XRX500_ETH_DRV_COC_SUPPORT" title="Property:CONFIG XRX500 ETH DRV COC SUPPORT">CONFIG_XRX500_ETH_DRV_COC_SUPPORT</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>CoC support in XRX500 ethernet driver
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XRX500_PHY_FW" title="Property:CONFIG XRX500 PHY FW">CONFIG_XRX500_PHY_FW</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>XRX500/PRX300 PHY firmware loader (<a href="../../wiki/xrx500_phy_fw.ko" class="mw-redirect" title="xrx500 phy fw.ko">xrx500_phy_fw.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XTFPGA_LCD" title="Property:CONFIG XTFPGA LCD">CONFIG_XTFPGA_LCD</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>Enable XTFPGA LCD driver
+</td>
+<td>
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XVMALLOC" title="Property:CONFIG XVMALLOC">CONFIG_XVMALLOC</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>xvmalloc memory allocator (<a href="../../wiki/xvmalloc.ko" class="mw-redirect" title="xvmalloc.ko">xvmalloc.ko</a>)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XXHASH" title="Property:CONFIG XXHASH">CONFIG_XXHASH</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Extremely Fast Hash algorithm (<a href="../../wiki/xxhash.ko" class="mw-redirect" title="xxhash.ko">xxhash.ko</a>)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XZ_DEC" title="Property:CONFIG XZ DEC">CONFIG_XZ_DEC</a></b>
+</td>
+<td style="text-align:center;">47
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>XZ decompression support (<a href="../../wiki/xz_dec.ko" class="mw-redirect" title="xz dec.ko">xz_dec.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XZ_DEC_ARM" title="Property:CONFIG XZ DEC ARM">CONFIG_XZ_DEC_ARM</a></b>
+</td>
+<td style="text-align:center;">16
+</td>
+<td style="text-align:center;">6.52 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>ARM BCJ filter decoder
+</td>
+<td>2.6.39.4 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XZ_DEC_ARMTHUMB" title="Property:CONFIG XZ DEC ARMTHUMB">CONFIG_XZ_DEC_ARMTHUMB</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">6.52 - <b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>ARM-Thumb BCJ filter decoder
+</td>
+<td>2.6.39.4 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XZ_DEC_BCJ" title="Property:CONFIG XZ DEC BCJ">CONFIG_XZ_DEC_BCJ</a></b>
+</td>
+<td style="text-align:center;">21
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>BCJ filters core support (<a href="../../wiki/xz_dec.ko" class="mw-redirect" title="xz dec.ko">xz_dec.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XZ_DEC_IA64" title="Property:CONFIG XZ DEC IA64">CONFIG_XZ_DEC_IA64</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.29 - <b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>IA-64 BCJ filter decoder
+</td>
+<td>2.6.39.4 - 4.9.218
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XZ_DEC_POWERPC" title="Property:CONFIG XZ DEC POWERPC">CONFIG_XZ_DEC_POWERPC</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.29 - <b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PowerPC BCJ filter decoder
+</td>
+<td>2.6.39.4 - 4.9.218
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XZ_DEC_SPARC" title="Property:CONFIG XZ DEC SPARC">CONFIG_XZ_DEC_SPARC</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.29 - <b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>SPARC BCJ filter decoder
+</td>
+<td>2.6.39.4 - 4.9.218
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_XZ_DEC_X86" title="Property:CONFIG XZ DEC X86">CONFIG_XZ_DEC_X86</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>x86 BCJ filter decoder
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><th scope="row" colspan="7">96 config variables
+</th></tr></tbody></table><p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a href="../../wiki/Kernel-Config-F" title="Kernel-Config-F">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a href="../../wiki/Kernel-Config-L" title="Kernel-Config-L">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a href="../../wiki/Kernel-Config-Q" title="Kernel-Config-Q">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a href="../../wiki/Kernel-Config-V" title="Kernel-Config-V">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a class="mw-selflink selflink">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p><span class="mw-headline"> <h2><span class="mw-headline" id="References">References</span></h2> </span> <span class="pops"><div class="mw-references-wrap"><ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1" target="_blank">↑</a></span> <span class="reference-text"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html" target="_blank">Linux Kernel: IKCONFIG</a></span>
+</li>
+</ol></div></span>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q83f116a1f421.php">https://boxmatrix.info/w/index.php?title=Kernel-Config-X&amp;oldid=159169</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DX" title="Special:Browse/:Kernel-2DConfig-2DX">Kernel-Config-X</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Kernel-Config-X" title="Special:ExportRDF/Kernel-Config-X">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:KConfig-Variables" title="Property:KConfig-Variables">KConfig-Variables</a></td><td class="smwprops">96  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:KConfig-2DVariables/96" title="Special:SearchByProperty/:KConfig-2DVariables/96">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:Ref-Links" title="Property:Ref-Links">Ref-Links</a></td><td class="smwprops"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html">https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658</a>  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658" title="Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:References" title="Property:References">References</a></td><td class="smwprops">1  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:References/1" title="Special:SearchByProperty/:References/1">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Kernel-Config-X" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Kernel-Config-X&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Kernel-Config-X&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Kernel-Config-X&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Kernel-Config-X" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Kernel-Config-X" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Kernel-Config-X" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Kernel-Config-X&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Kernel-Config-X&amp;oldid=159169" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Kernel-Config-X&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DX" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 7 April 2023, at 11:31.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.005},"limitreport":{"cputime":"0.577","walltime":"0.627","ppvisitednodes":{"value":14640,"limit":1000000},"ppgeneratednodes":{"value":17478,"limit":1000000},"postexpandincludesize":{"value":237455,"limit":4194304},"templateargumentsize":{"value":28684,"limit":4194304},"expansiondepth":{"value":8,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":445,"limit":5000000},"timingprofile":["100.00%  494.352      1 -total","100.00%  494.352      1 Template:Kernel-Config-Char"," 60.92%  301.177      1 Template:get_collisions"," 30.12%  148.887    918 Template:collision"," 25.35%  125.306     96 Template:kernel_var","  2.29%   11.311      1 Template:Navi-Environment-Section","  2.11%   10.446      1 Template:Info","  1.82%    8.992      1 Template:smw","  1.48%    7.298      1 Template:ref","  1.44%    7.119      1 Template:Navi"]},"cachereport":{"timestamp":"20250126093907","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1053});});</script></body></html>

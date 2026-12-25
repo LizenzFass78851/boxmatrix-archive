@@ -1,0 +1,2041 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Kernel-Config-V - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Kernel-Config-V","wgTitle":"Kernel-Config-V","wgCurRevisionId":159167,"wgRevisionId":159167,"wgArticleId":81790,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Kernel-Config-V","wgRelevantArticleId":81790,"wgRequestId":"aFAWuq2AOYzyVUlxyS-5MwAAAAw","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.cite.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@05mub9y",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.cite.a11y","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.cite.styles%7Cmediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Kernel-Config-V" href="../../w/index.php?title=Special:ExportRDF/Kernel-Config-V&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Kernel-Config-V rootpage-Kernel-Config-V skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Kernel-Config-V</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Environment" title="Environment">Environment</a> &gt;&gt; Kernel-Config-V</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q7982fa58c236/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q2a9748b279c0/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q762e00a90256/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q92c8c4bab728/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qf46a9910f1ca/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q0ed64e87738e/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><b><a href="../../wiki/Environment" title="Environment">Environment</a></b>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Bootloader-Environment" title="Bootloader-Environment">Bootloader-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Bootloader-Brandings" title="Bootloader-Brandings">Brandings</a>
+</td>
+<td align="left"><a href="../../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Environment" title="Linux-Environment">Linux-Env</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Environment" title="AVM-Environment">AVM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Config-Environment" title="Config-Environment">Config-Env</a>
+</td>
+<td align="left"><a href="../../wiki/CGI-Environment" title="CGI-Environment">CGI-Env</a>
+</td>
+<td align="left"><a href="../../wiki/WebCM-Environment" title="WebCM-Environment">WebCM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Cfg</a>
+</td>
+<td align="right"><a href="../../wiki/Environment-Research" title="Environment-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Similar to the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which stores compile options to build <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> the Kernel-Config stores compile options to build the respective Kernel. Unlike the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which is accessible as shell variables there is no direct way to access the Kernel-Config. However, there's a nice mechanism called <code>IKCONFIG</code> (Included Kernel-Config, <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a>)<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> which permits to embed the compressed Kernel-Config in the kernel binary. <code>IKCONFIG</code> can be located in the decompressed kernel binary by its signatures and can be accessed from the running kernel at <code>/proc/<a href="../../wiki/config.gz" class="mw-redirect" title="config.gz">config.gz</a></code>, if <a href="../../wiki/CONFIG_IKCONFIG_PROC" class="mw-redirect" title="CONFIG IKCONFIG PROC">CONFIG_IKCONFIG_PROC</a> is enabled. Unfortunately AVM only uses this feature for nearly 40 models. Thanks! Enough to create this section, but not representing all current <a href="../../wiki/Box-Models" title="Box-Models">Box-Models</a>.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Config">Kernel-Config</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:Kernel-Config-Char&amp;action=edit&amp;section=T-1" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><b><big><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Config</a> variables starting with 'CONFIG_V'</big></b>
+</p>
+<p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a href="../../wiki/Kernel-Config-F" title="Kernel-Config-F">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a href="../../wiki/Kernel-Config-L" title="Kernel-Config-L">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a href="../../wiki/Kernel-Config-Q" title="Kernel-Config-Q">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a class="mw-selflink selflink">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a href="../../wiki/Kernel-Config-X" title="Kernel-Config-X">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p>
+<p><b>Dear AVM:</b> Please activate <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a> for all kernels and <a href="../../wiki/modules.builtin" class="mw-redirect" title="modules.builtin">modules.builtin</a> (ascii) in rootfs to help developers. Thanks!</p>
+<p>Daily updated index of all kernel config variables found scanning <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> . Last update: 2025-05-26 04:04 GMT.<br>
+The label <code>(kerncfg)</code> in the <code>Variable</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective variable. Click the column header to sort by this number.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Variable
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Value
+</th>
+<th>Description
+</th>
+<th>Kernel
+</th>
+<th>Origin
+</th></tr><tr><td><span id="V"></span><b><a href="../../wiki/Property:CONFIG_V4L_PLATFORM_DRIVERS" title="Property:CONFIG V4L PLATFORM DRIVERS">CONFIG_V4L_PLATFORM_DRIVERS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>V4L platform devices
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_V4L_USB_DRIVERS" title="Property:CONFIG V4L USB DRIVERS">CONFIG_V4L_USB_DRIVERS</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.54 - 6.85
+</td>
+<td style="text-align:center;">y
+</td>
+<td>V4L USB devices
+</td>
+<td>3.4.11
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VDSO" title="Property:CONFIG VDSO">CONFIG_VDSO</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable VDSO for acceleration of some system calls (<a href="../../wiki/core.ko" title="core.ko">core.ko</a>, <a href="../../wiki/vdso.ko" class="mw-redirect" title="vdso.ko">vdso.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VECTORS_BASE" title="Property:CONFIG VECTORS BASE">CONFIG_VECTORS_BASE</a></b>
+</td>
+<td style="text-align:center;">16
+</td>
+<td style="text-align:center;">4.99 - <b>7.81</b>
+</td>
+<td style="text-align:center;">0xffff0000
+</td>
+<td>The base address of exception vectors, must be two pages in size
+</td>
+<td>2.6.19.2 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VETH" title="Property:CONFIG VETH">CONFIG_VETH</a></b>
+</td>
+<td style="text-align:center;">19
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Virtual ethernet pair device (<a href="../../wiki/veth.ko" class="mw-redirect" title="veth.ko">veth.ko</a>)
+</td>
+<td>3.12.14 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VFAT_FS" title="Property:CONFIG VFAT FS">CONFIG_VFAT_FS</a></b>
+</td>
+<td style="text-align:center;">65
+</td>
+<td style="text-align:center;">3.65 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, n, y
+</td>
+<td>VFAT (Windows-95) fs support (<a href="../../wiki/vfat.ko" class="mw-redirect" title="vfat.ko">vfat.ko</a>)
+</td>
+<td>2.6.13.1 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VFP" title="Property:CONFIG VFP">CONFIG_VFP</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">5.25 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>VFP-format floating point maths (<a href="../../wiki/core.ko" title="core.ko">core.ko</a>, <a href="../../wiki/vfp.ko" class="mw-redirect" title="vfp.ko">vfp.ko</a>)
+</td>
+<td>2.6.28.8 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VFPv3" title="Property:CONFIG VFPv3">CONFIG_VFPv3</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>VFPv3-format floating point maths
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VGA_ARB" title="Property:CONFIG VGA ARB">CONFIG_VGA_ARB</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.30 - <b>7.13</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>VGA Arbitration (<a href="../../wiki/vgaarb.ko" class="mw-redirect" title="vgaarb.ko">vgaarb.ko</a>)
+</td>
+<td>2.6.32.61 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VGA_ARB_MAX_GPUS" title="Property:CONFIG VGA ARB MAX GPUS">CONFIG_VGA_ARB_MAX_GPUS</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td style="text-align:center;">16
+</td>
+<td>Maximum number of GPUs
+</td>
+<td>3.12.59 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VGA_CONSOLE" title="Property:CONFIG VGA CONSOLE">CONFIG_VGA_CONSOLE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>VGA text console (<a href="../../wiki/vgacon.ko" class="mw-redirect" title="vgacon.ko">vgacon.ko</a>)
+</td>
+<td>3.12.59 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VHOST_NET" title="Property:CONFIG VHOST NET">CONFIG_VHOST_NET</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Host kernel accelerator for virtio net (<a href="../../wiki/vhost_net.ko" class="mw-redirect" title="vhost net.ko">vhost_net.ko</a>)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF2_CORE" title="Property:CONFIG VIDEOBUF2 CORE">CONFIG_VIDEOBUF2_CORE</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Driver helper framework for Video for Linux 2 (<a href="../../wiki/videobuf2-common.ko" class="mw-redirect" title="videobuf2-common.ko">videobuf2-common.ko</a>, <a href="../../wiki/videobuf2-core.ko" class="mw-redirect" title="videobuf2-core.ko">videobuf2-core.ko</a>, <a href="../../wiki/videobuf2-v4l2.ko" class="mw-redirect" title="videobuf2-v4l2.ko">videobuf2-v4l2.ko</a>)
+</td>
+<td>3.4.11 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF2_DMA_CONTIG" title="Property:CONFIG VIDEOBUF2 DMA CONTIG">CONFIG_VIDEOBUF2_DMA_CONTIG</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>DMA-contig memory handling routines for videobuf2 (<a href="../../wiki/videobuf2-dma-contig.ko" class="mw-redirect" title="videobuf2-dma-contig.ko">videobuf2-dma-contig.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF2_DMA_SG" title="Property:CONFIG VIDEOBUF2 DMA SG">CONFIG_VIDEOBUF2_DMA_SG</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.19 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Helper module to manage video4linux dma sg buffer (<a href="../../wiki/videobuf2-dma-sg.ko" class="mw-redirect" title="videobuf2-dma-sg.ko">videobuf2-dma-sg.ko</a>)
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF2_MEMOPS" title="Property:CONFIG VIDEOBUF2 MEMOPS">CONFIG_VIDEOBUF2_MEMOPS</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Common memory handling routines for videobuf2 (<a href="../../wiki/videobuf2-memops.ko" class="mw-redirect" title="videobuf2-memops.ko">videobuf2-memops.ko</a>)
+</td>
+<td>3.4.11 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF2_VMALLOC" title="Property:CONFIG VIDEOBUF2 VMALLOC">CONFIG_VIDEOBUF2_VMALLOC</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Vmalloc memory handling routines for videobuf2 (<a href="../../wiki/videobuf2-vmalloc.ko" class="mw-redirect" title="videobuf2-vmalloc.ko">videobuf2-vmalloc.ko</a>)
+</td>
+<td>3.4.11 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF_DMA_CONTIG" title="Property:CONFIG VIDEOBUF DMA CONTIG">CONFIG_VIDEOBUF_DMA_CONTIG</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Helper module to manage video4linux dma contig buffers (<a href="../../wiki/videobuf-dma-contig.ko" class="mw-redirect" title="videobuf-dma-contig.ko">videobuf-dma-contig.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF_DVB" title="Property:CONFIG VIDEOBUF DVB">CONFIG_VIDEOBUF_DVB</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>Helper function for simple DVB cards (<a href="../../wiki/videobuf-dvb.ko" class="mw-redirect" title="videobuf-dvb.ko">videobuf-dvb.ko</a>)
+</td>
+<td>
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF_GEN" title="Property:CONFIG VIDEOBUF GEN">CONFIG_VIDEOBUF_GEN</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Helper module to manage video4linux buffers (<a href="../../wiki/videobuf-core.ko" class="mw-redirect" title="videobuf-core.ko">videobuf-core.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEOBUF_VMALLOC" title="Property:CONFIG VIDEOBUF VMALLOC">CONFIG_VIDEOBUF_VMALLOC</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Helper functions for vmalloc video4linux capture buffers (<a href="../../wiki/videobuf-vmalloc.ko" class="mw-redirect" title="videobuf-vmalloc.ko">videobuf-vmalloc.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_ADV7180" title="Property:CONFIG VIDEO ADV7180">CONFIG_VIDEO_ADV7180</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Analog Devices ADV7180 decoder (<a href="../../wiki/adv7180.ko" class="mw-redirect" title="adv7180.ko">adv7180.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_CAFE_CCIC" title="Property:CONFIG VIDEO CAFE CCIC">CONFIG_VIDEO_CAFE_CCIC</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Marvell 88ALP01 (Cafe) CMOS Camera Controller support (<a href="../../wiki/cafe_ccic.ko" class="mw-redirect" title="cafe ccic.ko">cafe_ccic.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_CAPTURE_DRIVERS" title="Property:CONFIG VIDEO CAPTURE DRIVERS">CONFIG_VIDEO_CAPTURE_DRIVERS</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.54 - 6.85
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Video capture adapters
+</td>
+<td>3.4.11
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_CPIA2" title="Property:CONFIG VIDEO CPIA2">CONFIG_VIDEO_CPIA2</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.19 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>CPiA2 Video For Linux (<a href="../../wiki/cpia2.ko" class="mw-redirect" title="cpia2.ko">cpia2.ko</a>)
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_DEV" title="Property:CONFIG VIDEO DEV">CONFIG_VIDEO_DEV</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Video For Linux (<a href="../../wiki/compat_ioctl32.ko" class="mw-redirect" title="compat ioctl32.ko">compat_ioctl32.ko</a>, <a href="../../wiki/v4l1-compat.ko" class="mw-redirect" title="v4l1-compat.ko">v4l1-compat.ko</a>, <a href="../../wiki/v4l2-common.ko" class="mw-redirect" title="v4l2-common.ko">v4l2-common.ko</a>, <a href="../../wiki/v4l2-compat-ioctl32.ko" class="mw-redirect" title="v4l2-compat-ioctl32.ko">v4l2-compat-ioctl32.ko</a>, <a href="../../wiki/v4l2-int-device.ko" class="mw-redirect" title="v4l2-int-device.ko">v4l2-int-device.ko</a>, <a href="../../wiki/videodev.ko" class="mw-redirect" title="videodev.ko">videodev.ko</a>)
+</td>
+<td>3.4.11 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_EM28XX" title="Property:CONFIG VIDEO EM28XX">CONFIG_VIDEO_EM28XX</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Empia EM28xx USB devices support (<a href="../../wiki/em28xx.ko" class="mw-redirect" title="em28xx.ko">em28xx.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_EM28XX_2TS" title="Property:CONFIG VIDEO EM28XX 2TS">CONFIG_VIDEO_EM28XX_2TS</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.27</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Empia EM28xx USB video capture 2 TS Support (<a href="../../wiki/em28xx-2ts.ko" class="mw-redirect" title="em28xx-2ts.ko">em28xx-2ts.ko</a>, <a href="../../wiki/em28xx_2ts.ko" class="mw-redirect" title="em28xx 2ts.ko">em28xx_2ts.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_EM28XX_2TS_DVB" title="Property:CONFIG VIDEO EM28XX 2TS DVB">CONFIG_VIDEO_EM28XX_2TS_DVB</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.27</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>DVB/ATSC Support for em28xx based TV cards: 2 TS (<a href="../../wiki/em28xx-2ts-dvb.ko" class="mw-redirect" title="em28xx-2ts-dvb.ko">em28xx-2ts-dvb.ko</a>)
+</td>
+<td>4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_EM28XX_ALSA" title="Property:CONFIG VIDEO EM28XX ALSA">CONFIG_VIDEO_EM28XX_ALSA</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Empia EM28xx ALSA audio module (<a href="../../wiki/em28xx-alsa.ko" class="mw-redirect" title="em28xx-alsa.ko">em28xx-alsa.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_EM28XX_V4L2" title="Property:CONFIG VIDEO EM28XX V4L2">CONFIG_VIDEO_EM28XX_V4L2</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Empia EM28xx analog TV, video capture and/or webcam support (<a href="../../wiki/em28xx-v4l.ko" class="mw-redirect" title="em28xx-v4l.ko">em28xx-v4l.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_MEDIA" title="Property:CONFIG VIDEO MEDIA">CONFIG_VIDEO_MEDIA</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.54 - 6.85
+</td>
+<td style="text-align:center;">m
+</td>
+<td>TODO [Multimedia drivers]
+</td>
+<td>3.4.11
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_MSP3400" title="Property:CONFIG VIDEO MSP3400">CONFIG_VIDEO_MSP3400</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Micronas MSP34xx audio decoders (<a href="../../wiki/msp3400.ko" class="mw-redirect" title="msp3400.ko">msp3400.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_MT9V011" title="Property:CONFIG VIDEO MT9V011">CONFIG_VIDEO_MT9V011</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Micron mt9v011 sensor support (<a href="../../wiki/mt9v011.ko" class="mw-redirect" title="mt9v011.ko">mt9v011.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_OUTPUT_CONTROL" title="Property:CONFIG VIDEO OUTPUT CONTROL">CONFIG_VIDEO_OUTPUT_CONTROL</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>Lowlevel video output switch controls (<a href="../../wiki/output.ko" class="mw-redirect" title="output.ko">output.ko</a>)
+</td>
+<td>
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_OV7670" title="Property:CONFIG VIDEO OV7670">CONFIG_VIDEO_OV7670</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>OmniVision OV7670 sensor support (<a href="../../wiki/ov7670.ko" class="mw-redirect" title="ov7670.ko">ov7670.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_SAA711X" title="Property:CONFIG VIDEO SAA711X">CONFIG_VIDEO_SAA711X</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Philips SAA7111/3/4/5 video decoders (<a href="../../wiki/saa7115.ko" class="mw-redirect" title="saa7115.ko">saa7115.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_TIMBERDALE" title="Property:CONFIG VIDEO TIMBERDALE">CONFIG_VIDEO_TIMBERDALE</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Support for timberdale Video In/LogiWIN (<a href="../../wiki/timblogiw.ko" class="mw-redirect" title="timblogiw.ko">timblogiw.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_TUNER" title="Property:CONFIG VIDEO TUNER">CONFIG_VIDEO_TUNER</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>i2c tv tuner chip device + TDA9887 IF-PLL demodulator with FM radio support (<a href="../../wiki/tda9887.ko" class="mw-redirect" title="tda9887.ko">tda9887.ko</a>, <a href="../../wiki/tuner.ko" class="mw-redirect" title="tuner.ko">tuner.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_TVEEPROM" title="Property:CONFIG VIDEO TVEEPROM">CONFIG_VIDEO_TVEEPROM</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>eeprom decoder for tvcard configuration eeproms (<a href="../../wiki/tveeprom.ko" class="mw-redirect" title="tveeprom.ko">tveeprom.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_TVP5150" title="Property:CONFIG VIDEO TVP5150">CONFIG_VIDEO_TVP5150</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Texas Instruments TVP5150 video decoder (<a href="../../wiki/tvp5150.ko" class="mw-redirect" title="tvp5150.ko">tvp5150.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_USBTV" title="Property:CONFIG VIDEO USBTV">CONFIG_VIDEO_USBTV</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>USBTV007 video capture support (<a href="../../wiki/usbtv.ko" class="mw-redirect" title="usbtv.ko">usbtv.ko</a>)
+</td>
+<td>3.14.43 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_V4L2" title="Property:CONFIG VIDEO V4L2">CONFIG_VIDEO_V4L2</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">6.52 - <b>7.81</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Video V4L2 needed ? (<a href="../../wiki/v4l2-common.ko" class="mw-redirect" title="v4l2-common.ko">v4l2-common.ko</a>, <a href="../../wiki/v4l2-dv-timings.ko" class="mw-redirect" title="v4l2-dv-timings.ko">v4l2-dv-timings.ko</a>, <a href="../../wiki/videodev.ko" class="mw-redirect" title="videodev.ko">videodev.ko</a>)
+</td>
+<td>3.4.11 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_V4L2_COMMON" title="Property:CONFIG VIDEO V4L2 COMMON">CONFIG_VIDEO_V4L2_COMMON</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.54 - 6.85
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Video for Linux Two driver helpers (<a href="../../wiki/v4l2-common.ko" class="mw-redirect" title="v4l2-common.ko">v4l2-common.ko</a>)
+</td>
+<td>3.4.11
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIDEO_V4L2_INT_DEVICE" title="Property:CONFIG VIDEO V4L2 INT DEVICE">CONFIG_VIDEO_V4L2_INT_DEVICE</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>V4L2 int device (DEPRECATED) (<a href="../../wiki/v4l2-int-device.ko" class="mw-redirect" title="v4l2-int-device.ko">v4l2-int-device.ko</a>)
+</td>
+<td>
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VINAX_(kerncfg)" title="Property:CONFIG VINAX (kerncfg)">CONFIG_VINAX</a></b> (kerncfg)
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">4.74 - 4.87
+</td>
+<td style="text-align:center;">m
+</td>
+<td><a href="../../wiki/Vinax" class="mw-redirect" title="Vinax">Vinax</a> DSL Driver (<a href="../../wiki/drv_vinax.ko" class="mw-redirect" title="drv vinax.ko">drv_vinax.ko</a>)
+</td>
+<td>2.6.13.1 - 2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIRTIO" title="Property:CONFIG VIRTIO">CONFIG_VIRTIO</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Support for  virtio devices (<a href="../../wiki/virtio.ko" class="mw-redirect" title="virtio.ko">virtio.ko</a>, <a href="../../wiki/virtio_ring.ko" class="mw-redirect" title="virtio ring.ko">virtio_ring.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIRTIO_BALLOON" title="Property:CONFIG VIRTIO BALLOON">CONFIG_VIRTIO_BALLOON</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Virtio balloon driver (<a href="../../wiki/virtio_balloon.ko" class="mw-redirect" title="virtio balloon.ko">virtio_balloon.ko</a>)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIRTIO_MENU" title="Property:CONFIG VIRTIO MENU">CONFIG_VIRTIO_MENU</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO
+</td>
+<td>4.19.183 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIRTIO_PCI" title="Property:CONFIG VIRTIO PCI">CONFIG_VIRTIO_PCI</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>PCI driver for virtio devices (<a href="../../wiki/virtio_pci.ko" class="mw-redirect" title="virtio pci.ko">virtio_pci.ko</a>)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIRTIO_RING" title="Property:CONFIG VIRTIO RING">CONFIG_VIRTIO_RING</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Virtio ring support (<a href="../../wiki/virtio_ring.ko" class="mw-redirect" title="virtio ring.ko">virtio_ring.ko</a>)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIRTUALIZATION" title="Property:CONFIG VIRTUALIZATION">CONFIG_VIRTUALIZATION</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Virtualization
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VIRT_TO_BUS" title="Property:CONFIG VIRT TO BUS">CONFIG_VIRT_TO_BUS</a></b>
+</td>
+<td style="text-align:center;">45
+</td>
+<td style="text-align:center;">5.05 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Fallback virt_to_bus() for drivers which do not use dma-mapping
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VLAN_8021Q" title="Property:CONFIG VLAN 8021Q">CONFIG_VLAN_8021Q</a></b>
+</td>
+<td style="text-align:center;">58
+</td>
+<td style="text-align:center;">3.87 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>802.1Q/802.1ad VLAN Support (<a href="../../wiki/vlan_core.ko" class="mw-redirect" title="vlan core.ko">vlan_core.ko</a>) (<a href="../../wiki/8021q.ko" class="mw-redirect" title="8021q.ko">8021q.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VLAN_8021Q_COPY_TO_EXTMARK" title="Property:CONFIG VLAN 8021Q COPY TO EXTMARK">CONFIG_VLAN_8021Q_COPY_TO_EXTMARK</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.21 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Will copy 8021Q vlan-id and vlan-prio into extmark
+</td>
+<td>4.9.218 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VLAN_8021Q_UNTAG" title="Property:CONFIG VLAN 8021Q UNTAG">CONFIG_VLAN_8021Q_UNTAG</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq support for QoS based on LAN VLANs
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VLYNQ_(kerncfg)" title="Property:CONFIG VLYNQ (kerncfg)">CONFIG_VLYNQ</a></b> (kerncfg)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">5.05 - 6.06
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TI VLYNQ bus support (<a href="../../wiki/vlynq.ko" class="mw-redirect" title="vlynq.ko">vlynq.ko</a>)
+</td>
+<td>2.6.32.21 - 2.6.32.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VLYNQ_SUPPORT" title="Property:CONFIG VLYNQ SUPPORT">CONFIG_VLYNQ_SUPPORT</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.74 - 4.87
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for the Texas Instruments Vlynq (<a href="../../wiki/ar7_vlynq_init.ko" class="mw-redirect" title="ar7 vlynq init.ko">ar7_vlynq_init.ko</a>, <a href="../../wiki/ar7_vlynq_irq.ko" class="mw-redirect" title="ar7 vlynq irq.ko">ar7_vlynq_irq.ko</a>, <a href="../../wiki/ohio_vlynq_init.ko" class="mw-redirect" title="ohio vlynq init.ko">ohio_vlynq_init.ko</a>, <a href="../../wiki/ohio_vlynq_irq.ko" class="mw-redirect" title="ohio vlynq irq.ko">ohio_vlynq_irq.ko</a>, <a href="../../wiki/ur8_vlynq_init.ko" class="mw-redirect" title="ur8 vlynq init.ko">ur8_vlynq_init.ko</a>, <a href="../../wiki/ur8_vlynq_irq.ko" class="mw-redirect" title="ur8 vlynq irq.ko">ur8_vlynq_irq.ko</a>)
+</td>
+<td>2.6.13.1
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VLYNQ_SUPPORT_CLK" title="Property:CONFIG VLYNQ SUPPORT CLK">CONFIG_VLYNQ_SUPPORT_CLK</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">4.74 - 4.87
+</td>
+<td style="text-align:center;">62500000
+</td>
+<td>Clock speed for the Texas Instruments Vlynq
+</td>
+<td>2.6.13.1
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VM86" title="Property:CONFIG VM86">CONFIG_VM86</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable VM86 support (<a href="../../wiki/vm86.ko" class="mw-redirect" title="vm86.ko">vm86.ko</a>, <a href="../../wiki/vm86_32.ko" class="mw-redirect" title="vm86 32.ko">vm86_32.ko</a>)
+</td>
+<td>3.12.59 - 3.12.74
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VMSPLIT_1G" title="Property:CONFIG VMSPLIT 1G">CONFIG_VMSPLIT_1G</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>[Kernel Features]
+</td>
+<td>5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VMSPLIT_2G" title="Property:CONFIG VMSPLIT 2G">CONFIG_VMSPLIT_2G</a></b>
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">5.25 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable 2G/2G user/kernel split
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VMSPLIT_3G" title="Property:CONFIG VMSPLIT 3G">CONFIG_VMSPLIT_3G</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable 3G/1G user/kernel split
+</td>
+<td>2.6.39.4 - 4.19.183
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VM_EVENT_COUNTERS" title="Property:CONFIG VM EVENT COUNTERS">CONFIG_VM_EVENT_COUNTERS</a></b>
+</td>
+<td style="text-align:center;">59
+</td>
+<td style="text-align:center;">4.76 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable VM event counters for /proc/vmstat
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VOICE_VCODEC" title="Property:CONFIG VOICE VCODEC">CONFIG_VOICE_VCODEC</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable VCODEC access
+</td>
+<td>3.12.14 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VR9" title="Property:CONFIG VR9">CONFIG_VR9</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">5.06 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>VR9 Family (<a href="../../wiki/core.ko" title="core.ko">core.ko</a>, <a href="../../wiki/xhci-hcd.ko" class="mw-redirect" title="xhci-hcd.ko">xhci-hcd.ko</a>)
+</td>
+<td>2.6.28.8 - 3.10.107
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VR9_AVM_FRITZ_BOX" title="Property:CONFIG VR9 AVM FRITZ BOX">CONFIG_VR9_AVM_FRITZ_BOX</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">5.06 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>AVM Fritz Box with VR9 (<a href="../../wiki/vr9_avm_fritz_box.ko" class="mw-redirect" title="vr9 avm fritz box.ko">vr9_avm_fritz_box.ko</a>)
+</td>
+<td>2.6.28.8 - 3.10.107
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VRX318_DATAPATH" title="Property:CONFIG VRX318 DATAPATH">CONFIG_VRX318_DATAPATH</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [VRX318]
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VRX318_TC" title="Property:CONFIG VRX318 TC">CONFIG_VRX318_TC</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>LTQ VRX318 CPE SmartPHY PCIe EP ATM/PTM driver
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VRX518" title="Property:CONFIG VRX518">CONFIG_VRX518</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.80 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Intel VRX518 SmartPHY DSL PCIe Endpoint support (<a href="../../wiki/vrx518-dummy.ko" class="mw-redirect" title="vrx518-dummy.ko">vrx518-dummy.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VRX518_CPU" title="Property:CONFIG VRX518 CPU">CONFIG_VRX518_CPU</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.30 - <b>7.50</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Distributed Switch Architecture drivers]
+</td>
+<td>4.4.60 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VRX518_GRX500" title="Property:CONFIG VRX518 GRX500">CONFIG_VRX518_GRX500</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.83 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Distributed Switch Architecture drivers]
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VRX518_TC" title="Property:CONFIG VRX518 TC">CONFIG_VRX518_TC</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.80 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Intel VRX518 DSL TC support (<a href="../../wiki/vrx518_tc-dummy.ko" class="mw-redirect" title="vrx518 tc-dummy.ko">vrx518_tc-dummy.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VT" title="Property:CONFIG VT">CONFIG_VT</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">4.99 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Virtual terminal (<a href="../../wiki/consolemap.ko" class="mw-redirect" title="consolemap.ko">consolemap.ko</a>, <a href="../../wiki/consolemap_deftbl.ko" class="mw-redirect" title="consolemap deftbl.ko">consolemap_deftbl.ko</a>, <a href="../../wiki/keyboard.ko" class="mw-redirect" title="keyboard.ko">keyboard.ko</a>, <a href="../../wiki/selection.ko" class="mw-redirect" title="selection.ko">selection.ko</a>, <a href="../../wiki/vc_screen.ko" class="mw-redirect" title="vc screen.ko">vc_screen.ko</a>, <a href="../../wiki/vt.ko" class="mw-redirect" title="vt.ko">vt.ko</a>, <a href="../../wiki/vt_ioctl.ko" class="mw-redirect" title="vt ioctl.ko">vt_ioctl.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VT_CONSOLE" title="Property:CONFIG VT CONSOLE">CONFIG_VT_CONSOLE</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">4.99 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for console on virtual terminal
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VT_CONSOLE_SLEEP" title="Property:CONFIG VT CONSOLE SLEEP">CONFIG_VT_CONSOLE_SLEEP</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for saving/restoring console (<a href="../../wiki/console.ko" class="mw-redirect" title="console.ko">console.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_VXLAN" title="Property:CONFIG VXLAN">CONFIG_VXLAN</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Virtual eXtensible Local Area Network (VXLAN) (<a href="../../wiki/vxlan.ko" class="mw-redirect" title="vxlan.ko">vxlan.ko</a>)
+</td>
+<td>4.19.183 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><th scope="row" colspan="7">77 config variables
+</th></tr></tbody></table><p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a href="../../wiki/Kernel-Config-F" title="Kernel-Config-F">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a href="../../wiki/Kernel-Config-L" title="Kernel-Config-L">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a href="../../wiki/Kernel-Config-Q" title="Kernel-Config-Q">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a class="mw-selflink selflink">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a href="../../wiki/Kernel-Config-X" title="Kernel-Config-X">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p><span class="mw-headline"> <h2><span class="mw-headline" id="References">References</span></h2> </span> <span class="pops"><div class="mw-references-wrap"><ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1" target="_blank">↑</a></span> <span class="reference-text"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html" target="_blank">Linux Kernel: IKCONFIG</a></span>
+</li>
+</ol></div></span>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__qde5c04f67eea.php">https://boxmatrix.info/w/index.php?title=Kernel-Config-V&amp;oldid=159167</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DV" title="Special:Browse/:Kernel-2DConfig-2DV">Kernel-Config-V</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Kernel-Config-V" title="Special:ExportRDF/Kernel-Config-V">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:KConfig-Variables" title="Property:KConfig-Variables">KConfig-Variables</a></td><td class="smwprops">77  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:KConfig-2DVariables/77" title="Special:SearchByProperty/:KConfig-2DVariables/77">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:Ref-Links" title="Property:Ref-Links">Ref-Links</a></td><td class="smwprops"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html">https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658</a>  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658" title="Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:References" title="Property:References">References</a></td><td class="smwprops">1  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:References/1" title="Special:SearchByProperty/:References/1">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Kernel-Config-V" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Kernel-Config-V&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Kernel-Config-V&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Kernel-Config-V&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Kernel-Config-V" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Kernel-Config-V" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Kernel-Config-V" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Kernel-Config-V&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Kernel-Config-V&amp;oldid=159167" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Kernel-Config-V&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DV" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 7 April 2023, at 12:29.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.005},"limitreport":{"cputime":"0.533","walltime":"0.882","ppvisitednodes":{"value":13443,"limit":1000000},"ppgeneratednodes":{"value":16224,"limit":1000000},"postexpandincludesize":{"value":217071,"limit":4194304},"templateargumentsize":{"value":23884,"limit":4194304},"expansiondepth":{"value":8,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":445,"limit":5000000},"timingprofile":["100.00%  768.834      1 -total","100.00%  768.834      1 Template:Kernel-Config-Char"," 58.40%  448.969      1 Template:get_collisions"," 34.29%  263.643    918 Template:collision"," 22.42%  172.338     77 Template:kernel_var","  1.48%   11.388      1 Template:Navi-Environment-Section","  1.32%   10.183      1 Template:Info","  1.13%    8.684      1 Template:smw","  0.95%    7.311      1 Template:Navi","  0.92%    7.065      1 Template:ref"]},"cachereport":{"timestamp":"20250616130603","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1305});});</script></body></html>

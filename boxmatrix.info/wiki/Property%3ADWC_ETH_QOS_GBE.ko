@@ -1,0 +1,2334 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>DWC_ETH_QOS_GBE.ko - Kernel-Modules - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:DWC_ETH_QOS_GBE.ko","wgTitle":"DWC ETH QOS GBE.ko","wgCurRevisionId":131787,"wgRevisionId":131787,"wgArticleId":32923,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Kernel-Modules","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:DWC_ETH_QOS_GBE.ko","wgRelevantArticleId":32923,"wgRequestId":"Zpuv5XrzjfKQkwYAFbeWhAAAAAg","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["0"],"firmw":["7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.13'''","7.14 - '''7.57'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.57'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.57'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.14 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.57'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","'''7.19'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","'''7.19'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","'''7.19'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","'''7.19'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.39 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.04'''","7.08 - '''7.13'''","'''7.14'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.04'''","7.08 - '''7.13'''","7.14 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","'''7.19'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.14'''","7.19 - '''7.24'''","7.24 - '''7.57'''","7.04 - '''7.13'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.13'''","'''7.14'''","7.19 - '''7.24'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.19 - '''7.57'''","7.24 - '''7.29'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.14'''","7.19 - '''7.24'''","7.24 - '''7.57'''","7.04 - '''7.13'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.14'''","7.19 - '''7.24'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.14 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","'''7.19'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.08 - '''7.29'''","'''7.19'''","'''7.19'''","7.19 - '''7.24'''","7.24 - '''7.29'''","7.27 - '''7.29'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.13'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.14'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.14'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.08 - '''7.13'''","7.14 - '''7.90'''","7.04 - '''7.90'''","7.14 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.57'''","7.19 - '''7.57'''","7.24 - '''7.29'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.14 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","'''7.19'''","7.19 - '''7.57'''","7.39 - '''7.57'''","7.24 - '''7.29'''","7.27 - '''7.29'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","'''7.19'''","7.19 - '''7.57'''","7.28 - '''7.57'''","7.24 - '''7.29'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.57'''","7.28 - '''7.57'''","7.24 - '''7.29'''","'''7.19'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.57'''","7.19 - '''7.57'''","7.24 - '''7.29'''","7.61 - '''7.90'''","7.14 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.19 - '''7.90'''","7.04 - '''7.90'''","7.19 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.24 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.57'''","7.19 - '''7.57'''","7.24 - '''7.29'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.14 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.14 - '''7.24'''","7.28 - '''7.57'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","'''7.19'''","7.19 - '''7.57'''","7.28 - '''7.57'''","7.24 - '''7.29'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","'''7.14'''","7.28 - '''7.57'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","'''7.19'''","7.19 - '''7.57'''","7.28 - '''7.57'''","7.24 - '''7.29'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.04 - '''7.13'''","'''7.19'''","'''7.14'''","7.19 - '''7.29'''","7.19 - '''7.57'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","'''7.19'''","'''7.14'''","'''7.04'''","7.08 - '''7.13'''","7.04 - '''7.90'''","7.04 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.29'''","7.19 - '''7.57'''","7.39 - '''7.57'''","7.24 - '''7.27'''","7.04 - '''7.13'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.19 - '''7.57'''","7.14 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.57'''","7.19 - '''7.57'''","7.24 - '''7.29'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","'''7.19'''","7.04 - '''7.90'''","7.19 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","'''7.19'''","'''7.19'''","7.19 - '''7.24'''","7.28 - '''7.57'''","7.24 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.19 - '''7.57'''","7.04 - '''7.90'''","7.04 - '''7.14'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.04 - '''7.90'''","7.61 - '''7.90'''","7.24 - '''7.90'''","7.04 - '''7.90'''"],"symbol":["CONVERT_SPEED","CONVERT_SPEED.cold","DWC_ETH_QOS_ISR_PCS","DWC_ETH_QOS_ISR_PCS.cold","DWC_ETH_QOS_ISR_PCS.cold.20","DWC_ETH_QOS_ISR_SW_DWC_ETH_QOS","DWC_ETH_QOS_ISR_SW_DWC_ETH_QOS.cold","DWC_ETH_QOS_ISR_SW_DWC_ETH_QOS.cold.29","DWC_ETH_QOS_adjust_link","DWC_ETH_QOS_alloc_queue_struct","DWC_ETH_QOS_alloc_queue_struct.cold","DWC_ETH_QOS_alloc_queue_struct.cold.4","DWC_ETH_QOS_change_mtu","DWC_ETH_QOS_close","DWC_ETH_QOS_config_ip4_filters.isra.0","DWC_ETH_QOS_config_ip4_filters.isra.0.cold","DWC_ETH_QOS_config_ip6_filters.isra.0","DWC_ETH_QOS_config_ip6_filters.isra.0.cold","DWC_ETH_QOS_config_tcp_udp_filters.isra.0","DWC_ETH_QOS_config_tcp_udp_filters.isra.0.cold","DWC_ETH_QOS_config_tcp_udp_filters.isra.13","DWC_ETH_QOS_config_tcp_udp_filters.isra.14","DWC_ETH_QOS_config_tcp_udp_filters.isra.14.cold.23","DWC_ETH_QOS_configure_flow_ctrl","DWC_ETH_QOS_configure_remotewakeup","DWC_ETH_QOS_configure_remotewakeup.cold","DWC_ETH_QOS_configure_remotewakeup.cold.30","DWC_ETH_QOS_default_tx_confs","DWC_ETH_QOS_disable_all_ch_rx_interrpt","DWC_ETH_QOS_disable_eee_mode","DWC_ETH_QOS_eee_ctrl_timer","DWC_ETH_QOS_eee_init","DWC_ETH_QOS_enable_all_ch_rx_interrpt","DWC_ETH_QOS_enable_eee_mode","DWC_ETH_QOS_eth_ioctl","DWC_ETH_QOS_eth_ioctl.cold","DWC_ETH_QOS_fix_features","DWC_ETH_QOS_free_queue_struct","DWC_ETH_QOS_gbe_interrupt","DWC_ETH_QOS_get_all_hw_features","DWC_ETH_QOS_get_coalesce","DWC_ETH_QOS_get_ethtool_ops","DWC_ETH_QOS_get_ethtool_stats","DWC_ETH_QOS_get_link_ksettings","DWC_ETH_QOS_get_link_ksettings.cold","DWC_ETH_QOS_get_netdev_ops","DWC_ETH_QOS_get_pauseparam","DWC_ETH_QOS_get_phy_interface","DWC_ETH_QOS_get_phy_interface.cold","DWC_ETH_QOS_get_phy_interface.cold.34","DWC_ETH_QOS_get_sset_count","DWC_ETH_QOS_get_stats","DWC_ETH_QOS_get_strings","DWC_ETH_QOS_get_total_desc_cnt","DWC_ETH_QOS_get_total_desc_cnt.cold","DWC_ETH_QOS_get_total_desc_cnt.cold.25","DWC_ETH_QOS_get_wol","DWC_ETH_QOS_getsettings","DWC_ETH_QOS_getsettings.cold.7","DWC_ETH_QOS_handle_eee_interrupt","DWC_ETH_QOS_handle_prv_ioctl","DWC_ETH_QOS_handle_prv_ioctl.cold.31","DWC_ETH_QOS_handle_tso","DWC_ETH_QOS_init_function_ptrs_desc","DWC_ETH_QOS_init_function_ptrs_dev","DWC_ETH_QOS_init_phy","DWC_ETH_QOS_init_rx_coalesce","DWC_ETH_QOS_ioctl","DWC_ETH_QOS_ioctl.cold.32","DWC_ETH_QOS_mdio_read","DWC_ETH_QOS_mdio_read.cold","DWC_ETH_QOS_mdio_read.cold.6","DWC_ETH_QOS_mdio_read.cold.7","DWC_ETH_QOS_mdio_read_direct","DWC_ETH_QOS_mdio_read_direct.cold","DWC_ETH_QOS_mdio_read_direct.cold.10","DWC_ETH_QOS_mdio_read_direct.cold.8","DWC_ETH_QOS_mdio_register","DWC_ETH_QOS_mdio_register.cold","DWC_ETH_QOS_mdio_register.cold.10","DWC_ETH_QOS_mdio_register.cold.12","DWC_ETH_QOS_mdio_reset","DWC_ETH_QOS_mdio_unregister","DWC_ETH_QOS_mdio_write","DWC_ETH_QOS_mdio_write.cold","DWC_ETH_QOS_mdio_write.cold.5","DWC_ETH_QOS_mdio_write.cold.6","DWC_ETH_QOS_mdio_write_direct","DWC_ETH_QOS_mdio_write_direct.cold","DWC_ETH_QOS_mdio_write_direct.cold.7","DWC_ETH_QOS_mdio_write_direct.cold.9","DWC_ETH_QOS_mmc_read","DWC_ETH_QOS_mmd_phy_indirect","DWC_ETH_QOS_open","DWC_ETH_QOS_open.cold","DWC_ETH_QOS_open.cold.22","DWC_ETH_QOS_poll_controller","DWC_ETH_QOS_powerdown","DWC_ETH_QOS_powerdown.cold","DWC_ETH_QOS_powerdown.cold.27","DWC_ETH_QOS_powerup","DWC_ETH_QOS_powerup.cold","DWC_ETH_QOS_powerup.cold.28","DWC_ETH_QOS_prepare_mc_list","DWC_ETH_QOS_prepare_mc_list.cold","DWC_ETH_QOS_print_all_hw_features","DWC_ETH_QOS_prv_ioctl","DWC_ETH_QOS_prv_ioctl.cold","DWC_ETH_QOS_reg_read","DWC_ETH_QOS_restart_dev","DWC_ETH_QOS_set_coalesce","DWC_ETH_QOS_set_coalesce.cold","DWC_ETH_QOS_set_coalesce.cold.6","DWC_ETH_QOS_set_features","DWC_ETH_QOS_set_link_ksettings","DWC_ETH_QOS_set_pauseparam","DWC_ETH_QOS_set_rx_mode","DWC_ETH_QOS_set_rx_mode.cold","DWC_ETH_QOS_set_rx_mode.cold.21","DWC_ETH_QOS_set_wol","DWC_ETH_QOS_setsettings","DWC_ETH_QOS_start_dev","DWC_ETH_QOS_start_xmit","DWC_ETH_QOS_start_xmit.cold","DWC_ETH_QOS_start_xmit.cold.26","DWC_ETH_QOS_stop_all_ch_tx_dma","DWC_ETH_QOS_stop_dev","DWC_ETH_QOS_update_rx_errors","DWC_ETH_QOS_usec2riwt","DWC_ETH_QOS_vlan_rx_add_vid","DWC_ETH_QOS_vlan_rx_kill_vid","DWC_ETH_QOS_yexit","DWC_ETH_QOS_yinit","GetMuxConfig_open_proc","GetMuxConfig_read_proc","SetInterface250Delay_open_proc","SetInterface250Delay_read_proc","SetInterface250Delay_read_proc.part.0","SetInterface250Delay_read_proc.part.18","SetInterface250Delay_read_proc.part.19","SetInterface250Delay_read_proc.part.23","SetInterface250Delay_read_proc.part.24","SetInterface250Delay_read_proc.part.25","SetInterface250Delay_read_proc.part.26","SetInterface250Delay_write_proc","SetInterface250Delay_write_proc.cold","SetInterface250Delay_write_proc.cold.34","SetInterface250Delay_write_proc.cold.35","SetInterface250Delay_write_proc.cold.36","SetInterface250Delay_write_proc.cold.37","SetInterface5Delay_open_proc","SetInterface5Delay_read_proc","SetInterface5Delay_read_proc.part.0","SetInterface5Delay_read_proc.part.17","SetInterface5Delay_read_proc.part.18","SetInterface5Delay_read_proc.part.22","SetInterface5Delay_read_proc.part.23","SetInterface5Delay_read_proc.part.24","SetInterface5Delay_read_proc.part.25","SetInterface5Delay_write_proc","SetInterface5Delay_write_proc.cold","SetInterface5Delay_write_proc.cold.26","SetInterface5Delay_write_proc.cold.33","SetInterface5Delay_write_proc.cold.34","SetInterface5Delay_write_proc.cold.35","SetInterfaceAutoNeg_open_proc","SetInterfaceAutoNeg_read_proc","SetInterfaceAutoNeg_read_proc.part.0","SetInterfaceAutoNeg_read_proc.part.11","SetInterfaceAutoNeg_read_proc.part.13","SetInterfaceAutoNeg_read_proc.part.15","SetInterfaceAutoNeg_read_proc.part.8","SetInterfaceAutoNeg_write_proc","SetInterfaceAutoNeg_write_proc.cold","SetInterfaceAutoNeg_write_proc.cold.31","SetInterfaceAutoNeg_write_proc.cold.32","SetInterfaceAutoNeg_write_proc.cold.33","SetInterfaceAutoNeg_write_proc.cold.34","SetInterfaceDuplex_open_proc","SetInterfaceDuplex_read_proc","SetInterfaceDuplex_read_proc.part.0","SetInterfaceDuplex_read_proc.part.10","SetInterfaceDuplex_read_proc.part.13","SetInterfaceDuplex_read_proc.part.15","SetInterfaceDuplex_read_proc.part.17","SetInterfaceDuplex_write_proc","SetInterfaceDuplex_write_proc.cold","SetInterfaceDuplex_write_proc.cold.44","SetInterfaceDuplex_write_proc.cold.45","SetInterfaceDuplex_write_proc.cold.46","SetInterfaceSpeed_open_proc","SetInterfaceSpeed_read_proc","SetInterfaceSpeed_read_proc.part.0","SetInterfaceSpeed_read_proc.part.12","SetInterfaceSpeed_read_proc.part.14","SetInterfaceSpeed_read_proc.part.16","SetInterfaceSpeed_read_proc.part.9","SetInterfaceSpeed_write_proc","SetInterfaceSpeed_write_proc.cold","SetInterfaceSpeed_write_proc.cold.35","SetInterfaceSpeed_write_proc.cold.36","SetInterfaceSpeed_write_proc.cold.37","SetInterfaceSpeed_write_proc.cold.38","SetMuxConfig_open_proc","SetMuxConfig_read_proc","SetMuxConfig_write_proc","SetMuxConfig_write_proc.cold","SetMuxConfig_write_proc.cold.32","SetMuxConfig_write_proc.cold.34","SetMuxConfig_write_proc.cold.35","SetMuxConfig_write_proc.cold.36","ShowCounters_open_proc","ShowCounters_print.isra.0","ShowCounters_print.isra.10","ShowCounters_print.isra.12","ShowCounters_print.isra.14","ShowCounters_read_proc","ShowCounters_substract","ShowCounters_write_proc","ShowCounters_write_proc.cold","ShowCounters_write_proc.cold.25","ShowCounters_write_proc.cold.31","ShowCounters_write_proc.cold.32","ShowCounters_write_proc.cold.33","ShowCounters_write_proc.cold.43","ShowGcrStatus_open_proc","ShowGcrStatus_read_proc","ShowStatus_open_proc","ShowStatus_read_proc","adjust_systime","avm_pa_txfunc","avm_pa_txfunc.cold.28","avm_pa_txfunc.cold.37","avm_pa_txfunc.cold.38","avm_pa_txfunc.cold.40","avm_pa_txfunc.cold.41","bit_field32_get","bit_field32_set","bit_field32_set_with_endian_convertion","check_gmac0_mdio_enabled_state","check_neighbor","check_neighbor.cold","cleanup_module","config_addend","config_advance_slot_num_check","config_arp_offload","config_axi_pbl_val","config_axi_rorl_val","config_axi_worl_val","config_credit_control","config_dvlan","config_header_size","config_high_credit","config_hw_time_stamping","config_idle_slope","config_incr_incrx_mode","config_l2_da_perfect_inverse_match","config_l3_filters","config_l3_l4_filter_enable","config_l4_filters","config_low_credit","config_mac_loopback_mode","config_mac_pkt_filter_reg","config_mmc_counters","config_osf_mode","config_pblx8","config_pfc","config_ptpoffload_engine","config_rsf_mode","config_rx_inner_vlan_stripping","config_rx_outer_vlan_stripping","config_rx_pbl_val","config_rx_threshold","config_rx_watchdog_timer","config_send_slope","config_slot_num_check","config_split_header_mode","config_sub_second_increment","config_svlan","config_tsf_mode","config_tx_inner_vlan","config_tx_outer_vlan","config_tx_pbl_val","config_tx_threshold","config_vlan_filtering","configure_desc_vlan_control","configure_dma_channel","configure_mac","configure_mac_addr0_reg","configure_mac_addr1_reg","configure_mac_for_vlan_pkt","configure_mtl_queue","configure_reg_vlan_control","configure_rwk_filter_registers","configure_sa_via_reg","control_an","crc32_snps_le","device_read","disable_magic_pmt_operation","disable_magic_pmt_operation.part.0","disable_magic_pmt_operation.part.4","disable_magic_pmt_operation.part.5","disable_mmc_interrupts","disable_remote_pmt_operation","disable_remote_pmt_operation.part.0","disable_remote_pmt_operation.part.3","disable_remote_pmt_operation.part.4","disable_rx_csum","disable_rx_flow_ctrl","disable_rx_interrupt","disable_tx_flow_ctrl","drop_tx_status_enabled","dump_phy_registers","dump_rx_desc","dump_tx_desc","dump_tx_desc.cold","dump_tx_desc.cold.33","enable_magic_pmt_operation","enable_remote_pmt_operation","enable_rx_csum","enable_rx_flow_ctrl","enable_rx_interrupt","enable_tx_flow_ctrl","gbe_gpio_set_phy_reset.part.16","gbe_netdev_change_modphy","gbe_netdev_change_mtu","gbe_netdev_check_serdes","gbe_netdev_check_serdes.cold","gbe_netdev_check_serdes.cold.22","gbe_netdev_check_serdes.cold.27","gbe_netdev_check_serdes.cold.28","gbe_netdev_check_serdes.cold.29","gbe_netdev_cleanup_module","gbe_netdev_close","gbe_netdev_close.cold","gbe_netdev_close.cold.35","gbe_netdev_close.cold.46","gbe_netdev_close.cold.47","gbe_netdev_close.cold.48","gbe_netdev_close_acc_ch_and_disable_irq","gbe_netdev_close_tasks_and_free_irq","gbe_netdev_disable_gmac_core","gbe_netdev_disable_vlan_filter_and_stripping","gbe_netdev_disable_vlan_filter_and_stripping.cold","gbe_netdev_disable_vlan_filter_and_stripping.cold.29","gbe_netdev_disable_vlan_filter_and_stripping.cold.38","gbe_netdev_disable_vlan_filter_and_stripping.cold.39","gbe_netdev_disable_vlan_filter_and_stripping.cold.40","gbe_netdev_disable_vlan_filter_and_stripping.cold.41","gbe_netdev_disable_vlan_filter_and_stripping.cold.42","gbe_netdev_do_rx_complete_high","gbe_netdev_do_rx_complete_high.cold","gbe_netdev_do_rx_complete_high.cold.33","gbe_netdev_do_rx_complete_high.cold.44","gbe_netdev_do_rx_complete_high.cold.45","gbe_netdev_do_rx_complete_high.cold.46","gbe_netdev_do_rx_complete_high.cold.47","gbe_netdev_do_rx_complete_low","gbe_netdev_do_rx_complete_low.cold","gbe_netdev_do_rx_complete_low.cold.34","gbe_netdev_do_rx_complete_low.cold.43","gbe_netdev_do_rx_complete_low.cold.44","gbe_netdev_do_rx_complete_low.cold.45","gbe_netdev_do_rx_complete_low.cold.46","gbe_netdev_enable_gmac_core","gbe_netdev_enable_pcs_AN","gbe_netdev_enable_pcs_AN.cold","gbe_netdev_enable_pcs_AN.cold.36","gbe_netdev_enable_pcs_AN.cold.47","gbe_netdev_enable_pcs_AN.cold.48","gbe_netdev_enable_pcs_AN.cold.49","gbe_netdev_eth_ioctl","gbe_netdev_force_speed_duplex","gbe_netdev_get_rgmii_div_250_delay_mode","gbe_netdev_get_rgmii_div_5_delay_mode","gbe_netdev_get_rx_mode","gbe_netdev_get_stats","gbe_netdev_get_tx_mode","gbe_netdev_get_tx_mode.cold","gbe_netdev_get_tx_mode.cold.24","gbe_netdev_get_tx_mode.cold.30","gbe_netdev_get_tx_mode.cold.31","gbe_netdev_get_tx_mode.cold.32","gbe_netdev_init_module","gbe_netdev_ioctl","gbe_netdev_is_cluster_speed_valid","gbe_netdev_is_gmac_core_enable","gbe_netdev_macsec_notification","gbe_netdev_open","gbe_netdev_open.cold","gbe_netdev_open.cold.37","gbe_netdev_open.cold.48","gbe_netdev_open.cold.49","gbe_netdev_open.cold.50","gbe_netdev_poll","gbe_netdev_poll_high","gbe_netdev_poll_low","gbe_netdev_pp_copy_priv","gbe_netdev_pp_create_sgmii_shaper","gbe_netdev_pp_create_sgmii_shaper.part.0","gbe_netdev_pp_create_sgmii_shaper.part.18","gbe_netdev_pp_create_sgmii_shaper.part.21","gbe_netdev_pp_create_sgmii_shaper.part.22","gbe_netdev_pp_create_sgmii_shaper.part.23","gbe_netdev_pp_get_qos_params","gbe_netdev_pp_get_qos_params.cold","gbe_netdev_pp_prepare_pid","gbe_netdev_pp_select_qos","gbe_netdev_pp_select_qos.cold","gbe_netdev_pp_select_qos.cold.31","gbe_netdev_pp_select_qos.cold.40","gbe_netdev_pp_select_qos.cold.41","gbe_netdev_pp_select_qos.cold.42","gbe_netdev_pp_select_qos.cold.43","gbe_netdev_pp_set_pid_flags.isra.0","gbe_netdev_pp_set_pid_flags.isra.16","gbe_netdev_pp_set_pid_flags.isra.19","gbe_netdev_pp_set_pid_flags.isra.19.constprop.27","gbe_netdev_pp_set_pid_flags.isra.20","gbe_netdev_pp_set_pid_flags.isra.21","gbe_netdev_pp_setup_qos","gbe_netdev_pp_setup_qos.cold","gbe_netdev_pp_setup_qos.cold.32","gbe_netdev_pp_setup_qos.cold.41","gbe_netdev_pp_setup_qos.cold.42","gbe_netdev_pp_setup_qos.cold.43","gbe_netdev_pp_setup_qos.cold.44","gbe_netdev_pp_shutdown_qos","gbe_netdev_pp_shutdown_qos.cold","gbe_netdev_priv_ioctl","gbe_netdev_probe","gbe_netdev_remove","gbe_netdev_rx_interrupt","gbe_netdev_rx_interrupt_high","gbe_netdev_rx_link_skb_to_desc.isra.0","gbe_netdev_rx_link_skb_to_desc.isra.12","gbe_netdev_rx_link_skb_to_desc.isra.15","gbe_netdev_rx_link_skb_to_desc.isra.17","gbe_netdev_rx_link_skb_to_desc.isra.18","gbe_netdev_rx_link_skb_to_desc.isra.19","gbe_netdev_rx_link_skb_to_desc.isra.20","gbe_netdev_set_duplex","gbe_netdev_set_duplex.cold","gbe_netdev_set_duplex.cold.29","gbe_netdev_set_duplex.cold.30","gbe_netdev_set_duplex.cold.31","gbe_netdev_set_duplex.cold.42","gbe_netdev_set_speed","gbe_netdev_set_speed.isra.6.constprop.24","gbe_netdev_set_speed.isra.6.constprop.25","gbe_netdev_setup","gbe_netdev_show_version","gbe_netdev_start_xmit","gbe_netdev_start_xmit.cold","gbe_netdev_start_xmit.cold.30","gbe_netdev_start_xmit.cold.39","gbe_netdev_start_xmit.cold.40","gbe_netdev_start_xmit.cold.41","gbe_netdev_start_xmit.cold.42","gbe_netdev_tx_link_skb_to_desc","gbe_netdev_update_cluster_speed","gbe_netdev_update_cluster_speed.cold","gbe_netdev_update_cluster_speed.cold.23","gbe_netdev_update_cluster_speed.cold.28","gbe_netdev_update_cluster_speed.cold.29","gbe_netdev_update_cluster_speed.cold.30","gbe_netdev_update_gmac_configuration","gbe_netdev_update_gmac_configuration.cold","gbe_netdev_update_gmac_configuration.cold.38","gbe_netdev_update_gmac_configuration.cold.49","gbe_netdev_update_gmac_configuration.cold.50","gbe_netdev_update_gmac_configuration.cold.51","get_an_adv_duplex_param","get_an_adv_pause_param","get_lp_an_adv_duplex_param","get_lp_an_adv_pause_param","get_lpi_status","get_priv_data_by_core_index","get_priv_data_by_core_index.cold","get_priv_data_by_core_index.cold.24","get_priv_data_of_gmac0","get_rx_csum_status","get_rx_pbl_val","get_rx_queue_count","get_rx_tstamp","get_rx_tstamp_status","get_systime","get_tx_descriptor_ctxt","get_tx_descriptor_last","get_tx_pbl_val","get_tx_queue_count","get_tx_tstamp","get_tx_tstamp_status","get_tx_tstamp_status_via_reg","get_tx_tstamp_via_reg","get_vlan_hash_table_reg","get_vlan_tag_comparison","init_module","init_systime","mdio_read_ext","mdio_read_ext.cold","mdio_read_ext.cold.11","mdio_read_ext.cold.9","mdio_write_ext","mdio_write_ext.cold","mdio_write_ext.cold.4","mdio_write_ext.cold.8","pre_transmit","printBuffer","printGmacCorePhyParams","printGmacCorePhyParams.cold","printGmacCorePhyParams.cold.27","printGmacCorePhyParams.cold.36","printGmacCorePhyParams.cold.37","printGmacCorePhyParams.cold.38","printGmacCorePhyParams.cold.39","print_pkt","read_phy_regs","reset_eee_mode","rx_descriptor_init","rx_descriptor_reset","rx_tstamp_available","set_all_multicast_mode","set_avb_algorithm","set_dcb_algorithm","set_dcb_queue_weight","set_eee_mode","set_eee_pls","set_eee_timer","set_full_duplex","set_gmii_speed","set_half_duplex","set_lpi_tx_automate","set_mii_speed_10","set_mii_speed_100","set_multicast_list_mode","set_promiscuous_mode","set_tx_queue_operating_mode","set_unicast_mode","start_dma_rx","start_dma_tx","start_mac_tx_rx","stop_dma_rx","stop_dma_rx.cold","stop_dma_rx.cold.8","stop_dma_tx","stop_dma_tx.cold","stop_dma_tx.cold.7","stop_mac_tx_rx","stub_DWC_ETH_QOS_handle_tso","stub_DWC_ETH_QOS_map_skb","stub_DWC_ETH_QOS_re_alloc_skb","stub_DWC_ETH_QOS_rx_free_mem","stub_DWC_ETH_QOS_rx_skb_free_mem","stub_DWC_ETH_QOS_rx_skb_free_mem_single_q","stub_DWC_ETH_QOS_tx_free_mem","stub_DWC_ETH_QOS_tx_skb_free_mem","stub_DWC_ETH_QOS_tx_skb_free_mem_single_q","stub_DWC_ETH_QOS_unmap_rx_skb","stub_DWC_ETH_QOS_unmap_tx_skb","stub_DWC_ETH_QOS_wrapper_rx_descriptor_init","stub_DWC_ETH_QOS_wrapper_rx_descriptor_init_single_q","stub_DWC_ETH_QOS_wrapper_tx_descriptor_init","stub_DWC_ETH_QOS_wrapper_tx_descriptor_init_single_q","stub_allocate_buffer_and_desc","tx_aborted_error","tx_carrier_lost_error","tx_complete","tx_descriptor_init","tx_descriptor_reset","tx_fifo_underrun","update_arp_offload_ip_addr","update_hash_table_reg","update_interrupt_counters","update_ip4_addr0","update_ip4_addr1","update_ip6_addr","update_l4_da_port_no","update_l4_sa_port_no","update_mac_addr1_31_low_high_reg","update_mac_addr32_127_low_high_reg","update_rx_tail_ptr","update_vlan_hash_table_reg","update_vlan_id","version_show","wait_for_idle","write_phy_regs"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1q8l7wy",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="DWC_ETH_QOS_GBE.ko - DWC ETHER QOS driver (GPL) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:DWC ETH QOS GBE.ko" href="/w/index.php?title=Special:ExportRDF/Property:DWC_ETH_QOS_GBE.ko&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_DWC_ETH_QOS_GBE_ko rootpage-Property_DWC_ETH_QOS_GBE_ko skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 12:39, 20 July 2024" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:DWC ETH QOS GBE.ko</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; DWC_ETH_QOS_GBE.ko</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3ADWC_ETH_QOS_GBE.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3ADWC_ETH_QOS_GBE.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3ADWC_ETH_QOS_GBE.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3ADWC_ETH_QOS_GBE.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3ADWC_ETH_QOS_GBE.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3ADWC_ETH_QOS_GBE.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><b><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a></b>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Module">Kernel-Module</span></h2><p>
+Note that Kernel 2.4 and builtin <code>*.o</code> modules have been renamed to <code>*.ko</code> for an easier comparison.</p><p id="wikiseofad2"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>DWC_ETH_QOS_GBE.ko</b>    -   type <b><a href="/wiki/DWC_ETH_QOS_GBE.ko" class="mw-redirect" title="DWC ETH QOS GBE.ko">Link</a></b>, Mod</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22DWC_ETH_QOS_GBE.ko%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22DWC_ETH_QOS_GBE.ko%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22DWC_ETH_QOS_GBE.ko%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22DWC_ETH_QOS_GBE.ko%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22DWC_ETH_QOS_GBE.ko%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22DWC_ETH_QOS_GBE.ko%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Intel</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: ./extra, ./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules<br>Lab+Rel: ./extra, ./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 150k - 178k, Link   -   Firmware: 7.04 - <b>7.90</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">DWC ETHER QOS driver (GPL)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Parameters">Parameters</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p>todo
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Parameters">Parameters</span></h2> </span>
+<p>Daily updated index of all parameters for this module found scanning <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a>. Last update: 2024-07-20 07:14 GMT.<br>
+These parameters can be passed while loading the module like: <code><a href="/wiki/modprobe" title="modprobe">modprobe</a> &lt;module&gt; &lt;parameter&gt;=&lt;value&gt; ...</code>.<br>
+Parameters are listed multiple times if different descriptions were found in probes, which can be helpful to see evolution.
+</p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Parameter
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th></tr><tr><td><b>gmii4_2500</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td>If not zero gmii4 configures to 2.5Gbs (int)
+</td></tr><tr><td><b>gmii4_mac</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>GMII4 interface MAC address. (array of short)
+</td></tr><tr><td><b>pcs0_AN</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td>If not zero pcs0 AN is enabled (int)
+</td></tr><tr><td><b>pcs1_AN</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td>If not zero pcs1 AN is enabled (int)
+</td></tr><tr><td><b>q_op_mode</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td>MTL queue operation mode [0-DISABLED, 1-AVB, 2-DCB, 3-GENERIC] (array of int)
+</td></tr><tr><td><b>rgmii2_mac</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>RGMII2 interface MAC address. (array of short)
+</td></tr><tr><td><b>rgmii3_mac</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>RGMII3 interface MAC address. (array of short)
+</td></tr><tr><td><b>sgmii0_2500</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td>If not zero sgmii0 configures to 2.5Gbs (int)
+</td></tr><tr><td><b>sgmii0_mac</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>SGMII0 interface MAC address. (array of short)
+</td></tr><tr><td><b>sgmii0_switch_on</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td>If not zero then switch is connected to sgmii0 (int)
+</td></tr><tr><td><b>sgmii1_2500</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td>If not zero sgmii1 configures to 2.5Gbs (int)
+</td></tr><tr><td><b>sgmii1_mac</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>SGMII1 interface MAC address. (array of short)
+</td></tr><tr><td><b>sgmii1_switch_on</b>
+</td>
+<td style="text-align:center;">37
+</td>
+<td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td>If not zero then switch is connected to sgmii1 (int)
+</td></tr><tr><th scope="row" colspan="4">13 parameters for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this module. Last update: 2024-07-20 07:14 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:pp_drv.ko" title="Property:pp drv.ko">pp_drv.ko</a></b>
+</td>
+<td style="text-align:center;">41
+</td>
+<td style="text-align:center;">7.39 - <b>7.90</b>
+</td>
+<td>Packet Processor Driver (GPL)
+</td>
+<td style="text-align:center;">Intel
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:swapi-mod.ko" title="Property:swapi-mod.ko">swapi-mod.ko</a></b>
+</td>
+<td style="text-align:center;">41
+</td>
+<td style="text-align:center;">7.39 - <b>7.90</b>
+</td>
+<td>Switch API (GPL)
+</td>
+<td style="text-align:center;">Intel
+</td></tr><tr><th scope="row" colspan="7">2 dependencies for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this module for each model. Last update: 2024-07-20 05:03 GMT.<br><b>Showing all models using this module.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_4020" title="FRITZ!Box 4020">FRITZ!Box 4020</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (main)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.57</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td>./extra, ./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">150k - 178k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td>./extra, ./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">150k - 178k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td>./extra, ./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">161k - 178k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td>./extra, ./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">161k - 178k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6670_Cable" title="FRITZ!Box 6670 Cable">FRITZ!Box 6670 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.61 - <b>7.63</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">178k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6670_Cable" title="FRITZ!Box 6670 Cable">FRITZ!Box 6670 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.61 - <b>7.63</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">178k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.90</b>
+</td>
+<td>./extra, ./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">164k - 178k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.90</b>
+</td>
+<td>./extra, ./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">164k - 178k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v1" title="FRITZ!Box 6820 LTE v1">FRITZ!Box 6820 LTE v1</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v2" title="FRITZ!Box 6820 LTE v2">FRITZ!Box 6820 LTE v2</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6840_LTE" title="FRITZ!Box 6840 LTE">FRITZ!Box 6840 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7272" title="FRITZ!Box 7272">FRITZ!Box 7272</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7430" title="FRITZ!Box 7430">FRITZ!Box 7430</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_600" title="FRITZ!Repeater 600">FRITZ!Repeater 600</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_600_v2" title="FRITZ!Repeater 600 v2">FRITZ!Repeater 600 v2</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_1200" title="FRITZ!Repeater 1200">FRITZ!Repeater 1200</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_1750E" title="FRITZ!WLAN Repeater 1750E">FRITZ!WLAN Repeater 1750E</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_2400" title="FRITZ!Repeater 2400">FRITZ!Repeater 2400</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_3000" title="FRITZ!Repeater 3000">FRITZ!Repeater 3000</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_3000_AX" title="FRITZ!Repeater 3000 AX">FRITZ!Repeater 3000 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1260E" title="FRITZ!Powerline 1260E">FRITZ!Powerline 1260E</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>./kernel/extra/DWC_ETH_QOS_GBE, /lib/modules
+</td>
+<td style="text-align:center;">174k, Link
+</td></tr><tr><th scope="row" colspan="4">41 models use this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this module. Last update: 2024-07-20 07:14 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>CONVERT_SPEED</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>CONVERT_SPEED.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_ISR_PCS</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_ISR_PCS.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_ISR_PCS.cold.20</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_ISR_SW_DWC_ETH_QOS</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_ISR_SW_DWC_ETH_QOS.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_ISR_SW_DWC_ETH_QOS.cold.29</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_adjust_link</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_alloc_queue_struct</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_alloc_queue_struct.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_alloc_queue_struct.cold.4</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_change_mtu</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_close</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_config_ip4_filters.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_config_ip4_filters.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_config_ip6_filters.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_config_ip6_filters.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_config_tcp_udp_filters.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_config_tcp_udp_filters.isra.0.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>DWC_ETH_QOS_config_tcp_udp_filters.isra.13</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_config_tcp_udp_filters.isra.14</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_config_tcp_udp_filters.isra.14.cold.23</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_configure_flow_ctrl</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_configure_remotewakeup</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_configure_remotewakeup.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_configure_remotewakeup.cold.30</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_default_tx_confs</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_disable_all_ch_rx_interrpt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_disable_eee_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_eee_ctrl_timer</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_eee_init</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_enable_all_ch_rx_interrpt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_enable_eee_mode</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_eth_ioctl</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_eth_ioctl.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_fix_features</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_free_queue_struct</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_gbe_interrupt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_all_hw_features</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_coalesce</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_ethtool_ops</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_ethtool_stats</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_link_ksettings</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_link_ksettings.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_netdev_ops</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_pauseparam</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_phy_interface</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_phy_interface.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_get_phy_interface.cold.34</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_sset_count</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_stats</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_strings</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_total_desc_cnt</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_total_desc_cnt.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_get_total_desc_cnt.cold.25</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_get_wol</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_getsettings</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_getsettings.cold.7</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_handle_eee_interrupt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_handle_prv_ioctl</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_handle_prv_ioctl.cold.31</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_handle_tso</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_init_function_ptrs_desc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_init_function_ptrs_dev</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_init_phy</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_init_rx_coalesce</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_ioctl</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_ioctl.cold.32</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_read</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_read.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_read.cold.6</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_read.cold.7</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_read_direct</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_read_direct.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_read_direct.cold.10</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_read_direct.cold.8</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_register</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_register.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_register.cold.10</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_register.cold.12</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_reset</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_unregister</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_write</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_write.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_write.cold.5</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_write.cold.6</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_write_direct</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_write_direct.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_write_direct.cold.7</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>DWC_ETH_QOS_mdio_write_direct.cold.9</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mmc_read</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_mmd_phy_indirect</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_open.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_open.cold.22</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_poll_controller</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_powerdown</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_powerdown.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_powerdown.cold.27</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_powerup</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_powerup.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_powerup.cold.28</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_prepare_mc_list</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_prepare_mc_list.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_print_all_hw_features</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_prv_ioctl</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_prv_ioctl.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_reg_read</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_restart_dev</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_set_coalesce</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_set_coalesce.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_set_coalesce.cold.6</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_set_features</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_set_link_ksettings</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_set_pauseparam</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_set_rx_mode</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_set_rx_mode.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_set_rx_mode.cold.21</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_set_wol</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_setsettings</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_start_dev</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_start_xmit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_start_xmit.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>DWC_ETH_QOS_start_xmit.cold.26</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_stop_all_ch_tx_dma</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_stop_dev</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_update_rx_errors</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_usec2riwt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_vlan_rx_add_vid</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_vlan_rx_kill_vid</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_yexit</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>DWC_ETH_QOS_yinit</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>GetMuxConfig_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>GetMuxConfig_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterface250Delay_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterface250Delay_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterface250Delay_read_proc.part.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.04</b>
+</td>
+<td><b>SetInterface250Delay_read_proc.part.18</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.13</b>
+</td>
+<td><b>SetInterface250Delay_read_proc.part.19</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>SetInterface250Delay_read_proc.part.23</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetInterface250Delay_read_proc.part.24</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>SetInterface250Delay_read_proc.part.25</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>SetInterface250Delay_read_proc.part.26</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterface250Delay_write_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterface250Delay_write_proc.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>SetInterface250Delay_write_proc.cold.34</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetInterface250Delay_write_proc.cold.35</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>SetInterface250Delay_write_proc.cold.36</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetInterface250Delay_write_proc.cold.37</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterface5Delay_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterface5Delay_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterface5Delay_read_proc.part.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.04</b>
+</td>
+<td><b>SetInterface5Delay_read_proc.part.17</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.13</b>
+</td>
+<td><b>SetInterface5Delay_read_proc.part.18</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.24</b>
+</td>
+<td><b>SetInterface5Delay_read_proc.part.22</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>SetInterface5Delay_read_proc.part.23</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetInterface5Delay_read_proc.part.24</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>SetInterface5Delay_read_proc.part.25</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterface5Delay_write_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterface5Delay_write_proc.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>SetInterface5Delay_write_proc.cold.26</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetInterface5Delay_write_proc.cold.33</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>SetInterface5Delay_write_proc.cold.34</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetInterface5Delay_write_proc.cold.35</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceAutoNeg_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceAutoNeg_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceAutoNeg_read_proc.part.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>SetInterfaceAutoNeg_read_proc.part.11</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetInterfaceAutoNeg_read_proc.part.13</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceAutoNeg_read_proc.part.15</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>SetInterfaceAutoNeg_read_proc.part.8</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceAutoNeg_write_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceAutoNeg_write_proc.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>SetInterfaceAutoNeg_write_proc.cold.31</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetInterfaceAutoNeg_write_proc.cold.32</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceAutoNeg_write_proc.cold.33</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceAutoNeg_write_proc.cold.34</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceDuplex_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceDuplex_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceDuplex_read_proc.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>SetInterfaceDuplex_read_proc.part.10</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>SetInterfaceDuplex_read_proc.part.13</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetInterfaceDuplex_read_proc.part.15</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceDuplex_read_proc.part.17</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceDuplex_write_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceDuplex_write_proc.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceDuplex_write_proc.cold.44</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceDuplex_write_proc.cold.45</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>SetInterfaceDuplex_write_proc.cold.46</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceSpeed_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceSpeed_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceSpeed_read_proc.part.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>SetInterfaceSpeed_read_proc.part.12</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetInterfaceSpeed_read_proc.part.14</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceSpeed_read_proc.part.16</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>SetInterfaceSpeed_read_proc.part.9</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceSpeed_write_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetInterfaceSpeed_write_proc.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>SetInterfaceSpeed_write_proc.cold.35</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetInterfaceSpeed_write_proc.cold.36</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceSpeed_write_proc.cold.37</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetInterfaceSpeed_write_proc.cold.38</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetMuxConfig_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetMuxConfig_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>SetMuxConfig_write_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>SetMuxConfig_write_proc.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>SetMuxConfig_write_proc.cold.32</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>SetMuxConfig_write_proc.cold.34</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>SetMuxConfig_write_proc.cold.35</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>SetMuxConfig_write_proc.cold.36</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>ShowCounters_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>ShowCounters_print.isra.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>ShowCounters_print.isra.10</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>ShowCounters_print.isra.12</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>ShowCounters_print.isra.14</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>ShowCounters_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td><b>ShowCounters_substract</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>ShowCounters_write_proc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>ShowCounters_write_proc.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>ShowCounters_write_proc.cold.25</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>ShowCounters_write_proc.cold.31</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>ShowCounters_write_proc.cold.32</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>ShowCounters_write_proc.cold.33</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>ShowCounters_write_proc.cold.43</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>ShowGcrStatus_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>ShowGcrStatus_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>ShowStatus_open_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>ShowStatus_read_proc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>adjust_systime</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.29</b>
+</td>
+<td><b>avm_pa_txfunc</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>avm_pa_txfunc.cold.28</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>avm_pa_txfunc.cold.37</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>avm_pa_txfunc.cold.38</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>avm_pa_txfunc.cold.40</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.29</b>
+</td>
+<td><b>avm_pa_txfunc.cold.41</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>bit_field32_get</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>bit_field32_set</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>bit_field32_set_with_endian_convertion</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>check_gmac0_mdio_enabled_state</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>check_neighbor</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>check_neighbor.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>cleanup_module</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_addend</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_advance_slot_num_check</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_arp_offload</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_axi_pbl_val</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_axi_rorl_val</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_axi_worl_val</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_credit_control</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_dvlan</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_header_size</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_high_credit</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_hw_time_stamping</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_idle_slope</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_incr_incrx_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_l2_da_perfect_inverse_match</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_l3_filters</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_l3_l4_filter_enable</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_l4_filters</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_low_credit</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_mac_loopback_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_mac_pkt_filter_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_mmc_counters</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_osf_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_pblx8</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_pfc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_ptpoffload_engine</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_rsf_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_rx_inner_vlan_stripping</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_rx_outer_vlan_stripping</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_rx_pbl_val</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_rx_threshold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_rx_watchdog_timer</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_send_slope</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_slot_num_check</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_split_header_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_sub_second_increment</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_svlan</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_tsf_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_tx_inner_vlan</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_tx_outer_vlan</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_tx_pbl_val</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_tx_threshold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>config_vlan_filtering</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>configure_desc_vlan_control</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>configure_dma_channel</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>configure_mac</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>configure_mac_addr0_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>configure_mac_addr1_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>configure_mac_for_vlan_pkt</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>configure_mtl_queue</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>configure_reg_vlan_control</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>configure_rwk_filter_registers</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>configure_sa_via_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>control_an</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>crc32_snps_le</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>device_read</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>disable_magic_pmt_operation</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>disable_magic_pmt_operation.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.14</b>
+</td>
+<td><b>disable_magic_pmt_operation.part.4</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>disable_magic_pmt_operation.part.5</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>disable_mmc_interrupts</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>disable_remote_pmt_operation</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>disable_remote_pmt_operation.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.14</b>
+</td>
+<td><b>disable_remote_pmt_operation.part.3</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>disable_remote_pmt_operation.part.4</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>disable_rx_csum</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>disable_rx_flow_ctrl</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>disable_rx_interrupt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>disable_tx_flow_ctrl</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>drop_tx_status_enabled</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>dump_phy_registers</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>dump_rx_desc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>dump_tx_desc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>dump_tx_desc.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>dump_tx_desc.cold.33</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>enable_magic_pmt_operation</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>enable_remote_pmt_operation</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>enable_rx_csum</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>enable_rx_flow_ctrl</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>enable_rx_interrupt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>enable_tx_flow_ctrl</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.13</b>
+</td>
+<td><b>gbe_gpio_set_phy_reset.part.16</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_change_modphy</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_change_mtu</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_check_serdes</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_check_serdes.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_check_serdes.cold.22</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>gbe_netdev_check_serdes.cold.27</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_check_serdes.cold.28</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_check_serdes.cold.29</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_cleanup_module</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_close</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_close.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_close.cold.35</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_close.cold.46</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_close.cold.47</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_close.cold.48</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_close_acc_ch_and_disable_irq</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_close_tasks_and_free_irq</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_disable_gmac_core</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_disable_vlan_filter_and_stripping</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_disable_vlan_filter_and_stripping.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_disable_vlan_filter_and_stripping.cold.29</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_disable_vlan_filter_and_stripping.cold.38</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_disable_vlan_filter_and_stripping.cold.39</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_disable_vlan_filter_and_stripping.cold.40</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_disable_vlan_filter_and_stripping.cold.41</b>
+</td></tr><tr><td style="text-align:center;">7.27 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_disable_vlan_filter_and_stripping.cold.42</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_high</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_high.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_high.cold.33</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_high.cold.44</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_high.cold.45</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_high.cold.46</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_high.cold.47</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_low</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_low.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_low.cold.34</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_low.cold.43</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_low.cold.44</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_low.cold.45</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_do_rx_complete_low.cold.46</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_enable_gmac_core</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_enable_pcs_AN</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_enable_pcs_AN.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_enable_pcs_AN.cold.36</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_enable_pcs_AN.cold.47</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_enable_pcs_AN.cold.48</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_enable_pcs_AN.cold.49</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_eth_ioctl</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_force_speed_duplex</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_get_rgmii_div_250_delay_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_get_rgmii_div_5_delay_mode</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_get_rx_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_get_stats</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_get_tx_mode</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_get_tx_mode.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_get_tx_mode.cold.24</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>gbe_netdev_get_tx_mode.cold.30</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_get_tx_mode.cold.31</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_get_tx_mode.cold.32</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_init_module</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_ioctl</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_is_cluster_speed_valid</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_is_gmac_core_enable</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_macsec_notification</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_open.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_open.cold.37</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_open.cold.48</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_open.cold.49</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_open.cold.50</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_poll</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_poll_high</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_poll_low</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_copy_priv</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_create_sgmii_shaper</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_create_sgmii_shaper.part.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_pp_create_sgmii_shaper.part.18</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.24</b>
+</td>
+<td><b>gbe_netdev_pp_create_sgmii_shaper.part.21</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_create_sgmii_shaper.part.22</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_create_sgmii_shaper.part.23</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_get_qos_params</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_get_qos_params.cold</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_prepare_pid</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_select_qos</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_select_qos.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_pp_select_qos.cold.31</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_pp_select_qos.cold.40</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_select_qos.cold.41</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_select_qos.cold.42</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_pp_select_qos.cold.43</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_set_pid_flags.isra.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_pp_set_pid_flags.isra.16</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>gbe_netdev_pp_set_pid_flags.isra.19</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>gbe_netdev_pp_set_pid_flags.isra.19.constprop.27</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_set_pid_flags.isra.20</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_set_pid_flags.isra.21</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_setup_qos</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_setup_qos.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_pp_setup_qos.cold.32</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_pp_setup_qos.cold.41</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_setup_qos.cold.42</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_pp_setup_qos.cold.43</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_pp_setup_qos.cold.44</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_shutdown_qos</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_pp_shutdown_qos.cold</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_priv_ioctl</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_probe</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_remove</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_rx_interrupt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_rx_interrupt_high</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_rx_link_skb_to_desc.isra.0</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>gbe_netdev_rx_link_skb_to_desc.isra.12</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_rx_link_skb_to_desc.isra.15</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>gbe_netdev_rx_link_skb_to_desc.isra.17</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_rx_link_skb_to_desc.isra.18</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_rx_link_skb_to_desc.isra.19</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_rx_link_skb_to_desc.isra.20</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_set_duplex</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_set_duplex.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>gbe_netdev_set_duplex.cold.29</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_set_duplex.cold.30</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_set_duplex.cold.31</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_set_duplex.cold.42</b>
+</td></tr><tr><td style="text-align:center;"><b>7.14</b>
+</td>
+<td><b>gbe_netdev_set_speed</b>
+</td></tr><tr><td style="text-align:center;"><b>7.04</b>
+</td>
+<td><b>gbe_netdev_set_speed.isra.6.constprop.24</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.13</b>
+</td>
+<td><b>gbe_netdev_set_speed.isra.6.constprop.25</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_setup</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_show_version</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_start_xmit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_start_xmit.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_start_xmit.cold.30</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_start_xmit.cold.39</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_start_xmit.cold.40</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_start_xmit.cold.41</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.27</b>
+</td>
+<td><b>gbe_netdev_start_xmit.cold.42</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.13</b>
+</td>
+<td><b>gbe_netdev_tx_link_skb_to_desc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_update_cluster_speed</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_update_cluster_speed.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_update_cluster_speed.cold.23</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>gbe_netdev_update_cluster_speed.cold.28</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_update_cluster_speed.cold.29</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_update_cluster_speed.cold.30</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_update_gmac_configuration</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>gbe_netdev_update_gmac_configuration.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>gbe_netdev_update_gmac_configuration.cold.38</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_update_gmac_configuration.cold.49</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>gbe_netdev_update_gmac_configuration.cold.50</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.29</b>
+</td>
+<td><b>gbe_netdev_update_gmac_configuration.cold.51</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_an_adv_duplex_param</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_an_adv_pause_param</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_lp_an_adv_duplex_param</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_lp_an_adv_pause_param</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_lpi_status</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_priv_data_by_core_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>get_priv_data_by_core_index.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>get_priv_data_by_core_index.cold.24</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_priv_data_of_gmac0</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_rx_csum_status</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_rx_pbl_val</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_rx_queue_count</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_rx_tstamp</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_rx_tstamp_status</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_systime</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_tx_descriptor_ctxt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_tx_descriptor_last</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_tx_pbl_val</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_tx_queue_count</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_tx_tstamp</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_tx_tstamp_status</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_tx_tstamp_status_via_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_tx_tstamp_via_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_vlan_hash_table_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>get_vlan_tag_comparison</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>init_module</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>init_systime</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>mdio_read_ext</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>mdio_read_ext.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>mdio_read_ext.cold.11</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>mdio_read_ext.cold.9</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>mdio_write_ext</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>mdio_write_ext.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>mdio_write_ext.cold.4</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>mdio_write_ext.cold.8</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>pre_transmit</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td><b>printBuffer</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>printGmacCorePhyParams</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>printGmacCorePhyParams.cold</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>printGmacCorePhyParams.cold.27</b>
+</td></tr><tr><td style="text-align:center;"><b>7.19</b>
+</td>
+<td><b>printGmacCorePhyParams.cold.36</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.24</b>
+</td>
+<td><b>printGmacCorePhyParams.cold.37</b>
+</td></tr><tr><td style="text-align:center;">7.28 - <b>7.57</b>
+</td>
+<td><b>printGmacCorePhyParams.cold.38</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.57</b>
+</td>
+<td><b>printGmacCorePhyParams.cold.39</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>print_pkt</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>read_phy_regs</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>reset_eee_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>rx_descriptor_init</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>rx_descriptor_reset</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>rx_tstamp_available</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_all_multicast_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_avb_algorithm</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_dcb_algorithm</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_dcb_queue_weight</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_eee_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_eee_pls</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_eee_timer</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_full_duplex</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_gmii_speed</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_half_duplex</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_lpi_tx_automate</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_mii_speed_10</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_mii_speed_100</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_multicast_list_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_promiscuous_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_tx_queue_operating_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>set_unicast_mode</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>start_dma_rx</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>start_dma_tx</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>start_mac_tx_rx</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stop_dma_rx</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>stop_dma_rx.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>stop_dma_rx.cold.8</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stop_dma_tx</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>stop_dma_tx.cold</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.57</b>
+</td>
+<td><b>stop_dma_tx.cold.7</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stop_mac_tx_rx</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.14</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_handle_tso</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_map_skb</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_re_alloc_skb</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_rx_free_mem</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_rx_skb_free_mem</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_rx_skb_free_mem_single_q</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_tx_free_mem</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_tx_skb_free_mem</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_tx_skb_free_mem_single_q</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_unmap_rx_skb</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_unmap_tx_skb</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_wrapper_rx_descriptor_init</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_wrapper_rx_descriptor_init_single_q</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_wrapper_tx_descriptor_init</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_DWC_ETH_QOS_wrapper_tx_descriptor_init_single_q</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>stub_allocate_buffer_and_desc</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>tx_aborted_error</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>tx_carrier_lost_error</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>tx_complete</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>tx_descriptor_init</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>tx_descriptor_reset</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>tx_fifo_underrun</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_arp_offload_ip_addr</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_hash_table_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_interrupt_counters</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_ip4_addr0</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_ip4_addr1</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_ip6_addr</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_l4_da_port_no</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_l4_sa_port_no</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_mac_addr1_31_low_high_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_mac_addr32_127_low_high_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_rx_tail_ptr</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_vlan_hash_table_reg</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>update_vlan_id</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.90</b>
+</td>
+<td><b>version_show</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.90</b>
+</td>
+<td><b>wait_for_idle</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.90</b>
+</td>
+<td><b>write_phy_regs</b>
+</td></tr><tr><th scope="row" colspan="2">587 symbols for this module
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="DWC_ETH_QOS_GBE.ko#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:DWC_ETH_QOS_GBE.ko" title="Property:DWC ETH QOS GBE.ko">Property:DWC ETH QOS GBE.ko</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>D</h3>
+<ul><li><a href="/wiki/DWC_ETH_QOS_GBE.ko" class="mw-redirect" title="DWC ETH QOS GBE.ko">DWC ETH QOS GBE.ko</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:DWC_ETH_QOS_GBE.ko&amp;oldid=131787">https://boxmatrix.info/w/index.php?title=Property:DWC_ETH_QOS_GBE.ko&amp;oldid=131787</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Kernel-Modules&amp;action=edit&amp;redlink=1" class="new" title="Category:Kernel-Modules (page does not exist)">Kernel-Modules</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:DWC_ETH_QOS_GBE.ko">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:DWC_ETH_QOS_GBE.ko&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:DWC_ETH_QOS_GBE.ko&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:DWC_ETH_QOS_GBE.ko&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3ADWC+ETH+QOS+GBE.ko" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:DWC_ETH_QOS_GBE.ko" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:DWC_ETH_QOS_GBE.ko" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:DWC_ETH_QOS_GBE.ko&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:DWC_ETH_QOS_GBE.ko&amp;oldid=131787" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:DWC_ETH_QOS_GBE.ko&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:DWC-5FETH-5FQOS-5FGBE.ko" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="/wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="/wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="/wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 21 September 2022, at 17:38.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.509","walltime":"0.538","ppvisitednodes":{"value":9201,"limit":1000000},"ppgeneratednodes":{"value":13826,"limit":1000000},"postexpandincludesize":{"value":272281,"limit":4194304},"templateargumentsize":{"value":39838,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1513,"limit":5000000},"timingprofile":["100.00%  348.042      1 -total","100.00%  348.042      1 Template:KernelModule"," 99.41%  345.989      1 Template:Command"," 44.13%  153.595    587 Template:command_symbol","  8.69%   30.251     41 Template:command_model","  4.02%   13.975      1 Template:parameters","  1.86%    6.484      4 Template:updated","  1.76%    6.138      1 Template:Navi","  1.55%    5.404     13 Template:parameter","  1.41%    4.903      1 Template:seo"]},"cachereport":{"timestamp":"20240720123903","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1814});});</script></body></html>

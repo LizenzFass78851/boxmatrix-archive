@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rdf:RDF[
+	<!ENTITY rdf '../1999/02/22-rdf-syntax-ns#'>
+	<!ENTITY rdfs '../2000/01/rdf-schema#'>
+	<!ENTITY owl '../2002/07/owl#'>
+	<!ENTITY swivt '../swivt/1.0#'>
+	<!ENTITY wiki '../wiki/Special%3AURIResolver/'>
+	<!ENTITY category '../wiki/Special%3AURIResolver/Category-3A'>
+	<!ENTITY property '../wiki/Special%3AURIResolver/Property-3A'>
+	<!ENTITY wikiurl '../wiki/'>
+]>
+
+<rdf:RDF
+	xmlns:rdf="&rdf;"
+	xmlns:rdfs="&rdfs;"
+	xmlns:owl ="&owl;"
+	xmlns:swivt="&swivt;"
+	xmlns:wiki="&wiki;"
+	xmlns:category="&category;"
+	xmlns:property="&property;">
+
+	<owl:Ontology rdf:about="../wiki/Special%3AExportRDF/FRITZ-21Card_DSL_USB_v1.0">
+		<swivt:creationDate rdf:datatype="../2001/XMLSchema#dateTime">2022-06-18T00:09:27+02:00</swivt:creationDate>
+		<owl:imports rdf:resource="../swivt/1.0"/>
+	</owl:Ontology>
+	<swivt:Subject rdf:about="../wiki/Special%3AURIResolver/FRITZ-21Card_DSL_USB_v1.0">
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AIndex"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AAccessories-2DIndex"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AISDN-2DIndex"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AISDN-2BDSL-2DCards"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3ADSL-2DCards"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AISDN-2DCards"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AActive-2DCards"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AUSB-2DCards"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3ACeBIT_2002-2DModels"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AAVM-2DModels"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3AInternet_World_2002-2DModels"/>
+		<rdf:type rdf:resource="../wiki/Special%3AURIResolver/Category-3ASystems_2002-2DModels"/>
+		<rdfs:label>FRITZ!Card DSL USB v1.0</rdfs:label>
+		<rdfs:isDefinedBy rdf:resource="../wiki/Special%3AExportRDF/FRITZ-21Card_DSL_USB_v1.0"/>
+		<swivt:page rdf:resource="../wiki/FRITZ-21Card_DSL_USB_v1.0"/>
+		<swivt:wikiNamespace rdf:datatype="../2001/XMLSchema#integer">0</swivt:wikiNamespace>
+		<swivt:wikiPageContentLanguage rdf:datatype="../2001/XMLSchema#string">en</swivt:wikiPageContentLanguage>
+		<property:ADSL rdf:datatype="../2001/XMLSchema#boolean">true</property:ADSL>
+		<property:Accessory-2DIndex rdf:datatype="../2001/XMLSchema#string">31</property:Accessory-2DIndex>
+		<property:Accessory-2DLogo rdf:datatype="../2001/XMLSchema#string">Image:FRITZ!Card DSL USB-Bild1.jpg</property:Accessory-2DLogo>
+		<property:Accessory-2DModel rdf:datatype="../2001/XMLSchema#string">FRITZ!Card DSL USB v1.0</property:Accessory-2DModel>
+		<property:Accessory-2DNick rdf:resource="&wiki;fcdslu10"/>
+		<property:Accessory-2DType rdf:datatype="../2001/XMLSchema#string">DSL-Card</property:Accessory-2DType>
+		<property:Accessory-2DVendor rdf:datatype="../2001/XMLSchema#string">AVM</property:Accessory-2DVendor>
+		<property:Annex-2DB rdf:datatype="../2001/XMLSchema#boolean">true</property:Annex-2DB>
+		<property:Annex_-28icecat-29 rdf:datatype="../2001/XMLSchema#string">B</property:Annex_-28icecat-29>
+		<property:Card-2DBus rdf:datatype="../2001/XMLSchema#string">USB-B</property:Card-2DBus>
+		<property:Card-2DType rdf:datatype="../2001/XMLSchema#string">active</property:Card-2DType>
+		<property:Casing-2DDimensions rdf:datatype="../2001/XMLSchema#string">102 x 78 x 23</property:Casing-2DDimensions>
+		<property:Casing-2DGroup rdf:datatype="../2001/XMLSchema#string">FCUSB2-Casing</property:Casing-2DGroup>
+		<property:Casing-2DOrient rdf:datatype="../2001/XMLSchema#string">H</property:Casing-2DOrient>
+		<property:Casing-2DScrews rdf:datatype="../2001/XMLSchema#double">1</property:Casing-2DScrews>
+		<property:Casing-2DWallmount rdf:datatype="../2001/XMLSchema#string">no</property:Casing-2DWallmount>
+		<property:Catalog.de rdf:datatype="../2001/XMLSchema#string">https://web.archive.org/web/20040604102501/http://www.avm.de:80/de/Produkte/FRITZCard_DSL/FRITZ_Card_DSL/db_fritzcard_dsl.pdf</property:Catalog.de>
+		<property:Colour rdf:datatype="../2001/XMLSchema#string">red</property:Colour>
+		<property:DSL rdf:resource="&wiki;ADSL1"/>
+		<property:DSL-2DLED rdf:datatype="../2001/XMLSchema#string">gn</property:DSL-2DLED>
+		<property:DSLISDN-2DRJ-2D45 rdf:datatype="../2001/XMLSchema#boolean">true</property:DSLISDN-2DRJ-2D45>
+		<property:Downloads rdf:datatype="../2001/XMLSchema#double">32</property:Downloads>
+		<property:Driver-2DLinux rdf:datatype="../2001/XMLSchema#boolean">true</property:Driver-2DLinux>
+		<property:Driver-2DOS rdf:datatype="../2001/XMLSchema#string">WinXP64</property:Driver-2DOS>
+		<property:Driver-2DOS rdf:datatype="../2001/XMLSchema#string">Linux</property:Driver-2DOS>
+		<property:Driver-2DOS rdf:datatype="../2001/XMLSchema#string">Win2K</property:Driver-2DOS>
+		<property:Driver-2DOS rdf:datatype="../2001/XMLSchema#string">Win98</property:Driver-2DOS>
+		<property:Driver-2DOS rdf:datatype="../2001/XMLSchema#string">WinME</property:Driver-2DOS>
+		<property:Driver-2DOS rdf:datatype="../2001/XMLSchema#string">WinXP</property:Driver-2DOS>
+		<property:Driver-2DWin2K rdf:datatype="../2001/XMLSchema#boolean">true</property:Driver-2DWin2K>
+		<property:Driver-2DWin98 rdf:datatype="../2001/XMLSchema#boolean">true</property:Driver-2DWin98>
+		<property:Driver-2DWinME rdf:datatype="../2001/XMLSchema#boolean">true</property:Driver-2DWinME>
+		<property:Driver-2DWinXP rdf:datatype="../2001/XMLSchema#boolean">true</property:Driver-2DWinXP>
+		<property:Driver-2DWinXP64 rdf:datatype="../2001/XMLSchema#boolean">true</property:Driver-2DWinXP64>
+		<property:EOM-2DDate rdf:datatype="../2001/XMLSchema#date">2008-03-01Z</property:EOM-2DDate>
+		<property:EOM-2DDate-23aux rdf:datatype="../2001/XMLSchema#double">2454526.5</property:EOM-2DDate-23aux>
+		<property:EOS-2DDate rdf:datatype="../2001/XMLSchema#date">2008-12-31Z</property:EOS-2DDate>
+		<property:EOS-2DDate-23aux rdf:datatype="../2001/XMLSchema#double">2454831.5</property:EOS-2DDate-23aux>
+		<property:GTIN rdf:datatype="../2001/XMLSchema#string">4023125016165</property:GTIN>
+		<property:GTIN rdf:datatype="../2001/XMLSchema#string">4023125016240</property:GTIN>
+		<property:ISDN-2DLines rdf:datatype="../2001/XMLSchema#double">2</property:ISDN-2DLines>
+		<property:Icecat-2DDate rdf:datatype="../2001/XMLSchema#date">2007-04-04Z</property:Icecat-2DDate>
+		<property:Icecat-2DDate rdf:datatype="../2001/XMLSchema#date">2005-07-15Z</property:Icecat-2DDate>
+		<property:Icecat-2DDate-23aux rdf:datatype="../2001/XMLSchema#double">2454194.5</property:Icecat-2DDate-23aux>
+		<property:Icecat-2DDate-23aux rdf:datatype="../2001/XMLSchema#double">2453566.5</property:Icecat-2DDate-23aux>
+		<property:Icecat-2DSheet.int rdf:datatype="../2001/XMLSchema#string">http://prf.icecat.biz/index.cgi?prod_id=20001616;vendor=AVM;shopname=openICEcat-url</property:Icecat-2DSheet.int>
+		<property:Icecat-2DSheet.int rdf:datatype="../2001/XMLSchema#string">http://prf.icecat.biz/index.cgi?prod_id=20001624;vendor=AVM;shopname=openICEcat-url</property:Icecat-2DSheet.int>
+		<property:Info-2DLED rdf:datatype="../2001/XMLSchema#string">gn</property:Info-2DLED>
+		<property:Intro-2DDate rdf:datatype="../2001/XMLSchema#date">2002-03-13Z</property:Intro-2DDate>
+		<property:Intro-2DDate-23aux rdf:datatype="../2001/XMLSchema#double">2452346.5</property:Intro-2DDate-23aux>
+		<property:Intro-2DEvent rdf:resource="../wiki/Special%3AURIResolver/Property-3ACeBIT_2002"/>
+		<property:Intro-2DEvent rdf:resource="../wiki/Special%3AURIResolver/Property-3AInternet_World_2002"/>
+		<property:Intro-2DEvent rdf:resource="../wiki/Special%3AURIResolver/Property-3ASystems_2002"/>
+		<property:List-2DPrice rdf:datatype="../2001/XMLSchema#double">149</property:List-2DPrice>
+		<property:MPN rdf:datatype="../2001/XMLSchema#string">20001616</property:MPN>
+		<property:MPN rdf:datatype="../2001/XMLSchema#string">20001624</property:MPN>
+		<property:Manual.de rdf:datatype="../2001/XMLSchema#string">https://assets.avm.de/files/docs/fritzcard/fritzcard-dsl-usb/fritzcard-dsl-usb_man_de_DE.pdf</property:Manual.de>
+		<property:Manual.de rdf:datatype="../2001/XMLSchema#string">https://web.archive.org/web/20090903001617/http://www.avm.de/de/Service/Handbuecher/FRITZ_fuer_ISDN_DSL/FRITZCard/Handbuch_FRITZ_Card_DSL_USB.pdf</property:Manual.de>
+		<property:Market-2DDate rdf:datatype="../2001/XMLSchema#gYearMonth">2002-11</property:Market-2DDate>
+		<property:Market-2DDate-23aux rdf:datatype="../2001/XMLSchema#double">2452579.5</property:Market-2DDate-23aux>
+		<property:Markets rdf:datatype="../2001/XMLSchema#string">de</property:Markets>
+		<property:Misc-2DLEDs rdf:datatype="../2001/XMLSchema#string">USB-LED:gn</property:Misc-2DLEDs>
+		<property:Misc-2DLEDs rdf:datatype="../2001/XMLSchema#string">PPP-LED:gn</property:Misc-2DLEDs>
+		<property:Model-2DCountry rdf:datatype="../2001/XMLSchema#string">de</property:Model-2DCountry>
+		<property:Model-2DGroup rdf:datatype="../2001/XMLSchema#string">FCD</property:Model-2DGroup>
+		<property:Model-2DLanguage rdf:datatype="../2001/XMLSchema#string">de</property:Model-2DLanguage>
+		<property:NotSold rdf:datatype="../2001/XMLSchema#string">20001624</property:NotSold>
+		<property:Quickstart.de rdf:datatype="../2001/XMLSchema#string">https://assets.avm.de/files/docs/fritzcard/fritzcard-dsl-usb/fritzcard-dsl-usb_qig_de_DE.pdf</property:Quickstart.de>
+		<property:Quickstart.de rdf:datatype="../2001/XMLSchema#string">https://web.archive.org/web/20100216064921/http://www.avm.de/de/Service/Handbuecher/FRITZ_fuer_ISDN_DSL/FRITZCard/Kurzanleitung_FRITZCard_DSL_USB.pdf</property:Quickstart.de>
+		<property:Ref-2DLinks rdf:resource="../pm/14784/331939"/>
+		<property:Ref-2DLinks rdf:resource="../pm/14784/388236"/>
+		<property:Ref-2DLinks rdf:resource="../web/20040413034224if_/http%3A/www.avm.de/de/index__qc9b797f22d59.html"/>
+		<property:References rdf:datatype="../2001/XMLSchema#double">3</property:References>
+		<property:Sales rdf:datatype="../2001/XMLSchema#string">sold</property:Sales>
+		<property:Sold rdf:datatype="../2001/XMLSchema#string">20001616</property:Sold>
+		<property:Sort-2DIndex rdf:datatype="../2001/XMLSchema#double">99.31</property:Sort-2DIndex>
+		<property:Support rdf:datatype="../2001/XMLSchema#string">eos</property:Support>
+		<property:USB-2DB rdf:datatype="../2001/XMLSchema#string">true</property:USB-2DB>
+		<property:Unsupported rdf:datatype="../2001/XMLSchema#string">20001616</property:Unsupported>
+		<property:Unsupported rdf:datatype="../2001/XMLSchema#string">20001624</property:Unsupported>
+		<property:Vendor rdf:resource="../wiki/Special%3AURIResolver/Property-3AAVM"/>
+		<property:Websites rdf:datatype="../2001/XMLSchema#double">0</property:Websites>
+		<property:Has_query rdf:resource="&wiki;FRITZ-21Card_DSL_USB_v1.0-23_QUERY5a7206bd9534d7413cf454e7c28ad886"/>
+		<property:Has_query rdf:resource="&wiki;FRITZ-21Card_DSL_USB_v1.0-23_QUERY374543181dc14aff173fa2a98c16c55f"/>
+		<swivt:wikiPageModificationDate rdf:datatype="../2001/XMLSchema#dateTime">2022-02-19T22:53:11Z</swivt:wikiPageModificationDate>
+		<property:Modification_date-23aux rdf:datatype="../2001/XMLSchema#double">2459630.4535995</property:Modification_date-23aux>
+		<swivt:wikiPageSortKey rdf:datatype="../2001/XMLSchema#string">FRITZ!Card DSL USB v1.0</swivt:wikiPageSortKey>
+	</swivt:Subject>
+	<swivt:Subject rdf:about="../wiki/Special%3AURIResolver/FRITZ-21Card_DSL_USB_v1.0-23_QUERY5a7206bd9534d7413cf454e7c28ad886">
+		<swivt:masterPage rdf:resource="&wiki;FRITZ-21Card_DSL_USB_v1.0"/>
+		<swivt:wikiNamespace rdf:datatype="../2001/XMLSchema#integer">0</swivt:wikiNamespace>
+		<property:Query_depth rdf:datatype="../2001/XMLSchema#double">1</property:Query_depth>
+		<property:Query_format rdf:datatype="../2001/XMLSchema#string">template</property:Query_format>
+		<property:Query_size rdf:datatype="../2001/XMLSchema#double">3</property:Query_size>
+		<property:Query_string rdf:datatype="../2001/XMLSchema#string">[[PSU-Model::+]] [[PSU-Models::FRITZ!Card DSL USB v1.0]]</property:Query_string>
+		<swivt:wikiPageSortKey rdf:datatype="../2001/XMLSchema#string">FRITZ!Card DSL USB v1.0</swivt:wikiPageSortKey>
+	</swivt:Subject>
+	<swivt:Subject rdf:about="../wiki/Special%3AURIResolver/FRITZ-21Card_DSL_USB_v1.0-23_QUERY374543181dc14aff173fa2a98c16c55f">
+		<swivt:masterPage rdf:resource="&wiki;FRITZ-21Card_DSL_USB_v1.0"/>
+		<swivt:wikiNamespace rdf:datatype="../2001/XMLSchema#integer">0</swivt:wikiNamespace>
+		<property:Query_depth rdf:datatype="../2001/XMLSchema#double">1</property:Query_depth>
+		<property:Query_format rdf:datatype="../2001/XMLSchema#string">template</property:Query_format>
+		<property:Query_size rdf:datatype="../2001/XMLSchema#double">3</property:Query_size>
+		<property:Query_string rdf:datatype="../2001/XMLSchema#string">[[Category:Cables+Adapters]] [[Cable+Adapter-Models::FRITZ!Card DSL USB v1.0]]</property:Query_string>
+		<swivt:wikiPageSortKey rdf:datatype="../2001/XMLSchema#string">FRITZ!Card DSL USB v1.0</swivt:wikiPageSortKey>
+	</swivt:Subject>
+	<owl:DatatypeProperty rdf:about="../swivt/1.0#creationDate" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AIndex" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AAccessories-2DIndex" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AISDN-2DIndex" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AISDN-2BDSL-2DCards" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3ADSL-2DCards" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AISDN-2DCards" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AActive-2DCards" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AUSB-2DCards" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3ACeBIT_2002-2DModels" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AAVM-2DModels" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3AInternet_World_2002-2DModels" />
+	<owl:Class rdf:about="../wiki/Special%3AURIResolver/Category-3ASystems_2002-2DModels" />
+	<owl:ObjectProperty rdf:about="../swivt/1.0#page" />
+	<owl:DatatypeProperty rdf:about="../swivt/1.0#wikiNamespace" />
+	<owl:DatatypeProperty rdf:about="../swivt/1.0#wikiPageContentLanguage" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AADSL" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AAccessory-2DIndex" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AAccessory-2DLogo" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AAccessory-2DModel" />
+	<owl:ObjectProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AAccessory-2DNick" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AAccessory-2DType" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AAccessory-2DVendor" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AAnnex-2DB" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AAnnex_-28icecat-29" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ACard-2DBus" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ACard-2DType" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ACasing-2DDimensions" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ACasing-2DGroup" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ACasing-2DOrient" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ACasing-2DScrews" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ACasing-2DWallmount" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ACatalog.de" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AColour" />
+	<owl:ObjectProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADSL" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADSL-2DLED" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADSLISDN-2DRJ-2D45" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADownloads" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADriver-2DLinux" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADriver-2DOS" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADriver-2DWin2K" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADriver-2DWin98" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADriver-2DWinME" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADriver-2DWinXP" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ADriver-2DWinXP64" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AEOM-2DDate" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AEOM-2DDate-23aux" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AEOS-2DDate" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AEOS-2DDate-23aux" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AGTIN" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AISDN-2DLines" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AIcecat-2DDate" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AIcecat-2DDate-23aux" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AIcecat-2DSheet.int" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AInfo-2DLED" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AIntro-2DDate" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AIntro-2DDate-23aux" />
+	<owl:ObjectProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AIntro-2DEvent" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AList-2DPrice" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AMPN" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AManual.de" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AMarket-2DDate" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AMarket-2DDate-23aux" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AMarkets" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AMisc-2DLEDs" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AModel-2DCountry" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AModel-2DGroup" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AModel-2DLanguage" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ANotSold" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AQuickstart.de" />
+	<owl:ObjectProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ARef-2DLinks" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AReferences" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ASales" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ASold" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ASort-2DIndex" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3ASupport" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AUSB-2DB" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AUnsupported" />
+	<owl:ObjectProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AVendor" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AWebsites" />
+	<owl:ObjectProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AHas_query" />
+	<owl:DatatypeProperty rdf:about="../swivt/1.0#wikiPageModificationDate" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AModification_date-23aux" />
+	<owl:DatatypeProperty rdf:about="../swivt/1.0#wikiPageSortKey" />
+	<owl:ObjectProperty rdf:about="../swivt/1.0#masterPage" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AQuery_depth" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AQuery_format" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AQuery_size" />
+	<owl:DatatypeProperty rdf:about="../wiki/Special%3AURIResolver/Property-3AQuery_string" />
+	<!-- Created by Semantic MediaWiki, https://www.semantic-mediawiki.org/ -->
+</rdf:RDF>

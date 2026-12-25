@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>OpenWRT-Projects - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"OpenWRT-Projects","wgTitle":"OpenWRT-Projects","wgCurRevisionId":67483,"wgRevisionId":67483,"wgArticleId":35637,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","OSS-Index","OSS-Topics","OSS-Projects"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"OpenWRT-Projects","wgRelevantArticleId":35637,"wgRequestId":"aH9b7ypriSmfbVnRaYSD9AAAAB8","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0siuf4y",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="OpenWRT-Projects" href="../../w/index.php?title=Special:ExportRDF/OpenWRT-Projects&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-OpenWRT-Projects rootpage-OpenWRT-Projects skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">OpenWRT-Projects</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Software" title="Software">Software</a> &gt;&gt; OpenWRT-Projects</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q985c7258a289/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q38b9d6974573/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__qc653669c8a2d/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__qdfd7682a42de/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qde9a513a78e5/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q751ee9f03ee3/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><b><a href="../../wiki/Software" title="Software">Software</a></b>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Smartphone-Apps" title="Smartphone-Apps">Smartphone</a>
+</td>
+<td align="left"><b><a href="../../wiki/Open-Source" title="Open-Source">Open-Source</a></b>
+</td>
+<td align="left"><a href="../../wiki/AVM-Drivers" title="AVM-Drivers">AVM-Drivers</a>
+</td>
+<td align="left"><a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery</a>
+</td>
+<td align="left"><a href="../../wiki/Windows-Software" title="Windows-Software">Windows</a>
+</td>
+<td align="left"><a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>
+</td>
+<td align="left">TODO
+</td>
+<td align="center">TODO
+</td>
+<td align="right"><a href="../../wiki/Software-Research" title="Software-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Open-Source_OpenWRT-Projects">Open-Source OpenWRT-Projects</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-1" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>3-hourly updated list of FRITZ!Box related <b>OpenWRT</b> projects in our <a href="../../wiki/Open-Source" title="Open-Source">Open-Source</a> directory. Last update: 2025-05-26 19:14 GMT.<br>
+The <code>Added</code> column shows when each project was added to the database. The <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> symbol highlights projects which were added during the last 2 weeks.<br>
+The <code>Updated</code> column shows what the respective hoster considers an update. This is not necessarily a visible commit or change.<br>
+Click any column header to sort the list. Click any language, tag or hoster to go to the respective category.<br></p><p><b>Goto:   <a href="#Projects">Projects</a>   -   <a href="#Forks">Forks</a></b>
+</p>
+<h3><span class="mw-headline" id="Projects">Projects</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-2" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Repositories which are not forks:<br>
+If the <code>Language</code> column shows <code>Empty</code> there are no detectable commits yet. New projects often start Empty.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Language
+</th>
+<th>Project / URL / Owner
+</th>
+<th>Description / Same URL / Tags
+</th>
+<th>Host
+</th>
+<th>Added
+</th>
+<th>Updated / GMT
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../zszszszsz/.config" target="_blank">.config</a></span></b><br><small>  by zszszszsz</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../zszszszsz/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2025-05-16 17:24
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../bretmac/avm-fritzboz-7530-openwrt/index.html" target="_blank">avm-fritzboz-7530-openwrt</a></span></b><br><small>  by bretmac</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../bretmac/avm-fritzboz-7530-openwrt/index.html" target="_blank">Running OpenWrt on the AVM Fritz!Box 7530</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2025-02-11 15:12
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../CyberAndi/CyberSecurity-Box/index.html" target="_blank">CyberSecurity-Box</a></span></b><br><small>  by CyberAndi</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../CyberAndi/CyberSecurity-Box/index.html" target="_blank">Firewall-System based on OpenWRT or Pi-Hole with UnBound, TOR,  optional Privoxy, opt. ntopng and opt. Configuration of ...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a href="../../wiki/RasPi-Projects" title="RasPi-Projects">RasPi</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/DNS-Projects" title="DNS-Projects">DNS</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2025-05-25 11:57
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/VM-Projects" title="VM-Projects">VM</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../n-thumann/ffnw-fritzbox-3370-firmware-builder/index.html" target="_blank">ffnw-fritzbox-3370-firmware-builder</a></span></b><br><small>  by n-thumann</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../n-thumann/ffnw-fritzbox-3370-firmware-builder/index.html" target="_blank">Earthfile to build the Gluon firmware for Freifunk Nordwest for AVM FRITZ!Box 3370</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/System-Projects" title="System-Projects">System</a>, <a href="../../wiki/Firmware-Projects" title="Firmware-Projects">Firmware</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-02-19 21:01
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Binary-Projects" title="Binary-Projects">Binary</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../minax007/Fritz-Box_7520_7530_OpenWrt/index.html" target="_blank">Fritz-Box_7520_7530_OpenWrt</a></span></b><br><small>  by minax007</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../minax007/Fritz-Box_7520_7530_OpenWrt/index.html" target="_blank">Latest OpenWrt snapshot image for Fritz!Box 7520/7530</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2024-01-06
+</td>
+<td>2024-01-06 15:25
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Binary-Projects" title="Binary-Projects">Binary</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../minax007/Fritz-Box_WLAN_3370_OpenWrt/index.html" target="_blank">Fritz-Box_WLAN_3370_OpenWrt</a></span></b><br><small>  by minax007</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../minax007/Fritz-Box_WLAN_3370_OpenWrt/index.html" target="_blank">Latest OpenWrt snapshot image for Fritz!Box WLAN 3370 (Micron-NAND, International)</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-12-21
+</td>
+<td>2023-12-21 17:18
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../chunkeey/FritzBox-4040-UBOOT/index.html" target="_blank">FritzBox-4040-UBOOT</a></span></b><br><small>  by chunkeey</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../chunkeey/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2025-05-04 04:03
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Python-Projects" title="Python-Projects">Python</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../orang3/fritzbox-openwrt-config/index.html" target="_blank">fritzbox-openwrt-config</a></span></b><br><small>  by orang3</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../orang3/fritzbox-openwrt-config/index.html" target="_blank">Flash Gluon and OpenWrt to Fritz!Box devices</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Gitlab-Projects" title="Gitlab-Projects">Gitlab</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2024-12-02 20:29
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Python-Projects" title="Python-Projects">Python</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../InfinityMod/fritzbox7412_openwrt_bin/index.html" target="_blank">fritzbox7412_openwrt_bin</a></span></b><br><small>  by InfinityMod</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../InfinityMod/fritzbox7412_openwrt_bin/index.html" target="_blank">Fritz!Box 7412 OpenWrt firmware binaries and flashers including some flashback recovery option.</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2025-04-19 10:40
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Binary-Projects" title="Binary-Projects">Binary</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../saimonn/fritzbox7412_openwrt_bin/index.html" target="_blank">fritzbox7412_openwrt_bin</a></span></b><br><small>  by saimonn</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../saimonn/fritzbox7412_openwrt_bin/index.html" target="_blank">Fritz!Box 7412 OpenWrt firmware binaries and flashers including some flashback recovery option.</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Gitlab-Projects" title="Gitlab-Projects">Gitlab</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-07-05 21:36
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Python-Projects" title="Python-Projects">Python</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Infinity666/fritzbox7412_openwrt_bin/index.html" target="_blank">fritzbox7412_openwrt_bin</a></span></b><br><small>  by Infinity666</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Infinity666/fritzbox7412_openwrt_bin/index.html" target="_blank">Openwrt firmware for Fritz!Box 7412.</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2025-01-16 14:49
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../chunkeey/LEDE-IPQ40XX/index.html" target="_blank">LEDE-IPQ40XX</a></span></b><br><small>  by chunkeey</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../chunkeey/LEDE-IPQ40XX/index.html" target="_blank">old LEDE / OpenWRT Tree for IPQ4018, IPQ4019 , IPQ4028 and IPQ4029 devices</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q3ef887b0d5c4/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__q9ccb35651cac/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q62a5ffb467da/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qdcaabfe55663/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-10-25 13:44
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Text-Projects" title="Text-Projects">Text</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../jensileinchen/MANUAL-Fritz-Box-4020-with-gluon-lede/index.html" target="_blank">MANUAL-Fritz-Box-4020-with-gluon-lede</a></span></b><br><small>  by jensileinchen</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../jensileinchen/MANUAL-Fritz-Box-4020-with-gluon-lede/index.html" target="_blank">Freifunk-Hennef with AVM Fritz!Box 4020 (Gluon/LEDE)</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-08-12 07:36
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Binary-Projects" title="Binary-Projects">Binary</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Styx85/OpenWRT-LEDE-for-Fritz-Box-FON-WLAN-7170/index.html" target="_blank">OpenWRT-LEDE-for-Fritz-Box-FON-WLAN-7170</a></span></b><br><small>  by Styx85</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Styx85/OpenWRT-LEDE-for-Fritz-Box-FON-WLAN-7170/index.html" target="_blank">Try to run afromentioned OpenWRT/LEDE on AVM Fritz!Box Fon WLAN 7170</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-04-19 22:11
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../w/index.php?title=TODO-Projects&amp;action=edit&amp;redlink=1" class="new" title="TODO-Projects (page does not exist)">TODO</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../LordSessel/openWrtFritzBox7520/index.html" target="_blank">openWrtFritzBox7520</a></span></b><br><small>  by LordSessel</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../LordSessel/openWrtFritzBox7520/index.html" target="_blank">No description</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2025-04-25
+</td>
+<td>2025-04-25 01:15
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../alexleosumy/vpn_fritz-openwrt/index.html" target="_blank">vpn_fritz-openwrt</a></span></b><br><small>  by alexleosumy</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../alexleosumy/vpn_fritz-openwrt/index.html" target="_blank">setting for vpn connection fritzbox-to-openwrt</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/VPN-Projects" title="VPN-Projects">VPN</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q2747268acc00/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__q2ef309be4c79/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q3e75cee13b90/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__q071b4343fd70/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-14
+</td>
+<td>2018-03-15 20:52
+</td></tr><tr><th scope="row" colspan="7">16 OpenWRT projects
+</th></tr></tbody></table><p>Legend:   <a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a> = projects live from the search.   -   <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> = projects added during the last 2 weeks.   -   <a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a> = archived projects from previous polls.<br>
+Archived projects provide search links near the tags for Project, Owner and Despription, to find a possible new location of the respective project.
+</p>
+<h3><span class="mw-headline" id="Forks">Forks</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-3" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Repositories which are forks:<br>
+If the <code>Language</code> column shows <code>Empty</code> the fork was not altered since creation and got no commits. This may be a backup.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Language
+</th>
+<th>Project / URL / Owner
+</th>
+<th>Description / Same URL / Tags
+</th>
+<th>Host
+</th>
+<th>Added
+</th>
+<th>Updated / GMT
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Funkpacha/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Funkpacha</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Funkpacha/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-09-24 05:23
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../YAKHATAAN/.config" target="_blank">Fork: .config</a></span></b><br><small>  by YAKHATAAN</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../YAKHATAAN/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-07-10 21:30
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../terrorizer1980/.config" target="_blank">Fork: .config</a></span></b><br><small>  by terrorizer1980</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../terrorizer1980/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-04-13 12:54
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../kseckinc/.config" target="_blank">Fork: .config</a></span></b><br><small>  by kseckinc</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../kseckinc/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-03-08 21:41
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../5udu3r/.config" target="_blank">Fork: .config</a></span></b><br><small>  by 5udu3r</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../5udu3r/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-03-08 01:27
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../yyyanyy/.config" target="_blank">Fork: .config</a></span></b><br><small>  by yyyanyy</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../yyyanyy/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-08-25 14:39
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../x666zimzum666x/.config" target="_blank">Fork: .config</a></span></b><br><small>  by x666zimzum666x</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../x666zimzum666x/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q9fe1258bdd92/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__q8bb24e7759aa/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q08a990f3d67d/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qe6c55b225dc6/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-08-18 03:49
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Andra297/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Andra297</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Andra297/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-08-02 05:52
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../zhaochenbin00/.config" target="_blank">Fork: .config</a></span></b><br><small>  by zhaochenbin00</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../zhaochenbin00/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q9fe1258bdd92/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__q46cca8609da6/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q08a990f3d67d/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qdae1e3291611/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-05-21 23:27
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../epidemic2019/.config" target="_blank">Fork: .config</a></span></b><br><small>  by epidemic2019</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../epidemic2019/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-04-26 11:32
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../prettywork2021/.config" target="_blank">Fork: .config</a></span></b><br><small>  by prettywork2021</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../prettywork2021/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-04-26 11:32
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../pass1024a/.config" target="_blank">Fork: .config</a></span></b><br><small>  by pass1024a</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../pass1024a/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-04-04 01:40
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../zelma83/.config" target="_blank">Fork: .config</a></span></b><br><small>  by zelma83</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../zelma83/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-02-10 01:33
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../himanshu-ramesh/.config" target="_blank">Fork: .config</a></span></b><br><small>  by himanshu-ramesh</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../himanshu-ramesh/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-02-10 01:33
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../dennsya/.config" target="_blank">Fork: .config</a></span></b><br><small>  by dennsya</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../dennsya/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-02-10 01:33
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Mommashell37/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Mommashell37</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Mommashell37/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-02-10 01:33
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../NirvanaNimbusa/.config" target="_blank">Fork: .config</a></span></b><br><small>  by NirvanaNimbusa</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../NirvanaNimbusa/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-02-03 14:46
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../bellmit/.config" target="_blank">Fork: .config</a></span></b><br><small>  by bellmit</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../bellmit/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q9fe1258bdd92/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__qfa2b98d663cb/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q08a990f3d67d/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qd297bf7996c0/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-01-30 11:26
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Sukabilin/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Sukabilin</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Sukabilin/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-01-08 18:47
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Medet2005/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Medet2005</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Medet2005/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-01-08 18:47
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../kolkoga/.config" target="_blank">Fork: .config</a></span></b><br><small>  by kolkoga</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../kolkoga/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-11-26 09:41
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Marshal235/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Marshal235</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Marshal235/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-11-18 23:35
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../IPQQ/.config" target="_blank">Fork: .config</a></span></b><br><small>  by IPQQ</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../IPQQ/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-11-07 09:08
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../azim0044/.config" target="_blank">Fork: .config</a></span></b><br><small>  by azim0044</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../azim0044/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2024-09-29
+</td>
+<td>2021-10-14 16:12
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../katakkentut/.config" target="_blank">Fork: .config</a></span></b><br><small>  by katakkentut</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../katakkentut/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q9fe1258bdd92/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__q2b8ee92e77d8/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q08a990f3d67d/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qbf2e1597c0ed/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-10-14 16:12
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Tibooo111/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Tibooo111</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Tibooo111/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-08-26 11:29
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Ilham568/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Ilham568</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Ilham568/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-08-16 05:40
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../djeraseit/.config" target="_blank">Fork: .config</a></span></b><br><small>  by djeraseit</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../djeraseit/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-08-15 18:44
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../SkyN9ne/.config" target="_blank">Fork: .config</a></span></b><br><small>  by SkyN9ne</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../SkyN9ne/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-06-20 04:06
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../microuter-sudo/.config" target="_blank">Fork: .config</a></span></b><br><small>  by microuter-sudo</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../microuter-sudo/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-05-29 04:47
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Rob801130/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Rob801130</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Rob801130/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-05-16 20:41
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../laxwolf/.config" target="_blank">Fork: .config</a></span></b><br><small>  by laxwolf</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../laxwolf/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-05-10 15:29
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../li2006di/.config" target="_blank">Fork: .config</a></span></b><br><small>  by li2006di</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../li2006di/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-05-06 07:02
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../wondward/.config" target="_blank">Fork: .config</a></span></b><br><small>  by wondward</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wondward/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-03-28 15:11
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Mario-Kart-Felix/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Mario-Kart-Felix</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Mario-Kart-Felix/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-03-07 07:02
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../MTY324/.config" target="_blank">Fork: .config</a></span></b><br><small>  by MTY324</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../MTY324/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-01-07 06:09
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../benjiaminhanks2/.config" target="_blank">Fork: .config</a></span></b><br><small>  by benjiaminhanks2</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../benjiaminhanks2/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-12-25 07:04
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../chuwoo/.config" target="_blank">Fork: .config</a></span></b><br><small>  by chuwoo</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../chuwoo/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-11-27 02:50
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Jesstururu/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Jesstururu</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Jesstururu/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-10-27 05:55
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../rohit-newdevloper/.config" target="_blank">Fork: .config</a></span></b><br><small>  by rohit-newdevloper</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../rohit-newdevloper/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-10-01 02:19
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../wzj939/.config" target="_blank">Fork: .config</a></span></b><br><small>  by wzj939</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wzj939/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-09-13 02:35
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Mikelrry/.config" target="_blank">Fork: .config</a></span></b><br><small>  by Mikelrry</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Mikelrry/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-09-01 02:49
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../MurphyDai/.config" target="_blank">Fork: .config</a></span></b><br><small>  by MurphyDai</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../MurphyDai/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-08-26 03:04
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../spoon187dm/.config" target="_blank">Fork: .config</a></span></b><br><small>  by spoon187dm</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../spoon187dm/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-08-24 21:12
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../samliou/.config" target="_blank">Fork: .config</a></span></b><br><small>  by samliou</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../samliou/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-08-24 05:49
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../TTWDbao/.config" target="_blank">Fork: .config</a></span></b><br><small>  by TTWDbao</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../TTWDbao/.config" target="_blank"># # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CON...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-08-23 01:43
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../j3din00b/CyberSecurity-Box/index.html" target="_blank">Fork: CyberSecurity-Box</a></span></b><br><small>  by j3din00b</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../j3din00b/CyberSecurity-Box/index.html" target="_blank">Firewall-System based on OpenWRT or Pi-Hole with UnBound, TOR,  optional Privoxy, opt. ntopng and opt. Configuration of ...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a href="../../wiki/RasPi-Projects" title="RasPi-Projects">RasPi</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/DNS-Projects" title="DNS-Projects">DNS</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2024-08-20
+</td>
+<td>2024-11-24 08:07
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../MediumDragon/CyberSecurity-Box/index.html" target="_blank">Fork: CyberSecurity-Box</a></span></b><br><small>  by MediumDragon</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../MediumDragon/CyberSecurity-Box/index.html" target="_blank">Firewall-System based on OpenWRT or Pi-Hole with UnBound, TOR,  optional Privoxy, opt. ntopng and opt. Configuration of ...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a href="../../wiki/RasPi-Projects" title="RasPi-Projects">RasPi</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/DNS-Projects" title="DNS-Projects">DNS</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-09-08 17:59
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../5l1v3r1/CyberSecurity-Box/index.html" target="_blank">Fork: CyberSecurity-Box</a></span></b><br><small>  by 5l1v3r1</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../5l1v3r1/CyberSecurity-Box/index.html" target="_blank">Firewall-System based on OpenWRT or Pi-Hole with UnBound, TOR,  optional Privoxy, opt. ntopng and opt. Configuration of ...</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a href="../../wiki/RasPi-Projects" title="RasPi-Projects">RasPi</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/DNS-Projects" title="DNS-Projects">DNS</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q72513e82ee5a/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__qcdfafe06ee09/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__qa0ba74719080/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qd82b7cd75e99/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-15
+</td>
+<td>2022-08-01 19:48
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../AnasM84/CyberSecurity-Box/index.html" target="_blank">Fork: CyberSecurity-Box</a></span></b><br><small>  by AnasM84</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../AnasM84/CyberSecurity-Box/index.html" target="_blank">Firewall-System based on OpenWRT or Pi-Hole with UnBound, TOR,  optional Privoxy, opt. ntopng and opt. Configuration of ...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a href="../../wiki/RasPi-Projects" title="RasPi-Projects">RasPi</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/DNS-Projects" title="DNS-Projects">DNS</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-08-20 10:34
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../erdoukki/CyberSecurity-Box/index.html" target="_blank">Fork: CyberSecurity-Box</a></span></b><br><small>  by erdoukki</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../erdoukki/CyberSecurity-Box/index.html" target="_blank">Firewall-System based on OpenWRT or Pi-Hole with UnBound, TOR,  optional Privoxy, opt. ntopng and opt. Configuration of ...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a href="../../wiki/RasPi-Projects" title="RasPi-Projects">RasPi</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/DNS-Projects" title="DNS-Projects">DNS</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-06-22 08:02
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../hallo2020hallo/CyberSecurity-Box/index.html" target="_blank">Fork: CyberSecurity-Box</a></span></b><br><small>  by hallo2020hallo</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../hallo2020hallo/CyberSecurity-Box/index.html" target="_blank">Firewall-System based on OpenWRT or Pi-Hole with UnBound, TOR,  optional Privoxy, opt. ntopng and opt. Configuration of ...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a href="../../wiki/RasPi-Projects" title="RasPi-Projects">RasPi</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/DNS-Projects" title="DNS-Projects">DNS</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-04-05 13:31
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../andreyoshimura/CyberSecurity-Box/index.html" target="_blank">Fork: CyberSecurity-Box</a></span></b><br><small>  by andreyoshimura</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../andreyoshimura/CyberSecurity-Box/index.html" target="_blank">Firewall-System based on OpenWRT or Pi-Hole with UnBound, TOR,  optional Privoxy, opt. ntopng and opt. Configuration of ...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a href="../../wiki/RasPi-Projects" title="RasPi-Projects">RasPi</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/DNS-Projects" title="DNS-Projects">DNS</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-03-09 17:15
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../1980490718/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by 1980490718</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../1980490718/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2024-12-02
+</td>
+<td>2025-05-06 08:25
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../CodingMarco/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by CodingMarco</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../CodingMarco/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2025-04-21
+</td>
+<td>2025-04-21 14:48
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../islamkhfaga/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by islamkhfaga</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../islamkhfaga/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2024-04-13
+</td>
+<td>2024-04-12 23:54
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../dhewg/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by dhewg</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../dhewg/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-12-13 08:21
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../DavideFioravanti/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by DavideFioravanti</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../DavideFioravanti/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-01-20 22:20
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../wrtcoder/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by wrtcoder</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../wrtcoder/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-11-20 08:13
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../neocturne/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by neocturne</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../neocturne/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-09-04 19:11
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../blocktrron/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by blocktrron</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../blocktrron/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-02-08 14:04
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../RobinBrandt87/FritzBox-4040-UBOOT/index.html" target="_blank">Fork: FritzBox-4040-UBOOT</a></span></b><br><small>  by RobinBrandt87</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../RobinBrandt87/FritzBox-4040-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q81fe3a1e7cb2/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__qa7c9fc5d65d1/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q0ec66732f1de/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__q7e3538a788ae/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2018-11-27 18:47
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Egokind91/fritzbox7412_openwrt_bin/index.html" target="_blank">Fork: fritzbox7412_openwrt_bin</a></span></b><br><small>  by Egokind91</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Egokind91/fritzbox7412_openwrt_bin/index.html" target="_blank">Fritz!Box 7412 OpenWrt firmware binaries and flashers including some flashback recovery option.</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-04-24 17:51
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Python-Projects" title="Python-Projects">Python</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../saimonn/fritzbox7412_openwrt_bin/index.html" target="_blank">Fork: fritzbox7412_openwrt_bin</a></span></b><br><small>  by saimonn</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../saimonn/fritzbox7412_openwrt_bin/index.html" target="_blank">Fritz!Box 7412 OpenWrt firmware binaries and flashers including some flashback recovery option.</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-06-20 07:37
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../hassan4mz/hassan-UBOOT/index.html" target="_blank">Fork: hassan-UBOOT</a></span></b><br><small>  by hassan4mz</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../hassan4mz/hassan-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2024-07-20
+</td>
+<td>2025-05-23 13:37
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../kestrel1974/openwrt/index.html" target="_blank">Fork: openwrt</a></span></b><br><small>  by kestrel1974</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../kestrel1974/openwrt/index.html" target="_blank">Branch for Fritzbox 3490, 5490 and 7490 is fritzbox7490. This repository is a mirror of https://git.openwrt.org/openwrt/...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2024-01-30 12:07
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../PocketMiner82/openwrt/index.html" target="_blank">Fork: openwrt</a></span></b><br><small>  by PocketMiner82</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../PocketMiner82/openwrt/index.html" target="_blank">Branch for Fritzbox 3490, 5490 and 7490 is fritzbox7490. This repository is a mirror of https://git.openwrt.org/openwrt/...</a></span><br><small>  tags: <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-09-18 00:02
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../hassan4mz/TI04-708H-UBOOT/index.html" target="_blank">Fork: TI04-708H-UBOOT</a></span></b><br><small>  by hassan4mz</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../hassan4mz/TI04-708H-UBOOT/index.html" target="_blank">u-boot addon image for the AVM FritzBox 4040</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Modding-Projects" title="Modding-Projects">Modding</a>, <a class="mw-selflink selflink">OpenWRT</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q201c1f53d820/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__qab5e8c48c980/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q0ec66732f1de/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qd80a41506571/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2024-07-18
+</td>
+<td>2024-07-18 05:44
+</td></tr><tr><th scope="row" colspan="7">68 OpenWRT project forks
+</th></tr></tbody></table><p>Legend:   <a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a> = projects live from the search.   -   <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> = projects added during the last 2 weeks.   -   <a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a> = archived projects from previous polls.<br>
+Archived projects provide search links near the tags for Project, Owner and Despription, to find a possible new location of the respective project.
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q412c9fb38777.php">https://boxmatrix.info/w/index.php?title=OpenWRT-Projects&amp;oldid=67483</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:OSS-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Index (page does not exist)">OSS-Index</a></li><li><a href="../../w/index.php?title=Category:OSS-Topics&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Topics (page does not exist)">OSS-Topics</a></li><li><a href="../../w/index.php?title=Category:OSS-Projects&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Projects (page does not exist)">OSS-Projects</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:OpenWRT-2DProjects" title="Special:Browse/:OpenWRT-2DProjects">OpenWRT-Projects</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/OpenWRT-Projects" title="Special:ExportRDF/OpenWRT-Projects">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../w/index.php?title=Property:OpenWRT-Projects&amp;action=edit&amp;redlink=1" class="new" title="Property:OpenWRT-Projects (page does not exist)">OpenWRT-Projects</a></td><td class="smwprops">16  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OpenWRT-2DProjects/16" title="Special:SearchByProperty/:OpenWRT-2DProjects/16">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../w/index.php?title=Property:OpenWRT-Projects-Forks&amp;action=edit&amp;redlink=1" class="new" title="Property:OpenWRT-Projects-Forks (page does not exist)">OpenWRT-Projects-Forks</a></td><td class="smwprops">68  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:OpenWRT-2DProjects-2DForks/68" title="Special:SearchByProperty/:OpenWRT-2DProjects-2DForks/68">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/OpenWRT-Projects" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:OpenWRT-Projects&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=OpenWRT-Projects&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=OpenWRT-Projects&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=OpenWRT-Projects" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/OpenWRT-Projects" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/OpenWRT-Projects" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=OpenWRT-Projects&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=OpenWRT-Projects&amp;oldid=67483" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=OpenWRT-Projects&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:OpenWRT-2DProjects" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 21 December 2019, at 12:04.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.048},"limitreport":{"cputime":"0.600","walltime":"7.980","ppvisitednodes":{"value":10577,"limit":1000000},"ppgeneratednodes":{"value":37181,"limit":1000000},"postexpandincludesize":{"value":222316,"limit":4194304},"templateargumentsize":{"value":32355,"limit":4194304},"expansiondepth":{"value":7,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00% 6412.737      1 -total","100.00% 6412.737      1 Template:OSS-Topic"," 84.86% 5441.912     84 Template:oss_project","  3.38%  216.778      1 Template:Navi","  1.89%  121.304      1 Template:-","  1.71%  109.923      1 Template:Navi-Sections","  1.08%   69.482      1 Template:updated","  0.05%    3.192      1 Template:smw","  0.04%    2.649      1 Template:translate","  0.03%    1.980      1 Template:Navi-Software-Sections"]},"cachereport":{"timestamp":"20250722093800","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":9285});});</script></body></html>

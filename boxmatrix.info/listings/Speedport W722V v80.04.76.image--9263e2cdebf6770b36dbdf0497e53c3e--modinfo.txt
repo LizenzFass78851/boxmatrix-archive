@@ -1,0 +1,7669 @@
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/usb/core/usbcore.ko
+m	license:        GPL
+m	alias:          usb:v*p*d*dc*dsc*dp*ic09isc*ip*
+m	alias:          usb:v*p*d*dc09dsc*dp*ic*isc*ip*
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           usbfs_snoop:true to log all usbfs traffic (bool)
+m	parm:           blinkenlights:true to cycle leds on hubs (bool)
+m	parm:           old_scheme_first:start with the old device initialization scheme (bool)
+m	parm:           use_both_schemes:try the other device initialization scheme if the first one fails (bool)
+s	usb_init
+s	usb_exit
+s	usb_release_dev
+s	match_device
+s	hub_probe
+s	hub_disconnect
+s	hub_ioctl
+s	hub_pre_reset
+s	hub_post_reset
+s	clear_hub_feature
+s	clear_port_feature
+s	set_port_feature
+s	set_port_led
+s	led_work
+s	kick_khubd
+s	hub_irq
+s	hub_tt_kevent
+s	hub_power_on
+s	hub_activate
+s	hub_hub_status
+s	locktree
+s	recursively_mark_NOTATTACHED
+s	hub_port_disable
+s	release_address
+s	hub_port_status
+s	hub_port_reset
+s	ep0_reinit
+s	hub_port_init
+s	hub_thread
+s	usb_deregister_bus
+s	urb_unlink
+s	unlink1
+s	rh_timer_func
+s	hcd_release
+s	urb_destroy
+s	usb_api_blocking_completion
+s	usb_start_wait_urb
+s	sg_clean
+s	sg_complete
+s	usb_get_string
+s	usb_string_sub
+s	usb_enable_interface
+s	release_interface
+s	driver_set_config_work
+s	usb_uevent
+s	store_new_id
+s	usb_match_one_id
+s	usb_match_dynamic_id
+s	usb_probe_device
+s	usb_unbind_device
+s	usb_probe_interface
+s	usb_unbind_interface
+s	find_next_descriptor
+s	usb_open
+s	release_usb_class
+s	show_interface_string
+s	show_modalias
+s	show_bInterfaceProtocol
+s	show_bInterfaceSubClass
+s	show_bInterfaceClass
+s	show_bNumEndpoints
+s	show_bAlternateSetting
+s	show_bInterfaceNumber
+s	show_serial
+s	show_product
+s	show_manufacturer
+s	show_maxchild
+s	show_version
+s	show_devnum
+s	show_speed
+s	show_bMaxPacketSize0
+s	show_bNumConfigurations
+s	show_bDeviceProtocol
+s	show_bDeviceSubClass
+s	show_bDeviceClass
+s	show_bcdDevice
+s	show_idProduct
+s	show_idVendor
+s	show_bMaxPower
+s	show_bmAttributes
+s	show_bConfigurationValue
+s	set_bConfigurationValue
+s	show_bNumInterfaces
+s	show_configuration_string
+s	show_ep_direction
+s	show_ep_type
+s	show_ep_interval
+s	show_ep_wMaxPacketSize
+s	show_ep_bInterval
+s	show_ep_bmAttributes
+s	show_ep_bEndpointAddress
+s	show_ep_bLength
+s	release_endpoint_class
+s	destroy_endpoint_class
+s	ep_device_release
+s	usbdev_lseek
+s	usbdev_read
+s	usbdev_poll
+s	usbdev_ioctl
+s	usbdev_open
+s	usbdev_release
+s	driver_probe
+s	driver_disconnect
+s	usbdev_notify
+s	free_async
+s	snoop_urb
+s	async_completed
+s	destroy_async
+s	destroy_async_on_interface
+s	claimintf
+s	releaseintf
+s	checkintf
+s	findintfep
+s	check_ctrlrecip
+s	proc_submiturb
+s	processcompl
+s	proc_reapurb
+s	proc_claiminterface
+s	proc_releaseinterface
+s	proc_ioctl_default
+s	generic_probe
+s	generic_disconnect
+s	usb_get_sb
+s	usbfs_notify
+s	default_file_lseek
+s	default_read_file
+s	default_write_file
+s	default_open
+s	remount
+s	usbfs_get_inode
+s	usbfs_mknod
+s	usbfs_fill_super
+s	fs_create_file
+s	fs_remove_file
+s	usb_device_lseek
+s	usb_device_read
+s	usb_device_poll
+s	usb_device_open
+s	usb_device_release
+s	class_decode
+s	usb_device_dump
+s	usb_put_intf
+s	usb_alloc_urb
+s	usb_find_device
+s	usb_hcd_platform_shutdown
+s	usb_disable_device
+s	usb_free_urb
+s	usb_hcd_endpoint_disable
+s	usb_endpoint_dir_out
+s	usb_hub_tt_clear_buffer
+s	usb_hcd_pci_probe
+s	usb_endpoint_is_int_in
+s	usb_get_current_frame_number
+s	usb_hc_died
+s	usbdev_init
+s	usbfs_init
+s	usb_ifnum_to_if
+s	usb_notify_add_bus
+s	usb_kick_khubd
+s	usb_check_bandwidth
+s	usb_disconnect
+s	usb_endpoint_dir_in
+s	usb_register_driver
+s	usb_resume_root_hub
+s	usb_sg_init
+s	usb_endpoint_is_isoc_out
+s	cleanup_module
+s	usb_reset_composite_device
+s	usb_buffer_unmap_sg
+s	usb_disabled
+s	usb_host_cleanup
+s	hcd_buffer_alloc
+s	usb_release_bandwidth
+s	usb_create_sysfs_intf_files
+s	usb_get_intf
+s	usb_endpoint_xfer_bulk
+s	usb_deregister_device_driver
+s	usb_notify_add_device
+s	init_module
+s	usb_interrupt_msg
+s	usb_find_interface
+s	usb_sg_cancel
+s	usb_major_cleanup
+s	usb_driver_release_interface
+s	usb_clear_halt
+s	usb_put_dev
+s	usb_bulk_msg
+s	usb_reset_device
+s	usb_hcd_irq
+s	usb_get_configuration
+s	usb_get_dev
+s	usb_submit_urb
+s	usb_endpoint_is_bulk_in
+s	usbfs_cleanup
+s	usb_unregister_notify
+s	usb_match_id
+s	usb_host_init
+s	usb_mon_deregister
+s	usb_calc_bus_time
+s	usb_disable_endpoint
+s	usb_claim_bandwidth
+s	usb_register_device_driver
+s	usb_driver_claim_interface
+s	usb_control_msg
+s	usb_register_dev
+s	usb_release_interface_cache
+s	usb_set_interface
+s	usb_endpoint_is_bulk_out
+s	usb_hcd_pci_shutdown
+s	usb_endpoint_xfer_isoc
+s	usbdev_cleanup
+s	usb_deregister
+s	usb_get_status
+s	usb_device_match
+s	usb_lock_device_for_reset
+s	usb_remove_ep_files
+s	usb_string
+s	usb_enable_root_hub_irq
+s	usb_hub_init
+s	usb_get_descriptor
+s	usb_put_hcd
+s	hcd_buffer_free
+s	usb_get_hcd
+s	usb_create_ep_files
+s	usb_destroy_configuration
+s	usb_hcd_submit_urb
+s	usb_unlink_urb
+s	usb_major_init
+s	usb_get_urb
+s	usb_hcd_giveback_urb
+s	usb_hub_cleanup
+s	usb_create_sysfs_dev_files
+s	usb_new_device
+s	usb_buffer_map_sg
+s	usb_reset_configuration
+s	usb_deregister_dev
+s	usb_kill_urb
+s	usb_buffer_free
+s	usb_notify_remove_bus
+s	hcd_buffer_create
+s	usb_hcd_poll_rh_status
+s	usb_endpoint_xfer_int
+s	usb_get_device_descriptor
+s	usb_driver_set_configuration
+s	usb_set_configuration
+s	usb_remove_sysfs_dev_files
+s	usb_endpoint_is_isoc_in
+s	usb_set_device_state
+s	usb_create_hcd
+s	usb_disable_interface
+s	usb_remove_sysfs_intf_files
+s	usbfs_update_special
+s	usb_init_urb
+s	usb_notify_remove_device
+s	usb_register_notify
+s	usb_hcd_pci_remove
+s	usb_hcd_get_frame_number
+s	usb_remove_hcd
+s	usb_sg_wait
+s	usb_altnum_to_altsetting
+s	usb_add_hcd
+s	usb_hcd_unlink_urb
+s	usbfs_conn_disc_event
+s	usb_cache_string
+s	hcd_buffer_destroy
+s	usb_buffer_alloc
+s	usb_alloc_dev
+s	usb_endpoint_is_int_out
+s	usb_mon_register
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/usb/storage/usb-storage.ko
+m	license:        GPL
+m	description:    USB Mass Storage driver for Linux
+m	author:         Matthew Dharm <mdharm-usb@one-eyed-alien.net>
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc06ip50*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc05ip50*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc04ip50*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc03ip50*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc02ip50*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc01ip50*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc06ip00*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc05ip00*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc04ip00*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc03ip00*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc02ip00*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc01ip00*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc06ip01*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc05ip01*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc04ip01*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc03ip01*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc02ip01*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic08isc01ip01*
+m	alias:          usb:vED06p4500d0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v4146pBA01d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v2735p100Bd*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v22B8p3010d0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v1370p6828d0110dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v132Bp000Bd0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v1019p0C55d0110dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0FCEpE030d0000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0FCEpE030d0000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0FCEpE031d0000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0FCEpE030d0000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0FCEpD008d0000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0F19p0105d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0ED1p7636d0103dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0EA0p6828d0110dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0EA0p2168d0110dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0ED1p6660d0[1-2]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0ED1p6660d0300dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0E21p0520d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0DDAp0301d0012dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0DDAp0001d0012dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0DD8p1060d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0D96p5200d01*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0D96p5200d00[1-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0D96p5200d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0D96p5200d000[1-9]dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0D96p410Ad[1-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0D96p410Ad0[1-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0D96p410Ad00[1-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0D96p410Ad000[1-9]dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0C45p1060d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0ACEp2011d0101dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0A17p0006d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0A17p0004d1000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v090Cp1132d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v090Ap1200d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v090Ap1050d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v090Ap1001d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v08BDp1100d0000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v084Dp0011d0110dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0839p000Ad0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v07CFp1001d[1-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v07C4pA400d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v07AFp0005d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v07AFp0004d01[0-2]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v07AFp0004d013[0-3]dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v07ABpFCCDd*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0781p0100d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0781p0002d0009dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0781p0001d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0727p0306d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v069Bp3004d0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0693p0005d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0686p4017d0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0686p4011d0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v067Bp3507d0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v067Bp2507d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v066Fp8000d0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0644p0000d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0636p0003d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05E3p0702d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05E3p0701d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05DCpB002d00*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05DCpB002d010*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05DCpB002d011[0-3]dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05ACp120Ad*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05ACp1205d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05ACp1204d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05ACp1203d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05ACp1202d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05ABp0060d1110dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v05ABp0060d110[4-9]dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v059Fp0643d0000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0595p4343d[0-1]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0595p4343d2[0-1]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0595p4343d220*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0595p4343d2210dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v057Bp0022d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v057Bp0000d[1-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v057Bp0000d0[3-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v057Bp0000d0[0-2]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v055Dp2020d0[0-1]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v055Dp2020d020*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v055Dp2020d0210dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0099d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp016Ad*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp006Dd*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0069d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0058d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0032d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp002Ed0500dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp002Ed02*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp002Ed030*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp002Ed01[1-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp002Ed0310dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp002Ed010[6-9]dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp002Dd0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp002Cd0501dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0025d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0010d05*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0010d060*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0010d0610dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0010d0[2-3]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0010d04[0-4]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0010d01[1-9]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0010d0450dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v054Cp0010d010[6-9]dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v052Bp1911d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v052Bp1905d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v052Bp1807d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v052Bp1804d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v052Bp1801d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0525pA140d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v050Dp0115d0133dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04FCp80C2d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p0101d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p000Cd0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p000Bd0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p000Ad0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p0009d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p0007d01*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p0007d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p0006d0205dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p0006d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p0002d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04E6p0001d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04DAp2373d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04DAp2372d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04DAp0D05d0000dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04DAp0901d01*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04DAp0901d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04CEp0002d0074dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04CBp0100d[0-1]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04CBp0100d2[0-1]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04CBp0100d220*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04CBp0100d2210dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04B8p0602d0110dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04B8p0601d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04A5p3010d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04B0p040Dd0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04B0p0405d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04B0p0301d0010dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v04A4p0004d0001dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0482p0103d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0482p0101d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0482p0100d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0457p0151d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0457p0150d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0451p5416d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0424p0FDCd0210dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0421p0495d0370dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0421p047Cd0370dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0421p044Ed0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0421p0446d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0421p0444d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0421p0434d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0421p042Ed0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0420p0001d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0419pAAF6d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0419pAAF5d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0419pAACEd0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0419p0100d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0411p001Cd0113dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v040Dp6205d0003dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0409p0040d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v03F0p0107d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v03EEp6906d0003dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v03EEp6901d0[0-1]*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v03EEp6901d0200dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v03EBp2002d0100dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v1652p6600d0201dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v14CDp6600d0201dc*dsc*dp*ic*isc*ip*
+m	depends:        usbcore,scsi_mod
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           delay_use:seconds to delay before using a new device (uint)
+s	host_info
+s	queuecommand
+s	command_abort
+s	device_reset
+s	bus_reset
+s	slave_alloc
+s	slave_configure
+s	proc_info
+s	show_max_sectors
+s	store_max_sectors
+s	usb_stor_blocking_completion
+s	usb_stor_msg_common
+s	interpret_urb_result
+s	usb_stor_reset_common
+s	usb_stor_init
+s	usb_stor_exit
+s	storage_probe
+s	storage_disconnect
+s	storage_pre_reset
+s	storage_post_reset
+s	usb_stor_control_thread
+s	quiesce_and_remove_host
+s	release_everything
+s	usb_stor_scan_thread
+s	usb_stor_bulk_transfer_sg
+s	usb_stor_CB_transport
+s	usb_stor_CBI_transport
+s	usb_stor_Bulk_reset
+s	usb_stor_port_reset
+s	usb_stor_Bulk_max_lun
+s	cleanup_module
+s	init_module
+s	usb_stor_clear_halt
+s	usb_stor_CB_reset
+s	usb_stor_stop_transport
+s	usb_stor_ctrl_transfer
+s	usb_stor_qic157_command
+s	usb_stor_transparent_scsi_command
+s	usb_stor_report_bus_reset
+s	fill_inquiry_response
+s	usb_stor_ATAPI_command
+s	usb_stor_invoke_transport
+s	usb_stor_euscsi_init
+s	usb_stor_Bulk_transport
+s	usb_stor_ufi_command
+s	usb_stor_control_msg
+s	usb_stor_report_device_reset
+s	usb_stor_access_xfer_buf
+s	usb_stor_bulk_transfer_buf
+s	usb_stor_set_xfer_buf
+s	usb_stor_ucr61s2b_init
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/usb/host/ohci-hcd.ko
+m	license:        GPL
+m	description:    2006 August 04 USB 1.1 'Open' Host Controller (OHCI) Driver
+m	author:         Roman Weissgaerber, David Brownell
+m	depends:        usbcore
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           distrust_firmware:true to distrust firmware power/overcurrent setup (bool)
+m	parm:           no_handshake:true (not default) disables BIOS handshake (bool)
+s	ohci_hcd_ikf68xx_init
+s	ohci_hcd_ikf68xx_cleanup
+s	ohci_hcd_ikf68xx_drv_probe
+s	ohci_hcd_ikf68xx_drv_remove
+s	ohci_irq
+s	ohci_ikf68xx_start
+s	ohci_stop
+s	ohci_get_frame
+s	ohci_urb_enqueue
+s	ohci_urb_dequeue
+s	ohci_endpoint_disable
+s	ohci_hub_status_data
+s	ohci_hub_control
+s	periodic_reinit
+s	roothub_a
+s	roothub_portstatus
+s	ohci_rh_resume
+s	td_alloc
+s	td_free
+s	ed_free
+s	urb_free_priv
+s	finish_urb
+s	ed_schedule
+s	start_ed_unlink
+s	td_fill
+s	td_done
+s	finish_unlinks
+s	dl_done_list
+s	ohci_usb_reset
+s	ikf68xx_stop_ohci_hc
+s	cleanup_module
+s	usb_hcd_ikf68xx_remove
+s	init_module
+s	usb_hcd_ikf68xx_ohci_probe
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/usb/host/ehci-hcd.ko
+m	alias:          ikf68xx-ehci-hcd
+m	license:        GPL
+m	author:         David Brownell
+m	description:    10 Dec 2004 USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+m	depends:        usbcore
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           log2_irq_thresh:log2 IRQ latency, 1-64 microframes (int)
+m	parm:           park:park setting; 1-3 back-to-back async packets (uint)
+s	ehci_hcd_init
+s	ehci_hcd_cleanup
+s	ehci_hcd_ikf68xx_drv_probe
+s	ehci_hcd_ikf68xx_drv_remove
+s	ehci_irq
+s	ehci_init
+s	ehci_run
+s	ehci_stop
+s	ehci_get_frame
+s	ehci_urb_enqueue
+s	ehci_urb_dequeue
+s	ehci_endpoint_disable
+s	ehci_hub_status_data
+s	ehci_hub_control
+s	handshake
+s	ehci_reset
+s	ehci_qtd_alloc
+s	qh_destroy
+s	ehci_qh_alloc
+s	ehci_mem_cleanup
+s	qtd_fill
+s	qh_refresh
+s	ehci_urb_done
+s	qtd_list_free
+s	qh_urb_transaction
+s	qh_link_async
+s	qh_append_tds
+s	periodic_next_shadow
+s	periodic_usecs
+s	same_tt
+s	tt_no_collision
+s	enable_periodic
+s	disable_periodic
+s	intr_deschedule
+s	check_period
+s	check_intr_schedule
+s	qh_schedule
+s	qh_completions
+s	unlink_async
+s	end_unlink_async
+s	start_unlink_async
+s	iso_stream_put
+s	iso_sched_free
+s	ehci_work
+s	ehci_watchdog
+s	ikf68xx_stop_ehci_hc
+s	cleanup_module
+s	init_module
+s	usb_hcd_ikf68xx_ehci_probe
+s	usb_hcd_ikf68xx_echi_remove
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/usb/class/usblp.ko
+m	license:        GPL
+m	description:    USB Printer Device Class driver
+m	author:         Michael Gee, Pavel Machek, Vojtech Pavlik, Randy Dunlap, Pete Zaitcev, David Paschal
+m	alias:          usb:v*p*d*dc*dsc*dp*ic07isc01ip03*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic07isc01ip02*
+m	alias:          usb:v*p*d*dc*dsc*dp*ic07isc01ip01*
+m	alias:          usb:v*p*d*dc07dsc01dp03ic*isc*ip*
+m	alias:          usb:v*p*d*dc07dsc01dp02ic*isc*ip*
+m	alias:          usb:v*p*d*dc07dsc01dp01ic*isc*ip*
+m	depends:        usbcore
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           proto_bias:Favourite protocol number (int)
+s	usblp_init
+s	usblp_exit
+s	usblp_probe
+s	usblp_disconnect
+s	usblp_suspend
+s	usblp_resume
+s	usblp_show_ieee1284_id
+s	usblp_read
+s	usblp_write
+s	usblp_poll
+s	usblp_ioctl
+s	usblp_open
+s	usblp_release
+s	usblp_ctrl_msg
+s	usblp_bulk_read
+s	usblp_bulk_write
+s	handle_bidir
+s	usblp_cleanup
+s	usblp_unlink_urbs
+s	usblp_cache_device_id_string
+s	usblp_set_protocol
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/usb/serial/usbserial.ko
+m	license:        GPL
+m	description:    USB Serial Driver core
+m	author:         Greg Kroah-Hartman, greg@kroah.com, http://www.kroah.com/linux/
+m	depends:        usbcore
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           vendor:User specified USB idVendor (ushort)
+m	parm:           product:User specified USB idProduct (ushort)
+m	parm:           debug:Debug enabled or not (bool)
+s	usb_serial_init
+s	usb_serial_exit
+s	serial_open
+s	serial_close
+s	serial_write
+s	serial_write_room
+s	serial_chars_in_buffer
+s	serial_ioctl
+s	serial_set_termios
+s	serial_throttle
+s	serial_unthrottle
+s	serial_break
+s	serial_read_proc
+s	serial_tiocmget
+s	serial_tiocmset
+s	return_serial
+s	destroy_serial
+s	usb_serial_port_work
+s	port_free
+s	port_release
+s	generic_probe
+s	generic_cleanup
+s	usb_serial_device_match
+s	usb_serial_device_probe
+s	usb_serial_device_remove
+s	usb_serial_port_softint
+s	usb_serial_generic_register
+s	usb_serial_bus_deregister
+s	usb_serial_generic_deregister
+s	usb_serial_put
+s	cleanup_module
+s	usb_serial_generic_read_bulk_callback
+s	init_module
+s	usb_serial_bus_register
+s	usb_serial_generic_write_bulk_callback
+s	usb_serial_disconnect
+s	usb_serial_generic_write_room
+s	usb_serial_generic_shutdown
+s	usb_serial_generic_open
+s	usb_serial_generic_close
+s	usb_serial_get_by_index
+s	usb_serial_generic_chars_in_buffer
+s	usb_serial_probe
+s	usb_serial_register
+s	usb_serial_deregister
+s	usb_serial_generic_write
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/usb/serial/option.ko
+m	license:        GPL
+m	version:        v0.7.1
+m	description:    USB Driver for GSM modems
+m	author:         Matthias Urlichs <smurf@smurf.noris.de>
+m	srcversion:     E6E04E0DCF3304D4DF53A2C
+m	alias:          usb:v19D2p2000d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v19D2p0001d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p7401d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p7251d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p6911d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p6971d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v16D8pF000d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v16D8p628Ad*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v16D5p6501d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v1199p6880d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v1199p0FFFd*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v1410p4400d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v1410p5010d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v1410p1400d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0F3Dp0112d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v12D1p1003d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v12D1p1001d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p6600d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p6500d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p6300d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p6000d*dc*dsc*dp*ic*isc*ip*
+m	alias:          usb:v0AF0p5000d*dc*dsc*dp*ic*isc*ip*
+m	depends:        usbcore,usbserial
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	option_init
+s	option_exit
+s	option_probe
+s	option_startup
+s	option_shutdown
+s	option_open
+s	option_close
+s	option_write
+s	option_write_room
+s	option_ioctl
+s	option_set_termios
+s	option_break_ctl
+s	option_chars_in_buffer
+s	option_rx_throttle
+s	option_rx_unthrottle
+s	option_tiocmget
+s	option_tiocmset
+s	option_instat_callback
+s	option_indat_callback
+s	option_outdat_callback
+s	option_setup_urb
+s	option_send_setup
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/char/Piglet_noemif/Piglet_noemif.ko
+m	author:         AVM GmbH
+m	license:        
+m	(C) Copyright 2008-2009 by AVM
+m	description:    Piglet(IKANOS) support by AVM
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           piglet_dectmode:patch dect-mode (int)
+m	parm:           piglet_bitfile:Piglet bitfile name (string)
+m	parm:           piglet_potsbitfile:Piglet bitfile name (POTS only) (string)
+m	parm:           piglet_bitfilemode:Piglet bitfile mode 0: auto 1: isdn 2: pots (int)
+s	XBIT_WritePort_XBIT_PROG
+s	XBIT_WritePort_XBIT_DIN
+s	XBIT_WritePort_XBIT_CLK
+s	XBIT_Init
+s	Piglet_Reset
+s	XBIT_Exit
+s	XBIT_WriteData
+s	piglet_requestrelease
+s	piglet_request_prerelease
+s	piglet_bitfile_process
+s	cmdlineparse
+s	piglet_cleanup
+s	cleanup_module
+s	piglet_unlock
+s	init_module
+s	piglet_init
+s	piglet_lock
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/char/led_module.ko
+m	license:        
+m	(C) Copyright 2008 by AVM
+m	description:    AVM led module 
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           led_module_debug:enable debug  (int)
+s	push_param.0
+s	pop_param.1
+s	cleanup_timer_free_list
+s	led_ioctl
+s	led_open
+s	led_close
+s	led_event_notify
+s	Reset_All_LEDs
+s	button_send_event
+s	evaluate_error_status_60
+s	evaluate_pppoe_21
+s	refresh_states
+s	evaluate_lauflicht_update_6
+s	evaluate_wps_49
+s	state_hardware_error_blink
+s	state_dual_2HZ_rot_blink
+s	evaluate_pppoe_state_15
+s	manage_arbiter_irq
+s	evaluate_festnetz_status_36
+s	evaluate_wlan_state_45
+s	led_event_exit
+s	evaluate_pppoe_state_20
+s	led_add_timer
+s	trigger_led_variable
+s	evaluate_voip_con_error_28
+s	evaluate_lauflicht_update_4
+s	led_timer_exit
+s	evaluate_lauflicht_tr69_8
+s	evaluate_dual_70
+s	button_init
+s	led_gpio_bit_driver_init
+s	cleanup_module
+s	evaluate_pppoe_state_16
+s	evaluate_lauflicht_tr69_13
+s	state_keine_action
+s	init_led_event
+s	evaluate_voip_con_state_24
+s	state_double_blink_code_2HZ
+s	state_double_mixed_blink_code_4HZ
+s	evaluate_pppoe_state_17
+s	evaluate_pppoe_22
+s	state_dual_1HZ_gruen_blink
+s	state_dual_aus
+s	state_double_mixed_blink_code_2HZ
+s	state_0_5HZ_binking
+s	init_module
+s	hardware_error_log
+s	thread_init
+s	evaluate_error_status_64
+s	evaluate_dsl_mode_56
+s	evaluate_error_status_61
+s	evaluate_wlan_52
+s	evaluate_lauflicht_tr69_10
+s	add_to_timer_list
+s	state_blink_code_2HZ
+s	evaluate_error_status_67
+s	led_on
+s	avm_led_alloc_handle
+s	state_dual_1HZ_orange_blink
+s	evaluate_dual_71
+s	evaluate_dual_72
+s	state_dual_rot
+s	evaluate_wlan_state_43
+s	state_ausschalten
+s	led_system_exit
+s	state_dual_0_5HZ_gruen_blink
+s	state_dual_2HZ_rot_gruen_blink
+s	evaluate_hardware_error_2
+s	state_lauflicht_503
+s	evaluate_pppoe_state_14
+s	evaluate_lauflicht_tr69_12
+s	cleanup_timer_list
+s	state_2HZ_binking
+s	evaluate_lauflicht_update_7
+s	state_dual_double_blink_code_2HZ_gruen
+s	evaluate_voip_con_state_26
+s	evaluate_festnetz_40
+s	evaluate_dsl_mode_54
+s	button_exit
+s	led_send_avm_event
+s	avm_led_action_with_handle
+s	evaluate_festnetz_39
+s	evaluate_festnetz_led_enabled_31
+s	trigger_led_event
+s	timer_func
+s	led_gpio_bit_driver_exit
+s	led_system_control
+s	state_4HZ_binking
+s	evaluate_wps_51
+s	evaluate_festnetz_34
+s	led_cleanup
+s	evaluate_error_status_58
+s	evaluate_error_status_62
+s	evaluate_error_status_65
+s	evaluate_dsl_mode_57
+s	led_system_init
+s	evaluate_pppoe_state_18
+s	evaluate_wps_46
+s	evaluate_wlan_state_44
+s	state_dual_2HZ_gruen_blink
+s	evaluate_wps_50
+s	evaluate_error_69
+s	evaluate_lauflicht_tr69_9
+s	led_gpio_bit_driver_action
+s	evaluate_isdn_status_37
+s	led_event_init
+s	rm_from_timer_list
+s	evaluate_voip_con_error_27
+s	state_dual_gruen
+s	state_einschalten
+s	led_off
+s	button_interrupt_callback
+s	evaluate_wlan_state_41
+s	evaluate_festnetz_status_35
+s	evaluate_lauflicht_tr69_11
+s	evaluate_wlan_53
+s	state_dual_4HZ_gruen_blink
+s	led_wait
+s	evaluate_wps_47
+s	evaluate_dual_73
+s	led_init
+s	state_dual_4HZ_rot_blink
+s	trigger_led_event_unsave
+s	button_timer_expired
+s	evaluate_wlan_state_42
+s	evaluate_lauflicht_update_5
+s	evaluate_isdn_status_38
+s	led_event_timer
+s	evaluate_wps_48
+s	state_1HZ_binking
+s	evaluate_festnetz_led_enabled_33
+s	evaluate_lauflicht_3
+s	evaluate_voip_con_state_23
+s	state_dual_orange
+s	led_del_timer
+s	evaluate_error_68
+s	evaluate_pppoe_state_19
+s	trigger_led_event_version
+s	evaluate_voip_con_29
+s	evaluate_dsl_mode_55
+s	evaluate_festnetz_led_enabled_32
+s	evaluate_voip_con_state_25
+s	led_status_event
+s	state_dual_1HZ_rot_blink
+s	led_timer_init
+s	evaluate_voip_con_30
+s	evaluate_error_status_59
+s	evaluate_error_status_63
+s	evaluate_error_status_66
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/char/ubik2/pcmlink.ko
+m	license:        
+m	(C) Copyright 2007-2009 AVM
+m	description:    PCMLINK 'Ultimate-Flexible-Router for PCM over MCSP/TDM/ADSP support'
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           voiponly:work without isdn-hardware (only voip) (int)
+m	parm:           adsp_file:string
+s	pcmlink_cleanup
+s	voiponly_trigger
+s	rx_thread_function
+s	voiponly_irq
+s	lmcsptdm_irqfunc
+s	lpcmlink_updatemsec
+s	lpcmlink_msec
+s	pcmlink_ul_idle_timeout
+s	cmdlineparse
+s	print_activity_mask
+s	Decision
+s	DTMF_Listen
+s	save_history
+s	upsample
+s	downsample
+s	invqal
+s	logscl
+s	upzero
+s	uppol2
+s	uppol1
+s	filtez
+s	filtep
+s	logsch
+s	invqbl
+s	qmf_rx
+s	codec_name
+s	l_pcmroute_get_realslot
+s	getdbval
+s	CALC_SAMPLE
+s	DigitReverse
+s	FRadix2Fft
+s	IRadix2Fft
+s	CopyIfNotEqual
+s	PCMDeQuant
+s	adsp_reset
+s	adsp_checkreset
+s	adsp_load
+s	cmdlineparse
+s	adsp0_irq
+s	adsp1_irq
+s	i722_cpy
+s	g722_qmf_tx
+s	pcmlink_ll_exit
+s	pcmlink_ul_release_dynhwchannel_control
+s	pcmlink_ll_init
+s	codec_dsp_encoder
+s	PCMRoute_GetTimeSlot
+s	Irq_Set
+s	VOIPOnlyLink_SuspendResume
+s	pcmlink_ul_register_dynhwchannel_control
+s	FLMS_DialtoneDetector
+s	close_bob_cebit09
+s	name_queueexectype
+s	i722_to_lin
+s	pcmroute_lmrfree
+s	equalize_init
+s	PCMRoute_RestoreDuplexTimeSlot
+s	pcmroute_codecsignalize
+s	pcmlink_ul_release_dectcontrol
+s	codec_dsp_supported_encoder
+s	open_bob_cebit09
+s	pcmroute_dtmf_getchar
+s	pcmroute_enqueue_torouter
+s	PCMRoute_GetRefChan
+s	lin16_to_i722
+s	l_alloc_slotlistentry
+s	lpcmlink_slottranspdata
+s	l_pcmrouteexecqueueentry
+s	PCMRoute_SetCODEC
+s	g722_freeprepared
+s	i722_to_lin16
+s	VOIPOnlyLink_Init
+s	PCMRoute_LMRReset
+s	equalize_freeall
+s	pcmroute_codecfiltertosink
+s	pcmlink_ul_register_dectcontrolnotification
+s	fast_downsample
+s	PCMRoute_TxOff
+s	pcmroute_ectx
+s	ADSPLink_PostExit
+s	EC_Reset
+s	lin_to_g722
+s	pcmlink_ll_stat
+s	pcmroute_dtmfscanalloc
+s	name_slot_codecparam
+s	g722_decode_lin16
+s	PCMRoute_DisconnectDuplexTimeSlot
+s	pcmlink_ul_register_pcmrouter
+s	lin16_to_g722
+s	cleanup_module
+s	pcmroute_sin
+s	pcmlink_ul_handler
+s	FLMSadaptor
+s	PCMRoute_Equalizer
+s	i722_to_g722
+s	pcmroute_lmrreset
+s	lin_to_i722
+s	freqval
+s	PCMRoute_DTMFListen
+s	PCMRoute_LMR
+s	PCMRoute_IsConference
+s	pcmroute_getsharedmem
+s	EC_TxToAnalogEx
+s	l_user_slotparam_signalize
+s	pcmlink_ul_release_pcmrouter
+s	i722_to_pcm16
+s	down_sample
+s	g722_to_pcm16
+s	FLMSreset
+s	pcmlink_ul_rxget_slotdata_pcmrouter
+s	InverseFft
+s	pcmroute_ecalloc
+s	PCMRoute_SetSlotCodecParam
+s	pcmroute_signalize_codec_disconnectind
+s	ADSPLink_SharedMemory
+s	init_module
+s	l_pcmroute_fillsmpconv
+s	PCMRoute_LMRSetGetLevel
+s	lin_to_lin16
+s	pcmlink_ul_openslots
+s	l_pcmroute_resetmultislot
+s	PCMRoute_NumConnectedwithSrc
+s	pcm_to_lin16
+s	codec_dsp_supported_decoder
+s	g722_cpy
+s	equalize_freeinst
+s	plc_init
+s	pcmroute_memshared_routerinit
+s	pcmroute_codecfree
+s	PCMRoute
+s	FLMSClearH
+s	VOIPOnlyLink_Deactivate
+s	ladsp_settxopen
+s	l_pcmroute_findslot_by_sink
+s	g722_to_i722
+s	g722_lsbcod
+s	g722_freeallinst
+s	l_pcmroute_codecset
+s	pcmlink_ul_config_dectcontrol
+s	VOIPOnlyLink_SharedMemory
+s	lin16_to_pcm
+s	adsp218x_init
+s	PCMRoute_Init
+s	adsp218x_resume
+s	PCMRoute_GetCodecParamProfile
+s	l_pcmroute_resetimeslot_duplex
+s	pcmroute_alloc_cstruct
+s	pcmlink_ul_register_dectcontrol
+s	adsp218x_powerdown
+s	codec_dsp_decoder_exit
+s	pcmroute_plc
+s	pcmroute_plcalloc
+s	lvoiponlylink_timer0set
+s	pcmlink_ll_sharedmemory
+s	lin16_to_lin
+s	equalize_setgain
+s	EC_Init
+s	g722_newinst
+s	ForwardRFft
+s	ADSPLink_ReadReg
+s	pcmlink_ul_activity
+s	pcm16_to_pcm
+s	pcmlink_ul_rxfree_slotdata_pcmrouter
+s	ADSPLink_Deactivate
+s	pcmlink_ll_resumeseuspend
+s	l_free_slotlistentry
+s	adsp218x_maininit
+s	pcmlink_ul_writeregister
+s	l_pcmroute_restoretimeslot_duplex
+s	PCMRoute_RxOff
+s	VOIPOnlyLink_Poll
+s	i722_decode_lin16
+s	pcm_cpy
+s	pcmroute_plcfree
+s	linear_cpy
+s	pcmlink_getlinktype
+s	g722_to_lin16
+s	pcmlink_ll_poll
+s	FftInit
+s	FftDeinit
+s	filter_bob_cebit09
+s	pcmroute_statistic_disp
+s	pcm16_to_lin
+s	ADSPLink_SuspendResume
+s	PCMRoute_SetSlotECParam
+s	pcmroute_dtmfscan
+s	pcmroute_lmrsetgetlevel
+s	codec_dsp_decoder
+s	pcm_to_i722
+s	PHI_CONV
+s	pcm_to_lin
+s	pcmlink_init
+s	pcmlink_ul_txput_slotdata_pcmrouter
+s	PCMRoute_dtmf_getid
+s	pcmroute_codecfilterfromsrc
+s	VOIPOnlyLink_Exit
+s	Os_Allocdmabuffer
+s	PCMRoute_ReleaseCODEC
+s	EC_RxFromAnalogEx
+s	InverseRFft
+s	Irq_Free
+s	pcmlink_ul_readregister
+s	PCMRoute_ReplaceRxTimeSlot
+s	pcmroute_sintone
+s	ADSPLink_Poll
+s	l_pcmroute_ismultisrcslot
+s	lvoiponlylink_timer0reset
+s	pcmlink_ul_setslotparam_pcmrouter
+s	codec_dsp_decoder_init
+s	l_pcmroute_updatefiltermode
+s	PCMRoute_RefreshTimeslot
+s	pcmroute_dtmf_indication
+s	ADSPLink_PreInit
+s	g722_hsbcod
+s	i722_to_pcm
+s	codec_dsp_encoder_exit
+s	equalize_norm
+s	pcmroute_ecinit
+s	pcmroute_dtmffind_slotidx
+s	pcmlink_ll_rxtxtrigger
+s	pcmlink_ul_closeslots
+s	Os_Freedmabuffer
+s	equalize_change_wb
+s	g722_to_lin
+s	pcmroute_lmr
+s	PCMRoute_InternalCODEC
+s	ForwardFft
+s	equalize_do
+s	g722_encoderinit
+s	pcm_to_g722
+s	lin_to_pcm
+s	l_pcmroute_setrxtimeslot
+s	pcmlink_ul_unregister_dectcontrolnotification
+s	g722_allocsize
+s	adsp218x_exit
+s	lin_to_pcm16
+s	pcmroute_codecalloc
+s	pcm16_to_i722
+s	pcmlink_ul_txalloc_slotdata_pcmrouter
+s	PCMRoute_SetTimeSlot
+s	ADSPLink_Activate
+s	pcm16_to_g722
+s	l_pcmroute_initsmpconv
+s	pcmlink_ul_dspfwversion_pcmrouter
+s	pcmroute_ecfree
+s	l_pcmroute_filterset
+s	PCMRoute_PLC
+s	pcmroute_free_cstruct
+s	pcmroute_dtmfscan_init
+s	l_pcmroute_fill
+s	ADSPLink_Exit
+s	ADSPLink_WriteReg
+s	FLMSfilter
+s	PCMRoute_CODECCallbackIndications
+s	pcmroute_lmralloc
+s	pcmlink_ul_linkhandle_to_handle
+s	EC_AsyncReset
+s	VOIPOnlyLink_Activate
+s	PCMRoute_RegisterCODEC
+s	osUNLOCK
+s	l_pcmroute_get_realsource_idx
+s	codec_dsp_encoder_init
+s	l_pcmroutereadqueue
+s	pcmroute_dtmfscanfree
+s	pcm_to_pcm16
+s	osLOCK
+s	l_adddremove_entry
+s	g722_decoderinit
+s	pcmlink_ll_activate
+s	PCMRoute_SetSlotUserParam
+s	Irq_Disable
+s	g722_to_pcm
+s	pcmlink_tasklet_control
+s	codec_setSharedMemStruct
+s	PCMRoute_SetContext
+s	PCMRoute_ListRouting
+s	l_pcmroute_userset
+s	PCMRoute_EC
+s	pcm_addbuffer
+s	pcmroute_tonefreq
+s	PCMRoute_DTMFGen
+s	adsp218x_activate
+s	PCMRoute_RestoreRxTimeSlot
+s	PCMRoute_Exit
+s	l_pcmroute_settimeslot
+s	pcmroute_signalize_usersettimeslot
+s	pcmlink_ll_dsp_to_mips_addr
+s	pcmroute_dtmfgen
+s	ADSPLink_Init
+s	Irq_Enable
+s	l_pcmroute_setslottab_routerinit
+s	adsp218x_mainexit
+s	pcmroute_ecrx
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/isdn/isdn_fon5/zzz/isdn_fbox_fon5.ko
+m	depends:        pcmlink
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           io_addr:io_addr: I/O address (int)
+m	parm:           irq_num:irq_num: IRQ number (int)
+m	parm:           dect_hw:dect_hw: DECT_HW_Version (int)
+m	parm:           dect_on:dect_on: DECT activation (int)
+m	parm:           local_ec:local_ec: 1: echo-canceler 2: dtmf-scanner 3: all (int)
+m	parm:           debug_mode:debug mode (int)
+m	parm:           trace_mode:trace mode (int)
+s	CAP_BSendMessageWithNCPI
+s	CheckNCCIState
+s	NCCI_Init
+s	CAP_BGetNCPI
+s	GetD3Interface
+s	StructLen
+s	CheckPLCI
+s	DlAktReq
+s	SimulateDChanConnect
+s	Alloc_D3CAPIParam
+s	CopyAdditionalInformations
+s	SuppServCheck
+s	SuppServInit
+s	SuppServInit_NT
+s	CopyElems
+s	CAP_DAddApplId
+s	CheckForHeldPLCI
+s	FacilityIndByController
+s	CfInterrogateParametersInd
+s	CfInterrogateNumbersInd
+s	CfCallDeflectionInd
+s	CfActivateNotificationInd
+s	CfDeactivateNotificationInd
+s	CfDiversionInformationInd
+s	MWIActivateInd
+s	MWIDeactivateInd
+s	MWIIndicateInd
+s	MCIDRequestInd
+s	SupplServiceInd
+s	CAP_DInitPLCI
+s	ResumeReq
+s	DoConnect
+s	FacilityCCBS
+s	FacilitySuppServ
+s	Release
+s	CopyElems
+s	strcat_p
+s	ManuINDCodec
+s	TrojaResetParam
+s	TrojaReset
+s	FindNumberInList
+s	StructSize
+s	Init_PatchValue
+s	c2v
+s	Timer_D1
+s	Timer_D2
+s	Timer_D3
+s	Timer_D3I
+s	Timer_B1
+s	Timer_B2
+s	Timer_B3
+s	TimerFkt
+s	Trace
+s	B2_MessageHandler
+s	B2_HandlerCurrentMachine
+s	B2Rx_SendDmIfPoll
+s	B2Rx_SendReject
+s	B2Rx_CheckResponseAndFinal
+s	B2Sc_CalculateHeaderLength
+s	B2Te_DlTeiAssignReqInternal
+s	B2Te_DlCheckTeiReqInternal
+s	B2Ti_ChannelToTimerHandle
+s	B2Ti_TimerRecovering
+s	B2Ti_Release
+s	B2Ti_D1FlushTx
+s	B2_TransparentDlDataReq
+s	B2_TransparentDlReadyReq
+s	B2_TransparentDlInvalDataInd
+s	B2_TransparentDlDeaktReq
+s	B2_TransparentPhDeaktInd
+s	B2_TransparentDlResetReq
+s	B2_TransparentDtfmInd
+s	B2_X75PhDataConf
+s	B2_X75DlAktReq
+s	B2_X75DlDeaktReq
+s	B2_X75DlReleaseReq
+s	B2_X75PhAktInd
+s	B2_X75PhDeaktInd
+s	B2_X75DlResetReq
+s	B3_Verteiler
+s	B3_Activate
+s	capicodec_availstatus
+s	capicodec_disconnectind
+s	Free_BlockRxBuffer
+s	isdn_CallBackPowerManagmentControl
+s	fpga_swopen
+s	cmdlineparse
+s	DECT_notification
+s	set_codec_param_by_proto
+s	set_codec_param_by_localproto
+s	reset_plccodec
+s	hdlc_write_fill
+s	State_0
+s	State_1
+s	State_2
+s	State_3
+s	State_4
+s	Nop
+s	State_6_9
+s	State_7
+s	State_8
+s	State_10
+s	State_11
+s	State_12
+s	State_15
+s	State_17
+s	State_19
+s	AllocD3Info
+s	FreeCAPIParams
+s	CheckPendingStatus
+s	D3_SetHoldActiveTimer
+s	D3_SetIdleTimer
+s	D3_STOPTIMER
+s	D3_FrameOK
+s	D3_SetErrorLayer
+s	ActivateLocalQueue
+s	NEXT
+s	HandleNewCR
+s	EvaluateProgressIndicator
+s	NotifyInd
+s	State_10_MCID
+s	HandleDataInd
+s	CheckCAU
+s	CheckCHI
+s	CheckSTATUS
+s	CheckDAD
+s	CheckOAD
+s	CheckADSub
+s	CheckPRO
+s	CheckBC
+s	NOCHECK
+s	CheckNOTIFY
+s	CheckDATE
+s	CheckFAC
+s	CheckUU
+s	CheckKEYPAD
+s	CheckCALLID
+s	SkiptoNextParameter
+s	D3MsgType
+s	GetElement
+s	ScanElements
+s	InitMessage
+s	SendMessage
+s	AppendSTATUS
+s	AppendIE
+s	AppendData
+s	AppendCHI
+s	AppendCAU
+s	UnpackQ931InfoElement
+s	SCopy
+s	CodeQ931InfoElement
+s	IdentifyClassAndValue
+s	AllocSIPInfo
+s	D3_ICAlloc
+s	D3_BIncommingEarlyB3
+s	FreeCAPIParams
+s	D3_STOPTIMER
+s	AllocSIPInfo
+s	D3_BIncommingEarlyB3
+s	FreeCAPIParams
+s	D3_STOPTIMER
+s	Make_SIP2ISDN_Number
+s	Make_ISDN2SIP_Number
+s	CheckFacilityForCause
+s	SizeOfLength
+s	DECODE_RecordedCurrency
+s	DECODE_RecordedUnitsList
+s	command_2_index
+s	jumpcstruct
+s	PARS_2_MESSAGE
+s	MESSAGE_2_PARS
+s	decode
+s	Decision
+s	do_tonelist
+s	oversample_moh
+s	SetToneOnBuffer
+s	bitraus
+s	slic_set_ring
+s	slic_toggle_ring
+s	slic_get_hook_state
+s	move_idata
+s	tei_find_d2n_tei
+s	lme_tei_check_rsp
+s	AllocD3Info
+s	FreeD3Info
+s	dl_establish_ind
+s	dl_establish_cnf
+s	dl_release_ind
+s	dl_release_cnf
+s	dl_ph_akt_ind
+s	dl_data_ind
+s	dl_ui_data_ind
+s	dl_tei_changed
+s	dl_error_ind
+s	CleanupFacilityData
+s	D3N_SetState
+s	LI_CheckHandle
+s	CleanupCES
+s	GetMessageIndex
+s	SkipToNextInfoElement
+s	ScanInfoElements
+s	SkiptoNextParameter
+s	D3N_InitD3Message
+s	D3N_SendD3Message
+s	Append_IE
+s	Append_Data
+s	DataToUpperLayer
+s	B2Bu_Adresse
+s	B2Bu_PollFinal
+s	B2Bu_Command
+s	B2Bu_SFrameWithNr
+s	Test_POTS_CLIP_And_Busy
+s	B2Tx_DataReq
+s	Block_WriteISACSX
+s	CCNR_HandleError
+s	CM_WakeupSupportable
+s	D3N_FindFacilityDataByOperationAndCallHandle
+s	Send_D3N_MSG_HOLD_ACKNOWLEDGE
+s	E1_Open
+s	CCBS_HandleInv
+s	B3_Handler
+s	E1_SetTimer
+s	is_d2_in_use
+s	B2Co_SetProtocol
+s	CM_Activate
+s	Analog_Timer_Start
+s	D3N_State_Dummy
+s	d2n_d3_ind_delayed
+s	E1_ManuIndication
+s	D3N_NL_RESUME_RESP
+s	GenerateNOT
+s	D3_BClose
+s	CheckSEND_COMP
+s	Send_D3N_MSG_RETRIEVE_ACKNOWLEDGE
+s	MWI_HandleRR
+s	D3_Send_Retrieve_Ack
+s	ChargeSlotAnalog
+s	D2_SingleHandler
+s	TrojaReqDispatcher
+s	D3N_NL_SETUP_REQ
+s	IsValidFacilityData
+s	StartTone
+s	PhiMult
+s	lm_reset
+s	BLK_Init
+s	E1_Handler
+s	B2_X75DlEstablishReq
+s	ADDR_GeneratePresentedNumberUnscreened
+s	ASN1_CodeInteger
+s	D3_Send_Setup
+s	FPGA_ChannelCtrl
+s	D3N_State_9I
+s	D3_Send_UserInformation
+s	IdentifyOperation
+s	Send_INT_CALL_PROC_REQ
+s	D3N_HandleGlobalCallReference
+s	CA_MAP_NEW_DATA_B3_IND
+s	CodeReturnErrorComponentHeader
+s	B2_TransparentDestroyListen
+s	CAPI_MESSAGE_2_CMSG_INTERNAL
+s	tei_discard
+s	frm_coder
+s	FindFreeChannel
+s	D3N_CF_HandleInvoke
+s	isdn_fbox_exit
+s	B2Co_Configure
+s	E1_RxData
+s	ASN1_Next
+s	TrojaLogCall
+s	Block_S0TEState
+s	d2l_scan_timer
+s	TxWaitQueueClear
+s	Send_D3N_MSG_SETUP_ACKNOWLEDGE
+s	D2_Init
+s	CAP_DRESPHandler
+s	CleanupCall
+s	D3_LocalMsgAvail
+s	Send_NL_RELEASE_CONF
+s	Analog_TogleTone
+s	D3N_NewCR
+s	B2Rx_UframeHandler
+s	Manu_RestoreData_TRACE
+s	IsChannelOK
+s	DualtoneFilt
+s	ChannelReservation
+s	AllocCallData
+s	D3N_NL_USER_INFORMATION_REQ
+s	D3N_State_8I
+s	Send_INT_RELEASE_IND
+s	D3_BGetCHIFromBCh
+s	B2Re_InvalDataToB3OrV42Bis
+s	Plci_GetInterface
+s	D3N_MCID_SendReturnError
+s	hdlr_AWAITING_RELEASE
+s	BDATA_Init
+s	FindActiveCall
+s	D3_MsgAvail
+s	POTS_EstablishConf
+s	B2_TransparentDlEstablishReq
+s	tei_send_msg
+s	StopTone
+s	free_d3msgdata
+s	D3_Send_GlobalStatus
+s	BDATA_Free
+s	DTMF_SendDigits
+s	ECT_SendExplicitExecute_RE
+s	Manu_RestoreData
+s	GetSlots_FPGA
+s	CC_NL_DISCONNECT_IND
+s	D3N_NL_RELEASE_REQ
+s	D3N_Handler
+s	D3_Send_RelAck
+s	ECT_SendLinkIDRequest_RR
+s	d2l_init
+s	D2L_NT_TEI_Remove
+s	BDATA_FreeTx
+s	D3_BAlloc
+s	hdlr_TEI_NOT_ASSIGNED
+s	CAP_DHandler
+s	VCommInit
+s	D3N_3PTY_HandleTimer
+s	FPGA_CheckLeasedLine
+s	Analog_CPU_Init
+s	CAPI_CMSG_HEADER_INTERNAL
+s	CAPI_ProtocolSetParameter
+s	BuildCLIPmsg
+s	E1_OpenReady
+s	ADDR_ConvertPartyNumber
+s	D3_CRFreeFromCapi
+s	lme_tei_check_timeout
+s	IsNtChannel
+s	hdlr_AWAITING_ESTABLISHMENT
+s	Block_S0NTCIIndication
+s	Set_POTS_Timeslot
+s	CAP_MRelease_DECTPhoneBook
+s	D3N_CrInit
+s	GetDTMF_FPGA
+s	queue_discard
+s	D3N_BChannelGetCallHandle
+s	Send_D3N_StoredSETUP
+s	D3N_State_1
+s	broadcast_UI
+s	Analog_CPU_Deinit
+s	B3_Dequeue32
+s	D3_ForceLocalReleaseInd
+s	MWI_HandleError
+s	CM_BufSize
+s	PTY3_HandleInv
+s	CCBS_SendEraseCallLinkageId_Inv
+s	DTMF_Indication
+s	B2Sd_SabmDiscXid
+s	busytone_rxfree_slotdata
+s	lme_get_d2n_by_tei
+s	CAPI_Handler
+s	D3_Send_RestartAck
+s	BLK_Poll
+s	ECT_SendLinkIDRequest_Inv
+s	TrojaCheckCall
+s	hdlc_deinit
+s	D3N_FacilityInit_phase2
+s	CAPI_Add_GlobalOption
+s	FPGA_PCMRouter
+s	BDATA_InitNCCI
+s	TIMER_Reset
+s	CAP_DDoDisconnectResponse
+s	TrojaResetAll
+s	D3N_MCID_SendReturnResult
+s	Send_D3N_MSG_HOLD_REJECT
+s	Block_Tx
+s	AnyCesAbleToProceed
+s	CAP_MInitResetAllRessourcen
+s	D3N_NL_SETUP_COMPLETE_REQ
+s	B2_TransparentDlAktReq
+s	Reset_FPGA
+s	GenerateCHI
+s	B2Re_RejectOneHandle
+s	D3_SetCIPMask
+s	TraceD3Rx
+s	ManuREQHandler_DECTUpdate
+s	CAPI_Dequeue32
+s	CAP_MInit_DECTUpdate
+s	ADDR_ConvertAddress
+s	DDATA_GetActLength
+s	D3N_FAC_InsertLength
+s	Send_NL_DISCONNECT_IND
+s	d2n_deinit
+s	get_random_word
+s	ctrl_coder
+s	Send_INT_RELEASE_REQ
+s	SetStatusLED_FPGA
+s	CheckSUBADDRESS
+s	FilterNumberString
+s	B1_MsgAvail
+s	BLK_Support_InternalCODECS
+s	d2n_establish_data_link
+s	D3Te_Handler
+s	D3N_BChannelInit_phase2
+s	BLK_GetCodecErrorCode
+s	CheckCHI
+s	tei_send_remove
+s	GetCHIFromBChan
+s	is_nr_valid
+s	B3_MgtAllocEntry
+s	DTMF_Listen
+s	Send_INT_ALERTING_REQ
+s	D3_Send_SetupAck
+s	Timer_Change
+s	hdlc_activate
+s	hdlr_MULTIPLE_FRAME_ESTABLISHED
+s	E1_FlushRx
+s	timer_id_set_timeout
+s	specialdialtone_rxfree_slotdata
+s	queue_write
+s	D3N_ECT_SendReturnResult
+s	LI_InitList
+s	CAP_DCheckPLCI
+s	MWI_Deactivate_Inv
+s	cleanup_module
+s	Send_D3N_MSG_USER_INFORMATION
+s	Manu_RestoreData_TROJA
+s	ManuINDHandler_DECTUpdate
+s	D3_CRGet
+s	Block_ReadISACSX
+s	D3N_State_4
+s	Send_D3N_MSG_CONNECT_ACKNOWLEDGE
+s	BDATA_FreeHandle
+s	FindCallByCallReferenceAndD2handle
+s	D2_GetState
+s	D3N_TimerIsFirstTimeout
+s	Message2CIP
+s	CAP_MRelease_DECT
+s	lm_init
+s	lm_get_d3n_ctrlr
+s	alloc_transfer_buf
+s	D3N_FAC_D2handleRemoved
+s	MaxExceeded
+s	CAP_BDoDisconnectB3Resp
+s	d2n_clear_exception_condition
+s	D3N_State_3
+s	HandlePOTS
+s	DATA_B3_IND
+s	MCID_HandleError
+s	CC_NL_PROGRESS_IND
+s	D3N_State_8
+s	CheckBC
+s	ADDR_BuildPresentedNumberScreened
+s	BLK_DECTExists
+s	B2Ti_SetTimer
+s	ADDR_ConvertPartySubaddress
+s	FPGA_SetCallthrough
+s	d2n_init
+s	D3N_NL_PROCEEDING_REQ
+s	D3N_3PTY_SendReturnResult
+s	ctrl_parser
+s	d2l_ph_data_ind
+s	POTS_IncomingInd
+s	Send_NL_SUSPEND_IND
+s	CC_NL_STATUS_IND
+s	Block_S0CheckStates
+s	slot_is_ab
+s	Analog_Activated
+s	SelectChan
+s	CheckLLC
+s	D3N_State_25I
+s	d2n_is_connected
+s	BLK_Support_B3Protocol
+s	lme_tei_check_start
+s	SendDisconnectToAppls
+s	ECT_HandleError
+s	SetSlotTonAnalog
+s	Send_NL_CONNECT_IND
+s	Send_NL_PROCEEDING_IND
+s	E1_Activate
+s	Set_DTMF_NT_FPGA
+s	Analog_Levelmeter
+s	Send_INT_INFO_IND
+s	DDATA_TxAlloc
+s	SendDlDeaktReq
+s	D3N_RessourceInit
+s	CAPI_AppHandler
+s	D3N_ECT_HandleInvoke
+s	D3N_ScanMsg
+s	MANUFACTURER_IND
+s	B2_TransparentDlReleaseReq
+s	SendDTraceMessage
+s	ManuINDHandler_DECTPhoneBook
+s	StopS0Timer
+s	D3_NextInvokeID
+s	queue_get_pending
+s	FPGA_GetCallthrough
+s	ManuRESPHandler_HARDWARE
+s	CM_HandleEvents
+s	TimerDummy
+s	E1_ErrorHandler
+s	dialtone_rx_getslotdata
+s	ExtractChannelUsage
+s	ClearCallIdentity
+s	B2Te_RequestTeiFromNet
+s	MWI_Indicate_Inv
+s	MCID_Request_Inv
+s	LI_Add
+s	StartS0Timer
+s	d2n_transmit_enquiry
+s	FPGA_HardwareSupport
+s	D3N_FindCallHandleByPlci
+s	B3_NCCIGet
+s	D3_Init
+s	alloc_d3msgdata
+s	D3N_TimerInit_phase2
+s	BDATA_GetDataB3ConfParams
+s	CCBS_SendRequest_RR
+s	E1_Exit
+s	Block_RxHDLCFrame
+s	B2_Enqueue32
+s	mdl_error_ind
+s	Block_Deactivate
+s	CF_SendCD_Inv
+s	GenerateCALL_STATE
+s	d2_timer_event
+s	CodeComponentLength
+s	Send_INT_CALL_PROC_IND
+s	D3N_TimerStart_Ex2
+s	CAPI_MsgAvail
+s	D3N_TimerInit
+s	CA_MAP_NEW_NCCI
+s	Start_FPGA
+s	CAPI_BFinitNCCI
+s	CCBS_SendErase_Inv
+s	D3_CRAllocFromCapi
+s	ADDR_GeneratePresentedAddressScreened
+s	Send_NL_STATUS_IND
+s	D3N_GetState
+s	fallbackbusytone_reset
+s	init_module
+s	FPGA_HwRegisterFromSlotIdx
+s	FPGA_IsExternalSlotIdx
+s	Set_POTS_Line_FPGA
+s	D3N_NL_PROGRESS_REQ
+s	D3N_FindFacilityDataByInvokeIDAndD2Handle
+s	D3N_TimerCallback
+s	D3_Send_Retrieve
+s	FPGA_Set_POTSEC_Config
+s	CF_SendInterrogateServedUserNumbers_Inv
+s	BLK_HandleTimer
+s	DisconnectBChannel
+s	tone425_rxfree_slotdata
+s	CCNR_SendInterrogate_Inv
+s	fallbackbusytone_rx_getslotdata
+s	D3N_State_9
+s	E1_FlushTx
+s	D3N_State_25
+s	TROJA_Dequeue32
+s	Convert_D3setupinfoToMsgdata
+s	ECT_SendExecute_Inv
+s	Timer_Sys_StartTimer
+s	D3_Send_Alert
+s	BLK_Activate
+s	B2Tx_IrqHandler
+s	D3N_PTY3_FindFacilityDataByOperationAndCallHandles
+s	HasHeldCall
+s	CC_NL_NOTIFY_IND
+s	FPGA_SlotIdxFromRxTxSlot
+s	fallbackbusytone_rxfree_slotdata
+s	D3N_State_7I
+s	CAPI_Init
+s	D3_Send_CallSent
+s	CF_HandleInv
+s	B2Co_ProtocolActivate
+s	CheckDATE
+s	B3_GetProtocol
+s	D3N_HandlerExit
+s	Block_InitCLIP
+s	BLK_SetFaxParam
+s	B2Rx_IsUsedHandle
+s	Timer_Sys_KillTimer
+s	tuut_filter
+s	B2Qu_ToLayerDl
+s	Analog_Frei
+s	B2Co_ResetAllRessourcen
+s	ECT_HandleInv
+s	D2_MsgAvail
+s	hdlc_tx
+s	B3_ProtocolActivate
+s	FPGA_SetLeasedLine
+s	ChangeState_FPGA
+s	D1_GetState
+s	PlaceBChannelInMaintenanceCondition
+s	LogError
+s	ADDR_ConvertFacilityPartyNumberAndSubaddress
+s	LI_Prev
+s	CC_NL_ALERTING_IND
+s	BuildVersionString
+s	D3N_Init
+s	GenerateCAUSE
+s	debug_codecdisplay
+s	D3N_State_12
+s	Block_TxHDLCFrame
+s	Analog_CPU_Activate
+s	queue_get_next
+s	FPGA_BChanFromSlotIdx
+s	SelectBChannel
+s	B2Ti_StartTimerT203
+s	CC_NL_MORE_INFO_IND
+s	D3N_FAC_CallRemoved
+s	lme_get_d2n_by_handle
+s	CM_Init
+s	CA_MAP_FREE_NCCI
+s	Scheduler_InitResetAllRessourcen
+s	FPGA_SlotIdxFromABSlot
+s	CM_TriggerTimerIrq
+s	DDATA_GetBlock
+s	D3_InitTransAction
+s	CAPI_CMSG_2_MESSAGE_INTERNAL
+s	BLK_TxStart
+s	ResetAnalog
+s	TraceD3Tx
+s	Send_D3N_MSG_STATUS_ENQUIRY
+s	D1_TxData
+s	d2n_nr_err_recovery
+s	SendProgressInfo
+s	D3N_ECT_AskForPermission
+s	Trace_Init
+s	Set_Timeslot_FPGA
+s	d2n_reset
+s	ADDR_BuildPresentedNumberUnscreened
+s	AllocFacilityData
+s	dialtone_rxfree_slotdata
+s	blk_rxget
+s	E1_CloseReady
+s	frm_parser
+s	D3N_TimerStart_Ex
+s	D3_CRFreeD3FromCapi
+s	Send_FAC_REJECT
+s	hdlr_TEI_ASSIGN_AWAITING
+s	tonemixed_rx_getslotdata
+s	CheckCAUSE
+s	B3Qu_ToLayerB2
+s	D3N_HandleFacilities
+s	B2_MsgAvail
+s	B3_NCCISetInUse
+s	B2Bu_UFrame
+s	B2Re_InitRxTxMachine
+s	Send_MWI_Indicate_Inv
+s	D3N_Init_phase2
+s	d2l_error_handler
+s	DeleteCES
+s	D3N_CRFree
+s	Convert_MsgdataToD3info
+s	D3N_CRAlloc
+s	Register
+s	lm_reset_d2n
+s	Block_Rx
+s	D3N_NL_REJECT_REQ
+s	BDATA_GetActLength
+s	D3N_PTY3_Permission_Resp
+s	Send_NL_RELEASE_IND
+s	MCID_HandleRR
+s	CC_NL_TIMEOUT_IND
+s	AnalogCodecInd
+s	D3N_FacContainsInfoElement
+s	D3N_CRAllocFromCapi
+s	D3_Send_Suspend
+s	timer_init
+s	ManuREQHandler_DECTTAMStatus
+s	slot_is_pots
+s	IsSuspendedCall
+s	D3_Send_Hold
+s	CheckForSip
+s	PTY3_SendEnd3PTY_Inv
+s	D3N_FacilityExit
+s	DDATA_RxAlloc
+s	Send_D3N_MSG_CONNECT
+s	PCMRoute_v23_rxfree_slotdata
+s	Send_INT_RELEASE_REQ_ToAllCES
+s	FPGA_Deinit
+s	Send_D3N_MSG_CALL_PROCEEDING
+s	ExtractCallStateValue
+s	AddInfoElement
+s	B3_RxIrqHandler
+s	Trace_ResetAllRessourcen
+s	B3_MgtFreeEntry
+s	Send_D3N_MSG_RESUME_REJECT
+s	blk_txput
+s	D3N_FindPlciByCallHandle
+s	timer_get_event
+s	Send_D3N_MSG_RESTART
+s	B2Re_ResetMachineFreeListen
+s	ADDR_ConvertFacilityPartyNumber
+s	B2Rx_IrqHandler
+s	PreselectCES
+s	D3N_3PTY_SendReturnError
+s	ASN1_SetBoundaries
+s	D3N_State_0I
+s	ECT_HandleRR
+s	BDATA_Alloc
+s	AOC_HandleInv
+s	CheckNCCIStateIntern
+s	D2_PowerUp
+s	D3N_ECT_HandleReject
+s	ReleaseCall
+s	DTMF_InbandDTMFbehandlung
+s	lm_get_bchan_ctrlr
+s	D3N_ECT_SendReturnError
+s	d2n_invoke_retransmission
+s	B2Bu_SFrameSpecialNr
+s	tonemixed_rxfree_slotdata
+s	B2Rx_ReadyReq
+s	D2_BootloaderGetFrameInfo
+s	CheckHLC
+s	timer_start
+s	ASN1_GetSizeOfLength
+s	Block_S0NTState
+s	Set_HwWidebandMode_FPGA
+s	DigitsContainedInCalledPartyNumberOrKeypadFacility
+s	LI_IsEmpty
+s	MEM_SubInit
+s	Manu_SaveData
+s	GetBChanFromCHI
+s	d2l_dl_establish_req
+s	GetLMR_FPGA
+s	D3_SETTIMER
+s	Scheduler_PollStart
+s	busytone_rx_getslotdata
+s	lapd_hdlr
+s	B1_Dequeue32
+s	TIMER_SetD3
+s	d2n_reset_on_MFE
+s	ADDR_ConvertPresentedAddressScreened
+s	CAP_MInit_DECT
+s	d2n_ackn_hdlr
+s	Set_Equalizer_FPGA
+s	pots_tuutfilter
+s	CAP_MVCommCtrlInd
+s	CCNR_SendRequest_Inv
+s	CAP_MTraceInd
+s	D3_BGetState
+s	FindCallIdentity
+s	B2Sc_IrqGetFrameLen
+s	Send_D3N_MSG_DISCONNECT
+s	slic_tariff_unit
+s	CAPI_PUT_CMSG_INTERNAL
+s	ManuREQHandler_DECTPhoneBook
+s	CF_HandleRR
+s	tei_find_d2n_ref_no
+s	B2Tx_StartResetCondition
+s	ManuINDHandler_DECT
+s	BLK_TestForFreeHWChannel
+s	VCommCtrlApplCleanup
+s	le_be_cpy
+s	B3_NCCISetInRelease
+s	B2Tx_AcknowledgeFrames
+s	queue_remove
+s	Send_NL_MORE_INFO_IND
+s	CheckDISP
+s	BDATA_EnqueueFromBuffer
+s	CC_NL_RESUME_IND
+s	CheckCALLING
+s	ASN1_CodeLength
+s	Send_NL_INFO_IND
+s	E1D_FlushTx
+s	Dial_POTS
+s	TraceInit
+s	D3N_NewCallHandle
+s	Scheduler_PollStop
+s	D3N_UnexpectedD3Message
+s	D3N_CF_Req
+s	D3N_State_DummyI
+s	CAP_MRelease
+s	BLK_Start
+s	BLK_DisableTimer
+s	Transfer_Exit
+s	D3_Send_SuppServ
+s	get_frm_event
+s	FindCallByCallHandle
+s	Block_TxHDLCFrameIdle
+s	CC_NL_REJECT_IND
+s	moh_rx_getslotdata
+s	Send_NL_SETUP_IND
+s	B2Sd_DiscStartTimerSwitchState
+s	CAP_MInit_DECTPhoneBook
+s	D3N_TimerStop_Ex
+s	do_noisetrace
+s	TROJA_Enqueue32
+s	FPGA_SlotIdxFromCodecSlot
+s	Analog_Timer_Handler
+s	D3N_State_6
+s	TIMER_Init
+s	PTY3_HandleRR
+s	D3N_MCID_SendIndication
+s	lme_frm_hdlr
+s	Timer_Kill
+s	V23Init
+s	B2Sc_X75ScanFrame
+s	TrojaCheckApplIDisMaster
+s	D3N_ECT_Permission_Resp
+s	B3_NCCIAlloc
+s	B2Rx_IrqGetFreeHandle
+s	d2n_disconnect
+s	IsBroadcastSetupReq
+s	d2l_dl_data_req
+s	GenerateDISP
+s	CC_NL_USER_INFORMATION_IND
+s	set_tei_frm_data
+s	CheckCALL_STATE
+s	d2l_system_error
+s	ManuINDHandler
+s	CCBS_SendInterrogate_Inv
+s	ProcessCallIdentity
+s	CM_CheckedTriggerTimerIrq
+s	Send_INT_ALERTING_IND
+s	D1_Handler
+s	ManuRESPHandler
+s	CC_NL_SETUP_CONF
+s	D3N_State_7
+s	CC_NL_SETUP_IND
+s	B2Sd_SwitchCrPfBits
+s	BDATA_GetB3Handle
+s	MWI_Activate_Inv
+s	d2l_dl_set_fix_TEI
+s	B2Rx_SframeHandler
+s	Transfer_Link
+s	FPGA_SetTimeslotbyProto
+s	B2Tx_CheckResetCondition
+s	TraceTxIRQ
+s	Set_NTTone
+s	alerttone_rx_getslotdata
+s	D3N_FacilityInit
+s	BLK_EnableTimer
+s	V23Deinit
+s	DDATA_Free
+s	ChannelControl_FPGA
+s	D3N_State_22
+s	Manu_SaveData_TRACE
+s	Send_INT_CONNECT_IND
+s	D3_TmpMsgAvail
+s	D3N_ECT_FindFacilityDataByOperationAndCallHandles
+s	D3N_State_0
+s	lm_get_version
+s	B2Bu_Q921SapiTeiHeader
+s	D2_Handler
+s	D3N_HandlerInit_phase2
+s	Block_EventHandler
+s	DDATA_Init
+s	TROJA_MsgAvail
+s	d2l_dl_ui_data_req
+s	D3_MsgScan
+s	wakeup_rx_getslotdata
+s	TIMER_SetTics
+s	E1_Close
+s	SendBChannelInfo
+s	Send_NL_NOTIFY_IND
+s	BLK_PowerDown
+s	SCopy
+s	ExitAnalog
+s	SetFLASHTimeAnalog
+s	CAP_DIsAnyPLCIInUse
+s	D3N_CRFreeD3FromCapi
+s	CF_SendInterrogationDiversion_Inv
+s	CC_NL_CONNECT_IND
+s	Send_D3N_MSG_RETRIEVE_REJECT
+s	FPGA_DTMFListen
+s	B2_TransparentPhAktInd
+s	D3N_State_10
+s	D3_GetNewCallReference
+s	Send_D3N_MSG_RELEASE_COMPLETE
+s	timer_is_running
+s	B2_Handler
+s	BLK_Flush
+s	Block_RxCLIP
+s	B3_Init
+s	CCBS_SendStatusRequest_Inv
+s	BLK_Deinit
+s	CC_NL_RELEASE_CONF
+s	CAP_MgtFinitPLCI
+s	LI_CreateList
+s	FPGA_SetHwWidebandMode
+s	D3N_BChannelInit
+s	IdentifyInfoElement
+s	B2Re_MallocOrConfListe
+s	BLK_Deactivate
+s	D3N_CRFreeFromCapi
+s	tei_msg_handler
+s	ManuINDHandler_DECTTAMStatus
+s	B2Te_TeiHandler
+s	E1B_FlushTxRx
+s	MEM_SubFree
+s	MEM_SubGlobalInit
+s	D3N_CapiSendEstablishInd
+s	CAP_MRelease_DECTTAMStatus
+s	D3N_TimerClearFlag
+s	ASN1_DecodeInteger
+s	CCBS_SendStatusRequest_RR
+s	D3N_TimerStartAgain
+s	Send_D3N_MSG_RESTART_ACKNOWLEDGE
+s	D3N_IsTimerRunning
+s	E1_TxData
+s	TIMER_Exit
+s	CAPI_InitResetAllRessourcen
+s	B2Te_DlTeiRemoveReq
+s	B2Re_DestroyListe
+s	Transfer_Unlink
+s	Send_D3N_MSG_PROGRESS
+s	CAP_MRelease_TRACE
+s	ASN1_Value
+s	BDATA_InitResetAllRessourcen
+s	D3N_NewCallHandle_CAPI
+s	B2Tx_RejectAll
+s	hdlr_ESTABLISH_AWAITING_TEI
+s	B2Sd_UiTei
+s	CAPI_BEnqueue32
+s	CodeReturnResultComponentLength
+s	CCBS_HandleError
+s	B2Tx_GetNextSendingNs_Vs
+s	E1_EnableTimer
+s	Plci_Alloc
+s	D3_Send_Rel
+s	GetLMR_POTS_FPGA
+s	Send_NL_TIMEOUT_IND
+s	tei_check_cancel
+s	D3N_NL_NOTIFY_REQ
+s	D3N_EnqueueTraceData
+s	Convert_FacilityPartyNumber_to_CalledPartyNumber
+s	B2Sd_SabmStartTimerSwitchState
+s	CAP_MRelease_DECTUpdate
+s	B1_Enqueue32
+s	CF_SendDeactivate_Inv
+s	MEM_SubCheck
+s	TxWaitQueueRemoveNode
+s	E1_PowerDown
+s	D3_Send_ConnAck
+s	ConvertChannelUsageFromCapi
+s	EstablishCall
+s	XYtoPHI
+s	CAP_BDeactivateBChan
+s	CA_MAP_GET_CMSG
+s	Block_RxDTMF
+s	B2_Dequeue32
+s	Send_D3N_MSG_ALERTING
+s	FPGA_Close
+s	B2Rx_FreeBufferToIrqAccess
+s	BDATA_GetDataB3IndParams
+s	Manu_SaveData_TROJA
+s	B3_NCCIFree
+s	MEM_SubAlloc
+s	B2Rx_DataInd
+s	HasIndividualCall
+s	D1_MsgAvail
+s	FPGA_Init
+s	E1_DisableTimer
+s	d2n_iqueue_hdlr
+s	Set_POTS_OHState
+s	CAPI_GetProfile
+s	Send_NL_RESUME_IND
+s	B2_TransparentSetPendingReleaseIndInfo
+s	Handle_Ints_FPGA
+s	ManuREQHandler_HARDWARE
+s	Analog_CLIPSlot
+s	ECT_SendExplicitExecute_Inv
+s	CheckREDIRECTION
+s	Set_ExternalTone_FPGA
+s	CAPI_ProtocolActivate
+s	Send_INT_INFO_REQ_ToAllCES
+s	d2l_exit
+s	ReturnResultDummy
+s	D3N_State_19
+s	mipsdtmf_ind
+s	SetupPatchValues
+s	Transfer_Init
+s	Set_POTS_ForceEC_FPGA
+s	CodeInvokeComponentHeader
+s	InitAdapter_ResetAllRessourcen
+s	CCBS_HandleRR
+s	CM_RegisterDynamicCAFunctions
+s	BDATA_GetFlagsTx
+s	TIMER_Set
+s	B2_TransparentDlDataConf
+s	CAPI_BActiv
+s	InvokeDummy
+s	D3N_3PTY_HandleInvoke
+s	D3N_NL_INFO_REQ
+s	isdn_fbox_init
+s	d2l_dl_release_req
+s	ReservedChannelExist
+s	CallBumpingCheck
+s	CheckREST
+s	Send_INT_INFO_REQ
+s	TrojaRespDispatcher
+s	B2Te_RemoveTei
+s	Block_Activate
+s	D3_GetTransAction
+s	BDATA_GetBlockTx
+s	wakeup_reset
+s	HandleAnalog
+s	FPGA_SlotIdxFromCodecTone
+s	SwitchIPAC_toV23
+s	BLK_PowerUp
+s	PowerUp
+s	FindFacilityDataByD2handle
+s	SetDTMF_TGS_FPGA
+s	D3N_TimerRestart
+s	B2_TransparentCheckPendingCrFreeReq
+s	d1_close_check
+s	BLK_Support_B1Protocol
+s	B2Co_SelectChanInfo
+s	queue_backstep
+s	InvokeDummy1
+s	D3N_HandlerInit
+s	alerttone_rxfree_slotdata
+s	Plci_Free
+s	ManuRESPHandler_TROJA
+s	D3_ScanInit
+s	D3N_PTY3_AskForPermission
+s	CCBS_SendCall_Inv
+s	tone425_rx_getslotdata
+s	CheckController
+s	D1_Open
+s	MWI_HandleInv
+s	CF_SendActivate_Inv
+s	FPGA_SlotIdxFromBChan
+s	CM_Schedule
+s	CAP_DFinitPLCI
+s	CA_MAP_RELEASE
+s	AnalogCodecReq
+s	HDLC_Tx_DChannel_StopGo
+s	E1_Init
+s	d2_enqueue_ui_data
+s	D3N_NL_SUSPEND_REJECT_REQ
+s	B3Qu_ToCapi
+s	ADDR_ConvertAddressScreened
+s	RemoveReservation
+s	V23Sendstart
+s	MANU_Ind
+s	D3N_CapiInterfaceHandler
+s	D3N_HandleGlobalCall
+s	CC_NL_RELEASE_IND
+s	IsD3Message
+s	SelectCES
+s	B2Tx_IframeToSend
+s	Send_NL_USER_INFORMATION_IND
+s	D3N_State_19I
+s	LI_Next
+s	CA_MAP_PUT_CMSG
+s	B2Sd_SabmAndXidIfNecessary
+s	ExtractCauseValue
+s	B2Te_DlTeiDeniedReq
+s	Send_NL_ALERTING_IND
+s	BLK_HardwareLoopback
+s	TraceLayer2
+s	FPGA_ReplaceTimeslotbyProto
+s	Analog_Deactivated
+s	VCommCtrl
+s	Send_D3N_MSG_RESUME_ACKNOWLEDGE
+s	timer_stop
+s	ADDR_ConvertCalledPartySubaddress
+s	D3_Send_Info
+s	FPGA_Switch
+s	LI_Set
+s	ADDR_BuildPresentedAddressScreened
+s	CC_NL_PROCEEDING_IND
+s	D3N_HandleFacility
+s	ManuREQHandler_DECTControl
+s	B2Ti_StopTimer
+s	ManuREQHandler_FRITZX
+s	SuspendBChannel
+s	FPGA_SlotIdxFromBlockProto
+s	Send_INT_PROGRESS_IND
+s	hdlc_deactivate
+s	D3_Send_Notify
+s	E1B_ProtocolTest
+s	BDATA_SetFlags
+s	FreeFacilityData
+s	IsCallInfoDefinitelyIncomplete
+s	CheckCONN
+s	ADDR_BuildAddress
+s	lm_exit
+s	CheckCALL_ID
+s	PowerDown
+s	CAP_MInit
+s	D3N_EventsInit
+s	D3_Handler
+s	PTY3_HandleError
+s	B3_MsgAvail
+s	Block_S0Init
+s	wakeup_rxfree_slotdata
+s	alerttone_reset
+s	D3_Send_Disc
+s	B2Co_ChangeTEI
+s	QUEUE_ResetAllRessourcen
+s	CCBS_SendRemoteUserFree_Inv
+s	CCNR_HandleInv
+s	GetStructLen
+s	StructLen
+s	E1B_Deactivate
+s	Send_D3N_MSG_RELEASE
+s	D3N_NL_SETUP_RESP
+s	D3N_CF_SendReturnError
+s	ConnectBChannel
+s	D3N_RessourceExit
+s	B2Tx_AppendToSendQueueAndSendWindowSize
+s	D1_GetTxData
+s	ADDR_BuildPartyNumber
+s	blk_txalloc
+s	D3_Send_Fac
+s	d2n_enquiry_response
+s	tei_check_idle_start
+s	Send_INT_END_PROCESS
+s	Transfer_Alloc
+s	CAP_MInit_TROJA
+s	Init_POTS_FPGA
+s	Send_INT_SETUP_ACK_REQ
+s	StartAnalog
+s	Send_D3N_MSG_FACILITY
+s	B2Ti_TimerInd
+s	Write_V23Byte
+s	FPGA_BChanFromRxTxSlot
+s	is_frm_rej_cond
+s	Set_POTS_Timeslot_FPGA
+s	CAP_DGetPLCI
+s	CC_NL_INFO_IND
+s	B2Co_GetDAnker
+s	B1_Handler
+s	InfoElementSize
+s	HandlePots
+s	GetSlicError_FPGA
+s	Send_D3N_MSG_SUSPEND_ACKNOWLEDGE
+s	queue_ackn
+s	D3N_NL_SUSPEND_RESP
+s	Set_TimeslotAnalog
+s	LI_Size
+s	V23Sendstop
+s	BLK_Support_B2Protocol
+s	D3N_State_2
+s	Send_D3N_MSG_INFORMATION
+s	B3_Enqueue32
+s	CheckFAC
+s	CCBS_SendRequest_Inv
+s	D3N_MCID_HandleInvoke
+s	MEM_SubResetAllRessourcen
+s	D3N_IsTimerRunning_Ex
+s	POTS_IncomingCLID
+s	Patch_ResetAllRessourcen
+s	D3N_NL_RESUME_REJECT_REQ
+s	PTY3_SendBegin3PTY_Inv
+s	CM_PowerControl
+s	D3N_NL_STATUS_ENQUIRY_REQ
+s	DualtoneDecode
+s	Send_D3N_MSG_SETUP
+s	CodeReturnResultComponentHeader
+s	D3N_3PTY_HandleReject
+s	D3_Send_Hold_Ack
+s	TraceRxIRQ
+s	D3N_FAC_AllocSupplServiceSetupInfo
+s	D3N_State_15
+s	Analog_Timer_Stop
+s	D3_ProtocolInit
+s	HandleCallControlEvents
+s	GeneratePRO
+s	CheckPRO
+s	SendDlAktReq
+s	D3_BGetBChFromCHI
+s	D3N_CF_HandleReject
+s	Send_NL_SETUP_CONF
+s	D3N_Exit
+s	B2Bu_SFrame
+s	d2l_dl_get_only_one_fix_TEI_handle
+s	D3_BOpen
+s	ADDR_ConvertPresentedNumberUnscreened
+s	CM_Start
+s	TIMER_NotActive
+s	E1_StopTimer
+s	CAP_MInit_VCOMM
+s	B2_TransparentPhDataInd
+s	CIP2Message
+s	ADDR_BuildPartySubaddress
+s	Name__manu_function
+s	d2l_activate
+s	CAPI_DEnqueue32
+s	tone450_rx_getslotdata
+s	CIP_Init
+s	B2Rx_InvalDataInd
+s	AddInfoMessageToQueue
+s	B2Qu_ToLayer1
+s	ResetChannel
+s	CAP_IgnoreDataCrc
+s	D3N_TimerExit
+s	CAP_MInit_DECTTAMStatus
+s	moh_rxfree_slotdata
+s	D3N_CF_HandleTimer
+s	D3_CheckReleaseD2
+s	B2Sd_RrFrame
+s	B2Sd_FrmrSwitchState
+s	CAP_DREQHandler
+s	tuut_filter_init
+s	FindFacilityDataByCallHandleAndD2handle
+s	E1_PowerUp
+s	D3N_State_17
+s	ReleaseBChannel
+s	B3_TxIrqHandler
+s	FPGA_GetSlicDTMF
+s	d1_terminate_close_check
+s	BLK_EepromReadBuffer
+s	FindICallByD2handle
+s	Timer_Request
+s	hdlc_calculate_FCS
+s	Init_FPGA
+s	tone450_rxfree_slotdata
+s	CheckNOT
+s	CM_TimerIrqControl
+s	PCMRoute_v23_rx_getslotdata
+s	ReturnErrorDummy
+s	CF_HandleError
+s	Send_NL_PROGRESS_IND
+s	D3N_EventsInit_phase2
+s	SetStructLen
+s	CAPI_GetProfileResetAllRessourcen
+s	d2n_remove_tei
+s	Get_POTS_LineState_FPGA
+s	CCBS_SendCallInfoRetain_Inv
+s	Send_D3N_MSG_NOTIFY
+s	RejectDummy
+s	B2Te_DlCheckTeiReq
+s	D3N_TimerGetTimeDiff
+s	Block_S0TECIIndication
+s	Send_INT_CONNECT_REQ
+s	D3N_FAC_CleanupInterface
+s	D3N_NL_MORE_INFO_REQ
+s	CheckCALLED
+s	B2Tx_SendNextIFrame
+s	D3_Send_Progress
+s	hdlc_reset
+s	B2Tx_IsValidNr
+s	ExtractChannelValue
+s	D3N_ECT_HandleTimer
+s	ManuREQHandler_DECT
+s	CheckKEYPAD
+s	OtherCesAbleToProceed
+s	ExtractRestartIndicatorClass
+s	Send_D3N_MSG_SUSPEND_REJECT
+s	CCBS_SendDeactivate_Inv
+s	D3_SetTransAction
+s	CAP_MInit_TRACE
+s	B2Re_IfReestablishSendPendingData
+s	V23sendFSK
+s	d2n_send_frm
+s	GetEEPROMData
+s	hdlc_rx
+s	ReadyForPowerDown
+s	CheckREDIRECTING
+s	TIMER_SetFBOX
+s	D3_CRFree
+s	B2_TransparentFinishPendingReleaseInd
+s	D3N_SetClearP2P
+s	hdlr_TIMER_RECOVERY
+s	d2n_event_hdlr
+s	d2l_get_state
+s	ADDR_BuildPresentedAddressUnscreened
+s	Block_Timer
+s	CAPI_CMSG_ANSWER_INTERNAL
+s	CAP_MRelease_TROJA
+s	D3N_BGetState
+s	D3N_SetCIPMask
+s	D3_SETTIMER_EXPLICIT
+s	queue_create
+s	hdlr_TEI_ASSIGNED
+s	D3N_HandleIndividualCall
+s	D3_BFree
+s	InitAnalog
+s	QUEUE_Init
+s	Block_InitDTMF
+s	D3_Send_Status
+s	D3N_NextInvokeID
+s	RingSlotAnalog
+s	D1_Close
+s	D3N_CapiInterfaceStateChange
+s	LI_Actual
+s	B2Re_ReestablishEinleiten
+s	CheckUU
+s	fpga_hwcross_switch
+s	CCNR_HandleRR
+s	specialdialtone_rx_getslotdata
+s	CM_Exit
+s	D2_BootloaderSaveFrameInfo
+s	B2_TransparentDlCrFreeReq
+s	send_frm_data
+s	D3N_State_11
+s	D3_Send_Resume
+s	DATA_B3_CONF
+s	CAPI_RebuildD3Mask
+s	LI_Remove
+s	D3N_TimerStart
+s	D3N_BChannelExit
+s	LI_ClearList
+s	Block_S0Deactivate
+s	Block_RestartNTDeactTimer
+s	FPGA_Open
+s	Analog_AnklopfTone
+s	ConvertChannelUsageToCapi
+s	B3_SendFrame
+s	D3N_TimerPoll
+s	D3_HandleFacilities
+s	B2Sd_DmUaTest
+s	B3_MgtFreeEntries
+s	CC_NL_SUSPEND_IND
+s	D3N_HandleFacilityTimer
+s	E1_Flush
+s	LI_DeleteList
+s	hdlc_init
+s	SaveCause
+s	CreateCES
+s	d2n_d3_ind_hdlr
+s	D3_CRAlloc
+s	GetSlicErrorAnalog
+s	BDATA_AllocTx
+s	Analog_Timer_Init
+s	D3N_RessourceInit_phase2
+s	SetDTMF_TGS_POTS_FPGA
+s	FPGA_POTS_IA3222
+s	D3_Send_Conn
+s	D3N_BChannelSetD2handle
+s	CA_MAP_REGISTER
+s	FPGA_GetPotsDTMF
+s	Send_D3N_MSG_STATUS
+s	queue_get_frms_to_send
+s	B2Te_DlTeiAssignReq
+s	Block_S0Activate
+s	CodeRejectComponent
+s	TxWaitQueueInit
+s	D3N_TimerStop
+s	D3N_NL_ALERTING_REQ
+s	V23Sendrunning
+s	d2n_net_get_auto_tei
+s	E1_SetTxBlockSize
+s	ManuREQHandler
+s	B2Co_CreateKanalMachinen
+s	Send_INT_RELEASE_COMPLETE_IND
+s	ASN1_Len
+s	D3N_NL_DISCONNECT_REQ
+s	D3N_EventsExit
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/wlan.ko
+m	license:        Dual BSD/GPL
+m	description:    802.11 wireless LAN protocol support
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        fusivlib_lkm,ap2ap_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           e_csa:Extended Channel Switch Announcement supported (int)
+s	ieee80211_getstats
+s	ieee80211_set_multicast_list
+s	ieee80211_change_mtu
+s	media_status
+s	ieee80211com_media_status
+s	media2mode
+s	findrate
+s	ieee80211com_media_change
+s	ieee80211_beacon_init
+s	null_key_alloc
+s	null_key_delete
+s	null_key_set
+s	null_key_update
+s	none_attach
+s	none_detach
+s	none_setkey
+s	none_encap
+s	none_decap
+s	none_enmic
+s	none_demic
+s	athff_decap
+s	ieee80211_deliver_data
+s	ieee80211_send_error
+s	ieee80211_getbssid
+s	ieee80211_ssid_mismatch
+s	wpa_cipher
+s	rsn_cipher
+s	ieee80211_process_athextcap_ie
+s	alloc_challenge
+s	ieee80211_discard_mac
+s	ieee80211_discard_ie
+s	ieee80211_parse_wmeparams
+s	ieee80211_discard_frame
+s	match_ssid
+s	ieee80211_node_wds_ageout
+s	ieee80211_node_timeout
+s	node_getrssi
+s	node_alloc
+s	node_free
+s	node_cleanup
+s	clear_nawds_node_table
+s	ieee80211_sta_join1
+s	node_reclaim
+s	ieee80211_node_table_reset
+s	ieee80211_send_setup
+s	ieee80211_add_ssid
+s	ieee80211_set_tim
+s	ieee80211_tx_timeout
+s	ieee80211_newstate
+s	sta_disassoc
+s	sta_deauth
+s	ieee80211_sta_swbmiss
+s	scan_next
+s	scan_restart_pwrsav
+s	change_channel
+s	channel_type
+s	scan_restart
+s	copy_ssid
+s	ieee80211_iw_getstats
+s	ieee80211_ioctl_setparam
+s	ieee80211_ioctl_setkey
+s	ieee80211_ioctl_setwmmparams
+s	ieee80211_ioctl_delkey
+s	ieee80211_ioctl_getwmmparams
+s	ieee80211_ioctl_setmlme
+s	ieee80211_ioctl_getchaninfo
+s	ieee80211_ioctl_setoptie
+s	ieee80211_ioctl_getoptie
+s	ieee80211_ioctl_addmac
+s	ieee80211_ioctl_getscanresults
+s	ieee80211_ioctl_delmac
+s	ieee80211_ioctl_getchanlist
+s	ieee80211_ioctl_setchanlist
+s	ieee80211_ioctl_setmode
+s	ieee80211_ioctl_getappiebuf
+s	ieee80211_ioctl_setappiebuf
+s	ieee80211_ioctl_setfilter
+s	ieee80211_ioctl_getaddbastatus
+s	ieee80211_ioctl_setethermac
+s	ieee80211_ioctl_getethermac
+s	ieee80211_ioctl_set_staparams
+s	ieee80211_ioctl_setwmmmappings
+s	ieee80211_ioctl_getwmmmappings
+s	ieee80211_ioctl_setgenericparams
+s	ieee80211_ioctl_getgenericparams
+s	ieee80211_ioctl_giwname
+s	ieee80211_ioctl_siwfreq
+s	ieee80211_ioctl_giwfreq
+s	ieee80211_ioctl_siwmode
+s	ieee80211_ioctl_giwmode
+s	ieee80211_ioctl_siwsens
+s	ieee80211_ioctl_giwsens
+s	ieee80211_ioctl_giwrange
+s	ieee80211_ioctl_siwap
+s	ieee80211_ioctl_giwap
+s	ieee80211_ioctl_iwaplist
+s	ieee80211_ioctl_siwscan
+s	ieee80211_ioctl_giwscan
+s	ieee80211_ioctl_siwessid
+s	ieee80211_ioctl_giwessid
+s	ieee80211_ioctl_siwnickn
+s	ieee80211_ioctl_giwnickn
+s	ieee80211_ioctl_siwrate
+s	ieee80211_ioctl_giwrate
+s	ieee80211_ioctl_siwrts
+s	ieee80211_ioctl_giwrts
+s	ieee80211_ioctl_siwfrag
+s	ieee80211_ioctl_giwfrag
+s	ieee80211_ioctl_siwtxpow
+s	ieee80211_ioctl_giwtxpow
+s	ieee80211_ioctl_siwretry
+s	ieee80211_ioctl_giwretry
+s	ieee80211_ioctl_siwencode
+s	ieee80211_ioctl_giwencode
+s	ieee80211_ioctl_siwpower
+s	ieee80211_ioctl_giwpower
+s	set_quality
+s	addba_request_handler
+s	getiwkeyix
+s	finddot11channel
+s	findchannel
+s	ieee80211_check_mode_consistency
+s	waplist_cb
+s	encode_ie
+s	giwscan_cb
+s	cipher2cap
+s	ieee80211_setathcap
+s	ieee80211_set_turbo
+s	add_app_ie
+s	remove_app_ie
+s	get_app_ie
+s	domlme
+s	mlmelookup
+s	scan_space
+s	get_scan_space
+s	get_scan_result
+s	sta_space
+s	get_sta_space
+s	get_sta_info
+s	ieee80211_delete_wlanunit
+s	ieee80211_ioctl
+s	init_wlan
+s	exit_wlan
+s	ieee80211_sysctl_debug
+s	ieee80211_vlan_register
+s	ieee80211_vlan_add_vid
+s	ieee80211_vlan_kill_vid
+s	mcSnoopListFindMember
+s	mcSnoopListDelEntry
+s	dma_pci_cpy
+s	ieee80211_check_mic
+s	ath_wlan_sysctl_register
+s	ieee80211_encap
+s	ieee80211_input
+s	ieee80211_hardstart
+s	ieee80211_scan_detach
+s	wlan_handle_fp_pkt
+s	ieee80211_node_detach
+s	ieee80211_ifattach
+s	ieee80211_find_wds_node
+s	mcSnoopListUpdate
+s	mcSnoopDeliverData
+s	if_printf
+s	ieee80211_authenticator_backend_register
+s	ieee80211_fixed_htrate_check
+s	ieee80211_aclator_unregister
+s	ieee80211_beacon_update
+s	ieee80211_find_channel
+s	ieee80211_iserp_rateset
+s	ieee80211_crypto_getmcastkey
+s	ieee80211_find_rxnode
+s	ieee80211_authenticator_unregister
+s	freeDMAStruct
+s	ieee80211_doth_findchan
+s	ether_sprintf
+s	ieee80211_node_pwrsave
+s	ieee80211_brs_rate_check
+s	ieee80211_vap_setup
+s	ieee80211_scanner_unregister
+s	write_reg_32
+s	ieee80211_ifdetach
+s	ieee80211_free_node
+s	ieee80211_authenticator_get
+s	ath_carr_netif_rx
+s	ieee80211_set11gbasicrates
+s	ieee80211_send_pspoll
+s	ath_hal_reg_dma_read
+s	ieee80211_authenticator_backend_unregister
+s	ieee80211_add_country
+s	ieee80211_input_monitor
+s	cleanup_module
+s	ieee80211_note_frame
+s	ieee80211_node_authorize
+s	ieee80211_scan_dump_channels
+s	ieee80211_sort_rate
+s	ieee80211_aclator_get
+s	ath_carr_rx
+s	ieee80211_power_detach
+s	ieee80211_parse_htinfo
+s	ieee80211_authenticator_backend_get
+s	ieee80211_reset_erp
+s	ieee80211_scan_assoc_success
+s	ieee80211_nawds_join_node
+s	ieee80211_crypto_decap
+s	ieee80211_notify_michael_failure
+s	ieee80211_saveath
+s	ieee80211_crypto_newkey
+s	ieee80211_ioctl_getparam
+s	ieee80211_scan_flush
+s	ieee80211_sta_pwrsave
+s	ieee80211_node_leave
+s	ieee80211_media_setup
+s	ieee80211_crypto_setkey
+s	ieee80211_savenie
+s	ieee80211_nawds_node_leave_all
+s	ieee80211_fix_rate
+s	ieee80211_load_module
+s	ieee80211_crypto_detach
+s	ieee80211_power_latevattach
+s	ieee80211_crypto_available
+s	ieee80211_reset_bss
+s	mcSnoopWDSNodeCleanup
+s	init_module
+s	ieee80211_send_mgmt
+s	mcSnoopListClearDenyList
+s	ieee80211_dump_pkt
+s	ieee80211_crypto_unregister
+s	ieee80211_ioctl_create_vap
+s	ieee80211_add_wds_addr
+s	ieee80211_media2rate
+s	ieee80211_dfs_test_return
+s	ieee80211_nawds_timer_function
+s	ieee80211_power_vdetach
+s	frame_sec_hdrs
+s	ieee80211_set_mcast_rate
+s	ieee80211_setup_11g_rates
+s	ieee80211_auth_setup
+s	ieee80211_stop_running
+s	ieee80211_reset_ht
+s	ieee80211_add_scan
+s	ath_carr_sec_hdr_spacedone
+s	ieee80211_power_attach
+s	ieee80211_create_ibss
+s	ieee80211_disassoc_nodes
+s	ath_wlan_sysctl_unregister
+s	ieee80211_htrate2media
+s	ieee80211_scan_timeout
+s	ieee80211_aclator_register
+s	ieee80211_proto_vdetach
+s	ieee80211_ioctl_vattach
+s	ieee80211_wme_initparams
+s	ieee80211_get11gbasicrates
+s	ieee80211_note
+s	ieee80211_crypto_delkey
+s	ath_carr_pci_map_single
+s	ieee80211_notify_node_join
+s	wlan_pkt_from_ap
+s	ath_carr_cache_handle
+s	ieee80211_setmode
+s	mcSnoopListAddtoDenyList
+s	ieee80211_vlan_vdetach
+s	ieee80211_media_change
+s	ieee80211_beacon_miss
+s	ieee80211_ioctl_getmaxrssi
+s	ieee80211_beacon_alloc
+s	ieee80211_start_scan
+s	ieee80211_crypto_vattach
+s	ieee80211_init
+s	check_rxdev
+s	getFreeDMAStruct
+s	ieee80211_stop
+s	ieee80211_add_xrates
+s	ieee80211_nawds_add_node
+s	ieee80211_setpuregbasicrates
+s	ieee80211_iterate_nodes
+s	ieee80211_node_latevattach
+s	ieee80211_ioctl_getmode
+s	mcSnoopListInit
+s	ieee80211_set_shortslottime
+s	ieee80211_authenticator_register
+s	ieee80211_wme_initparams_locked
+s	ifmedia_add
+s	ieee80211_node_removeall_wds
+s	ieee80211_notify_push_button
+s	ieee80211_vap_attach
+s	ieee80211_wme_updateparams
+s	ieee80211_ibss_merge
+s	ieee80211_add_wpa
+s	ieee80211_fixed_rate_check
+s	ieee80211_scanner_get
+s	ifmedia_removeall
+s	ieee80211_find_node
+s	ieee80211_mhz2ieee
+s	ieee80211_proto_attach
+s	ieee80211_setup_rates
+s	ieee80211_sysctl_vattach
+s	ieee80211_sysctl_vdetach
+s	ieee80211_proto_vattach
+s	ath_eth_type_trans
+s	ieee80211_dump_nodes
+s	ieee80211_alloc_node
+s	ieee80211_add_htinfo
+s	ieee80211_encap_normal
+s	ieee80211_parse_htcap
+s	ieee80211_sta_join
+s	ieee80211_mark_allvap_eflag
+s	ath_carr_delvap
+s	mcSnoopListGetGroup
+s	ieee80211_vlan_vattach
+s	ieee80211_fakeup_adhoc_node
+s	ieee80211_power_vattach
+s	wlan_data_frames_tx
+s	ieee80211_crypto_attach
+s	ieee80211_send_probereq
+s	ieee80211_node_join
+s	ieee80211_node_vattach
+s	dmaSetMode
+s	ieee80211_ieee2mhz
+s	ieee80211_dup_bss
+s	fp_classify
+s	calc_wlan_hdr_length
+s	ieee80211_scan_assoc_fail
+s	read_reg_32
+s	mcSnoopListShowDeniedGroup
+s	ieee80211_send_qosnulldata
+s	ieee80211_dump_node
+s	ieee80211_note_mac
+s	ifmedia_list_add
+s	ieee80211_nawds_node_leave
+s	ieee80211_node_attach
+s	ieee80211_notify_node_leave
+s	ieee80211_recv_mgmt
+s	ieee80211_xsect_rate
+s	ieee80211_add_neighbor
+s	ieee80211_crypto_getucastkey
+s	ieee80211_setup_ht_rates
+s	ieee80211_bg_scan
+s	ath_carr_encapdone
+s	ieee80211_new_state
+s	ath_carr_configvap
+s	ieee80211_input_all
+s	ieee80211_decap
+s	ieee80211_add_erp
+s	ieee80211_node_saveq_age
+s	ieee80211_media_status
+s	ifmedia_init
+s	ieee80211_start_running
+s	ieee80211_getmgtframe
+s	ieee80211_vap_detach
+s	ieee80211_announce
+s	ieee80211_remove_wds_addr
+s	ifmedia_set
+s	ieee80211_mark_dfs
+s	ieee80211_add_rates
+s	get_sec_key
+s	ieee80211_scanner_register
+s	ieee80211_node_vdetach
+s	ieee80211_chan2ieee
+s	ieee80211_add_erp_per_vap
+s	ieee80211_add_athAdvCap
+s	ieee80211_ioctl_chanswitch
+s	ieee80211_saveie
+s	ieee80211_open
+s	ieee80211_scan_iterate
+s	ieee80211_proto_detach
+s	ieee80211_check_scan
+s	ieee80211_add_athextcap
+s	ieee80211_scanner_unregister_all
+s	ath_hal_reg_dma_write
+s	ieee80211_wme_updateparams_locked
+s	ieee80211_announce_channels
+s	ieee80211_ioctl_vdetach
+s	ieee80211_crypto_vdetach
+s	ieee80211_scan_vdetach
+s	ieee80211_node_reset
+s	ieee80211_node_saveq_drain
+s	ath_carr_pci_unmap_single
+s	ieee80211_add_wme_param
+s	ieee80211_ht_prot
+s	ieee80211_rate2media
+s	ieee80211_scan_dfs_action
+s	ath_carr_lookupdone
+s	ieee80211_sta_leave
+s	ifmedia_ioctl
+s	ieee80211_send_nulldata
+s	ieee80211_crypto_encap
+s	ieee80211_add_htcap
+s	ieee80211_hardstart_fp
+s	ieee80211_notify_scan_done
+s	ieee80211_crypto_delglobalkeys
+s	ieee80211_setup_basic_ht_rates
+s	ieee80211_notify_replay_failure
+s	ieee80211_chan2mode
+s	ieee80211_scan_vattach
+s	ieee80211_tmp_node
+s	ieee80211_crypto_register
+s	ieee80211_node_unauthorize
+s	ieee80211_getrssi
+s	ieee80211_pwrsave
+s	ieee80211_find_txnode
+s	ieee80211_cancel_scan
+s	ieee80211_print_essid
+s	ieee80211_build_countryie
+s	ifmedia_match
+s	ieee80211_scan_attach
+s	ieee80211_del_wds_node
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/wlan_xauth.ko
+m	license:        Dual BSD/GPL
+m	description:    802.11 wireless support: external (user mode) authenticator
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        wlan
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_ieee80211_xauth
+s	exit_ieee80211_xauth
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/ath_dfs.ko
+m	license:        Proprietary
+m	description:    DFS Support for Atheros 802.11 wireless LAN cards.
+m	author:         Atheros Communications, Inc.
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           domainoverride:int
+m	parm:           usenol:int
+s	init_ath_dfs
+s	exit_ath_dfs
+s	dfs_nol_addchan
+s	dfs_remove_from_nol
+s	is_pri_multiple
+s	is_unique_pri
+s	dfs_reset_alldelaylines
+s	dfs_reset_delayline
+s	dfs_reset_radarq
+s	dfs_bin_pri_check
+s	dfs_reset_ar
+s	dfs_reset_arq
+s	dfs_set_thresholds
+s	dfs_getchanstate
+s	dfs_check_nol
+s	dfs_reset_filter_delaylines
+s	dfs_process_ar_event
+s	cleanup_module
+s	ath_ioctl_phyerr
+s	dfs_process_radarevent
+s	init_module
+s	dfs_check_chirping
+s	dfs_radar_enable
+s	ath_ar_enable
+s	ath_process_phyerr
+s	dfs_export_nol
+s	ath_ar_disable
+s	dfs_get_thresholds
+s	dfs_detach
+s	dfs_nol_addchan_extern
+s	dfs_print_filters
+s	dfs_init_radar_filters
+s	dfs_attach
+s	dfs_clear_stats
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/ath_pci.ko
+m	license:        Dual BSD/GPL
+m	description:    Support for Atheros 802.11 wireless LAN cards.
+m	author:         Errno Consulting, Sam Leffler
+m	alias:          pci:v0000168Cd0000002Asv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000029sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000027sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000024sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000023sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd0000FF1Csv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd0000FF1Dsv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd0000001Dsv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd0000001Csv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd0000001Bsv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd0000001Asv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000019sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000018sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000017sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000016sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000015sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd0000101Asv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00001014sv*sd*bc*sc*i*
+m	alias:          pci:v000010B7d00000013sv*sd*bc*sc*i*
+m	alias:          pci:v0000A727d00000013sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000013sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000012sv*sd*bc*sc*i*
+m	alias:          pci:v0000168Cd00000007sv*sd*bc*sc*i*
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           ath_debug:Load-time debug output enable (int)
+m	parm:           countrycode:Override default country code (int)
+m	parm:           outdoor:Enable/disable outdoor use (int)
+m	parm:           xchanmode:Enable/disable extended channel mode (int)
+m	parm:           use_eeprom:Calibration data in EEPROM, not flash (int)
+m	parm:           ath_numrxbufs:Number of receive buffers/descriptors (int)
+m	parm:           ath_numswbaperbc:Number of Software beacon alert interrupt per beacon interval (int)
+s	ath_sysctl_halparam
+s	ath_hal_get_intrmitigation_timer
+s	ath_hal_set_intrmitigation_timer
+s	ath_setrx_bufsize
+s	ath_rate_setup
+s	ath_setcurmode
+s	ath_txq_setup
+s	ath_tx_setup
+s	ath_tx_cleanupq
+s	ath_tx_cleanup
+s	ath_chainmask_sel_timertimeout
+s	ath_chainmask_sel_timerstart
+s	ath_force_ppm_timerstart
+s	ath_force_ppm_timertimeout
+s	ath_PpmIsRssi
+s	ath_PpmCheckTsf
+s	ath_force_ppm_notify
+s	ath_rb_starting
+s	ath_rb_detecting
+s	ath_rb_inrb
+s	ath_rb_set
+s	ath_rb_timeout
+s	ath_rb_reset
+s	ath_get_hwstate
+s	ath_vap_create
+s	ath_newstate
+s	ath_key_alloc
+s	ath_key_delete
+s	ath_key_set
+s	ath_key_update_begin
+s	ath_key_update_end
+s	ath_radar_task
+s	ath_dfs_test_return
+s	ath_sowl_hang_war
+s	ath_bmiss_tasklet
+s	ath_txto_tasklet
+s	ath_chan2flags
+s	ath_update_txpow
+s	ath_ff_neverflushtestdone
+s	ath_ff_ageflushtestdone
+s	ath_flushrecv
+s	ath_keyprint
+s	ath_keyset
+s	key_alloc_single
+s	ath_calcrxfilter
+s	ath_mode_init
+s	ath_setslottime
+s	ath_updateslot
+s	ath_beaconq_config
+s	ath_beacon_alloc
+s	ath_beacon_setup
+s	ath_setdefantenna
+s	ath_beacon_config
+s	ath_descdma_setup
+s	ath_descdma_cleanup
+s	ath_desc_free
+s	ath_node_alloc
+s	ath_node_free
+s	ath_node_getrssi
+s	ath_rxbuf_init
+s	ath_recv_mgmt
+s	ath_printrxbuf
+s	ath_txq_update
+s	ath_wme_update
+s	ath_uapsd_flush
+s	ath_node_cleanup
+s	ath_tx_start
+s	ath_mgtstart
+s	ath_ffstageq_flush
+s	ath_tx_processq
+s	ath_tx_draintxq
+s	ath_draintxq
+s	ath_stop_locked
+s	ath_stop
+s	ath_vap_delete
+s	ath_chan_change
+s	ath_resetinternal
+s	ath_reset
+s	ath_tx_timeout
+s	ath_fatal_tasklet
+s	ath_rxorn_tasklet
+s	ath_bstuck_tasklet
+s	ath_init
+s	ath_check_dfs_clear
+s	ath_calibrate
+s	ath_update_dfs_nol
+s	ath_scan_start
+s	ath_scan_end
+s	ath_set_channel
+s	ath_set_coverageclass
+s	ath_mhz2ieee
+s	ath_setup_keycacheslot
+s	ath_newassoc
+s	ath_getchannels
+s	chanCompare
+s	ath_led_done
+s	ath_led_off
+s	ath_led_blink
+s	ath_tx_tasklet_q0123
+s	ath_tx_tasklet_q0
+s	ath_tx_tasklet
+s	ath_rx_tasklet
+s	ath_tasklet
+s	ath_hardstart
+s	ath_getstats
+s	ath_sta_change_mac_address
+s	ath_set_mac_address
+s	ath_change_mtu
+s	ath_setupathcaps
+s	ath_ioctl
+s	ath_tx_xmit_normal
+s	ath_tx_xmitsingle_normal
+s	ath_tx_queue_ff
+s	ath_tx_sched_ff
+s	ath_tx_comp_ff
+s	ath_tx_seqno_ff
+s	ath_tx_xmit_aggr
+s	ath_tx_xmitsingle_aggr
+s	ath_tx_sched_aggr
+s	ath_tx_comp_aggr
+s	ath_tx_seqno_aggr
+s	ath_tx_queue_normal
+s	ath_tx_sched_normal
+s	ath_tx_seqno_normal
+s	ath_ft_mgt_set_atype
+s	ath_ft_mgt_get_rate
+s	ath_ft_ctl_set_atype
+s	ath_ft_ctl_get_rate
+s	ath_ft_data_set_atype
+s	ath_ft_data_get_rate
+s	ath_pkt_duration
+s	ath_tx_findindex
+s	ath_query_node_aggr_enabled
+s	ath_aggr_input
+s	ath_tx_enqueue
+s	ath_txq_schedule
+s	ath_tx_update_baw
+s	ath_aggr_addba_timertimeout
+s	ath_rx_timer_stop
+s	ath_aggr_addba_timerstop
+s	ath_aggr_rx_teardown
+s	ath_rx_timer_start
+s	ath_rx_timer
+s	ath_wd_start
+s	ath_wd_run
+s	ath_timer_run
+s	ath_skb_free
+s	ath_dma_map
+s	ath_dma_unmap
+s	ath_tx_setds
+s	ath_tx_addto_baw
+s	ath_buf_comp
+s	ath_tx_mc_comp
+s	ath_buf_free
+s	ath_tx_freebuf
+s	ath_buf_alloc
+s	ath_txq_add_ucast
+s	ath_txq_add_mcast
+s	ath_txbuf_setup
+s	ath_tx_form_aggr
+s	ath_tid_drain
+s	ath_update_stats
+s	ath_bar_tx
+s	ath_bar_tx_comp
+s	ath_tx_set_retry
+s	ath_bar_retry
+s	ath_tx_cleanup
+s	ath_aggr_tx_teardown
+s	ath_tx_comp_filtered
+s	ath_update_aggr_stats
+s	ath_tx_comp_aggr_error
+s	cwm_action_invalid
+s	cwm_action_requeue
+s	cwm_init
+s	cwm_stop
+s	cwm_inithwstate
+s	cwm_timer
+s	cwm_statetransition
+s	cwm_sendactionmgmt
+s	cwm_rate_updateallnodes
+s	init_ath_pci
+s	exit_ath_pci
+s	ath_pci_probe
+s	ath_pci_remove
+s	ath_aggr_addba_responsesetup
+s	ath_txbufdesc_alloc
+s	ath_u32_swap
+s	ath_generic_swap
+s	ath_aggr_addba_requestprocess
+s	ath_chainmask_sel_init
+s	ath_txbufdesc_free
+s	owl_tx_tasklet
+s	ath_suspend
+s	ath_ioctl_ethtool
+s	ath_led_event
+s	owl_txq_drain
+s	ath_cwm_stop
+s	ath_aggr_set_addbaresponse
+s	ath_startrecv
+s	owl_hardstart
+s	ath_timer_set
+s	ath_sort
+s	ath_aggr_delba_process
+s	cleanup_module
+s	owl_tx_requeue
+s	ath_node_reorderq_free
+s	ath_sysctl_unregister
+s	ath_cwm_attach
+s	owl_node_init
+s	owl_txq_sched_all
+s	ath_force_ppm_init
+s	ath_cwm_ht40allowed
+s	ath_tx_comp_normal
+s	ath_txfrm_batchproc
+s	ath_timer_del
+s	cwm_action_mac40to20
+s	init_module
+s	ath_reset_node_psstate
+s	ath_cwm_detach
+s	ath_node_pause
+s	ath_buf_set_rate
+s	ath_tx_reset
+s	cwm_action_phy20to40
+s	ath_attach
+s	ath_aggr_addba_requestsetup
+s	ath_cwm_txtimeout
+s	ath_txbufdesc_available
+s	ath_reset_node_state
+s	ath_cwm_gethwstate
+s	ath_resume
+s	bus_read_cachesize
+s	ath_timer_add
+s	ath_aggr_addba_status
+s	ath_aggr_addba_responseprocess
+s	ath_check_valid_desc
+s	ath_chainmask_sel_logic
+s	cwm_action_phy40to20
+s	getTwosComplement12
+s	owl_input
+s	ath_cwm_newstate
+s	ath_chainmask_sel_timerstop
+s	ath_force_ppm_timerstop
+s	ath_detach
+s	ath_cwm_ioctl
+s	cwm_action_mac20to40
+s	owl_tx_processq
+s	ath_timer_init
+s	ath_aggr_addba_clear
+s	ath_rb_detect
+s	ath_addba_query
+s	txqactive
+s	ath_shutdown
+s	ath_cwm_setlocalextoff
+s	ath_kernel_restart
+s	ath_intr
+s	ath_node_xmit_single
+s	owl_node_deinit
+s	ath_force_ppm_logic
+s	ath_cwm_getextbusy
+s	ath_cwm_init
+s	ath_stoprecv
+s	ath_cwm_newchwidth
+s	ath_uapsd_processtriggers
+s	ath_printtxbuf
+s	ath_aggr_clear_addbaresponsestatus
+s	ath_aggr_delba_send
+s	ath_getnoisefloor
+s	ath_aggr_addba_send
+s	ath_sysctl_register
+s	ath_chan_set
+s	ath_timer_exit
+s	ath_aggrsched_tasklet
+s	ath_node_resume
+s	ath_tx_queue_aggr
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/wlan_wep.ko
+m	license:        Dual BSD/GPL
+m	description:    802.11 wireless support: WEP cipher
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        wlan
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_crypto_wep
+s	exit_crypto_wep
+s	wep_attach
+s	wep_detach
+s	wep_setkey
+s	wep_encap
+s	wep_decap
+s	wep_enmic
+s	wep_demic
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/atrcm.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	atrcm_init
+s	atrcm_exit
+s	atrc_read
+s	atrc_open
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/wlan_ccmp.ko
+m	license:        Dual BSD/GPL
+m	description:    802.11 wireless support: AES-CCM cipher
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        wlan
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_crypto_ccmp
+s	exit_crypto_ccmp
+s	ccmp_attach
+s	ccmp_detach
+s	ccmp_setkey
+s	ccmp_encap
+s	ccmp_decap
+s	ccmp_enmic
+s	ccmp_demic
+s	rijndael_encrypt
+s	ccmp_init_blocks
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/ath_rate_atheros.ko
+m	license:        Proprietary
+m	description:    Rate control support for Atheros devices
+m	author:         Video54 Technologies, Inc.
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_ath_rate_atheros
+s	exit_ath_rate_atheros
+s	rate_cb
+s	rcSetValidTxMask
+s	rcIsValidPhyRate
+s	rcRateSetseries
+s	rcRateGetIndex
+s	rcUpdate_ht
+s	ath_rate_tx_complete
+s	ar5212AttachRateTables
+s	ath_rate_attach
+s	rcRateValueToIndex
+s	ar5416AttachRateTables
+s	ar5212SetQuarterRateTable
+s	cleanup_module
+s	ath_rate_newassoc
+s	ar5416SetupRateTables
+s	rcUpdate_11n
+s	rcSibUpdate
+s	ar5212SetupRateTables
+s	init_module
+s	ath_rate_node_update
+s	rcRateFind
+s	ar5212SetFullRateTable
+s	median
+s	ath_rate_node_cleanup
+s	ath_rate_detach
+s	ar5416SetQuarterRateTable
+s	rcSibInit
+s	rcGetBestCckRate
+s	ar5212SetHalfRateTable
+s	ath_rate_node_init
+s	rcSibUpdate_11n
+s	ar5416SetFullRateTable
+s	rcRateFind_11n
+s	ar5416SetHalfRateTable
+s	ath_rate_findrate
+s	atheros_setuptable
+s	rcGetSigQuality
+s	ath_rate_newstate
+s	rcUpdate
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/wlan_acl.ko
+m	license:        Dual BSD/GPL
+m	description:    802.11 wireless support: MAC-based ACL policy
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        wlan
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_ieee80211_acl
+s	exit_ieee80211_acl
+s	acl_attach
+s	acl_detach
+s	acl_check
+s	acl_add
+s	acl_remove
+s	acl_free_all
+s	acl_setpolicy
+s	acl_getpolicy
+s	acl_free_all_locked
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/avm_ath_extensions.ko
+m	description:    AVM extensions for Atheros MadWifi driver
+m	author:         AVM GmbH Berlin
+m	license:        proprietary
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           patch_eeprom:Read calibration from urloader (int)
+s	eeprom_init
+s	eeprom_exit
+s	driver_read
+s	driver_write
+s	driver_ioctl
+s	driver_open
+s	driver_close
+s	str2hexnum
+s	patch_mac
+s	check_magic
+s	avm_wlan_mcfw_hardstart
+s	wlanfw_timer_function
+s	wlanfw_find_entry
+s	avm_wlan_unregister_wlan_event_source
+s	calc_check_sum
+s	memdump
+s	avm_wlan_eeprom_deinit
+s	cleanup_module
+s	avm_wlan_register_wlan_event_source
+s	wlanfw_del_entry
+s	avm_wlan_mcfw_set_mc2uc_opt
+s	avm_wlan_get_cal_mem
+s	avm_wlan_mcfw_get_mc2uc_opt
+s	register_simple_config_callback
+s	init_module
+s	avm_ath_extensions_sysctl_deinit
+s	avm_wlan_send_event
+s	wlanfw_dump_entries
+s	avm_ath_extensions_sysctl_init
+s	avm_wlan_register_mcfw_netdriver
+s	unregister_simple_config_callback
+s	wlanfw_init
+s	wlanfw_deinit
+s	wlanfw_add_entry
+s	avm_wlan_unregister_mcfw_netdriver
+s	avm_get_phyrate_limitation
+s	wlanfw_del_all_entries
+s	avm_wlan_eeprom_init
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/wlan_tkip.ko
+m	license:        Dual BSD/GPL
+m	description:    802.11 wireless support: TKIP cipher
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        wlan
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_crypto_tkip
+s	exit_crypto_tkip
+s	tkip_attach
+s	tkip_detach
+s	tkip_setkey
+s	tkip_encap
+s	tkip_decap
+s	tkip_enmic
+s	tkip_demic
+s	tkip_mixing_phase1
+s	tkip_mixing_phase2
+s	michael_mic
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/wlan_scan_ap.ko
+m	license:        Dual BSD/GPL
+m	description:    802.11 wireless support: default ap scanner
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        wlan
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_scanner_ap
+s	exit_scanner_ap
+s	ap_attach
+s	ap_detach
+s	ap_start
+s	ap_restart
+s	ap_cancel
+s	ap_end
+s	ap_flush
+s	ap_add
+s	ap_age
+s	ap_assoc_fail
+s	ap_assoc_success
+s	ap_iterate
+s	ap_default_action
+s	ap_flush_scantable
+s	finddot11channel
+s	saveie
+s	savenie
+s	check_interference
+s	find_aps
+s	find_best_11na_centerchan
+s	find_best_11ng_centerchan
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/ath_hal.ko
+m	license:        Proprietary
+m	description:    Atheros Hardware Access Layer (HAL)
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_ath_hal
+s	exit_ath_hal
+s	fbin2freq
+s	fbin2freq_2p4
+s	ar2413ReadCalDataset
+s	ar2413SetupRawDataset
+s	ar2413EepromToRawDataset
+s	chansort
+s	getEepromRD
+s	isChanBitMaskZero
+s	getRegDmnPair
+s	ath_hal_getwmodesnreg
+s	findCountry
+s	isValidRegDmn
+s	getWmRD
+s	getEepromRegExtBits
+s	ar2133WriteRegs
+s	ar9280SetChannel
+s	ar5416DecreaseChainPower
+s	ar2133SetRfRegs
+s	ar2133Detach
+s	ar2133SetChannel
+s	ar5416GetChipPowerLimits
+s	ar5416SetPowerPerRateTable
+s	ar5416EepromGetSpurChan
+s	ar5416SpurMitigate
+s	ar5416Set11nRegs
+s	ar5416SetReset
+s	ar9280SpurMitigate
+s	ar5416SetDeltaSlope
+s	ar5416ProcessIni
+s	ar5416ResetCommon
+s	setTxQInterrupts
+s	ar5416AniRestart
+s	ar5416AniOfdmErrTrigger
+s	ar5416AniCckErrTrigger
+s	getchannel
+s	ar5416SetDefAntenna
+s	ar5416SetCapability
+s	ar5416ProcessMibIntr
+s	ar5416Set11nRxClear
+s	ar5416WaitForBeaconDone
+s	ar5416Disable
+s	ar5416Set11nMac2040
+s	ar5416Set11nBurstDuration_10
+s	ar5416PpmUnForce
+s	IS_BIT_SET
+s	ar5416EnableRfKill
+s	ath_hal_getctl
+s	ath_hal_get_curmode
+s	ath_hal_sysctl_register
+s	ath_hal_setcapability
+s	ar5416DetectBbHang
+s	ar5416SetPCUConfig
+s	ar5416FillTxDesc_10
+s	ar5416StartPcuReceive
+s	ath_hal_mac_usec
+s	ar5416AniPhyErrReport
+s	ar5416AbortTxDma
+s	ar5416SetEifsMask
+s	ar5416_setSpurInfo
+s	ar5416IntrReqTxDesc_10
+s	ath_hal_reverseBits
+s	HALDEBUG
+s	ar5416Set11nBurstDuration_20
+s	ar5416PerCalibration11n
+s	ar5416SetIntrMitigationTimer
+s	ar5416SetBasicRate
+s	ar5416FlashMap
+s	ar5416AniArPoll
+s	ar5416PpmGetTrigger
+s	ar5416IsJapanChannelSpreadSupported
+s	ar5416SetMacAddress
+s	ar5416Reset
+s	ar5416SetMulticastFilter
+s	ar5416UpdateCTSForBursting_20
+s	ar5416EnableDfs
+s	ar5416AniDetach
+s	ath_hal_wait
+s	ar5416Set11nVirtualMoreFrag_20
+s	merlinAnalogShiftWrite
+s	ar5416XrDisable
+s	ar5416ResetTxQueue
+s	ar5416WriteAssocid
+s	ar5416Set11nAggrLast_10
+s	ar5416GetDiagState
+s	ar5416GetTxDP
+s	cleanup_module
+s	ar5416Set11nAggrFirst_20
+s	ar5416GpioSetIntr
+s	ath_hal_getDomain
+s	ar5416GetRateTable
+s	ar5416ReleaseTxQueue
+s	ar5416SetLedState
+s	ar5416Set11nRifsBurstMiddle
+s	ath_hal_attach
+s	ar5416CheckDfs
+s	ath_hal_computetxtime
+s	ar5416SetCoverageClass
+s	ar5416AniReset
+s	ath_hal_getuptime
+s	ar5416SetCTSTimeout
+s	ar5416GetChipVersion
+s	ar5416SetBssIdMask
+s	ar5416TimerStop
+s	ar5416PhyDisable
+s	ar5416GetPowerMode
+s	init_module
+s	ar5416InitRateTxPower
+s	ar5416PpmForce
+s	ar5416RadarWait
+s	ar5416StartTxDma
+s	ar5416NewState
+s	ar5416SetRxFilter
+s	ath_hal_free
+s	ar5416Attach
+s	ar5416Set11nAggrRifsBurst
+s	ath_hal_mhz2ieee
+s	ar5416PpmGetRssiDump
+s	ar5416SetTxDP
+s	ar5416SetMulticastFilterIndex
+s	ar5416Set11nTxDesc_10
+s	ar5416PpmArmTrigger
+s	ar5416SetupTxQueue
+s	ar5416GetInterrupts
+s	ar5416PerCalibration
+s	ar5416FlashWrite
+s	ath_hal_detach
+s	ar5416GetDfsThresh
+s	ar5416SetEifsDur
+s	ar5416ResetKeyCacheEntry
+s	ar5416SetOperatingMode
+s	ar5416UpdateTxTrigLevel
+s	ar5416EepromSetTransmitPower
+s	ar5416StopTxDmaNoWait
+s	ar5416SetKeyCacheEntryMac
+s	ar5416ProcRxDescFast_10
+s	ar5416Detach
+s	ar5416EnableReceive
+s	ar5416ClrMulticastFilterIndex
+s	ar5416Set11nTxDesc_20
+s	ar5416IsKeyCacheEntryValid
+s	ar5416GetCycleCounts
+s	ar5416Set11nRateScenario_10
+s	ar5416NumTxPending
+s	ar5416EepromGet
+s	ar5416Get11nRxClear
+s	ar5416EepromSetBoardValues
+s	OS_REG_RMW_FIELD_SW_SHIFT
+s	ar5416SetStaBeaconTimers
+s	ar5416AbortPcuReceive
+s	ath_hal_ispublicsafetysku
+s	ar5416Set11nRifsBurstLast
+s	ar5416SetInterrupts
+s	ar5416GetChannelEdges
+s	ar5416ResetStaBeaconTimers
+s	ar5416UpdateMibCounters
+s	ar5416SetRxDP
+s	ar5416SetupTxDesc_10
+s	ar5416Clr11nRifsBurst
+s	ath_hal_ether_sprintf
+s	ar5416XrEnable
+s	ar5416GetTsf64
+s	ar5416GetNoiseFloor
+s	ar2133GetChipPowerLimits
+s	ath_hal_malloc
+s	ar5416StopDmaReceive
+s	ar5416RadioAttach
+s	ar5416IntrReqTxDesc_20
+s	ar5416SetRegulatoryDomain
+s	ar5416GetNf
+s	ar5416GetSlotTime
+s	ar5416INIFixup
+s	ar5416GetEifsMask
+s	ar5416GetCTSTimeout
+s	ar5416BeaconInit
+s	ar5416GpioCfgInput
+s	ar5416IsInterruptPending
+s	ar5416UpdateCTSForBursting_10
+s	ath_hal_memcpy
+s	ar5416DumpRateTxPower
+s	ar5416SetupTxDesc_20
+s	ar5416Reset11n
+s	ath_hal_probe
+s	ar5416GpioSet
+s	ar5416GetRfKill
+s	ar5416EepromDumpSupport
+s	ar5416ModifyRfBuffer
+s	ar5416TimerStart
+s	ath_hal_checkchannel
+s	ath_hal_vprintf
+s	ath_hal_ioremap
+s	ar5416Set11nVirtualMoreFrag_10
+s	ar5416AniGetCurrentState
+s	ar5416AniAttach
+s	ar5416GetTsf32
+s	ar5416StopTxDma
+s	ath_hal_getantennareduction
+s	ar5416Get11nExtBusy
+s	ar5416GetRxFilter
+s	ath_hal_getTxQProps
+s	ath_hal_getcapability
+s	ar5416DfsFound
+s	ar5416GetDescInfo
+s	ar5416Clr11nAggr_10
+s	ar5416GetGlobalTxTimeout
+s	ar5416ProcTxDesc_10
+s	ath_hal_complete_chan_from_ichan
+s	ath_hal_eepromDetach
+s	ar5416Set11nAggrMiddle_20
+s	ath_hal_chan2wmode
+s	ar2133RfAttach
+s	ath_hal_sysctl_unregister
+s	ar5416SetPowerMode
+s	ath_hal_memzero
+s	ar5416SetupXTxDesc_10
+s	ar5416SetSlotTime
+s	ar5416EnableMIBCounters
+s	ar5416FillCapabilityInfo
+s	ar5416ProcRxDescFast_20
+s	ath_hal_setupratetable
+s	ar5416Set11nAggrMiddle_10
+s	ar5416AniGetCurrentStats
+s	ar5416GetEifsDur
+s	ar5416GetDfsRadars
+s	ar5416GetCapability
+s	ath_hal_delay
+s	ar5416GetDefAntenna
+s	ath_hal_getdiagstate
+s	ar5416FillKeyTxDesc_10
+s	ath_hal_factory_defaults
+s	ar5416GetChannelCenters
+s	ar5416GetAckTimeout
+s	ar5416GpioCfgOutput
+s	ar5416GetCurRssi
+s	ar5416ChipTest
+s	ar5416ChipReset
+s	ar5416IsSleepAfterBeaconBroken
+s	ar5416SetupXTxDesc_20
+s	ar5416MarkPhyInactive
+s	ar5416DetectCardPresent
+s	ar5416SetTxPowerLimit
+s	ar5416IsFastClockEnabled
+s	ar5416_getSpurInfo
+s	ar5416EepromRead
+s	ar5416FlashRead
+s	HALDEBUGn
+s	ar5416Set11nRxRifs
+s	ar5416SetRifsDelay
+s	ath_hal_mac_clks
+s	ar5416Get11nRxRifs
+s	ar5416Set11nAggrLast_20
+s	ar5416ResetTsf
+s	ath_hal_setTxQProps
+s	ar5416SetPowerModeAwake
+s	ar5416PpmGetReg
+s	ar5416GetBssIdMask
+s	ar5416GetExtensionChannel
+s	ar5416Clr11nAggr_20
+s	ath_hal_getnfcheckrequired
+s	ath_hal_init_channels
+s	ar5416DmaRegDump
+s	ar5416GetLowerUpperValues
+s	ar5416FillTxDesc_20
+s	ar5416AniControl
+s	ar5416GetRxDP
+s	ar5416GetRandomSeed
+s	ar5416SetTxQueueProps
+s	ar5416GetTxQueueProps
+s	ar5416GpioGet
+s	ar5416SetAckTimeout
+s	ath_hal_getantennaallowed
+s	ar5416SetKeyCacheEntry
+s	ath_hal_readEepromIntoDataset
+s	ar5416SetResetReg
+s	ar5416Set11nAggrFirst_10
+s	ar5416StopMacTrace
+s	ar5416GetIntrMitigationTimer
+s	ar5416SetDecompMask
+s	ar5416GetRateTxPower
+s	ar5416FillKeyTxDesc_20
+s	ar5416Get11nHwPlatform
+s	ath_hal_wait_1ms
+s	ath_hal_sqrt
+s	ar5416GetMacAddress
+s	ar5416SetupRxDesc_20
+s	ar5416SetGlobalTxTimeout
+s	ar5416ProcTxDesc_20
+s	ar5416GetRfgain
+s	ar5416DisableMIBCounters
+s	ar5416GetTxIntrQueue
+s	ar5416EepromAttach
+s	ath_hal_reg_write
+s	ar5416GetPendingInterrupts
+s	ar5416GetKeyCacheSize
+s	ath_hal_reg_read
+s	ath_hal_printf
+s	ar5416Set11nRateScenario_20
+s	ar5416SetupRxDesc_10
+s	ar5416GetWirelessModes
+s	ar5416StopPcuReceive
+s	ar5416InitMacTrace
+s	ath_hal_getwirelessmodes
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/net/wireless/wlan_scan_sta.ko
+m	license:        Dual BSD/GPL
+m	description:    802.11 wireless support: default station scanner
+m	author:         Errno Consulting, Sam Leffler
+m	depends:        wlan
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_scanner_sta
+s	exit_scanner_sta
+s	sta_attach
+s	sta_detach
+s	adhoc_start
+s	sta_restart
+s	sta_cancel
+s	adhoc_pick_bss
+s	sta_flush
+s	sta_add
+s	adhoc_age
+s	sta_assoc_fail
+s	sta_assoc_success
+s	sta_iterate
+s	adhoc_default_action
+s	sta_start
+s	sta_pick_bss
+s	sta_age
+s	sta_flush_table
+s	saveie
+s	savenie
+s	finddot11channel
+s	maxrate
+s	match_bss
+s	sta_update_notseen
+s	sta_dec_fails
+s	select_bss
+s	sta_lookup
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/dsld/kdsldmod.ko
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	description:    kdsld: kernel level dsld
+s	kdsld_init_module
+s	kdsld_exit_module
+s	ttyvcc_send_frame
+s	ttyvcc_xmit_suspend
+s	ttyvcc_xmit_resume
+s	ttyvcc_disconnect
+s	kdsld_netdev_notifier_event
+s	vcc_ioctl
+s	kdsld_traffic_read
+s	kdsld_traffic_write
+s	kdsld_traffic_poll
+s	kdsld_traffic_ioctl
+s	kdsld_traffic_open
+s	kdsld_traffic_release
+s	kdsld_user_read
+s	kdsld_user_write
+s	kdsld_user_poll
+s	kdsld_user_ioctl
+s	kdsld_user_open
+s	kdsld_user_release
+s	kdsld_read
+s	kdsld_write
+s	kdsld_poll
+s	kdsld_ioctl
+s	kdsld_open
+s	kdsld_release
+s	t_malloc
+s	t_free
+s	t_error
+s	t_debug
+s	t_info
+s	dslcb_send_aal5_frame
+s	dslcb_recv_ip_packet
+s	dslcb_connect_allowed
+s	dslcb_stay_always_online
+s	dslcb_tr069info
+s	dslcb_dnsdomain
+s	dslcb_sipserver
+s	dslcb_created
+s	dslcb_connecting
+s	dslcb_connected
+s	dslcb_routes_committed
+s	dslcb_disconnected
+s	dslcb_low_error
+s	dslcb_ppp_error
+s	dslcb_pppchan_connected
+s	dslcb_pppchan_disconnected
+s	dslcb_igdpmadded
+s	dslcb_igdpmdeleted
+s	dslcb_igdpmwalkfunc
+s	dslcb_get_pppengine
+s	dslcb_put_pppengine
+s	dslcb_mc_query_from_wan_recvd
+s	dslcb_mc_report_to_wan_added
+s	dslcb_mc_report_to_wan_removed
+s	dsl_send_frame
+s	dsl_get_mac_addr
+s	igmp_send
+s	kdsldptrace_read
+s	kdsldptrace_poll
+s	kdsldptrace_ioctl
+s	kdsldptrace_open
+s	kdsldptrace_release
+s	netdev_rcv
+s	kdsldcmdqueue_queue_head
+s	kdsldcmdqueue_dequeue
+s	pppoefw_config_changed
+s	pppoefw_activate_vlan_tagging
+s	pppoefw_deactivate_vlan_tagging
+s	adsl_net_open
+s	adsl_net_close
+s	adsl_net_stats
+s	adsl_net_xmit
+s	ethervcc_send_frame
+s	bridge_vcc_send
+s	kdsld_net_open
+s	kdsld_net_close
+s	kdsld_net_xmit
+s	kdsld_net_stats
+s	igmp_recv_snoop_hook
+s	kdsld_net_exit
+s	add_route_to_cmdbuf
+s	pppoefw_nactive_changed
+s	ipbridge_config_changed
+s	atmvcc_transmitted
+s	ipbridgeing_unsetup
+s	kdsld_vcc_unregister
+s	atmvcc_send_frame
+s	atmvcc_receive
+s	ethervcc_fast_rcv
+s	kdsld_ethervcc_unregister
+s	kdsld_capivcc_unregister
+s	report_ttyvcc_state
+s	ttyvcc_net_xmit
+s	ipbridge_rcv
+s	kdsld_unsetup
+s	neighbour_moved
+s	delete_all_user_ipfw_access_sets
+s	kdsld_tasklet_function
+s	timer_function
+s	report_rtpstate
+s	Second
+s	igmpv1_send_reportmsg
+s	igmpv2_send_reportmsg
+s	igmpv3_create_report_packet
+s	igmpv3_send_report_packet
+s	igmpv3_add_grec
+s	mcfilter_extent
+s	mcfilter_init
+s	mcfilter_set
+s	mcfilter_reset
+s	mcfilter_clear
+s	mcfilter_src_exists
+s	mcfilter_src_add
+s	mcfilter_src_add_list
+s	mcfilter_src_del_list
+s	mcfilter_ne
+s	mcfilter_forward_ok
+s	mcgroupmember_change
+s	mcgroupmember_timer
+s	find_or_add_mcgroup
+s	mcgroup_free
+s	mcgroup_del
+s	igmp_send_changes
+s	changes_reptimer
+s	igmp_report_changes
+s	kdsld_token_thread
+s	bridge_port_mcsend
+s	setup_timeout
+s	rtp_prefree
+s	rtp_timer
+s	rtp_action
+s	add_rtp
+s	sip_action
+s	sip_paraminit
+s	bridge_find_port
+s	early_lan_classify
+s	nqos_set_init
+s	nqos_set_optim
+s	nqos_set_reset
+s	walk_trim_local
+s	set_early_recvhook
+s	track_neighbour
+s	ttychannel_init
+s	ttychannel_exit
+s	ttychannel_poll
+s	ttychannel_prio
+s	ttychannel_mtu
+s	ttychannel_speed
+s	ttychannel_send
+s	ttychannel_close
+s	ttychannel_connect
+s	ldisc_open
+s	ldisc_close
+s	ldisc_read
+s	ldisc_write
+s	ldisc_ioctl
+s	ldisc_poll
+s	ldisc_hangup
+s	ldisc_receive
+s	ldisc_wakeup
+s	serial_push
+s	chat_free_script
+s	chat_clear_aborts
+s	chat_set_timer
+s	chat_timeout
+s	chat_reset
+s	chat_exit
+s	chat_done
+s	chat_send
+s	chat_input_complete_p
+s	do_chat
+s	packet_received
+s	serialchan_tasklet_function
+s	packet_encoded
+s	set_functions
+s	del_module
+s	adjust_ratelimit
+s	recalc_mtu_vars
+s	dp_ipaddrs_changed
+s	update_broadcast
+s	replace_with_tcprst
+s	connmod_attach
+s	connmod_flush
+s	connmod_connected
+s	connmod_resumed
+s	connmod_snd_packet
+s	connmod_snd_frag
+s	connmod_queue_packet
+s	dnsmasq_init
+s	dnsmasq_exit
+s	dnsmasq_attach
+s	dnsmasq_detach
+s	dnsmasq_flush
+s	dnsmasq_snd_packet
+s	dnsmasq_rcv_packet
+s	dnsmasq_hashkey
+s	dnsmasq_headerhashkey
+s	dnsmasq_unhash
+s	dnsmasq_new
+s	dnsmasq_free
+s	dnsmasq_expire_timer
+s	dnsmasq_set_expire
+s	dnsgetshort
+s	select_dns_servers
+s	dnspreconn_init
+s	dnspreconn_exit
+s	dnspreconn_attach
+s	dnspreconn_detach
+s	dnspreconn_snd_packet
+s	dnsnamehashval
+s	dnsipaddrhashval
+s	dnsgetshort
+s	dnsputname
+s	dnsputshort
+s	dnsputlong
+s	dpstat_snd_packet
+s	dpstat_rcv_packet
+s	find_rule
+s	destroy_rules
+s	add_rulestruct
+s	rule_cmp
+s	optim_rules_and_add
+s	rules_into_array
+s	sort_rules
+s	check_ipoptions
+s	ipfrag__init
+s	ipfrag__exit
+s	ipfrag_ipaddrs_changed
+s	ipfrag_defragment_snd_packet
+s	ipfrag_defragment_snd_frag
+s	ipfrag_fragment_rcv_packet
+s	ipfrag_fragment_rcv_frag
+s	ipfrag_fragment_snd_packet
+s	ipfrag_fragment_snd_frag
+s	ipfrag_defragment_rcv_packet
+s	ipfrag_defragment_rcv_frag
+s	frag_addtolist
+s	frag_delfromlist
+s	frag_hashkey
+s	frag_forget
+s	frag_get_packet
+s	frag_set_expire
+s	frag_expire_timer
+s	adjust_iphdr
+s	show_frags
+s	frag_queue_packet
+s	ipfrag_free
+s	free_fragment
+s	ipfrag_update
+s	frag_flush
+s	fragment_packet
+s	get_ports
+s	defragment_packet
+s	ipfwhighoutput_detach
+s	ipfwhighinput_detach
+s	ipfwhigh_detach
+s	ipfwlow_detach
+s	get_snd_pkt_policy
+s	get_snd_frag_policy
+s	get_rcv_pkt_policy
+s	get_rcv_frag_policy
+s	ipmasq_class_init
+s	ipmasq_class_exit
+s	ipmasq_attach
+s	ipmasq_detach
+s	ipmasq_flush
+s	ipmasq_ipaddrs_changed
+s	protocol2masqproto
+s	ipmasq_app_get
+s	ipmasqmc_show_group_state
+s	find_rcv_mcgroup
+s	fastfind_rcv_mcgroup
+s	ipmasqmc_del_sources
+s	ipmasqmc_add_source
+s	ipmasqmc_del_source
+s	ipmasqmc_gp_timer
+s	ipmasqmc_set_timer
+s	out_of_ports
+s	masq_hashkey
+s	mapping_hash
+s	mapping_unhash
+s	ep2conntrack
+s	masq_lru_delete
+s	masq_lru_insert
+s	mapping_delete
+s	masq_avl_balance
+s	masq_avl_insert
+s	masq_avl_delete
+s	masq_find
+s	masq_find_exact
+s	masq_delete
+s	masq_expire_timer
+s	masq_insert
+s	masq_used
+s	masq_revert_invalidate
+s	masq_freeentry
+s	masq_inrange
+s	masq_rangemap
+s	ipdportmapping_expire
+s	fastforwardremoved
+s	ipmasq_check_for_fastforward
+s	masq_gc
+s	addappl
+s	masqapp_ftp_masq
+s	masqapp_ftp_demasq
+s	masqapp_h323_unbind
+s	masqapp_h323_masq
+s	masqapp_h323_demasq
+s	masqapp_h245_unbind
+s	masqapp_h245_masq
+s	h323_finduudata
+s	h323_find_addr_and_port
+s	h323_find_h245addr
+s	masqapp_irc_masq
+s	masqapp_msim_masq
+s	masqapp_igmp_masq
+s	masqapp_igmp_demasq
+s	masqapp_tftp_bind
+s	masqapp_pptp_bind
+s	masqapp_pptp_unbind
+s	masqapp_pptp_masq
+s	masqapp_pptp_demasq
+s	masqapp_pptp_newchild
+s	masqapp_pptp_childgone
+s	masqapp_pptp_teardown
+s	masqapp_pptp_handle
+s	masqapp_rtsp_bind
+s	masqapp_rtsp_unbind
+s	masqapp_rtsp_masq
+s	masqapp_rtsp_demasq
+s	masqapp_rtsp_childgone
+s	masqapp_rtsp_teardown
+s	masqapp_rtsp_shutdown
+s	masqapp_mms_masq
+s	tmp32
+s	dnsgetname
+s	dnsgetshort
+s	dnsgetlong
+s	check_rr
+s	packet_is_valid_dns_query
+s	tmp32
+s	ipaddr_string
+s	ipaddr_parse
+s	ipport_string
+s	ipport_parse
+s	pinger_init
+s	pinger_exit
+s	pinger_attach
+s	pinger_detach
+s	pinger_flush
+s	hashkey
+s	pinger_unhash
+s	pinger_get
+s	pinger_completeentry
+s	pinger_complete
+s	pinger_timeout
+s	want_pingresponse
+s	ipcounter_attach
+s	ipcounter_detach
+s	iproute_attach
+s	iproute_detach
+s	send_packet_or_frag
+s	count_igmp_routes
+s	dhcpc_attach
+s	dhcpc_detach
+s	free_routes
+s	alloc_dhcpoptions
+s	free_dhcpoption
+s	bytes_to_b_tab
+s	show_packet
+s	add_option
+s	gen_request
+s	dhcpc_set_timer
+s	dhcpc_timeout
+s	dhcpc_t1
+s	dhcpc_t2
+s	dhcpc_leasetimedout
+s	dhcpc_get_timer
+s	dhcpc_reset_timer
+s	dhcpc_commit_routes
+s	dhcpc_enter_state
+s	dhcpc_handle_event
+s	etherarp_attach
+s	etherarp_detach
+s	etherarp_flush
+s	find_arpentry
+s	etherarpentry_alloc
+s	free_waiting_packets
+s	etherarpentry_free
+s	etherarpentry_delete
+s	etherarpentry_find
+s	setup_arptimer
+s	etherarpentry_timeout
+s	delete_etherarp_proxynets
+s	send_arp_request
+s	send_arp_reply
+s	send_ip_packet
+s	ripv2_attach
+s	ripv2_detach
+s	ripv2_flush
+s	ripv2_connected
+s	ripv2_rcv_packet
+s	commit_timeout
+s	ripv2_timeout
+s	ripv2_setup_timer
+s	igmpflt_attach
+s	igmpflt_detach
+s	igmpflt_snd_packet
+s	remove_this_group
+s	u16match2str
+s	u16_list2str
+s	walk_show
+s	avm_clfy_optim_u16
+s	avm_clfy_optim_u16_list
+s	avm_clfy_get_action
+s	show_ethsrctab
+s	avm_clfy_ethersrctab_morespace
+s	optim_clfy_and_add
+s	walk_set_set
+s	find_avm_clfy
+s	parse_dev
+s	parse_ethport
+s	parse_localmark
+s	parse_eth_proto
+s	parse_eth_source
+s	parse_eth_dest
+s	parse_vlanid
+s	parse_vlanprio
+s	parse_ethsrctab
+s	parse_ip_proto
+s	parse_ip_tos
+s	parse_ip_saddr
+s	parse_ip_daddr
+s	parse_ip_length
+s	parse_udp_sport
+s	parse_udp_dport
+s	parse_tcp_sport
+s	parse_tcp_dport
+s	parse_dhcpoption
+s	parse_packetmatch
+s	parse_any
+s	parse_u8
+s	parse_u16
+s	parse_ipaddr
+s	parse_prefix
+s	parse_mac
+s	parse_u16match
+s	ipfw_user_detach
+s	get_access_set
+s	wait_entry_ctor
+s	insert_callout
+s	copy_member_from_user
+s	copy_struct_from_user
+s	copy_union_from_user
+s	copy_members_from_user
+s	copy_umembers_from_user
+s	fillstruct
+s	fillmember
+s	free_struct
+s	free_member
+s	free_union
+s	SetLCPResult
+s	set_ncpcfg_from_target
+s	SetAUTHParams
+s	PPPAlertNCP
+s	NCPAction
+s	interface_bap_complete
+s	interface_get_number_peer_can_call
+s	interface_call_number
+s	interface_connected
+s	interface_disconnected
+s	interface_free
+s	interface_suspended
+s	interface_resumed
+s	interface_receive
+s	interface_preventdisconnect
+s	second_timer
+s	freeiface
+s	find_interface
+s	channel_disconnected
+s	channel_waitforcallback
+s	channel_docallback
+s	low_connected
+s	low_connectfailed
+s	low_closed
+s	channel_connected
+s	channel_connected_incoming
+s	channel_connected_outgoing
+s	snd_packet
+s	snd_packet_drop
+s	snd_packet_filtered
+s	rcv_packet
+s	rcv_packet_drop
+s	rcv_packet_filtered
+s	datapipe_connected
+s	datapipe_suspended
+s	datapipe_resumed
+s	datapipe_disconnected
+s	datapipe_connect_allowed
+s	channel_incoming
+s	low_incoming
+s	findchanbyhandle
+s	findchanbysid
+s	findchanbyhostuniq
+s	lastsid_timeout
+s	lastsid_add
+s	lastsid_exist
+s	sethdr
+s	srvname_match
+s	decodediscpacket
+s	starttimer
+s	pppoe_timeoutfunc
+s	restarttimer
+s	killtimer
+s	free_chan
+s	Disconnected
+s	send_disc_msg
+s	send_padi
+s	send_padr
+s	send_padt
+s	pppoechannel_init
+s	pppoechannel_exit
+s	pppoechannel_poll
+s	pppoechannel_prio
+s	pppoechannel_mtu
+s	pppoechannel_speed
+s	pppoechannel_send
+s	pppoechannel_close
+s	pppoechannel_connect
+s	pppoechannel_getsid
+s	pppoechannel_getacname
+s	pppoecb_connected
+s	pppoecb_framereceived
+s	pppoecb_disconnected
+s	freechan
+s	pppoachannel_init
+s	pppoachannel_exit
+s	pppoachannel_poll
+s	pppoachannel_prio
+s	pppoachannel_mtu
+s	pppoachannel_speed
+s	pppoachannel_send
+s	pppoachannel_close
+s	pppoachannel_connect
+s	freechan
+s	hostuniq_match
+s	hostuniq_get
+s	set_state
+s	free_session
+s	drop_macs_of_pppoesocket
+s	report_packet
+s	snd_packet
+s	snd_packet_drop
+s	snd_packet_filtered
+s	rcv_packet
+s	rcv_packet_drop
+s	rcv_packet_filtered
+s	parse_and_prepend_accessrule
+s	setup_dns
+s	igdpmadded
+s	igdpmdeleted
+s	alloc_dsliface
+s	free_dsliface
+s	atmip_snd_packet
+s	atmip_snd_packet_drop
+s	atmip_snd_packet_filtered
+s	atmip_rcv_packet
+s	atmip_rcv_packet_drop
+s	atmip_rcv_packet_filtered
+s	atmip_routes_committed
+s	atmip_setup_connection
+s	tr069info_cb
+s	dnsdomain_cb
+s	sipserver_cb
+s	rcv_packet
+s	snd_packet_drop
+s	snd_packet_filtered
+s	rcv_packet_drop
+s	rcv_packet_filtered
+s	set_username_from_cur_uprefix
+s	reset_username
+s	redial_unlock
+s	redial_delay
+s	dslint_connect_allowed
+s	dslint_routes_committed
+s	dslint_connecting
+s	dslint_resumeing
+s	low_error
+s	ppp_error
+s	pppchan_connected
+s	pppchan_disconnected
+s	mc_query_from_wan_recvd
+s	mc_report_to_wan_added
+s	mc_report_to_wan_removed
+s	send_to_dslinterface
+s	route_snd_packet
+s	route_snd_packet_drop
+s	route_rcv_packet
+s	route_rcv_packet_drop
+s	dsliface_need_igmp
+s	igd_pm_walkfunc
+s	dslint_disconnected
+s	dslint_suspended
+s	dslint_connected
+s	dslint_resumed
+s	atmip_disconnected
+s	atmip_connected
+s	walk_routes
+s	create_ipaccessset
+s	copy_option_into_buf
+s	int2str
+s	str2int
+s	intequal
+s	intcopy
+s	intcopy_from_user
+s	timeoffset2str
+s	str2timeoffset
+s	timeoffset2cinit
+s	timeoffsetequal
+s	timeoffsetcopy
+s	timeoffsetcopy_from_user
+s	bool2str
+s	str2bool
+s	boolequal
+s	boolcopy
+s	boolcopy_from_user
+s	char2str
+s	str2char
+s	charequal
+s	charcopy
+s	charcopy_from_user
+s	short2str
+s	str2short
+s	shortequal
+s	shortcopy
+s	shortcopy_from_user
+s	long2str
+s	str2long
+s	longequal
+s	longcopy
+s	longcopy_from_user
+s	byte2str
+s	str2byte
+s	byteequal
+s	bytecopy
+s	bytecopy_from_user
+s	ushort2str
+s	str2ushort
+s	ushortequal
+s	ushortcopy
+s	ushortcopy_from_user
+s	uint2str
+s	str2uint
+s	uintequal
+s	uintcopy
+s	uintcopy_from_user
+s	ulong2str
+s	str2ulong
+s	ulongequal
+s	ulongcopy
+s	ulongcopy_from_user
+s	ipaddr2str
+s	str2ipaddr
+s	ipaddr2cinit
+s	ipaddrequal
+s	ipaddrcopy
+s	ipaddrcopy_from_user
+s	macaddr2str
+s	str2macaddr
+s	macaddr2cinit
+s	macaddrequal
+s	macaddrcopy
+s	macaddrcopy_from_user
+s	string2str
+s	str2string
+s	strfreevalue
+s	stringequal
+s	stringcopy
+s	stringcopy_from_user
+s	pwstring2str
+s	str2pwstring
+s	tmp2048
+s	decodechar
+s	PPPLCPChannelInit
+s	PPPLCPChannelTick
+s	SetSendAuth
+s	PPPLcpPartialInit
+s	send_flush
+s	append_send_byte
+s	PPPAlertIncomWOInfo
+s	Transform
+s	PPPoELostSync
+s	DHCPOPTIONS_ipnet_free
+s	ipaccess_add_rule
+s	avm_clfy_set_optim
+s	AR7CFG_dhcpgeneric_alloc
+s	nqos_set_mac_whitelist
+s	AR7CFG_autodetectparams_alloc
+s	PPPLIB_interface_free
+s	config_fillstruct
+s	avm_clfy_del_and_free_all
+s	nqos_local_classify
+s	dp_set_ipfw_snd_high
+s	dslinterface_connect_allowed
+s	nqos_set_appl
+s	sctp_start_cksum
+s	dslinterface_set_forwardrules_with_group
+s	kdsld_fastbackward
+s	stringlist_copy
+s	ipmasqmc_rcv_del
+s	nqos_set_queue_wan
+s	dp_set_trace
+s	PPPLIB_exit
+s	ForceLineDown
+s	PPPIPcpGenAck
+s	dp_add_route
+s	dp_ipmasq_print
+s	PPPNCPAlert
+s	PPPSetInterfaceState
+s	dpmod_isconnecting
+s	str2membertype
+s	dpenv_get_global_output_filter
+s	PPPLineUp
+s	dp_set_snd_mtu
+s	dp_ipsec_set_dpd_params
+s	ppp_async_decode
+s	ttychannel_dsld_gone
+s	dpmod_rcv_packet_drop
+s	AR7CFG_dslifaceconfig_free
+s	pppoefw_device_gone
+s	nqos_set_tos
+s	nqos_free_all
+s	AR7CFG_avmlogd_free
+s	dstaddr_cmp
+s	dp_dhcpc_set_class_identifier
+s	AR7CFG_vlanparam_alloc
+s	dslinterface_destroy
+s	dp_poll
+s	config_copystruct_from_user
+s	kdsld_ttychannel_packettrace
+s	ipproto_parse
+s	dslinterface_is_connected
+s	ipmasq_lock
+s	dpenv_destroy_caches
+s	FreeChanForCalled
+s	ipaddrlist_copy_from_user
+s	PPPCHAPTick
+s	ipaccess_string
+s	dp_ipmasq_forward_add
+s	alloc_connchan
+s	notify_update_connection
+s	dslinterface_igdportmapping_add
+s	AR7CFG_landevices_free
+s	dslinterface_set_routing
+s	dp_set_ipmasq_connection_tracking
+s	macaddrlist_remove_macaddr
+s	dp_get_security
+s	timercb_calc
+s	dp_packet_change_direction_to_snd
+s	ipaddrport_parse
+s	dpenv_init
+s	ipaccess_init
+s	dslinterface_sync_lost
+s	ipfw_high_rcv_frag
+s	dp_get_macaddr
+s	PPPDP_free_interface
+s	AR7CFG_tcclassrules_alloc
+s	PPPLIB_interface_add_channel_failed
+s	PPPoEAccept
+s	ipaccess_parse
+s	dp_connected
+s	AR7CFG_ifaceconfig_free
+s	dp_set_commit_routesfunc
+s	iproute_snd_frag
+s	ipmasqfwruleex_string
+s	PPPDP_setup_incomming
+s	ipfw_user_snd_frag
+s	llctype2str
+s	AR7CFG_ddnsaccount_free
+s	pppoefw_second
+s	dp_dnsmasq_active_entries
+s	dp_setup_connection
+s	dp_set_ipmasq_timeouts
+s	avm_clfy_set_execute
+s	AR7CFG_ddnsaccount_alloc
+s	TokenQueue_ConfigSipPort
+s	stringlist_pop
+s	dp_dhcpc_tcom_special
+s	ipmasqmc_rcv_block_sources
+s	ipmasqfwruleex_parse
+s	nqos_lan_classify
+s	dpmod_rcv_fragquery
+s	AR7CFG_ntpclient_alloc
+s	ipaddrlist_free
+s	nqos_set_queue_major
+s	ipaccessoperator_parse
+s	PPPLInit
+s	PPPLIB_channel_assign_interface
+s	timercb_elapsedsecs
+s	debug_handle_value
+s	find_type
+s	AR7CFG_servercfg_alloc
+s	PPPDP_reject_pppchannel
+s	dpmod_icmp_ratelimit_allow
+s	AR7CFG_led_alloc
+s	PPPDP_send_packet
+s	AR7CFG_DPCFG_ratelimit_alloc
+s	avm_clfy_ethersrctab_freeall
+s	pppoefw_receive
+s	ipmasq_snd_frag
+s	dslinterface_set_wantmtu
+s	ttychannel_unregister_ldisc
+s	PPPDP_connect
+s	config_memberbymagic
+s	dpmod_ratelimit_allow
+s	PPPCFG_pppcfg_ml_free
+s	PPPIPcpChkReq
+s	ipcheck_rcv_packet
+s	nqos_set_neighbour_moved_cb
+s	PPPAlertLCP
+s	nqos_set_forwardmark
+s	PPPCHAPInit
+s	dp_set_ipmasq_igdportmapping_cb
+s	dp_set_fastforward_cbs
+s	AR7CFG_cpu_schedule_alloc
+s	avm_clfy_checkflag_clone
+s	ipaddrlist_prepend_ipaddr
+s	setpgmname
+s	dp_set_dns_filter_for_active_directory
+s	ipmasq_app_bind_appl
+s	AR7CFG_in_natrule_free
+s	dp_add_static_dnsentry
+s	PPPLineSetConfig
+s	skb_set_transmitted_cb
+s	PPPparamAuth
+s	dp_setport
+s	stringlist_remove_string
+s	CallISDNNumber
+s	dpenv_poll
+s	dpmod_snd_packet_drop
+s	dp_pingresp_del_ipaddr
+s	PPPoEInit
+s	ipcounter_snd_packet
+s	ipmasq_new_with_mapping
+s	packet_is_valid_dns_query_request
+s	DHCPOPTIONS_dhcpoptions_free
+s	mapping_getbysrc
+s	dp_ipmasq_invalidate_masqentries_by_set
+s	PPPDP_poll
+s	igmpcompr_exit
+s	dpenv_malloc
+s	SendNCPFrame
+s	ipmasq_set_expire
+s	set_ipmasq_fwcfg_with_group
+s	PPPLIB_set_chandebug
+s	dp_u64_add_u32
+s	PPPLcpGenReq
+s	avm_clfy_add_packetmatch
+s	timercb_exit
+s	AR7CFG_cpu_schedule_free
+s	dpenv_set_global_input_filter
+s	AR7CFG_prio_profile_free
+s	AR7CFG_qos_classifier_cfg_free
+s	PPPCHAPGenAck
+s	SendFrameOPTorDrop
+s	dp_set_ipaddr
+s	AR7CFG_avmlogd_alloc
+s	PPPRequestAPI
+s	PPPLIB_interface_send_packet
+s	stringlist_append_string
+s	memblock_copy
+s	register_capichannel_engine
+s	PPPSendTick
+s	PPPLIB_linkme
+s	GenLCPReaction
+s	avm_clfy_add_tail
+s	memblock_free
+s	GenLCPOpenReaction
+s	tcpseq_fix_seq
+s	macaddrlist_prepend_macaddr
+s	avm_clfy_cmp
+s	ipmasq_forward_possible_for_protocol
+s	igmpcompr_filter_localarea_groups
+s	AR7CFG_qos_forward_cfg_alloc
+s	cleanup_module
+s	dpenv_cache_free
+s	dp_ipmasq_active_entries
+s	AR7CFG_DPCFG_icmp_free
+s	PPPLCPStat
+s	ipaccess_destroy_rule
+s	dp_set_module_trace
+s	PPPDP_set_userdata
+s	stringlist_fmt
+s	AR7CFG_mrouter_free
+s	PPPLIB_second
+s	PPPMallocLCPkg
+s	AR7CFG_dslencap_ether_cfg_alloc
+s	timercb_getstatistic
+s	ipmasqmc_rcv_add
+s	connquery_rcv_low
+s	AR7CFG_DPCFG_config_alloc
+s	icmp_rep2req
+s	dp_get_snd_wantedmtu
+s	dpmod_rcv_packet_reject
+s	AllocChanForCalled
+s	PPPIPcpInit
+s	AR7CFG_capiovertcp_free
+s	dp_clear_routes
+s	dp_del_route
+s	ipmasq_forward_possible
+s	macaddrlist_free
+s	CheckComputeChallangeReply
+s	PPPLIB_interface_find_by_callingnumber
+s	PPPReceive
+s	avm_clfy_set_update_dev
+s	stringlist_casein
+s	dp_igmpflt_add_group
+s	DHCPOPTIONS_w_tab_free
+s	ipaddrlist_prepend
+s	dp_get_netmask
+s	AR7CFG_ddns_free
+s	dp_get_memstat
+s	dp_ipmasq_forward_update_begin
+s	dp_ipmasq_forward_update_end
+s	ipmasq_out_get
+s	PPPLTick
+s	PPPLCPAlert
+s	DHCPOPTIONS_w_tab_alloc
+s	ipmasq_snd_packet
+s	macaddrlist_remove
+s	AR7CFG_vcc_config_free
+s	ipfw_high_rcv_fragquery
+s	LCPAction
+s	dp_iproute_set_send_unreach
+s	dslinterface_send_ip_packet
+s	ipfw_low_snd_frag
+s	dp_set_ipfw_user_access_sets
+s	AR7CFG_route_alloc
+s	pppoefw_init
+s	PPPDP_disconnect
+s	ipcounter_rcv_frag
+s	PPPLIB_interface_get_mtu
+s	config_type2str
+s	ipaddrlist_remove_ipaddr
+s	DoOption
+s	dsl_deactivate_vlan_tagging
+s	errmsg
+s	AR7CFG_DPCFG_ratelimit_free
+s	ipaccess_optim_set
+s	macaddrlist_prepend
+s	ipaccessconnectionflag_parse
+s	PPPGenNRes
+s	dp_get_rcv_usemtu
+s	dp_set_ipfrag_packetlimit
+s	dp_set_snd_wantmtu
+s	PPPDP_get_userdata
+s	pppoechannel_down
+s	dhcp_free_options
+s	nqos_wan_classify
+s	dp_pop_dnsservers
+s	AR7CFG_qos_flow_cfg_alloc
+s	ipfw_user_snd_packet
+s	nqos_set_result
+s	TokenQueue_Exit
+s	dslinterface_set_inactivity_timeout
+s	AR7CFG_dnsserver_alloc
+s	PhyLayDownForNotStabil
+s	dp_set_module_debug
+s	AR7CFG_out_natrule_free
+s	ipfw_high_snd_fragquery
+s	dp_get_ipfw_snd_low
+s	is_normalipaddr
+s	ipmasq_in_get
+s	PPPoEResetStatistic
+s	kdsld_unregister_macaddr
+s	init_module
+s	dpenv_strdup
+s	PPPPAPChkReq
+s	ttychannel_set_chatscript
+s	PPPCFG_pppcfg_ml_auto_alloc
+s	ipfw_low_snd_packet
+s	igmpcompr_set_ipaddr
+s	nqos_add_flow
+s	PPPLIB_channel_set_target_config
+s	dsld_check_reconnect
+s	timercb_add
+s	dslinterface_deactivate_vlan_tagging
+s	AR7CFG_saved_non_ata_ip_config_alloc
+s	dp_del_module
+s	dp_u64_add_u64
+s	dp_snd_packet_transmitted
+s	ppp_async_get_encoded_packet
+s	PPPLIB_interface_find_by_authname
+s	ipmasq_rcv_fragquery
+s	dp_push_dnsservers
+s	igmpcompr_may_clear_ipaddr
+s	dp_set_security
+s	PPPDP_set_debug
+s	igmpcompr_forward_ok
+s	dslinterface_igdportmapping_delete
+s	stringlist_prepend
+s	ipaccessoperator_string
+s	alloc_acceptchan
+s	timercb_del
+s	tcclass_value2str
+s	avm_clfy_optim
+s	find_struct
+s	ipfrag_fragment_packet
+s	ipaccess_optim_rulestruct
+s	connquery_snd_low
+s	dpmod_replace_in_packet
+s	dhcp_parse_options
+s	dp_rcv_packet_transmitted
+s	avm_clfy_clone
+s	kdsld_unlock
+s	dp_ripv2_enable
+s	dpenv_get_global_input_filter
+s	nbtflt_ipaddrs_changed
+s	PPPInitNCP
+s	dp_setname
+s	pingresp_snd_fragquery
+s	setup_connection
+s	ipmasqmc_rcv_qrecvd
+s	dpmod_snd_packet
+s	kdsldcmd_send
+s	dhcp_parse_option_buffer
+s	pppoefw_exit
+s	kdsld_userman_register
+s	dp_ipmasq_forward_update_begin_for_group
+s	dp_set_ipfw_rcv_low
+s	iph2str
+s	ipaccess_exit
+s	AR7CFG_qos_classifier_cfg_alloc
+s	MD5Final
+s	PPPDP_alloc_interface
+s	AR7CFG_dslifaceroute_free
+s	AR7CFG_cpmacspecial_alloc
+s	dp_iproute_routes_enable
+s	kdsld_lock
+s	PPPoEerror2str
+s	dp_set_snd_ipaddr
+s	dp_set_netbiosfilter
+s	dpenv_set_global_output_filter
+s	PPPLIB_set_wins_servers
+s	PPPLIB_channel_inject
+s	pppoefw_sync_lost
+s	AR7CFG_ddnstype_free
+s	AR7CFG_voipbackupcfg_alloc
+s	pppoefw_nactive
+s	ipmasq_in_gethigh
+s	ipaddrlist_copy
+s	ipfw_low_rcv_fragquery
+s	dpmod_resume_connection
+s	stringlist_join
+s	dsld_setup_complete
+s	dslinterface_get_act_inactivity
+s	SendNCPFrameFinal
+s	AR7CFG_vlanparam_free
+s	dp_ipcounter_get_bytes
+s	dp_destroy
+s	PPPLIB_async_inject_error
+s	AR7CFG_unattended_update_free
+s	debug_gethandle
+s	PPPLIB_init
+s	AR7CFG_tcclassrules_free
+s	ComputeChallange
+s	dp_snd_ping
+s	DHCPOPTIONS_classless_iproute_free
+s	IsWLANDevicePointer
+s	AR7CFG_qos_appl_cfg_alloc
+s	TokenQueue_Hook
+s	PPPoEReceive
+s	dp_set_connstatus_callbacks
+s	dslencap2str
+s	DHCPOPTIONS_dhcpoptions_memberbymagic
+s	dpmod_malloc
+s	tcpseq_seq_update
+s	dpmod_free
+s	AR7CFG_mrouter_alloc
+s	kdsld_ttyvcc_unregister
+s	ppp_async_encode
+s	PPPLIB_interface_connect_ip
+s	dp_ipmasq_set_tcp_window_increase
+s	AR7CFG_dhcpgeneric_free
+s	tcpseq_fix_ack_seq
+s	dp_ipmasq_get_saddr_and_port
+s	AR7CFG_dslencaptemplate_alloc
+s	PPPDP_reject_lowchannel
+s	PPPLCPAccept
+s	pppoefw_set_dropdebug
+s	dp_set_resumefunc
+s	AR7CFG_qos_forward_cfg_free
+s	debug_reset_handles
+s	PPPDoComplete
+s	AR7CFG_route_free
+s	dslinterface_activate_vlan_tagging
+s	AR7CFG_userauth_free
+s	ipaddrlist_remove
+s	PPPDP_accept_lowchannel
+s	dp_ipmasq_set_portrange
+s	nqos_get_vlanprio_from_clfyresult
+s	AR7CFG_DPCFG_icmp_alloc
+s	skb_free
+s	AR7CFG_prio_profile_alloc
+s	dpmod_is_virtualaddress
+s	PPPLExit
+s	dp_iproute_add_routes
+s	dpmod_strdup
+s	DHCPOPTIONS_dhcpoptions_alloc
+s	PPPMallocNCPkg
+s	dp_set_dnsmasq_masquerading
+s	shcasenmatch
+s	iproute_init
+s	PPPCHAPChkReq
+s	PPPLIB_interface_get_dnsservers
+s	dslinterface_create
+s	PPPoEConnect
+s	PPPLIB_set_incoming_defaults
+s	AR7CFG_ddnsprovider_free
+s	PPPLCPEvent
+s	ipmasq_new
+s	PPPCHAPGenReq
+s	avm_clfy_set_show
+s	PPPDP_get_config
+s	avm_clfy_parse
+s	vxerrmsg
+s	PPPoEListen
+s	pingresp_snd_frag
+s	PPPLIB_channel_physical_down
+s	dp_disconnected
+s	ClearLCPwithoutLCP
+s	AR7CFG_rip_alloc
+s	PPPClearNCP
+s	avm_clfy_alloc
+s	macaddrlist_equal
+s	PPPConfigIP
+s	kdsld_ttyvcc_register
+s	PPPCFG_pppcfg_ml_auto_free
+s	PPPDumpPkg
+s	ipmasq_mapping_add
+s	dp_ipmasq_get_nigpportmapping
+s	ipfw_high_snd_frag
+s	ipfrag_defragment_packet
+s	etherarp_rcv_packet
+s	nqos_exit
+s	ipaddrlist_merge
+s	AR7CFG_landevices_alloc
+s	config_str2type
+s	nqos_bridge_recv
+s	ipaccessconnectionflag_string
+s	ipcounter_snd_frag
+s	dpmod_rcv_frag_needed
+s	AR7CFG_night_time_control_free
+s	PPPPAPGenReq
+s	dp_set_ipfrag_time
+s	AR7CFG_qos_free
+s	dhcpc_rcv_packet
+s	PPPDP_is_disconnected
+s	stringlist_prepend_string
+s	dpenv_get_memstat
+s	PPPoEStatistic
+s	AR7CFG_url_redirect_alloc
+s	ttychannel_xmit
+s	ipfw_low_snd_fragquery
+s	AR7CFG_tcclass2tos_alloc
+s	PPPNExit
+s	GenLCPReply
+s	config_freestruct
+s	dp_get_rcv_mtu
+s	PPPLIB_channel_get_target_config
+s	ipcheck_snd_packet
+s	ipfw_high_rcv_packet
+s	dp_set_icmp_echo_reply
+s	avm_clfy_add_localmark
+s	ipaddrlist_in
+s	dsld_unsetup
+s	connquery_rcv_high
+s	PPPCFG_pppcfg_userpass_free
+s	AR7CFG_pppoefwconfig_alloc
+s	DHCPOPTIONS_b_tab_alloc
+s	PPPDP_set_callbacks
+s	GenLCPReject
+s	set_dp_parameters
+s	avm_clfy_del_and_free
+s	avm_clfy_matches
+s	PPPLIB_channel_alloc
+s	dp_pingresp_add_ipaddr
+s	PPPDP_get_datapipe
+s	avm_clfy_free
+s	dpmod_snd_fragquery
+s	dpmod_issuspended
+s	igmpcompr_set_tcom_targetarch
+s	dpmod_snd_icmp
+s	dslinterface_toggle_firewall
+s	dp_set_ipmasq_mcast_cbs
+s	dp_set_ipfw_rcv_high
+s	dpenv_set_fw_logfunction
+s	AR7CFG_webui_free
+s	dp_ipmasq_igdportmapping_delete
+s	dp_set_netbiosbrowsefilter
+s	pppoe_rcv
+s	dp_dhcpc_set_hostname
+s	dslinterface_vlanautodetect_disable
+s	PPPPAPGenAck
+s	kdsld_register_macaddr
+s	avm_clfy_ethersrctab_find
+s	ipmasq_set_dstaddr
+s	config_varinit
+s	dp_set_connect_allowfunc
+s	macaddrlist_merge
+s	PPPLIB_interface_add_channel
+s	PPPLIB_async_inject_bytes
+s	dpmod_pkttype2encaplen
+s	AR7CFG_ar7cfg_free
+s	PPPparamCHAPName
+s	dp_disable_staticroutes_on_dhcproutes
+s	DHCPOPTIONS_ipnet_alloc
+s	ipfw_snd_fragquery
+s	ReceiveFrame
+s	AR7CFG_budget_alloc
+s	AR7CFG_emailnotify_free
+s	PPPoEExit
+s	debug_set
+s	AR7CFG_rip_free
+s	pppoefw_iptraffic_enable
+s	AR7CFG_qos_queue_cfg_free
+s	GenNCPReply
+s	PPPLIB_interface_getsid
+s	PPPLIB_set_packettrace
+s	PPPLIB_channel_accept
+s	avm_clfy_add_dhcpoptionmatch
+s	memblock_set
+s	AR7CFG_autodetectparams_free
+s	dp_dnsmasq_print
+s	PPPCFG_pppcfg_target_alloc
+s	dp_set_dnsmasq_dnsservers_notifyfunc
+s	igmpcompr_snd_snoop
+s	resume_connection
+s	AR7CFG_websrv_free
+s	kdsld_register_ptype
+s	PPPNInit
+s	macaddrlist_append
+s	kdsld_capichannel_packettrace
+s	dp_ipmasq_forward_add_rule
+s	unregister_capichannel_engine
+s	ipfw_low_rcv_packet
+s	dpmod_timer_add
+s	dp_get_ipfw_rcv_high
+s	pingerresult2str
+s	dsl_activate_vlan_tagging
+s	avm_clfy_show
+s	dp_snd_packet
+s	avm_clfy_set_walk
+s	AR7CFG_landevice_alloc
+s	dp_set_ipfw_snd_low
+s	AR7CFG_prios_free
+s	GenNCPReaction
+s	AR7CFG_DPCFG_ipfw_set_alloc
+s	dphelper_prefixlen2mask
+s	dp_set_mtu
+s	macaddrlist_copy_from_user
+s	CheckComputeChallange
+s	AlertNCPCloseStat
+s	ipaccess_prepend_rulestruct
+s	nqos_start
+s	AR7CFG_dhcpstatic_free
+s	dp_ipcounter_get_packets
+s	pingresp_detach
+s	config_set_pwfuncs
+s	ipproto2str
+s	AR7CFG_DPCFG_config_free
+s	AR7CFG_capiovertcp_alloc
+s	dp_ripv2_disable
+s	dp_ipmasq_forward_addrange
+s	AR7CFG_ethernet_eco_alloc
+s	PPPDP_get_connstatus
+s	ipmasq_set_dstport
+s	AR7CFG_fminiframework_alloc
+s	update_checksum
+s	dp_get_connstatus
+s	PPPDP_exit
+s	timercb_restart
+s	PPPoEIgnore
+s	dp_set_rcv_mtu
+s	AR7CFG_ntpclient_free
+s	simple_tcpseq_fix_ack_seq
+s	pppoachannel_lostsync
+s	macaddrlist_append_macaddr
+s	dslinterface_set_tcpwindow_increase
+s	stringlist_in
+s	PPPDP_set_channel_parameter
+s	AR7CFG_ipbridgeconfig_free
+s	dp_rcv_packet
+s	packet_is_valid_dns_query_reply
+s	kdsld_get_saddr_and_port
+s	ssort
+s	dp_dhcpc_connect
+s	AR7CFG_qos_flow_cfg_free
+s	BeautifyMsg
+s	ipmasq_backward_new
+s	PPPLIB_interface_get_inactivity
+s	dp_get_ipfw_snd_high
+s	dp_find_route
+s	PPPLIB_interface_assign_channel
+s	dp_ipmasq_forward_free
+s	ipaccess_sort_set
+s	ipaccesslogging_parse
+s	nqos_prepare_start
+s	nbtflt_snd_frag
+s	avm_clfy_add_ip_dport
+s	GenNCPReject
+s	config_varmove
+s	ipmasqmc_rcv_set_sources
+s	PPPLIB_set_dns_servers
+s	nqos_add_devport_vlanid
+s	dp_set_debug
+s	ipmasq_out_getlow
+s	ipaddrlist_append_ipaddr
+s	ipmasq_snd_fragquery
+s	skb_split_for_ts
+s	avm_clfy_add_head
+s	dp_get_timerstat
+s	nbtflt_snd_packet
+s	stringlist_pop_string
+s	PPPInitLCP
+s	dslinterface_ipcounter_get_packets
+s	AR7CFG_ifaceconfig_alloc
+s	AR7CFG_ddns_alloc
+s	dp_get_ipmasq_masquerading
+s	PPPRegisterLCP
+s	memblock_copy_from_user
+s	config_varcopy_from_user
+s	sctp_update_cksum
+s	dp_add_etherarp_proxynet
+s	dslinterface_receive
+s	PPPLIB_interface_state
+s	timercb_docallouts
+s	ipcounter_rcv_packet
+s	dp_ipmasq_download_smoothing_enabled
+s	AR7CFG_landevice_free
+s	dp_set_icmp_rate_echoreply
+s	pppoefw_showtime
+s	ipfw_rcv_fragquery
+s	stringlist_remove
+s	PPPNcpTick
+s	dsld_finish_setup
+s	ipmasq_rcv_packet
+s	ReceiveNCPFrame
+s	PPPLineDown
+s	config_varfree
+s	AR7CFG_serialconfig_alloc
+s	dp_get_transfer_statistic
+s	AR7CFG_servercfg_free
+s	dpenv_walk_datapipes
+s	avm_clfy_find_action
+s	stringlist_free
+s	AR7CFG_nqos_free
+s	dp_set_icmp_rate_destunreach
+s	dp_get_snd_mtu
+s	PPPNCPEvent
+s	PPPLIB_channel_up_incoming
+s	nqos_dev_changed
+s	PPPActInac
+s	PPPoEIsPPPoEFrame
+s	tcclass_name2value
+s	dp_packet_change_direction_to_rcv
+s	igmpcompr_forward
+s	PPPLIB_set_lcpdebug
+s	DATAPIPE_linkme
+s	kdsld_lock_init
+s	IsValidObj
+s	ppp_async_get_decoded_packet
+s	skb_transmitted
+s	shmatch
+s	avm_clfy_ethersrctab_add
+s	pppoechannel_lostsync
+s	dp_get_broadcast
+s	PPPLIB_interface_get_config
+s	dp_set_dnsmasq_overwrite_dnsservers
+s	AR7CFG_qos_bridge_cfg_alloc
+s	GenEcho
+s	shcasematch
+s	dsld_set_ipmasqrange
+s	avm_clfy_ethersrctab_is_in
+s	ipmasq_set_dst
+s	ipaccesstcpflag_parse
+s	PPPChannelUp
+s	dslinterface_set_enable
+s	PPPoESend
+s	PPPInfoLCP
+s	avm_clfy_ethersrctab_find_or_create
+s	dp_dhcpc_stop
+s	pinger_rcv_packet
+s	skb_dequeue_by_data
+s	AR7CFG_ar7cfg_alloc
+s	AR7CFG_dhcpclient_alloc
+s	ipaccess_prepend_rule
+s	AR7CFG_pppoefwconfig_free
+s	dp_set_dnsmasq_dnsservers
+s	etherarp_snd_packet
+s	nqos_add_forwardmark
+s	ipaccesstcpflag_string
+s	ipaccess_match
+s	dslinterface_is_disconnected
+s	AR7CFG_ethernet_eco_free
+s	dpmod_rcv_icmp
+s	dp_set_rcv_ipaddr
+s	timercb_init
+s	AR7CFG_dslconfig_free
+s	PPPLIB_interface_getacname
+s	ipmasqmc_rcv_find_or_add
+s	MD5Init
+s	dpenv_create_caches
+s	debug_free_handles
+s	kdsld_fastforward
+s	stringlist_append
+s	bugmsg
+s	PPPLIB_channel_up_outgoing
+s	sctp_end_cksum
+s	ipaddr2str
+s	dp_get_gateway
+s	PPPNTick
+s	dpmod_patchmss
+s	AR7CFG_cpmacspecial_free
+s	PPPLIB_interface_alloc
+s	pingresp_snd_packet
+s	AR7CFG_night_time_control_alloc
+s	CheckMagic
+s	AR7CFG_dslglobalconfig_free
+s	PPPNCPStat
+s	dpmod_get_virtualaddress
+s	DropOutOfDate
+s	dpmod_swap_hardheader
+s	dp_walk_arptable
+s	igmpcompr_rcv_snoop
+s	structtype2str
+s	PPPCFG_pppcfg_userpass_alloc
+s	dp_ipmasq_igpportmapping_walk
+s	dp_set_wantmtu
+s	nqos_set_fastrecv_hook
+s	nbtflt_snd_fragquery
+s	config_varsetdefaults_if_null
+s	avm_clfy_ethersrctab_reset
+s	debug_handle_set
+s	ipfw_user_snd_fragquery
+s	AR7CFG_serialconfig_free
+s	MD5Update
+s	AR7CFG_emailnotify_alloc
+s	PPPDP_init
+s	avm_clfy_ethersrctab_del
+s	AR7CFG_websrv_alloc
+s	dslinterface_disconnect
+s	ipaccess_add_rulestruct
+s	dp_dhcpc_set_sipserver_cb
+s	PPPLcpTick
+s	connquery_snd_high
+s	dp_set_dnsmasq_transparent
+s	ipaccess_create_set
+s	nqos_add_bridge
+s	simple_tcpseq_fix_seq
+s	ipfw_low_rcv_frag
+s	ipaddrportrange_parse
+s	PPPInfoIP
+s	ipaddrlist_equal
+s	AR7CFG_ipsecbridgeconfig_alloc
+s	PPPoEChannelInfo
+s	dp_flush
+s	vbugmsg
+s	PPPLIB_interface_get_ipaddrs
+s	dp_u64_set
+s	membertype2str
+s	config_allocstruct_no_defaults
+s	ppp_async_exit
+s	uhexdump
+s	dslinterface_set_automatic_reconnect
+s	AR7CFG_dhcpstatic_alloc
+s	PPPDP_getacname
+s	dp_set_macaddr
+s	dp_get_dnsmasq_dnsservers
+s	dp_walk_routes
+s	dsl_autodetect_vlan_enabled
+s	dp_ipmasq_igdportmapping_add
+s	iproute_exit
+s	ipmasqfwrule_string
+s	AR7CFG_prio_user_free
+s	PPPDP_getsid
+s	HandleCHAPPacket
+s	dp_set_netmask
+s	dslinterface_get_pipe
+s	AR7CFG_qos_appl_cfg_free
+s	stringlist_fmt_keep_spaces
+s	pppoefw_iptraffic_disable
+s	dslinterface_ipcounter_get_bytes
+s	dp_ping_abort
+s	AR7CFG_DPCFG_ipfw_set_free
+s	igmpcompr_init
+s	ipaddrlist_append
+s	dp_get_rcv_ipaddr
+s	AlertLCPCloseStat
+s	skb_alloc
+s	dp_set_ipmasq_transparent
+s	dp_set_ipmasq_masquerading
+s	AR7CFG_dhcpclient_free
+s	config_allocstruct
+s	PPPExitLCP
+s	dslinterface_get_ipinfo
+s	ipaccesslogging_string
+s	PPPLIB_channel_down
+s	AR7CFG_prio_user_alloc
+s	ipfw_high_snd_packet
+s	pppoachannel_receive
+s	AR7CFG_dhcpserver_free
+s	dp_suspended
+s	TokenQueue_Init
+s	connmod_packet_reap
+s	dpmod_timer_del
+s	ethaddr2str
+s	kdsldcmd_send_cmdbuf
+s	dpenv_free
+s	dpenv_register_module
+s	dp_set_icmp_echo_ignore
+s	dp_get_rcv_wantmtu
+s	nqos_set_igmp_snoop_hook
+s	DHCPOPTIONS_b_tab_free
+s	PPPChannelDown
+s	PPPGetOldPacket
+s	AR7CFG_DPCFG_masq_timeouts_alloc
+s	dpmod_snd_packet_reject
+s	kdsld_fastforwarddel
+s	dpmod_rcv_packet
+s	is_netbios
+s	dpmod_isconnected
+s	dp_set_icmp_rate_timeexceeded
+s	AR7CFG_url_redirect_free
+s	ttychannel_register_ldisc
+s	tcclassset_value2str
+s	AR7CFG_qos_result_cfg_free
+s	dp_module_exists
+s	ipmasq_new_simple
+s	PPPLcpGenAck
+s	ipaccesspolicy_string
+s	ipmasq_set_control
+s	AR7CFG_ddnstype_alloc
+s	PPPLIB_set_ncpdebug
+s	parse_and_add_accessrule
+s	ReceiveNCPFrameFinal
+s	AR7CFG_dslifaceconfig_alloc
+s	timercb_elapsed
+s	iproute_snd_packet
+s	PPPChannelCloseHandler
+s	dp_delete_etherarp_proxynet
+s	dpenv_cache_alloc
+s	dp_ipcounter_set_rules
+s	ipaccess_string_use_flags
+s	AR7CFG_out_natrule_alloc
+s	PPPLIB_channel_reject
+s	AR7CFG_dslglobalconfig_alloc
+s	stringlist_len
+s	dpenv_exit
+s	AR7CFG_TR_064_alloc
+s	infomsg
+s	AR7CFG_dslifaceroute_alloc
+s	PPPSendQueue
+s	dp_ipmasq_invalidate_masqentries_by_virtualip
+s	GenInfo
+s	AR7CFG_led_free
+s	AR7CFG_dslencap_ether_cfg_free
+s	nqos_init
+s	etherarpentrytype2str
+s	kdsld_fastforwardadd
+s	AR7CFG_unattended_update_alloc
+s	avm_clfy_register_action
+s	dhcp_cons_options
+s	AR7CFG_saved_non_ata_ip_config_free
+s	ipmasqfwrule_parse
+s	igmpcompr_set_igmp_version
+s	str2structtype
+s	AR7CFG_fminiframework_free
+s	AR7CFG_DPCFG_masq_timeouts_free
+s	PPPCFG_pppcfg_target_free
+s	AR7CFG_budget_free
+s	ppp_async_decode_bytes
+s	AR7CFG_vcc_config_alloc
+s	PPPDP_accept_pppchannel
+s	SendFrame
+s	dp_create
+s	dp_get_snd_usemtu
+s	PPPoEDisconnect
+s	PPPAuthenticate
+s	skb_resize
+s	AR7CFG_TR_064_free
+s	dp_get_ipfw_rcv_low
+s	PPPIPcpGenReq
+s	AR7CFG_qos_result_cfg_alloc
+s	ipaccess_simple_match
+s	dp_packet_reap
+s	AR7CFG_prios_alloc
+s	DHCPOPTIONS_classless_iproute_alloc
+s	ipmasq_app_name
+s	macaddrlist_copy
+s	dp_get_snd_ipaddr
+s	PhyLayDownForNotClosed
+s	nqos_add_classifer
+s	timercb_elapsedtval
+s	PPPDP_set_callbacks_low
+s	dpmod_snd_frag
+s	AR7CFG_ddnsprovider_alloc
+s	AR7CFG_dslconfig_alloc
+s	string_set
+s	PPPLIB_channel_get_lowchannel
+s	dpmod_setup_connection
+s	PPPPutOldPacket
+s	macaddrlist_in
+s	dp_u64_get
+s	dp_commit_routes
+s	stringlist_equal
+s	iproute_snd_fragquery
+s	dslinterface_walk_routes
+s	PPPLastLineDown
+s	PPPPAPInit
+s	dp_ipmasq_enable_download_smoothing
+s	PPPDP_listen
+s	dpmod_snd_frag_needed
+s	dproute_create_datapipe
+s	AR7CFG_dnsserver_free
+s	dp_delete_etherarp_proxynets
+s	AR7CFG_userauth_alloc
+s	stringlist_merge
+s	PPPLIB_async_encode
+s	dp_ipmasq_forward_walk
+s	dp_set_rcv_wantmtu
+s	AR7CFG_timezone_manual_alloc
+s	ipmasq_forward_new
+s	AR7CFG_dhcpserver_alloc
+s	PPPTestLCP
+s	ippacket_valid
+s	ipaccess_destroy_set
+s	AR7CFG_in_natrule_alloc
+s	ipmasq_unlock
+s	ipmasq_rcv_frag
+s	dslinterface_showtime
+s	ipfragaction2str
+s	AR7CFG_nqos_alloc
+s	PPPLIB_interface_disconnect
+s	PPPLcpChkReq
+s	dpmod_replace_with_icmp
+s	timercb_pending
+s	PPPLIB_interface_drop_channel
+s	ipfrag_flush
+s	dp_resumed
+s	dslinterface_valid
+s	ppp_async_input_error
+s	PPPDisconnectLCP
+s	dp_get_dnsmasq_used_dnsservers
+s	ipaccesspolicy_parse
+s	mapping_getbymasq
+s	AR7CFG_qos_alloc
+s	AR7CFG_timezone_manual_free
+s	avm_clfy_set_debugflag
+s	dp_set_connectfunc
+s	dslinterface_connect
+s	dslinterface_igdportmapping_sendme
+s	dslifaceenv_init
+s	dp_dhcpc_set_tr069info_cb
+s	AR7CFG_ipbridgeconfig_alloc
+s	dp_set_gateway
+s	PPPLcpInit
+s	AR7CFG_voipbackupcfg_free
+s	dpmod_timer_restart
+s	AR7CFG_qos_bridge_cfg_free
+s	AR7CFG_dslencaptemplate_free
+s	ipfrag_packet_reap
+s	stringlist_copy_from_user
+s	kdsld_unregister_ptype
+s	ppp_async_set
+s	dp_igmpflt_set_white
+s	CheckCHAPResponse
+s	AR7CFG_tcclass2tos_free
+s	ipaccessdirection_string
+s	dpmod_rcv_frag
+s	AR7CFG_webui_alloc
+s	AR7CFG_ipsecbridgeconfig_free
+s	dp_add_module
+s	ipmasqmc_rcv_allow_sources
+s	ppp_async_init
+s	ipaccess_alloc_rule
+s	pppoachannel_down
+s	dp_set_ipfrag_memlimit
+s	dp_dhcpc_set_dnsdomain_cb
+s	dphelper_mask2prefixlen
+s	shnmatch
+s	avm_clfy_add_ip_sport
+s	is_netbiosbrowse
+s	PPPDP_get_Pid
+s	dp_pingresp_del_all_ipaddrs
+s	PPPCFG_pppcfg_ml_alloc
+s	find_member
+s	TokenQueue_Config
+s	AR7CFG_qos_queue_cfg_alloc
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/scsi/sg.ko
+m	alias:          char-major-21-*
+m	version:        3.5.34
+m	license:        GPL
+m	description:    SCSI generic (sg) driver
+m	author:         Douglas Gilbert
+m	srcversion:     69328E3BB376A0F35CF679D
+m	depends:        scsi_mod
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           scatter_elem_sz:scatter gather element size (default: max(SG_SCATTER_SZ, PAGE_SIZE)) (int)
+m	parm:           def_reserved_size:size of buffer reserved for each fd (int)
+m	parm:           allow_dio:allow direct I/O (default: 0 (disallow)) (int)
+s	init_sg
+s	exit_sg
+s	sg_add
+s	sg_remove
+s	sg_read
+s	sg_write
+s	sg_poll
+s	sg_ioctl
+s	sg_mmap
+s	sg_open
+s	sg_release
+s	sg_fasync
+s	sg_vma_nopage
+s	sg_proc_single_open_version
+s	sg_proc_open_devstrs
+s	sg_proc_open_dev
+s	sg_proc_single_open_devhdr
+s	sg_proc_write_dressz
+s	sg_proc_single_open_dressz
+s	sg_proc_open_debug
+s	sg_proc_write_adio
+s	sg_proc_single_open_adio
+s	dev_seq_start
+s	dev_seq_stop
+s	dev_seq_next
+s	sg_proc_seq_show_debug
+s	sg_proc_seq_show_dev
+s	sg_proc_seq_show_devstrs
+s	sg_get_dev
+s	sg_get_rq_mark
+s	sg_add_request
+s	sg_remove_request
+s	sg_res_in_use
+s	sg_allow_access
+s	sg_srp_done
+s	sg_build_sgat
+s	sg_build_indirect
+s	sg_u_iovec
+s	sg_get_nth_sfp
+s	sg_remove_scat
+s	sg_finish_rem_req
+s	sg_new_read
+s	sg_remove_sfp
+s	sg_cmd_done
+s	sg_build_reserve
+s	sg_common_write
+s	sg_new_write
+s	sg_proc_seq_show_int
+s	sg_proc_seq_show_version
+s	sg_proc_seq_show_devhdr
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/scsi/scsi_mod.ko
+m	license:        GPL
+m	description:    SCSI core
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           dev_flags:Given scsi_dev_flags=vendor:model:flags[,v:m:f] add black/white list entries for vendor and model with an integer value of flags to the scsi device info list (string)
+m	parm:           default_dev_flags:scsi default device flag integer value (int)
+m	parm:           max_luns:last scsi LUN (should be between 1 and 2^32-1) (int)
+m	parm:           max_report_luns:REPORT LUNS maximum number of LUNS received (should be between 1 and 16384) (int)
+m	parm:           inq_timeout:Timeout (in seconds) waiting for devices to answer INQUIRY. Default is 5. Some non-compliant devices need more. (int)
+m	parm:           scsi_logging_level:a bit mask of logging levels (int)
+s	init_scsi
+s	exit_scsi
+s	scsi_done
+s	scsi_host_cls_release
+s	scsi_host_dev_release
+s	ioctl_internal_command
+s	print_opcode_name
+s	scsi_eh_done
+s	scsi_try_bus_device_reset
+s	scsi_try_bus_reset
+s	scsi_try_host_reset
+s	scsi_reset_provider_done_command
+s	scsi_check_sense
+s	scsi_send_eh_cmnd
+s	scsi_eh_tur
+s	scsi_eh_try_stu
+s	scsi_unprep_request
+s	scsi_end_async
+s	scsi_bi_endio
+s	scsi_init_cmd_errh
+s	scsi_run_queue
+s	scsi_requeue_command
+s	scsi_end_request
+s	scsi_release_buffers
+s	scsi_issue_flush_fn
+s	scsi_blk_pc_done
+s	scsi_prep_fn
+s	scsi_kill_request
+s	scsi_softirq_done
+s	scsi_request_fn
+s	device_quiesce_fn
+s	device_resume_fn
+s	device_block
+s	target_block
+s	device_unblock
+s	target_unblock
+s	scsi_alloc_sdev
+s	scsi_target_dev_release
+s	scsi_target_reap_usercontext
+s	scsi_alloc_target
+s	sanitize_inquiry_string
+s	scsi_probe_and_add_lun
+s	scsi_scan_channel
+s	scsi_bus_match
+s	scsi_bus_suspend
+s	scsi_bus_resume
+s	scsi_device_cls_release
+s	show_shost_state
+s	store_shost_state
+s	store_scan
+s	show_proc_name
+s	show_unchecked_isa_dma
+s	show_sg_tablesize
+s	show_cmd_per_lun
+s	show_host_busy
+s	show_unique_id
+s	show_iostat_ioerr_cnt
+s	show_iostat_iodone_cnt
+s	show_iostat_iorequest_cnt
+s	show_iostat_counterbits
+s	sdev_show_timeout
+s	sdev_store_timeout
+s	show_state_field
+s	store_state_field
+s	sdev_store_delete
+s	store_rescan_field
+s	sdev_show_rev
+s	sdev_show_model
+s	sdev_show_vendor
+s	sdev_show_scsi_level
+s	sdev_show_type
+s	show_queue_type_field
+s	sdev_show_queue_depth
+s	sdev_show_device_blocked
+s	sdev_store_queue_type_rw
+s	sdev_store_queue_depth_rw
+s	check_set
+s	scsi_device_dev_release_usercontext
+s	scsi_device_dev_release
+s	attr_overridden
+s	class_attr_overridden
+s	scsi_strcpy_devinfo
+s	scsi_dev_info_list_add
+s	scsi_dev_info_list_add_str
+s	proc_scsi_devinfo_read
+s	proc_scsi_devinfo_write
+s	proc_scsi_write
+s	proc_scsi_open
+s	proc_scsi_read
+s	proc_scsi_write_proc
+s	proc_print_scsidevice
+s	proc_scsi_show
+s	scsi_print_sense_hdr
+s	scsi_delete_timer
+s	scsi_report_device_reset
+s	scsi_alloc_queue
+s	scsi_mode_sense
+s	scsi_free_host_dev
+s	scsi_eh_wakeup
+s	scsi_eh_scmd_add
+s	scsi_device_state_name
+s	scsi_is_sdev_device
+s	scsi_init_sysctl
+s	scsi_scan_host_selected
+s	scsi_device_get
+s	scsi_target_block
+s	scsi_remove_host
+s	scsi_is_target_device
+s	scsi_schedule_eh
+s	scsi_report_bus_reset
+s	scsi_sysfs_device_initialize
+s	scsi_unregister
+s	scsi_internal_device_unblock
+s	scsi_get_sense_info_fld
+s	cleanup_module
+s	scsi_queue_insert
+s	scsi_target_quiesce
+s	scsi_partsize
+s	scsi_exit_hosts
+s	scsi_retry_command
+s	scsi_sense_desc_find
+s	int_to_scsilun
+s	scsi_exit_queue
+s	scsicam_bios_param
+s	scsi_sysfs_register
+s	scsi_exit_procfs
+s	scsi_run_host_queues
+s	scsi_command_normalize_sense
+s	scsi_exit_sysctl
+s	init_module
+s	scsi_device_set_state
+s	scsi_register
+s	scsi_test_unit_ready
+s	scsi_proc_host_rm
+s	scsi_setup_command_freelist
+s	scsi_block_when_processing_errors
+s	scsi_put_command
+s	scsi_device_lookup
+s	scsi_register_driver
+s	scsi_ioctl
+s	scsi_get_device_flags
+s	starget_for_each_device
+s	scsi_nonblockable_ioctl
+s	scsi_host_get
+s	scsi_add_device
+s	scsi_target_unblock
+s	scsi_print_hostbyte
+s	scsi_eh_finish_cmd
+s	scsi_proc_host_add
+s	scsi_target_reap
+s	scsi_decide_disposition
+s	scsi_device_put
+s	scsi_eh_flush_done_q
+s	scsi_init_queue
+s	scsi_host_put
+s	scsi_exit_devinfo
+s	scsi_finish_command
+s	scsi_device_unbusy
+s	scsi_reset_provider
+s	scsi_scan_host
+s	scsi_proc_hostdir_rm
+s	scsi_proc_hostdir_add
+s	scsi_sense_key_string
+s	scsi_sysfs_add_sdev
+s	scsi_host_set_state
+s	scsi_error_handler
+s	scsi_free_queue
+s	scsi_device_type
+s	scsi_add_host
+s	scsi_add_timer
+s	scsi_sysfs_unregister
+s	scsi_queue_work
+s	scsi_kunmap_atomic_sg
+s	scsi_init_hosts
+s	scsi_calculate_bounce_limit
+s	scsi_init_procfs
+s	scsi_rescan_device
+s	scsi_extd_sense_format
+s	scsi_register_interface
+s	scsi_execute_async
+s	scsi_internal_device_block
+s	scsi_is_host_device
+s	scsi_host_state_name
+s	scsi_print_status
+s	scsi_device_quiesce
+s	scsi_print_command
+s	scsi_adjust_queue_depth
+s	scsi_execute
+s	scsi_scan_target
+s	scsi_execute_req
+s	scsi_device_cancel
+s	scsi_times_out
+s	scsi_mode_select
+s	scsi_print_sense
+s	scsi_kmap_atomic_sg
+s	scsi_io_completion
+s	scsi_next_command
+s	scsi_req_abort_cmd
+s	scsi_target_resume
+s	scsi_print_driverbyte
+s	scsi_destroy_command_freelist
+s	scsi_dispatch_cmd
+s	scsi_unblock_requests
+s	scsi_forget_host
+s	scsi_get_command
+s	scsi_bios_ptable
+s	scsi_remove_device
+s	scsi_block_requests
+s	scsi_normalize_sense
+s	scsi_track_queue_full
+s	scsi_host_alloc
+s	scsi_init_devinfo
+s	scsi_sysfs_add_host
+s	scsi_flush_work
+s	scsi_host_lookup
+s	scsi_device_resume
+s	scsi_device_lookup_by_target
+s	scsi_remove_target
+s	scsi_get_host_dev
+s	scsi_set_medium_removal
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/scsi/sd_mod.ko
+m	alias:          block-major-135-*
+m	alias:          block-major-134-*
+m	alias:          block-major-133-*
+m	alias:          block-major-132-*
+m	alias:          block-major-131-*
+m	alias:          block-major-130-*
+m	alias:          block-major-129-*
+m	alias:          block-major-128-*
+m	alias:          block-major-71-*
+m	alias:          block-major-70-*
+m	alias:          block-major-69-*
+m	alias:          block-major-68-*
+m	alias:          block-major-67-*
+m	alias:          block-major-66-*
+m	alias:          block-major-65-*
+m	alias:          block-major-8-*
+m	license:        GPL
+m	description:    SCSI disk (sd) driver
+m	author:         Eric Youngdale
+m	depends:        scsi_mod
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_sd
+s	exit_sd
+s	scsi_disk_release
+s	sd_show_cache_type
+s	sd_store_cache_type
+s	sd_show_fua
+s	sd_show_allow_restart
+s	sd_store_allow_restart
+s	sd_probe
+s	sd_remove
+s	sd_shutdown
+s	sd_init_command
+s	sd_rescan
+s	sd_issue_flush
+s	sd_open
+s	sd_release
+s	sd_ioctl
+s	sd_media_changed
+s	sd_revalidate_disk
+s	sd_getgeo
+s	sd_major
+s	scsi_disk_get_from_dev
+s	scsi_disk_put
+s	sd_rw_intr
+s	set_media_not_present
+s	sd_sync_cache
+s	sd_prepare_flush
+s	media_not_present
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/drivers/userman/userman_mod.ko
+m	depends:        kdsldmod
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	description:    userman: user internet accounting and blocking
+s	userman_init_module
+s	userman_exit_module
+s	endpoint_equal_func
+s	endpoint_hash_func
+s	handle_equal_func
+s	handle_hash_func
+s	ip_equal_func
+s	ip_hash_func
+s	Create_User
+s	Second_Timer
+s	Dequeue
+s	EnqueueHead
+s	DequeueConnectionMatcher
+s	EnqueueHeadConnectionMatcher
+s	DeleteUserFromEndpointHash
+s	DeleteLRUEndpointMatcher
+s	islater
+s	get_http_connection
+s	delete_http_connection
+s	PrintUser
+s	proc_read
+s	proc_write
+s	ip_postrouting_hook
+s	ip_prerouting_hook
+s	ip_forward_hook_step2
+s	ip_forward_hook_step1
+s	forward
+s	dev_read
+s	dev_write
+s	dev_poll
+s	my_ioctl
+s	my_open
+s	dev_release
+s	ListInit
+s	ListSearchAndRemove
+s	env_malloc
+s	patch_http_connection_ex
+s	userman_data_exit
+s	HashTable_Next
+s	FindRuleSetByHandle
+s	AddEndpointMatcherHighLevel
+s	lock
+s	DeleteConnectionHash
+s	GetLocalUser
+s	register_netfilter_hooks
+s	Ioctl_AddStaticEndpointUser
+s	Enter_Auto_IP_User
+s	cleanup_module
+s	patch_transproxy_http_connection
+s	Ioctl_DeleteAutoIPUser
+s	GetUserHandle
+s	TransferAccountingData
+s	ListSearch
+s	Ioctl_GetCurrentRuleSet
+s	Ioctl_AddEndpointMatcher
+s	Ioctl_GetNextIPDeviceWithoutEndpointSupport
+s	dev_unregister
+s	init_module
+s	ListlinkInit
+s	unregister_netfilter_hooks
+s	HashTable_Create
+s	dev_send_event
+s	Ioctl_Reset
+s	Ioctl_GetAndResetStatistic
+s	procfs_init
+s	patch_errorpage_http_connection
+s	Find_Any_Temp_IP_User
+s	GetAccessSetId
+s	GetDefaultUser
+s	unlock
+s	get_access_set_id_callback
+s	HashTable_CalcIndex
+s	CountPacket
+s	env_free
+s	Ioctl_DeleteIPDeviceWithoutEndpointSupport
+s	Find_Endpoint_User
+s	userman_data_init
+s	IsDeviceKnownToHaveNoEndpointSupport
+s	DeleteRuleSetHandleHash
+s	FindUserByUserHandle
+s	GetRuleSetHandle
+s	lock_init
+s	DeleteUser
+s	HashTable_Destroy
+s	DeleteMACIPHash
+s	Ioctl_TransparentProxyEnable
+s	HashTable_First
+s	dev_register
+s	DeleteUserHandleHash
+s	AtLeastOneEndpointUserExists
+s	Ioctl_CreateRuleSet
+s	Ioctl_GetTransparentProxyDestination
+s	count_tx_packet_callback
+s	DeleteIPHash
+s	Ioctl_AddStaticIPUser
+s	ListFinit
+s	Find_IP_User
+s	AddTemporaryEndpointUser
+s	unpatch_http_connection
+s	Ioctl_NoEndpointUser
+s	DeleteEndpointHash
+s	HashTable_Find
+s	procfs_exit
+s	dev_flush
+s	AddEndpointMatcher
+s	Ioctl_SetUserConfig
+s	DeleteIPDeviceHash
+s	Ioctl_AddIPDeviceWithoutEndpointSupport
+s	HashTable_Delete
+s	HashTable_NextOfEntry
+s	ListInsert
+s	HashTable_Add
+s	ListRemove
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fs/fat/fat.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_once
+s	fat_cache_merge
+s	fat_cache_add
+s	fat_readdir
+s	fat_dir_ioctl
+s	fat__get_entry
+s	uni16_to_x8
+s	fat_parse_long
+s	fat_ioctl_filldir
+s	fat_get_short_entry
+s	fat_zeroed_cluster
+s	fat12_ent_blocknr
+s	fat12_ent_set_ptr
+s	fat12_ent_bread
+s	fat12_ent_get
+s	fat12_ent_put
+s	fat12_ent_next
+s	fat_ent_blocknr
+s	fat16_ent_set_ptr
+s	fat_ent_bread
+s	fat16_ent_get
+s	fat16_ent_put
+s	fat16_ent_next
+s	fat32_ent_set_ptr
+s	fat32_ent_get
+s	fat32_ent_put
+s	fat32_ent_next
+s	fat_mirror_bhs
+s	fat_collect_bhs
+s	fat_file_release
+s	init_fat_fs
+s	exit_fat_fs
+s	fat_decode_fh
+s	fat_encode_fh
+s	fat_get_parent
+s	fat_get_dentry
+s	fat_alloc_inode
+s	fat_destroy_inode
+s	fat_write_inode
+s	fat_delete_inode
+s	fat_put_super
+s	fat_write_super
+s	fat_statfs
+s	fat_remount
+s	fat_clear_inode
+s	fat_show_options
+s	fat_writepage
+s	fat_readpage
+s	fat_writepages
+s	fat_readpages
+s	fat_prepare_write
+s	fat_commit_write
+s	fat_direct_IO
+s	fat_get_block
+s	fat_calc_dir_size
+s	init_once
+s	writeback_inode
+s	fat_dir_empty
+s	fat_fs_panic
+s	fat_get_dotdot_entry
+s	fat_bmap
+s	fat_ent_read
+s	fat_free_clusters
+s	cleanup_module
+s	fat_cache_inval_inode
+s	fat_scan
+s	fat_date_unix2dos
+s	fat_sync_bhs
+s	init_module
+s	fat_search_long
+s	fat_alloc_clusters
+s	fat_count_free_clusters
+s	fat_ent_write
+s	fat_truncate
+s	fat_ent_access_init
+s	date_dos2unix
+s	fat_iget
+s	fat_attach
+s	fat_build_inode
+s	fat_fill_super
+s	fat_alloc_new_dir
+s	fat_clusters_flush
+s	fat_notify_change
+s	fat_remove_entries
+s	fat_add_entries
+s	fat_sync_inode
+s	fat_generic_ioctl
+s	fat_cache_init
+s	fat_chain_add
+s	fat_flush_inodes
+s	fat_subdirs
+s	fat_get_cluster
+s	fat_cache_destroy
+s	fat_detach
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fs/nls/nls_iso8859-1.ko
+m	license:        Dual BSD/GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_nls_iso8859_1
+s	exit_nls_iso8859_1
+s	uni2char
+s	char2uni
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fs/nls/nls_cp850.ko
+m	license:        Dual BSD/GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_nls_cp850
+s	exit_nls_cp850
+s	uni2char
+s	char2uni
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fs/nls/nls_cp437.ko
+m	license:        Dual BSD/GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_nls_cp437
+s	exit_nls_cp437
+s	uni2char
+s	char2uni
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fs/nls/nls_iso8859-15.ko
+m	license:        Dual BSD/GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_nls_iso8859_15
+s	exit_nls_iso8859_15
+s	uni2char
+s	char2uni
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fs/nls/nls_utf8.ko
+m	license:        Dual BSD/GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_nls_utf8
+s	exit_nls_utf8
+s	uni2char
+s	char2uni
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fs/vfat/vfat.ko
+m	author:         Gordon Chaffee
+m	description:    VFAT filesystem support
+m	license:        GPL
+m	depends:        fat
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init_vfat_fs
+s	exit_vfat_fs
+s	vfat_get_sb
+s	vfat_hashi
+s	vfat_cmpi
+s	vfat_revalidate
+s	vfat_hash
+s	vfat_cmp
+s	vfat_create
+s	vfat_lookup
+s	vfat_unlink
+s	vfat_mkdir
+s	vfat_rmdir
+s	vfat_rename
+s	vfat_striptail_len
+s	vfat_skip_char
+s	vfat_find_form
+s	vfat_add_entry
+s	vfat_find
+s	vfat_fill_super
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/bm/bmdriver_lkm.ko
+m	description:    buffermanager driver
+m	license:        proprietary
+m	author:         Ikanos Communications
+m	depends:        fusivlib_lkm,ap2ap_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	bmapConfigDefault
+s	bmap_int
+s	defaultParmsBMFunc
+s	apBMUserConfig
+s	cleanup_module
+s	setMaxATMFrameReadCnt
+s	bmap_interrupt
+s	ShortageOfPointersAtBMSystem
+s	emptyBmProcessSECandATMPackets
+s	bmap_init
+s	init_module
+s	bmap_open
+s	apBMHostIntr
+s	bmap_cleanup
+s	NoFreeSpaceAtramQ
+s	bmap_startPoll
+s	l2DataReceived
+s	configParmsBMFunc
+s	bmApLibDriverInit
+s	bmap_close
+s	LotOfPointersAtramQ
+s	resetMaxATMFrameReadCnt
+s	registerBMProcessFunc
+s	bmHostTask
+s	bmap_ioctl
+s	bmHostTask_Schedule
+s	Init_bmap
+s	ShortageOfPointersAtramQ
+s	bmap_xmit
+s	bmProcessSECandATMPackets
+s	NotSupported
+s	mcastSendonAdslPort
+s	bmClusterPoolInit
+s	bmChangeMacList
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/atm/atmdriver_lkm.ko
+m	description:    ATM/ADSL driver
+m	license:        proprietary
+m	author:         Ikanos Communications
+m	depends:        fusivlib_lkm,timers_lkm,aclap_driver_lkm,bmdriver_lkm,ap2ap_lkm,monif_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	atmap_open
+s	atmap_close
+s	atmap_ioctl
+s	atmap_getsockopt
+s	atmap_setsockopt
+s	atmap_send
+s	atmap_change_qos
+s	atmap_proc_read
+s	adslHandleDown
+s	decSetEfmPreemp
+s	meiAsynchronousWriteReq
+s	oamLB_5Handler
+s	inflateApplication
+s	EaglePlus_WriteSetupCMV
+s	meiProcDebugWrite
+s	txSchSetBearCh
+s	meiNewMpInterpretResponse
+s	atmApLibDriverInit
+s	atmModifyVC
+s	oamPMDeactCon
+s	meiDMARead
+s	oamRequestLoopback
+s	meiLongwordWrite
+s	vdslPtmSampleIoctl
+s	encSetEfmPreemp
+s	AtmUpdateVCIPAddr
+s	meiSetSerialNumber
+s	adslMonReply
+s	planeDeactCon
+s	apReadStats
+s	oamPMActivateDenied
+s	checkATMConn
+s	meiInterpretMessageCode
+s	rxConfigClassifier
+s	write_reg_32
+s	meiProcMailboxInterruptsDisable
+s	vdslLinkDefaultParams
+s	meiHBeatMonitoring
+s	setUserCmvs
+s	cmvCommandValidation
+s	oamGenerateFPM
+s	EaglePlusBoot
+s	deallocateAtmBandwidth
+s	updateModuleInfo
+s	oamUC_3_5Handler
+s	adslMonResponse
+s	txSetUFThres
+s	cleanup_module
+s	Init_atmap
+s	sendLinkRate
+s	write_reg_8
+s	idmaThread
+s	adsl2Link
+s	unregisterAdslHandler
+s	rxSoftResetDone
+s	apATMHostIntr
+s	cmvRWReply
+s	InitEaglePlusIDMAboot
+s	atmap_interrupt
+s	adslSendEventDown
+s	write_reg_16
+s	oamPMActivateCon
+s	atmInitiateF5OAMLoopback
+s	proxyOAMRequest
+s	txSlbConfigCtrlReg
+s	allocateAtmBandwidth
+s	idma_wbflush
+s	InitiateEaglePlusReset
+s	adiatm_module_init
+s	gen_byte_crc10_table
+s	meiProcCodeswapAndMpHandler
+s	adi_read_from_jffs_cmv
+s	sendOAMF5Loopback
+s	CalculateCrc10
+s	setupCMV
+s	processRegRequest
+s	init_module
+s	atmap_startPoll
+s	meiAsynchronousReadResp
+s	atmHostInit
+s	planeActConfirm
+s	adslGetAdminStatus
+s	B2LEdian16BitSwap
+s	clearAtmApEncapsulation
+s	initAtmVccConfigTableBase
+s	oamATMMDataIndication
+s	adslAdminLinkUp
+s	oamExtractCell
+s	AtmUpdateVCInfo
+s	initADSLInterface
+s	oamGenerateRDICell
+s	meiLongwordRead
+s	oamGenerateCCCell
+s	meiProcMailboxInterruptsEnable
+s	meiCheckVersion
+s	oamFrameCCCell
+s	oamCCIndication
+s	meiGetProcSwpPage
+s	configUtopia
+s	adslMoncmd
+s	AtmUpdateVCInterface
+s	atmUnregisterHandler
+s	Load_L1Code
+s	atmGetStatistics
+s	oamResponse
+s	B2LEdian8BitSwap
+s	getTxSlbSizes
+s	sendAtmApBuf
+s	br2684AddMacAddrToAP
+s	vdslAtmCellHeaderRAMReset
+s	getRxSlbSizes
+s	txSetGrpThres
+s	atmapDebugDumpHandler
+s	txSetFrameSize
+s	oamGenerateFPMBR
+s	oamFrameRDICell
+s	adiAdsl_CreateSwapPages
+s	cmvRWRcvd
+s	adslSetup
+s	cmvTimeout
+s	vdslPtmApUserConfig
+s	atmap_init
+s	meiSelectEaglePlus1
+s	FlashRead
+s	meiProcDebugRead
+s	oamExtractACTCell
+s	rxSlbConfigCtrlReg
+s	GetConnID
+s	br2684DelMacAddrFromAP
+s	txSoftResetDone
+s	AAL5_TransmitData
+s	meiDMAWrite
+s	adslSendEventUp
+s	adslSetupRcvd
+s	atmTxFrame
+s	registerAdslHandler
+s	meiProcHalt
+s	setupAtmHostTask
+s	adslMonTimeout
+s	atmRegisterHandler
+s	decSetFrameSize
+s	atmFillOamCrc
+s	cmvExchange
+s	rxSetJHWM
+s	alterATMVC
+s	atmAddVC
+s	deleteExistingVC
+s	addNewVC
+s	adslTelnetCMV
+s	waitForFreeSlotsAvailability
+s	oamActResponse
+s	meiAsynchronousWriteResp
+s	meiReturnModemSelected
+s	meiCheckSwapPagesStatus1
+s	txSoftResetQ
+s	atmSetLinkRate
+s	read_reg_32
+s	meiArcPollForDbgDone
+s	GetVcc
+s	atmDeleteVC
+s	adsl2Info
+s	oamFrameLBCell
+s	setupATMVC
+s	niDefaultConfig
+s	adslHandleUp
+s	AtmUpdateNewVCInfo
+s	FlashReadArea
+s	setVCTrafficParams
+s	txSetJHWM
+s	meiNewMpInterpretRequest
+s	read_reg_8
+s	getConnectionId
+s	adslGetInfo
+s	planeActIndication
+s	wpeMain
+s	rxSetFrameSize
+s	EaglePlus_InitStateMachine
+s	oamSetActState
+s	setAtmApEncapsulation
+s	read_reg_16
+s	gen_crc_table
+s	EaglePlus_MonitorTraining
+s	set_avdsl_line_rates
+s	atmMIBInfo
+s	atmapOamMsgHandler
+s	rxSetBearCh
+s	timer_ms_wait
+s	InitTrainingWatchdogTimer1
+s	vdslPtmSampleDriverInit
+s	atmSetEncapMode
+s	update_crc10_by_bytes
+s	getOAMControlBlock
+s	restoreVCC
+s	meiCheckModem1Ready
+s	checkModem1LineStatus
+s	adslAdminLinkDown
+s	initDataAPATM
+s	adslGetOperationalStatus
+s	adslMonitoring
+s	atmHostTask
+s	decRxSoftReset
+s	apATMUserConfig
+s	encSetFrmMode
+s	getConfigModuleId
+s	decSetChEn
+s	rxSetGrpThres
+s	TrainingWatchdogHandler1
+s	meiShutDownAFE
+s	meiProcMailboxRead
+s	EaglePlus1_StateMachine
+s	oamf5LoopbackTimeout
+s	meiProcMailboxWrite
+s	meiNewMpMessageInit
+s	adslSetAdminStatus
+s	vdslPtmSampleTransmit
+s	CLIResponse
+s	atmTxOamCell
+s	adi_read_from_jffs
+s	meiAsynchronousReadReq
+s	AtmDeleteVCInfo
+s	updateEncapsulation
+s	decSetFrmMode
+s	adslConfigReply
+s	meiProcDownloadBootCode
+s	vdslLinkUpConfig
+s	Modem1_CounterReset
+s	configParmsATMFunc
+s	defaultParmsATMFunc
+s	meiProcActivate
+s	initAdslUserCmv
+s	DSP_Reset
+s	planeDeactIndication
+s	meiProcPollForDbgDone
+s	oamGetActState
+s	oamf5loopbackRWReply
+s	update_crc
+s	adiatm_module_cleanup
+s	encSetChEn
+s	txSchSetBrrPri
+s	meiSetApplicationCmvs
+s	meiProcLoadCodeswapPage
+s	vdslLinkDownConfig
+s	encTxSoftReset
+s	apVdslPtmUserConfig
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/opensrc/opensrc_lkm.ko
+m	description:    wrapper functions
+m	license:        GPL
+m	author:         Ikanos Communications
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	gpl_cleanup
+s	cleanup_module
+s	class_device_destroy_wrap
+s	init_module
+s	class_create_wrap
+s	class_destroy_wrap
+s	gpl_init
+s	class_device_create_wrap
+s	sched_setscheduler_wrap
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/peri_ap/periap_driver_lkm.ko
+m	description:    peripheral AP driver
+m	license:        proprietary
+m	author:         Ikanos Communications
+m	depends:        fusivlib_lkm,ethdriver_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	peri_ap_init
+s	peri_ap_cleanup
+s	peri_ap_open
+s	peri_ap_interrupt
+s	periApDriverInit
+s	cleanup_module
+s	Init_PeriAp
+s	init_module
+s	peri_start
+s	apPeriUserConfig
+s	periChangeMacList
+s	periHostTask
+s	peri_ap_ioctl
+s	peri_ap_close
+s	defaultParmsPeriFunc
+s	peri_ap_xmit
+s	apPeriHostIntr
+s	config_wlan_macaddr_to_periap
+s	configParmsPeriFunc
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/bmedriver/bmedrv.ko
+m	description:    Driver Interface to the BME
+m	author:         Ikanos Communications
+m	license:        proprietary
+m	depends:        opensrc_lkm,fusivlib_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	bme_exit
+s	fusiv_gpio_set
+s	cleanup_module
+s	bme_read
+s	bmeGpioClearFlag
+s	init_module
+s	bme_open
+s	bme_release
+s	bme_write
+s	bme_ioctl
+s	bmeGpioDirFlag
+s	bmeGpioSetFlag
+s	bmedrv_init
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/policyVlan/vlan_classifier_lkm.ko
+m	description:    Protocol based VLAN
+m	author:         Ikanos Communications
+m	license:        proprietary
+m	depends:        fusivlib_lkm,ap2ap_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init
+s	cleanup
+s	vlan_classifier_proc_write
+s	vlan_classifier_proc_read
+s	get_name_by_apId
+s	countVlanPolicy
+s	cleanup_module
+s	init_module
+s	parse_pkt_for_dhcp
+s	addVlanPolicy
+s	deleteVlanPolicy
+s	writePolicy
+s	check_policy_vlan_list
+s	mask_and_matchIp
+s	check_policy_vlan_ARP
+s	kernel_ntoa
+s	replaceToSpace
+s	listVlanPolicy
+s	flushVlanPolicy
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/ap2ap/ap2ap_lkm.ko
+m	depends:        fusivlib_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init
+s	fini
+s	ap2ap_init_or_cleanup
+s	apAddBridgePortNewHWaddr
+s	printSkbuff
+s	cleanup_module
+s	printApBridgeEntry
+s	Isap2apBridgeTraffic
+s	ap2apValidateMcastFlowEntry
+s	checkPortState
+s	ap2apMcastRtUpdWlanIfs
+s	getApBridgeEntry
+s	init_module
+s	ap2apBridgeFwHook
+s	HostModifyPortAPBridgeEntries
+s	get_apid_by_name
+s	ap2apRouteFlowProcess
+s	resetDefaultVlanId_to_AllBridgePorts
+s	apResetBridgePorts
+s	apRouteFlowTimeOut
+s	ap2apBridgeHook
+s	ap2apMcastRtFillWlanIfs
+s	printApBridgeInfo
+s	ap2apUpdateMcastRtFlowEntry
+s	apProcessMulticastPkts
+s	ap2apFlowProcess
+s	ap2apRouteFlowDelete
+s	hostUpdateApBridgeEntry
+s	getPPPoESessionId
+s	apProcessMcastWlanPkts
+s	getVLANId
+s	apAddNewBridgePort
+s	ap2apBridgeFlowProcess
+s	ap2apAddEgressList
+s	ap2apRouteHook
+s	getApEntry2ConnEntry
+s	ap2apMcastRtPortForwarded
+s	isVlanIfInBridge
+s	getEncapFromConnId
+s	printRouteFlowEntry
+s	ap2apBridgeFlowDelete
+s	processMcastWlanDevArr
+s	listApBridgeEntries
+s	hostAddApBridgeEntry
+s	setDefaultVlanId_to_AllBridgePorts
+s	SendMcastWLANIf
+s	ap2apAddMcastRtFlowEntry
+s	getRcvApIdFromPortId
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/timerlib/timers_lkm.ko
+m	description:    timerlib
+m	license:        proprietary
+m	author:         Ikanos Communications
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	aditimer_module_cleanup
+s	aditimerUpdate
+s	aditimerInit
+s	cleanup_module
+s	init_module
+s	adi_timer_function_handler
+s	aditimerStart
+s	aditimerStop
+s	aditimer_module_init
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/monif/monif_lkm.ko
+m	description:    Simple Module to track ADSL Link Status
+m	author:         akshay.singh@analog.com
+m	license:        proprietary
+m	depends:        fusivlib_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	monif_init_module
+s	monif_cleanup_module
+s	monif_poll
+s	monif_open
+s	cleanup_module
+s	monADSLLinkChangeHandle
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/acl_ap/aclap_driver_lkm.ko
+m	description:    ACL AP driver
+m	license:        proprietary
+m	author:         Ikanos Communications
+m	depends:        fusivlib_lkm,ap2ap_lkm,ethdriver_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	acl_ap_init
+s	acl_ap_cleanup
+s	adjustAclAPCode
+s	aclL3DeleteRule
+s	acl_ap_ioctl
+s	aclPrintStats
+s	aclGetStats
+s	aclL2AddRule
+s	cleanup_module
+s	aclGetInputQPhyAddr
+s	configParmsACLFunc
+s	ACL_start
+s	aclSendOnEthPort
+s	aclL3PrintRule
+s	init_module
+s	acl_ap_open
+s	compareACL_RFT
+s	aclL2GetMaxParams
+s	apACLHostIntr
+s	aclFlush
+s	aclBFTcheck
+s	aclPrintBroadcastRateLimit
+s	Init_ACLAp
+s	defaultParmsACLFunc
+s	aclL2DeleteRule
+s	aclRFTcheck
+s	aclHostTask
+s	aclTestSendPacket
+s	aclSetBroadcastRateLimit
+s	aclApDriverInit
+s	apProcessACLPkts
+s	aclL2PrintRule
+s	AclConvert2apId
+s	aclL3AddRule
+s	kernel_ntoa
+s	acl_ap_write
+s	aclL3GetMaxParams
+s	acl_ap_read
+s	compareACL_BFT
+s	acl_ap_release
+s	aclGetInputQ
+s	acl_ap_interrupt
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/vdsldriver/vdsldriver_lkm.ko
+m	description:    VDSL driver
+m	license:        proprietary
+m	author:         Ikanos Communications
+m	depends:        fusivlib_lkm,aclap_driver_lkm,ap2ap_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	fusiv_vdsl_init_module
+s	fusiv_vdsl_cleanup_module
+s	decSetEfmPreemp
+s	vdsl_open
+s	txSchSetBearCh
+s	vdsl_close
+s	vdslPtmSampleIoctl
+s	encSetEfmPreemp
+s	vdslPtmHostTask
+s	rxConfigClassifier
+s	vdslLinkDefaultParams
+s	vdsl_mac_addr
+s	txSetUFThres
+s	cleanup_module
+s	rxSoftResetDone
+s	mcastSendonVdslPort
+s	txSlbConfigCtrlReg
+s	init_module
+s	vdsl_ioctl
+s	vdslHostTask_Schedule
+s	vdsl_get_stats
+s	resetMaxVdslFrameReadCnt
+s	getTxSlbSizes
+s	getRxSlbSizes
+s	txSetGrpThres
+s	txSetFrameSize
+s	vdslPtmChangeMacList
+s	vdsl_update_receive_stats
+s	vdsl_ptm_ap_start
+s	vdslPtmApUserConfig
+s	rxSlbConfigCtrlReg
+s	configParmsPTMFunc
+s	txSoftResetDone
+s	setMaxVdslFrameReadCnt
+s	vdsl_xmit
+s	decSetFrameSize
+s	rxSetJHWM
+s	waitForFreeSlotsAvailability
+s	txSoftResetQ
+s	niDefaultConfig
+s	txSetJHWM
+s	rxSetFrameSize
+s	rxSetBearCh
+s	vdslPtmSampleDriverInit
+s	vdslPtmApHostIntr
+s	defaultParmsPTMFunc
+s	decRxSoftReset
+s	encSetFrmMode
+s	decSetChEn
+s	rxSetGrpThres
+s	vdslPtmSampleTransmit
+s	decSetFrmMode
+s	vdslLinkUpConfig
+s	vdsl_interrupt
+s	vdslPtmApDriverInit
+s	vdslCorrectFrameReceived
+s	encSetChEn
+s	txSchSetBrrPri
+s	vdslLinkDownConfig
+s	encTxSoftReset
+s	apVdslPtmUserConfig
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/ethdriver/sysKCode_lkm.ko
+m	depends:        fusivlib_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init
+s	fini
+s	set_ap_feature_bit
+s	proc_read_kernel
+s	diag_init_or_cleanup
+s	proc_write_kernel
+s	cleanup_module
+s	readAPDMemBlock
+s	init_module
+s	writeAPDMemBlock
+s	strtok
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/drivers/ethdriver/ethdriver_lkm.ko
+m	description:    Ethernet driver
+m	license:        proprietary
+m	author:         Ikanos Communications
+m	depends:        fusivlib_lkm,ap2ap_lkm
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	fusiv_eth_init_module
+s	fusiv_eth_cleanup_module
+s	sierra_update_multicast_list
+s	sierra_mc_transmit
+s	getmac_from_urlader
+s	SraPort_startTxRx
+s	OsIf_erroredFrameReceived
+s	SraPort_stopTx
+s	apEthUserConfig
+s	resetMaxEthFrameReadCnt
+s	ethHostTask
+s	SraPort_getMulticastSlots
+s	Init_ether
+s	SraPort_disablePromiscuousMode
+s	cleanup_module
+s	SraPort_restartPort
+s	IeeePhy_poll
+s	SraPort_setLinkParameters
+s	SraPort_setLinkDownSeq
+s	ethChangeMacList
+s	init_module
+s	defaultParmsEthFunc
+s	setMaxPeriFrameReadCnt
+s	SraPort_readPhyRegister
+s	SraPort_initializePort
+s	SraPort_setPauseFrame
+s	userifSetLinkParameters
+s	SraPort_enablePromiscuousMode
+s	OsIf_startPoll
+s	SraPort_initialize
+s	IeeePhy_setup
+s	OsIf_setPollHandler
+s	OsIf_correctFrameReceived
+s	SraPort_macFlowControl
+s	findMCEntry
+s	userifGetLinkParameters
+s	SraPort_disableAllMulticastMode
+s	new_etherPortInit
+s	SraPort_setGMIImacMode
+s	SraPort_Emac
+s	IeeePhy_getState
+s	SraPort_stopRx
+s	SraPort_updateReceiveMode
+s	sierra_mac_addr
+s	SraPort_getLinkParameters
+s	SraPort_enableAllMulticastMode
+s	SraPort_addMulticastAddr
+s	sierra_xmit
+s	sierra_open
+s	ieeePhyShowRegs
+s	sierra_interrupt
+s	SraPort_getLinkStatistics
+s	SraPort_setMacAddress
+s	SraPort_writePhyRegister
+s	OsIf_clearInterruptHandler
+s	SraPort_portInterrupt
+s	SraPort_setMIImacMode
+s	sierra_get_stats
+s	SraPort_startRx
+s	OsIf_clearPollHandler
+s	IeeePhy_probe
+s	OsIf_linkStateChanged
+s	SraPort_startPort
+s	SraPort_readClearRMON
+s	IeeePhy_attach
+s	setMaxEthFrameReadCnt
+s	IeeePhy_initialize
+s	OsIf_initialize
+s	sierra_ioctl
+s	mcastSendonEthPort
+s	SraPort_transmitFrame
+s	sierra_close
+s	OsIf_stopPoll
+s	OsIf_setInterruptHandler
+s	getPort2ApId
+s	configParmsEthFunc
+s	SraPort_getMacAddress
+s	SraPort_deleteMulticastAddr
+s	SraPort_handleInterrupt
+s	SraPort_pollHandler
+s	resetMaxPeriFrameReadCnt
+s	SraPort_notifyStateChange
+
+m	filename:       /lib/modules/2.6.19.2/kernel/fusiv_src/kernel/ap_code/lib/fusivlib_lkm.ko
+m	description:    fusiv library files
+m	license:        proprietary
+m	author:         Ikanos Communications
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	apChangeFeature
+s	adiEnableIntr
+s	apSetVlanBridge
+s	apIpcqConfigDefaultPriority
+s	apSetDefaultVlanId
+s	apGetBridgeMarkingInfo
+s	dmemZeroData
+s	mips_flush_dcache
+s	fusiv_lib_cleanup
+s	apIpcqConfigInvalidate
+s	mips_flush_inv_dcache
+s	apGetMappingFeature
+s	apResetBridgeAction
+s	smGet
+s	loadAPCode
+s	unregisterUART2ProcessFunc
+s	apGetStatistics
+s	apPortInit
+s	apSetBridgeAction
+s	apIpcqDeleteCoS
+s	adiCalloc
+s	apGetBrActionIndexFromApId
+s	cleanup_module
+s	uart2Receive
+s	rdApIntrptStatusReg
+s	apBridgeEntryActivity
+s	registerUART2ProcessFunc
+s	apTransmit
+s	disableApIntrpt
+s	clearApEventOutReg
+s	apFlush
+s	getCluster
+s	doDataCacheInvalidate
+s	apBridgeTable
+s	apIpcqConfigDSCP
+s	adiDisableIntr
+s	init_module
+s	mips24ke_cache_invalidate_entire_data
+s	splimp
+s	apClassify
+s	adjustBMAPCode
+s	mallocSlaveMem
+s	mips_flush_inv_entire_dcache
+s	tskDelete
+s	skb_devget
+s	adiMalloc
+s	fusiv_lib_init
+s	tskSleep
+s	apAddFlowEntry
+s	doDataCacheFlush
+s	apIpcqDeleteDSCP
+s	apAddBridgeEntry
+s	initapArrayMandatoryElements
+s	putCluster3
+s	apRouteFlowTable
+s	translateMbuf2Apbuf
+s	tskResume
+s	getAPBaseAddress
+s	softResetPreparation4Vox150
+s	dmemWriteWord
+s	ap_get_cluster
+s	apConfigWFQ
+s	apDeactiviteBridgeEntry
+s	dmemStructExchange
+s	doDataCacheFlushInvalidate
+s	clearApIntrptStatusReg
+s	dmemWriteByte
+s	apGetRxPort
+s	enableApIntrpt
+s	hostIpcQueueConfig
+s	apCalculateHash
+s	apRemoveQ
+s	splnet
+s	downloadIpcqInfo2AP
+s	apIpcqConfigCoS
+s	tskCreate
+s	splx
+s	getApTimerResolution
+s	apUpdateFlowEntry
+s	apResetStatistics
+s	pmemLoad
+s	apDeleteBridgeEntry
+s	apReceive
+s	translateApbuf2Mbuf
+s	adiPrintf
+s	apEgressConfig
+s	getCluster2
+s	apIpcqConfigEthertype
+s	apIpcqDeleteEthertype
+s	smCreate
+s	tskSuspend
+s	ap_x_atm_fast_tx
+s	dmemLoadData
+s	apConfigPQ
+s	apUpdateBridgeEntry
+s	mips24ke_cache_invalidate_multiple_data_lines
+s	apBridgeCalculateHash
+s	smRelease
+s	updateQosQuotas
+s	apTrafficThrottling
+s	putCluster
+s	rdApIntrptMaskReg
+s	apSetStateBridgeEntry
+s	apMacAddrConfig
+s	apDeleteFlowEntry
+s	fatalError
+s	mips24ke_cache_flush_entire_data
+s	smDelete
+s	initDriverApInfo
+s	apDymamicReconfig
+s	mips24ke_cache_flush_multiple_data_lines
+s	adiFree
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebtable_nat.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebtable_nat_init
+s	ebtable_nat_fini
+s	check
+s	ebt_nat_dst
+s	ebt_nat_src
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_mark_m.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_mark_m_init
+s	ebt_mark_m_fini
+s	ebt_filter_mark
+s	ebt_mark_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_vlan.ko
+m	license:        GPL
+m	description:    802.1Q match module (ebtables extension), v0.6
+m	author:         Nick Fedchik <nick@fedchik.org.ua>
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           debug:debug=1 is turn on debug messages (int)
+s	ebt_vlan_init
+s	ebt_vlan_fini
+s	ebt_filter_vlan
+s	ebt_check_vlan
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_among.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_among_init
+s	ebt_among_fini
+s	ebt_filter_among
+s	ebt_among_check
+s	ebt_mac_wormhash_contains
+s	ebt_mac_wormhash_check_integrity
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_802_3.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_802_3_init
+s	ebt_802_3_fini
+s	ebt_filter_802_3
+s	ebt_802_3_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_dnat.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_dnat_init
+s	ebt_dnat_fini
+s	ebt_target_dnat
+s	ebt_target_dnat_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_pkttype.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_pkttype_init
+s	ebt_pkttype_fini
+s	ebt_filter_pkttype
+s	ebt_pkttype_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_arp.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_arp_init
+s	ebt_arp_fini
+s	ebt_filter_arp
+s	ebt_arp_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_snat.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_snat_init
+s	ebt_snat_fini
+s	ebt_target_snat
+s	ebt_target_snat_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_redirect.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_redirect_init
+s	ebt_redirect_fini
+s	ebt_target_redirect
+s	ebt_target_redirect_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_arpreply.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_arpreply_init
+s	ebt_arpreply_fini
+s	ebt_target_reply
+s	ebt_target_reply_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebtable_filter.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebtable_filter_init
+s	ebtable_filter_fini
+s	check
+s	ebt_hook
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_limit.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_limit_init
+s	ebt_limit_fini
+s	ebt_limit_match
+s	ebt_limit_check
+s	user2credits
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_ip.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_ip_init
+s	ebt_ip_fini
+s	ebt_filter_ip
+s	ebt_ip_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_stp.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_stp_init
+s	ebt_stp_fini
+s	ebt_filter_stp
+s	ebt_stp_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebtable_broute.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebtable_broute_init
+s	ebtable_broute_fini
+s	check
+s	ebt_broute
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/bridge/netfilter/ebt_mark.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ebt_mark_init
+s	ebt_mark_fini
+s	ebt_target_mark
+s	ebt_target_mark_check
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_conntrack_irc.ko
+m	license:        GPL
+m	description:    IRC (DCC) connection tracking helper
+m	author:         Harald Welte <laforge@netfilter.org>
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           ports:port numbers of IRC servers (array of ushort)
+m	parm:           max_dcc_channels:max number of expected DCC channels per IRC session (uint)
+m	parm:           dcc_timeout:timeout on for unestablished DCC channels (uint)
+s	ip_conntrack_irc_init
+s	ip_conntrack_irc_fini
+s	help
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_nat_irc.ko
+m	license:        GPL
+m	description:    IRC (DCC) NAT helper
+m	author:         Harald Welte <laforge@gnumonks.org>
+m	depends:        ip_conntrack_irc
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ip_nat_irc_init
+s	ip_nat_irc_fini
+s	warn_set
+s	help
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_nat_h323.ko
+m	license:        GPL
+m	description:    H.323 NAT helper
+m	author:         Jing Min Zhao <zhaojingmin@users.sourceforge.net>
+m	depends:        ip_conntrack_h323
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init
+s	fini
+s	set_addr
+s	set_h225_addr
+s	set_h245_addr
+s	set_sig_addr
+s	set_ras_addr
+s	nat_rtp_rtcp
+s	nat_t120
+s	ip_nat_h245_expect
+s	nat_h245
+s	ip_nat_q931_expect
+s	nat_q931
+s	ip_nat_callforwarding_expect
+s	nat_callforwarding
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_conntrack_tftp.ko
+m	license:        GPL
+m	description:    tftp connection tracking helper
+m	author:         Magnus Boden <mb@ozaba.mine.nu>
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           ports:port numbers of tftp servers (array of ushort)
+s	ip_conntrack_tftp_init
+s	ip_conntrack_tftp_fini
+s	tftp_help
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_nat_pptp.ko
+m	description:    Netfilter NAT helper module for PPTP
+m	author:         Harald Welte <laforge@gnumonks.org>
+m	license:        GPL
+m	description:    Netfilter NAT protocol helper module for GRE
+m	author:         Harald Welte <laforge@gnumonks.org>
+m	license:        GPL
+m	depends:        ip_conntrack_pptp
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ip_nat_helper_pptp_init
+s	ip_nat_helper_pptp_fini
+s	pptp_nat_expected
+s	pptp_outbound_pkt
+s	pptp_exp_gre
+s	pptp_inbound_pkt
+s	gre_manip_pkt
+s	gre_in_range
+s	gre_unique_tuple
+s	ip_nat_proto_gre_fini
+s	cleanup_module
+s	init_module
+s	ip_nat_proto_gre_init
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_conntrack_sip.ko
+m	description:    SIP connection tracking helper
+m	author:         Christian Hentschel <chentschel@arnet.com.ar>
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           ports:port numbers of sip servers (array of ushort)
+m	parm:           sip_timeout:timeout for the master SIP session (uint)
+s	init
+s	fini
+s	epaddr_len
+s	skp_epaddr_len
+s	skp_digits_len
+s	digits_len
+s	parse_ipaddr
+s	sip_help
+s	cleanup_module
+s	init_module
+s	ct_sip_lnlen
+s	ct_sip_search
+s	ct_sip_get_info
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_conntrack_pptp.ko
+m	description:    Netfilter connection tracking helper module for PPTP
+m	author:         Harald Welte <laforge@gnumonks.org>
+m	license:        GPL
+m	description:    netfilter connection tracking protocol helper for GRE
+m	author:         Harald Welte <laforge@gnumonks.org>
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ip_conntrack_helper_pptp_init
+s	ip_conntrack_helper_pptp_fini
+s	conntrack_pptp_help
+s	pptp_destroy_siblings
+s	pptp_expectfn
+s	destroy_sibling_or_exp
+s	gre_pkt_to_tuple
+s	gre_invert_tuple
+s	gre_print_tuple
+s	gre_print_conntrack
+s	gre_packet
+s	gre_new
+s	gre_destroy
+s	ip_ct_gre_keymap_add
+s	cleanup_module
+s	init_module
+s	ip_ct_proto_gre_init
+s	ip_ct_proto_gre_fini
+s	ip_ct_gre_keymap_destroy
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_nat_snmp_basic.ko
+m	description:    Basic SNMP Application Layer Gateway
+m	author:         James Morris <jmorris@intercode.com.au>
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           debug:int
+s	ip_nat_snmp_basic_init
+s	ip_nat_snmp_basic_fini
+s	help
+s	asn1_octet_decode
+s	asn1_header_decode
+s	asn1_eoc_decode
+s	asn1_uint_decode
+s	asn1_ulong_decode
+s	asn1_octets_decode
+s	asn1_subid_decode
+s	asn1_oid_decode
+s	fast_csum
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_nat_sip.ko
+m	description:    SIP NAT helper
+m	author:         Christian Hentschel <chentschel@arnet.com.ar>
+m	license:        GPL
+m	depends:        ip_conntrack_sip
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	init
+s	fini
+s	mangle_sip_packet
+s	ip_nat_sip
+s	ip_nat_sdp
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_nat_tftp.ko
+m	license:        GPL
+m	description:    tftp NAT helper
+m	author:         Magnus Boden <mb@ozaba.mine.nu>
+m	depends:        ip_conntrack_tftp
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	ip_nat_tftp_init
+s	ip_nat_tftp_fini
+s	help
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/ipv4/netfilter/ip_conntrack_h323.ko
+m	license:        GPL
+m	description:    H.323 connection tracking helper
+m	author:         Jing Min Zhao <zhaojingmin@users.sourceforge.net>
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+m	parm:           default_rrq_ttl:use this TTL if it's missing in RRQ (uint)
+m	parm:           gkrouted_only:only accept calls from gatekeeper (int)
+m	parm:           callforward_filter:only create call forwarding expectations if both endpoints are on different sides (determined by routing information) (bool)
+s	init
+s	fini
+s	q931_help
+s	ras_help
+s	h245_help
+s	get_tpkt_data
+s	get_h245_addr
+s	expect_rtp_rtcp
+s	process_h245_channel
+s	process_olc
+s	process_h245
+s	expect_h245
+s	ip_conntrack_ras_expect
+s	decode_nul
+s	decode_bool
+s	decode_oid
+s	decode_int
+s	decode_enum
+s	decode_bitstr
+s	decode_numstr
+s	decode_octstr
+s	decode_bmpstr
+s	decode_seq
+s	decode_seqof
+s	decode_choice
+s	get_len
+s	get_bit
+s	get_bits
+s	get_bitmap
+s	cleanup_module
+s	init_module
+s	ip_conntrack_q931_expect
+s	ip_conntrack_h245_expect
+s	DecodeRasMessage
+s	DecodeQ931
+s	get_h225_addr
+s	DecodeMultimediaSystemControlMessage
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/sched/sch_tbf.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	tbf_module_init
+s	tbf_module_exit
+s	tbf_enqueue
+s	tbf_dequeue
+s	tbf_requeue
+s	tbf_drop
+s	tbf_init
+s	tbf_reset
+s	tbf_destroy
+s	tbf_change
+s	tbf_dump
+s	tbf_graft
+s	tbf_leaf
+s	tbf_get
+s	tbf_put
+s	tbf_change_class
+s	tbf_delete
+s	tbf_walk
+s	tbf_find_tcf
+s	tbf_dump_class
+s	tbf_watchdog
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/sched/sch_llq.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	llq_module_init
+s	llq_module_exit
+s	llq_enqueue
+s	llq_dequeue
+s	llq_requeue
+s	llq_drop
+s	llq_init
+s	llq_reset
+s	llq_destroy
+s	llq_change
+s	llq_dump
+s	llq_graft
+s	llq_leaf
+s	llq_get
+s	llq_put
+s	llq_change_class
+s	llq_delete
+s	llq_walk
+s	llq_find_tcf
+s	llq_bind_filter
+s	llq_unbind_filter
+s	llq_dump_class
+s	llq_dump_class_stats
+s	llq_classify
+s	llq_destroy_class
+s	llq_recalc_siblings
+s	llq_recalc_offsets
+s	llq_class_add
+s	llq_class_unlink
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/sched/sch_htb.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	htb_module_init
+s	htb_module_exit
+s	htb_enqueue
+s	htb_dequeue
+s	htb_requeue
+s	htb_drop
+s	htb_init
+s	htb_reset
+s	htb_destroy
+s	htb_dump
+s	htb_graft
+s	htb_leaf
+s	htb_get
+s	htb_put
+s	htb_change_class
+s	htb_delete
+s	htb_walk
+s	htb_find_tcf
+s	htb_bind_filter
+s	htb_unbind_filter
+s	htb_dump_class
+s	htb_dump_class_stats
+s	htb_classify
+s	htb_add_to_id_tree
+s	htb_add_to_wait_tree
+s	htb_safe_rb_erase
+s	htb_activate_prios
+s	htb_deactivate_prios
+s	htb_change_class_mode
+s	htb_timer
+s	htb_rate_timer
+s	htb_lookup_leaf
+s	htb_destroy_filters
+s	htb_destroy_class
+s	cleanup_module
+s	init_module
+
+m	filename:       /lib/modules/2.6.19.2/kernel/net/sched/sch_sfq.ko
+m	license:        GPL
+m	depends:        
+m	vermagic:       2.6.19.2 mod_unload MIPS32_R2 32BIT 
+s	sfq_module_init
+s	sfq_module_exit
+s	sfq_enqueue
+s	sfq_dequeue
+s	sfq_requeue
+s	sfq_drop
+s	sfq_init
+s	sfq_reset
+s	sfq_destroy
+s	sfq_dump
+s	sfq_hash
+s	sfq_perturbation
+s	cleanup_module
+s	init_module
+

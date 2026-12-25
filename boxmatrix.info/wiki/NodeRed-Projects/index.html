@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>NodeRed-Projects - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"NodeRed-Projects","wgTitle":"NodeRed-Projects","wgCurRevisionId":67837,"wgRevisionId":67837,"wgArticleId":35766,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","OSS-Index","OSS-Topics","OSS-Projects"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"NodeRed-Projects","wgRelevantArticleId":35766,"wgRequestId":"Zph04bx0JP9C92a6dKzycwAAAAg","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0drvesk",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="NodeRed-Projects" href="../../w/index.php?title=Special:ExportRDF/NodeRed-Projects&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-NodeRed-Projects rootpage-NodeRed-Projects skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">NodeRed-Projects</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Software" title="Software">Software</a> &gt;&gt; NodeRed-Projects</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q230ec715d76f/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q6c9354d5fe98/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q830e6f0536b3/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q7471686204e3/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q2457635bc550/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__qffdbf3fcc1bd/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><b><a href="../../wiki/Software" title="Software">Software</a></b>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Smartphone-Apps" title="Smartphone-Apps">Smartphone</a>
+</td>
+<td align="left"><b><a href="../../wiki/Open-Source" title="Open-Source">Open-Source</a></b>
+</td>
+<td align="left"><a href="../../wiki/AVM-Drivers" title="AVM-Drivers">AVM-Drivers</a>
+</td>
+<td align="left"><a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery</a>
+</td>
+<td align="left"><a href="../../wiki/Windows-Software" title="Windows-Software">Windows</a>
+</td>
+<td align="left"><a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>
+</td>
+<td align="left">TODO
+</td>
+<td align="center">TODO
+</td>
+<td align="right"><a href="../../wiki/Software-Research" title="Software-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Open-Source_NodeRed-Projects">Open-Source NodeRed-Projects</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-1" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>3-hourly updated list of FRITZ!Box related <b>NodeRed</b> projects in our <a href="../../wiki/Open-Source" title="Open-Source">Open-Source</a> directory. Last update: 2024-07-18 01:20 GMT.<br>
+The <code>Added</code> column shows when each project was added to the database. The <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> symbol highlights projects which were added during the last 2 weeks.<br>
+The <code>Updated</code> column shows what the respective hoster considers an update. This is not necessarily a visible commit or change.<br>
+Click any column header to sort the list. Click any language, tag or hoster to go to the respective category.<br></p><p><b>Goto:   <a href="#Projects">Projects</a>   -   <a href="#Forks">Forks</a></b>
+</p>
+<h3><span class="mw-headline" id="Projects">Projects</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-2" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Repositories which are not forks:<br>
+If the <code>Language</code> column shows <code>Empty</code> there are no detectable commits yet. New projects often start Empty.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Language
+</th>
+<th>Project / URL / Owner
+</th>
+<th>Description / Same URL / Tags
+</th>
+<th>Host
+</th>
+<th>Added
+</th>
+<th>Updated / GMT
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Shell-Projects" title="Shell-Projects">Shell</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../ct-Open-Source/ct-Smart-Home/index.html" target="_blank">ct-Smart-Home</a></span></b><br><small>  by ct-Open-Source</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../ct-Open-Source/ct-Smart-Home/index.html" target="_blank">A ready-to-use Node-RED setup for home automation</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2024-03-11 13:25
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../KizzyCode/fritznet-nodered/index.html" target="_blank">fritznet-nodered</a></span></b><br><small>  by KizzyCode</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../KizzyCode/fritznet-nodered/index.html" target="_blank">A NodeRED module to query some network information from a FRITZ!Box</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-09-02 12:12
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../bashGroup/node-red-contrib-fritz/index.html" target="_blank">node-red-contrib-fritz</a></span></b><br><small>  by bashGroup</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../bashGroup/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2024-07-06 18:24
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../DDDanny/node-red-contrib-fritzaha/index.html" target="_blank">node-red-contrib-fritzaha</a></span></b><br><small>  by DDDanny</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../DDDanny/node-red-contrib-fritzaha/index.html" target="_blank">Node-RED node/s for AHA SmartHome with Fritz!Box and all DECT! based devices using the fritzapi (promise=async) library ...</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2018-08-31 15:44
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../dnknth/node-red-contrib-fritzapi/index.html" target="_blank">node-red-contrib-fritzapi</a></span></b><br><small>  by dnknth</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../dnknth/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-07-13 08:30
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../felixfischer/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-red-contrib-fritzbox-presence</a></span></b><br><small>  by felixfischer</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../felixfischer/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2017-08-16 07:07
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../mailsvb/node-red-contrib-fritzXSI/index.html" target="_blank">node-red-contrib-fritzXSI</a></span></b><br><small>  by mailsvb</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../mailsvb/node-red-contrib-fritzXSI/index.html" target="_blank">This project is based on the work from https://github.com/lesander/fritzbox.js It has been simplified to only support th...</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2017-02-03 14:21
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../bashGroup/node-red-contrib-smartfritz/index.html" target="_blank">node-red-contrib-smartfritz</a></span></b><br><small>  by bashGroup</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../bashGroup/node-red-contrib-smartfritz/index.html" target="_blank">Node-RED node for SmartHome with Fritz!Box and Dect!200 using the smartfritz library</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-12-24 10:09
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JSON-Projects" title="JSON-Projects">JSON</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../hendrikreimers/NodeRed-FritzBox-Flows/index.html" target="_blank">NodeRed-FritzBox-Flows</a></span></b><br><small>  by hendrikreimers</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../hendrikreimers/NodeRed-FritzBox-Flows/index.html" target="_blank">Some Flows for Node-Red to control your FritzBox, like SmartHome Devices, Wifi, etc.</a></span><br><small>  tags: <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-09-12 07:25
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JSON-Projects" title="JSON-Projects">JSON</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../AndreasHuth/NodeRedPresentFritzbox/index.html" target="_blank">NodeRedPresentFritzbox</a></span></b><br><small>  by AndreasHuth</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../AndreasHuth/NodeRedPresentFritzbox/index.html" target="_blank">Present detection via mobile phone.</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-08-23 08:31
+</td></tr><tr><th scope="row" colspan="7">10 NodeRed projects
+</th></tr></tbody></table><p>Legend:   <a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a> = projects live from the search.   -   <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> = projects added during the last 2 weeks.   -   <a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a> = archived projects from previous polls.<br>
+Archived projects provide search links near the tags for Project, Owner and Despription, to find a possible new location of the respective project.
+</p>
+<h3><span class="mw-headline" id="Forks">Forks</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-3" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Repositories which are forks:<br>
+If the <code>Language</code> column shows <code>Empty</code> the fork was not altered since creation and got no commits. This may be a backup.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Language
+</th>
+<th>Project / URL / Owner
+</th>
+<th>Description / Same URL / Tags
+</th>
+<th>Host
+</th>
+<th>Added
+</th>
+<th>Updated / GMT
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../luftgraf/fritznet-nodered/index.html" target="_blank">Fork: fritznet-nodered</a></span></b><br><small>  by luftgraf</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../luftgraf/fritznet-nodered/index.html" target="_blank">A NodeRED module to query some network information from a FRITZ!Box</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-01-16 14:12
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../dajuly20/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by dajuly20</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../dajuly20/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2024-01-07
+</td>
+<td>2024-01-07 04:12
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../ckhmer1/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by ckhmer1</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../ckhmer1/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-08-04 07:01
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../ardittristan/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by ardittristan</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../ardittristan/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-03-31 11:38
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../naimo84/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by naimo84</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../naimo84/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-01-09 19:13
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../abtOliver/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by abtOliver</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../abtOliver/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-11-08 16:46
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../giddyhup/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by giddyhup</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../giddyhup/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-12-10 09:51
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../lumokitho/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by lumokitho</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../lumokitho/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-10-21 09:47
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../codmpm/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by codmpm</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../codmpm/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-03-26 15:25
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../achupus/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by achupus</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../achupus/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-02-27 17:59
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Josov/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by Josov</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Josov/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-02-08 20:46
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Failure404/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by Failure404</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Failure404/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2018-12-28 00:28
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../stephangoedecke/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by stephangoedecke</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../stephangoedecke/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q89dcb1d327ec/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__q749c74c69b09/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__qeeb2ed321364/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qbf2a451f64ff/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2018-10-21 19:16
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../heckfeld/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by heckfeld</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../heckfeld/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q89dcb1d327ec/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__qb6a2d2494905/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__qeeb2ed321364/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qed00493bc937/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2018-08-04 07:00
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Dietmar-Franken/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by Dietmar-Franken</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Dietmar-Franken/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q89dcb1d327ec/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__q301dfa4740df/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__qeeb2ed321364/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__q469fac0a8eb7/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-15
+</td>
+<td>2017-10-03 11:06
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/HTML-Projects" title="HTML-Projects">HTML</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../fetzerch/node-red-contrib-fritz/index.html" target="_blank">Fork: node-red-contrib-fritz</a></span></b><br><small>  by fetzerch</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../fetzerch/node-red-contrib-fritz/index.html" target="_blank">Generic Fritzbox node for node-RED, giving access to tr064 api</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q89dcb1d327ec/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__qc1f762b9c66f/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__qeeb2ed321364/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__q7275e0101ec5/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-15
+</td>
+<td>2017-07-02 19:13
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../dzett/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by dzett</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../dzett/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-08-08 08:26
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Xernito/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by Xernito</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Xernito/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-07-18 20:29
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../freak23/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by freak23</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../freak23/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-12-29 10:35
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../TheFoxy/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by TheFoxy</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../TheFoxy/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-12-15 16:10
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../kerstin1911/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by kerstin1911</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../kerstin1911/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-11-11 12:16
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Ersthelfer/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by Ersthelfer</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Ersthelfer/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-05-07 12:54
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../swipswaps/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by swipswaps</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../swipswaps/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-11-30 22:03
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../l33tCod-er/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by l33tCod-er</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../l33tCod-er/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-11-12 19:55
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../jb-nobody/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by jb-nobody</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../jb-nobody/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-11-04 20:23
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../danie1kr/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by danie1kr</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../danie1kr/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-09-19 11:27
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../blankm/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by blankm</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../blankm/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-08-12 14:50
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../srg64/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by srg64</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../srg64/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-04-11 13:20
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../mplabs/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by mplabs</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../mplabs/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-02-04 06:16
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../svrnm/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by svrnm</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../svrnm/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-10-27 12:13
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../station7/node-red-contrib-fritzapi/index.html" target="_blank">Fork: node-red-contrib-fritzapi</a></span></b><br><small>  by station7</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../station7/node-red-contrib-fritzapi/index.html" target="_blank">Home automation node for Fritz!Box, Fritz!DECT and FRITZ!Powerline devices.</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/API-Projects" title="API-Projects">API</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-03-30 19:18
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../SHexplorer/node-red-contrib-fritzbox-presence/index.html" target="_blank">Fork: node-red-contrib-fritzbox-presence</a></span></b><br><small>  by SHexplorer</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../SHexplorer/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2024-03-27 18:07
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../oliverlorenz/node-red-contrib-fritzbox-presence/index.html" target="_blank">Fork: node-red-contrib-fritzbox-presence</a></span></b><br><small>  by oliverlorenz</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../oliverlorenz/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-07-20 10:59
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../gunnicom/node-red-contrib-fritzbox-presence/index.html" target="_blank">Fork: node-red-contrib-fritzbox-presence</a></span></b><br><small>  by gunnicom</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../gunnicom/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-11-09 08:43
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../dondon4002/node-red-contrib-fritzbox-presence/index.html" target="_blank">Fork: node-red-contrib-fritzbox-presence</a></span></b><br><small>  by dondon4002</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../dondon4002/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2018-12-29 22:46
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../derpicknicker1/node-red-contrib-fritzbox-presence/index.html" target="_blank">Fork: node-red-contrib-fritzbox-presence</a></span></b><br><small>  by derpicknicker1</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../derpicknicker1/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2018-10-23 21:47
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Kragothius/node-red-contrib-fritzbox-presence/index.html" target="_blank">Fork: node-red-contrib-fritzbox-presence</a></span></b><br><small>  by Kragothius</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Kragothius/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q3aa9d136d7c2/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__q63bb94aa455a/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q21b585887d1d/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qe008bf22c722/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-15
+</td>
+<td>2018-09-06 20:08
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../mastix/node-red-contrib-fritzbox-presence/index.html" target="_blank">Fork: node-red-contrib-fritzbox-presence</a></span></b><br><small>  by mastix</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../mastix/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q3aa9d136d7c2/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__qe2cdc2b522a5/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q21b585887d1d/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qa69ba6cb4030/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-15
+</td>
+<td>2018-03-20 16:36
+</td></tr><tr><td><a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../codmpm/node-red-contrib-fritzbox-presence/index.html" target="_blank">Fork: node-red-contrib-fritzbox-presence</a></span></b><br><small>  by codmpm</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../codmpm/node-red-contrib-fritzbox-presence/index.html" target="_blank">node-RED node for listing devices connected to a Fritz!Box</a></span><br><small>  tags: <a href="../../wiki/Archived-Projects" title="Archived-Projects">Archived</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a class="mw-selflink selflink">NodeRed</a>, <a href="../../wiki/Presence-Projects" title="Presence-Projects">Presence</a></small> <br>  <small><b>search: <span class="pops"><a rel="nofollow" class="external text" href="../../search__q3aa9d136d7c2/index.html" target="_blank">Project</a>, <a rel="nofollow" class="external text" href="../../search__qd1b8676f9221/index.html" target="_blank">Owner</a>, <a rel="nofollow" class="external text" href="../../search__q21b585887d1d/index.html" target="_blank">Description</a>, <a rel="nofollow" class="external text" href="../../search__qfa3542a0fe9e/index.html" target="_blank">All</a></span></b></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-16
+</td>
+<td>2017-07-12 11:52
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../achupus/node-red-contrib-smartfritz/index.html" target="_blank">Fork: node-red-contrib-smartfritz</a></span></b><br><small>  by achupus</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../achupus/node-red-contrib-smartfritz/index.html" target="_blank">Node-RED node for SmartHome with Fritz!Box and Dect!200 using the smartfritz library</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-11-19 11:58
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Jus80687/node-red-contrib-smartfritz/index.html" target="_blank">Fork: node-red-contrib-smartfritz</a></span></b><br><small>  by Jus80687</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Jus80687/node-red-contrib-smartfritz/index.html" target="_blank">Node-RED node for SmartHome with Fritz!Box and Dect!200 using the smartfritz library</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2018-02-15 06:27
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Christoph84t/node-red-contrib-smartfritz/index.html" target="_blank">Fork: node-red-contrib-smartfritz</a></span></b><br><small>  by Christoph84t</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Christoph84t/node-red-contrib-smartfritz/index.html" target="_blank">Node-RED node for SmartHome with Fritz!Box and Dect!200 using the smartfritz library</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2017-11-11 19:34
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../tkocher/node-red-contrib-smartfritz/index.html" target="_blank">Fork: node-red-contrib-smartfritz</a></span></b><br><small>  by tkocher</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../tkocher/node-red-contrib-smartfritz/index.html" target="_blank">Node-RED node for SmartHome with Fritz!Box and Dect!200 using the smartfritz library</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2017-11-09 22:40
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../Hypfer/node-red-contrib-smartfritz/index.html" target="_blank">Fork: node-red-contrib-smartfritz</a></span></b><br><small>  by Hypfer</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../Hypfer/node-red-contrib-smartfritz/index.html" target="_blank">Node-RED node for SmartHome with Fritz!Box and Dect!200 using the smartfritz library</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2017-10-19 20:45
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../mpolitze/node-red-contrib-smartfritz/index.html" target="_blank">Fork: node-red-contrib-smartfritz</a></span></b><br><small>  by mpolitze</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../mpolitze/node-red-contrib-smartfritz/index.html" target="_blank">Node-RED node for SmartHome with Fritz!Box and Dect!200 using the smartfritz library</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2017-09-12 20:15
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/JavaScript-Projects" title="JavaScript-Projects">JavaScript</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../gbetronix/node-red-contrib-smartfritz/index.html" target="_blank">Fork: node-red-contrib-smartfritz</a></span></b><br><small>  by gbetronix</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../gbetronix/node-red-contrib-smartfritz/index.html" target="_blank">Node-RED node for SmartHome with Fritz!Box and Dect!200 using the smartfritz library</a></span><br><small>  tags: <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/Library-Projects" title="Library-Projects">Library</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a class="mw-selflink selflink">NodeRed</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2017-03-05 14:09
+</td></tr><tr><th scope="row" colspan="7">46 NodeRed project forks
+</th></tr></tbody></table><p>Legend:   <a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a> = projects live from the search.   -   <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> = projects added during the last 2 weeks.   -   <a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a> = archived projects from previous polls.<br>
+Archived projects provide search links near the tags for Project, Owner and Despription, to find a possible new location of the respective project.
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__qd058714608d1.php">https://boxmatrix.info/w/index.php?title=NodeRed-Projects&amp;oldid=67837</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:OSS-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Index (page does not exist)">OSS-Index</a></li><li><a href="../../w/index.php?title=Category:OSS-Topics&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Topics (page does not exist)">OSS-Topics</a></li><li><a href="../../w/index.php?title=Category:OSS-Projects&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Projects (page does not exist)">OSS-Projects</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:NodeRed-2DProjects" title="Special:Browse/:NodeRed-2DProjects">NodeRed-Projects</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/NodeRed-Projects" title="Special:ExportRDF/NodeRed-Projects">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../w/index.php?title=Property:NodeRed-Projects&amp;action=edit&amp;redlink=1" class="new" title="Property:NodeRed-Projects (page does not exist)">NodeRed-Projects</a></td><td class="smwprops">10  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:NodeRed-2DProjects/10" title="Special:SearchByProperty/:NodeRed-2DProjects/10">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../w/index.php?title=Property:NodeRed-Projects-Forks&amp;action=edit&amp;redlink=1" class="new" title="Property:NodeRed-Projects-Forks (page does not exist)">NodeRed-Projects-Forks</a></td><td class="smwprops">46  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:NodeRed-2DProjects-2DForks/46" title="Special:SearchByProperty/:NodeRed-2DProjects-2DForks/46">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/NodeRed-Projects" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:NodeRed-Projects&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=NodeRed-Projects&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=NodeRed-Projects&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=NodeRed-Projects" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/NodeRed-Projects" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/NodeRed-Projects" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=NodeRed-Projects&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=NodeRed-Projects&amp;oldid=67837" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=NodeRed-Projects&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:NodeRed-2DProjects" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 25 December 2019, at 01:24.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.047},"limitreport":{"cputime":"0.463","walltime":"0.522","ppvisitednodes":{"value":8321,"limit":1000000},"ppgeneratednodes":{"value":30913,"limit":1000000},"postexpandincludesize":{"value":170033,"limit":4194304},"templateargumentsize":{"value":25552,"limit":4194304},"expansiondepth":{"value":7,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%  302.741      1 -total","100.00%  302.741      1 Template:OSS-Topic"," 85.07%  257.548     56 Template:oss_project","  3.03%    9.158      1 Template:Navi","  1.24%    3.740      1 Template:translate","  1.03%    3.106      1 Template:smw","  0.98%    2.974      1 Template:updated","  0.96%    2.912      1 Template:Navi-Sections","  0.65%    1.961      1 Template:Navi-Software-Sections","  0.56%    1.690      6 Template:c"]},"cachereport":{"timestamp":"20240718015025","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":858});});</script></body></html>

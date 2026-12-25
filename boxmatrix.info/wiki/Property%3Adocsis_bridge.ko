@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>docsis_bridge.ko - Kernel-Modules - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:docsis_bridge.ko","wgTitle":"docsis bridge.ko","wgCurRevisionId":30166,"wgRevisionId":30166,"wgArticleId":11281,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Kernel-Modules","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:docsis_bridge.ko","wgRelevantArticleId":11281,"wgRequestId":"Yzq-4CSfZsCavmhfO48@cAAAAA8","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["2"],"firmw":["4.85 - '''7.39'''","7.24 - '''7.39'''","7.24 - '''7.39'''","4.85 - '''7.39'''","6.03 - '''7.29'''","'''7.04'''","4.85 - 6.110","6.110 - '''7.29'''","6.20 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","4.85 - '''7.39'''","7.19 - '''7.39'''","7.19 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","7.19 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","7.19 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","5.07 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.86 - '''7.39'''","4.86 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","7.04 - '''7.39'''","4.86 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.86 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","4.86 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","6.20 - '''7.39'''","6.20 - '''7.39'''","6.20 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.110 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.29'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","5.07 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.110 - '''7.14'''","4.86 - 6.51","4.85 - '''7.39'''","7.04 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.86 - '''7.29'''","7.04 - '''7.39'''","7.04 - '''7.39'''","4.85 - 6.51","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.86 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","7.19 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.86 - '''7.39'''","4.85 - 4.86","6.20 - '''7.39'''","4.85 - '''7.39'''","5.07 - '''7.39'''","4.86 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","7.19 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","7.19 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","6.03 - '''7.39'''","7.04 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","4.85 - '''7.39'''","6.110 - '''7.29'''","4.85 - '''7.39'''","'''7.04'''","4.85 - '''7.39'''","4.85 - '''7.39'''","6.03 - '''7.39'''","6.03 - '''7.39'''","6.03 - '''7.39'''","6.03 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","7.19 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","6.20 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","6.03 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","7.04 - '''7.39'''","4.85 - '''7.39'''","7.04 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''","4.85 - '''7.39'''"],"symbol":["AddMcastClientMacAddress","DBR_Lock","DBR_Unlock","DBridge_MDF_handler","DBridge_MDF_handler.isra.0","DBridge_MDF_handler.isra.1","DBridge_Mcast_handler","DBridge_Mcast_handler.isra.1","DBridge_Multicast_L2VPN_handler","DBridge_logPacket","DBridge_receive","DBridge_register_cni_count_tx","DBridge_registered_receive","DbridgeCommon_ExtractEthEncapsType","DbridgeCommon_ExtractIpUpLayerHdr","DbridgeCommon_ReceiveFilterL2VPNorDUT","DbridgeCommon_TransDocsisCmimToFloodMap","DbridgeCommon_TransDocsisCmimToLinuxCmim","DbridgeCommon_TransLinuxCmimToDocsisCmim","DbridgeCommon_register_GetDocsisIfIndexBySysIndexCB","DbridgeCommon_register_GetSysIfIndexByDocsisCB","DbridgeDB_GetCpeInterfaceMask","DbridgeDB_GetMaxCpe","DbridgeDB_GetMaxCpeBypass","DbridgeDB_GetlbridgeInterfaceMask","DbridgeDB_SetMaxCpe","DbridgeDB_SetMaxCpeBypass","DbridgeDB_SetlbridgeInterfaceMask","DbridgeDb_AddMcastMac","DbridgeDb_AltAddMac","DbridgeDb_AltAddMacByDevName","DbridgeDb_AltDelMac","DbridgeDb_AltGetInfoByIndex","DbridgeDb_AltGetMemberByIndex","DbridgeDb_AltGetMemberByMac","DbridgeDb_AltGetNumMember","DbridgeDb_DelAllMcastMac","DbridgeDb_DelMcastMac","DbridgeDb_DevAdd","DbridgeDb_DevGetByIndex","DbridgeDb_DevGetByInterface","DbridgeDb_DevGetByType","DbridgeDb_Erouter_GetMode","DbridgeDb_Erouter_SetMode","DbridgeDb_GetMcastByMac","DbridgeDb_GetMode","DbridgeDb_GetNlPid","DbridgeDb_GetNlSocket","DbridgeDb_GetNumOfDevice","DbridgeDb_Init","DbridgeDb_ReInit","DbridgeDb_SetMode","DbridgeDb_SetNlPid","DbridgeDb_SetNlSocket","DbridgeEsafe_AddNetDev","DbridgeEsafe_DeviceXmit","DbridgeEsafe_GetDbridgeDeviceByeSafeType","DbridgeEsafe_GetMemberByindex","DbridgeEsafe_GetMemberFromEsafeDev","DbridgeEsafe_GetMemberFromEsafeName","DbridgeEsafe_GetMemberFromTargetDev","DbridgeEsafe_GetNumOfEsaf","DbridgeEsafe_Init","DbridgeEsafe_NetifReceive","DbridgeEsafe_PrintEsafeCfg","DbridgeEsafe_ReInit","DbridgeEsafe_ReadPpCounters","DbridgeEsafe_proc_EsafeConfig","DbridgeL2vpnDb_GetDutBitmaps","DbridgeL2vpnDb_GetDutConfigured","DbridgeL2vpnDb_GetSaidBitmaps","DbridgeL2vpnDsCtl_Exit","DbridgeL2vpnDsCtl_Init","DbridgeL2vpnDsDb_DelSaid","DbridgeL2vpnDsDb_Init","DbridgeL2vpnDsDb_Print","DbridgeL2vpnDsDb_SetDut","DbridgeL2vpnDsDb_SetSaid","DbridgeMacAgeing_HandleEvent","DbridgeMacAgeing_Init","DbridgeMacAgeing_SetStatusAndTimer","DbridgeMacAgeing_notify_user_nl","DbridgeMacAgeing_timer_expired","DbridgeMdfCtl_Exit","DbridgeMdfCtl_Init","DbridgeMdfDb_GetAltMemeberExist","DbridgeMdfDb_GetMcastBitmaps","DbridgeMdfDb_GetMcastDocsisClientCmim","DbridgeMdfDb_GetMcastDsidConfCode","DbridgeMdfDb_GetMcastFloodMap","DbridgeMdfDb_GetMdfMode","DbridgeMdfDb_Init","DbridgeMdfDb_Print","DbridgeMdfDb_ReInit","DbridgeMdfDb_SetMcastDsid","DbridgeMdfDb_SetMcastDsidConfCode","DbridgeMdfDb_SetMdfMode","DbridgeMdfDb_SetPreRegDsid","Dbridge_CableNetifReceive","Dbridge_CableRecive","Dbridge_DisableIpv6","Dbridge_DropFltrPacket","Dbridge_GetCounters","Dbridge_Init","Dbridge_InterfaceEnableStatusHandler","Dbridge_IpStackNetifReceive","Dbridge_NetDevCreate","Dbridge_NetDevInit","Dbridge_NetDevSetup","Dbridge_SendIgmpPacket","Dbridge_egress_hook","Dbridge_floodPacket","Dbridge_interconnectReceive","Dbridge_messageProcessed","Dbridge_netDeviceGetStats","Dbridge_netDeviceXmit","Dbridge_register_FilterCB","Dbridge_register_IpTvRecCB","Dbridge_register_L2vpnDataCB","Dbridge_register_QosClassifierDataCB","Dbridge_unregister_IpTvRecCB","DbrigdeDb_AltDelEntry","HAL_MacDsMulticastDataFilterAdd","HAL_MacDsMulticastDataFilterDelete","HAL_MacDsMulticastDataFilterSearch","HAL_MacDsMulticastDeleteAll","HAL_MacDsUnicastDataFilterAdd","HAL_MacDsUnicastDataFilterDelete","HAL_MacDsUnicastDataFilterSerach","HAL_MacDsUnicastDataFilterSerach.constprop.0","HAL_MacSupportSecondary","UpdateMcastDocsisCmim","alt_proc_open","apply_fwrd_rule","cleanup_module","configure_docsis_egress_hook_handler","counters_proc_open","cpe_proc_open","dbbridge_igmp_nl_rcv","dbrctl_read_alt","dbrctl_read_counters","dbrctl_read_cpe","dbrctl_read_debuge_level","dbrctl_read_erouter_mode","dbrctl_read_help","dbrctl_read_igmp_cache_mib","dbrctl_read_igmp_dbg","dbrctl_read_igmp_if_mib","dbrctl_read_ipv4LanInterface_enable","dbrctl_read_ipv4WanInterface_enable","dbrctl_read_ipv6LanInterface_enable","dbrctl_read_ipv6WanInterface_enable","dbrctl_read_maxcpe","dbrctl_read_maxcpe_bypass","dbrctl_read_mcastmac","dbrctl_read_mdfmode","dbrctl_read_mode","dbrctl_read_num_of_esafe","dbrctl_read_setLbrIf_mask","dbrctl_read_show","dbrctl_read_test","dbrctl_write_addcpe","dbrctl_write_addesafemac2alt","dbrctl_write_addmta","dbrctl_write_cmcioperntfy","dbrctl_write_debuge_level","dbrctl_write_delalt","dbrctl_write_erouter_mode","dbrctl_write_init","dbrctl_write_ipv4LanInterface_enable","dbrctl_write_ipv4WanInterface_enable","dbrctl_write_ipv6LanInterface_enable","dbrctl_write_ipv6WanInterface_enable","dbrctl_write_learncmmac","dbrctl_write_macageingconf","dbrctl_write_maxcpe","dbrctl_write_maxcpe_bypass","dbrctl_write_mcastmac","dbrctl_write_mode","dbrctl_write_setLbrIf_mask","dbrctl_write_test","dbresafe_proc_esafeconfdig_open","dbridgeAddDiscards","dbridgeAddEsafeInFrames","dbridgeAddFilterDropPacket","dbridgeAddForwardDiscards","dbridgeAddInFrames","dbridgeAddOutFrames","dbridgeAddUnsupps","dbridgeCtl_exit","dbridgeCtl_init","dbridge_l2vpn_ds_ioctl","dbridge_mdf_ioctl","debuge_level_proc_open","decapsulateData","dhcpv4_cli2srv","dhcpv4_srv2cli","dhcpv6_cli2srv","dhcpv6_srv2cli","erouter_mode_proc_open","filter_internal_ip","get_igmp_cache_entry","help_proc_open","http_request","http_response","igmp_cache_mib_proc_open","igmp_dbg_proc_open","igmp_handle_M2_timeout","igmp_if_mib_proc_open","igmp_start_M1_timer","igmp_start_M1_timer.isra.6","igmp_start_M2_timer","igmp_start_M2_timer.isra.5","igmp_updatetQueryInfo","init_module","ip4_byDstPort","ip4_bySrcPort","ip6_byDstPort","ip6_bySrcPort","ipv4LanInterface_enable_proc_open","ipv4WanInterface_enable_proc_open","ipv6LanInterface_enable_proc_open","ipv6WanInterface_enable_proc_open","maxcpe_bypass_proc_open","maxcpe_proc_open","mcastmac_proc_open","mdfmode_proc_open","mode_proc_open","nl_data_ready","notify_user_nl","num_of_esafe_proc_open","port2str","router_advertisements","router_solicitation","setLbrIf_mask_proc_open","show_proc_open","stringToMacArray","test_proc_open","tftp_data","tftp_rrq","ti_get_igmp_devices","ti_igmp_init","ti_igmp_packet_handler","ti_igmp_start","ti_igmp_stop","ti_igmp_timer_expired","time_request","time_response"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1veffee",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="docsis_bridge.ko - TODO (GPL) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:docsis bridge.ko" href="/w/index.php?title=Special:ExportRDF/Property:docsis_bridge.ko&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_docsis_bridge_ko rootpage-Property_docsis_bridge_ko skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 10:56, 3 October 2022" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:docsis bridge.ko</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; docsis_bridge.ko</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Adocsis_bridge.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Adocsis_bridge.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Adocsis_bridge.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Adocsis_bridge.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Adocsis_bridge.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Adocsis_bridge.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><b><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a></b>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Module">Kernel-Module</span></h2><p>
+Note that Kernel 2.4 '*.o' modules have been renamed to '*.ko' for an easier comparison.</p><p id="wikiseo53e2"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>docsis_bridge.ko</b>    -   type Mod</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22docsis_bridge.ko%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22docsis_bridge.ko%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22docsis_bridge.ko%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22docsis_bridge.ko%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22docsis_bridge.ko%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22docsis_bridge.ko%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: ./drivers/net<br>Lab+Rel: ./drivers/net, ./kernel/extra/docsis_bridge
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 95.0k - 146k   -   Firmware: 4.85 - <b>7.39</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">TODO (GPL)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><p><b>   </b>
+</p><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this module. Last update: 2022-10-03 06:10 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:avalanche_cnid.ko" title="Property:avalanche cnid.ko">avalanche_cnid.ko</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>Cable Modem Network Interface driver (GPL)
+</td>
+<td style="text-align:center;">TI
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:docsis_fltr_class.ko" title="Property:docsis fltr class.ko">docsis_fltr_class.ko</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>TODO (GPL)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:docsis_pp.ko" title="Property:docsis pp.ko">docsis_pp.ko</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>Docsis Packet Processor Kernel Module (GPL)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:edocsis_mod.ko" title="Property:edocsis mod.ko">edocsis_mod.ko</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>eDOCSIS driver (GPL)
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">4 dependencies for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this module for each model. Last update: 2022-10-03 04:52 GMT.<br><b>Showing all models using this module.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_6320_Cable_v1" title="FRITZ!Box 6320 Cable v1">FRITZ!Box 6320 Cable v1</a></b>
+</td>
+<td style="text-align:center;">6.03 - 6.04
+</td>
+<td>./drivers/net
+</td>
+<td style="text-align:center;">110k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6320_Cable_v2" title="FRITZ!Box 6320 Cable v2">FRITZ!Box 6320 Cable v2</a></b>
+</td>
+<td style="text-align:center;">6.21
+</td>
+<td>./drivers/net
+</td>
+<td style="text-align:center;">110k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6340_Cable" title="FRITZ!Box 6340 Cable">FRITZ!Box 6340 Cable</a></b>
+</td>
+<td style="text-align:center;">5.24
+</td>
+<td>./drivers/net
+</td>
+<td style="text-align:center;">110k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6360_Cable" title="FRITZ!Box 6360 Cable">FRITZ!Box 6360 Cable</a></b>
+</td>
+<td style="text-align:center;">4.85 - 6.51
+</td>
+<td>./drivers/net
+</td>
+<td style="text-align:center;">95.0k - 110k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.84 - <b>7.29</b>
+</td>
+<td>./drivers/net
+</td>
+<td style="text-align:center;">125k - 126k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.20 - <b>7.29</b>
+</td>
+<td>./drivers/net
+</td>
+<td style="text-align:center;">110k - 127k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.83 - <b>7.29</b>
+</td>
+<td>./drivers/net
+</td>
+<td style="text-align:center;">125k - 126k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.12 - <b>7.39</b>
+</td>
+<td>./drivers/net, ./kernel/extra/docsis_bridge
+</td>
+<td style="text-align:center;">128k - 146k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>./drivers/net, ./kernel/extra/docsis_bridge
+</td>
+<td style="text-align:center;">128k - 146k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.39</b>
+</td>
+<td>./drivers/net, ./kernel/extra/docsis_bridge
+</td>
+<td style="text-align:center;">134k - 146k
+</td></tr><tr><th scope="row" colspan="4">10 models use this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this module. Last update: 2022-10-03 06:10 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>AddMcastClientMacAddress</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>DBR_Lock</b>
+</td></tr><tr><td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td><b>DBR_Unlock</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DBridge_MDF_handler</b>
+</td></tr><tr><td style="text-align:center;">6.03 - <b>7.29</b>
+</td>
+<td><b>DBridge_MDF_handler.isra.0</b>
+</td></tr><tr><td style="text-align:center;"><b>7.04</b>
+</td>
+<td><b>DBridge_MDF_handler.isra.1</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.110
+</td>
+<td><b>DBridge_Mcast_handler</b>
+</td></tr><tr><td style="text-align:center;">6.110 - <b>7.29</b>
+</td>
+<td><b>DBridge_Mcast_handler.isra.1</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DBridge_Multicast_L2VPN_handler</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DBridge_logPacket</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DBridge_receive</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>DBridge_register_cni_count_tx</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DBridge_registered_receive</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>DbridgeCommon_ExtractEthEncapsType</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>DbridgeCommon_ExtractIpUpLayerHdr</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeCommon_ReceiveFilterL2VPNorDUT</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeCommon_TransDocsisCmimToFloodMap</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeCommon_TransDocsisCmimToLinuxCmim</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeCommon_TransLinuxCmimToDocsisCmim</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeCommon_register_GetDocsisIfIndexBySysIndexCB</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeCommon_register_GetSysIfIndexByDocsisCB</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeDB_GetCpeInterfaceMask</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDB_GetMaxCpe</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>DbridgeDB_GetMaxCpeBypass</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDB_GetlbridgeInterfaceMask</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDB_SetMaxCpe</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>DbridgeDB_SetMaxCpeBypass</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeDB_SetlbridgeInterfaceMask</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_AddMcastMac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_AltAddMac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_AltAddMacByDevName</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_AltDelMac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_AltGetInfoByIndex</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_AltGetMemberByIndex</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_AltGetMemberByMac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_AltGetNumMember</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_DelAllMcastMac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_DelMcastMac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_DevAdd</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_DevGetByIndex</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_DevGetByInterface</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_DevGetByType</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_Erouter_GetMode</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_Erouter_SetMode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_GetMcastByMac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_GetMode</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_GetNlPid</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_GetNlSocket</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_GetNumOfDevice</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_Init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_ReInit</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_SetMode</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_SetNlPid</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeDb_SetNlSocket</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_AddNetDev</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_DeviceXmit</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_GetDbridgeDeviceByeSafeType</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_GetMemberByindex</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_GetMemberFromEsafeDev</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_GetMemberFromEsafeName</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_GetMemberFromTargetDev</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_GetNumOfEsaf</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_Init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_NetifReceive</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_PrintEsafeCfg</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_ReInit</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_ReadPpCounters</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.39</b>
+</td>
+<td><b>DbridgeEsafe_proc_EsafeConfig</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDb_GetDutBitmaps</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDb_GetDutConfigured</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDb_GetSaidBitmaps</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDsCtl_Exit</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDsCtl_Init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDsDb_DelSaid</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDsDb_Init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDsDb_Print</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDsDb_SetDut</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeL2vpnDsDb_SetSaid</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeMacAgeing_HandleEvent</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeMacAgeing_Init</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeMacAgeing_SetStatusAndTimer</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeMacAgeing_notify_user_nl</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>DbridgeMacAgeing_timer_expired</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfCtl_Exit</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfCtl_Init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_GetAltMemeberExist</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_GetMcastBitmaps</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_GetMcastDocsisClientCmim</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_GetMcastDsidConfCode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_GetMcastFloodMap</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_GetMdfMode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_Init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_Print</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_ReInit</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_SetMcastDsid</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_SetMcastDsidConfCode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_SetMdfMode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>DbridgeMdfDb_SetPreRegDsid</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_CableNetifReceive</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_CableRecive</b>
+</td></tr><tr><td style="text-align:center;">6.110 - <b>7.39</b>
+</td>
+<td><b>Dbridge_DisableIpv6</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_DropFltrPacket</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_GetCounters</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_Init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_InterfaceEnableStatusHandler</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_IpStackNetifReceive</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_NetDevCreate</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_NetDevInit</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_NetDevSetup</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_SendIgmpPacket</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.29</b>
+</td>
+<td><b>Dbridge_egress_hook</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_floodPacket</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_interconnectReceive</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_messageProcessed</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_netDeviceGetStats</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_netDeviceXmit</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_register_FilterCB</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_register_IpTvRecCB</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_register_L2vpnDataCB</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_register_QosClassifierDataCB</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>Dbridge_unregister_IpTvRecCB</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.39</b>
+</td>
+<td><b>DbrigdeDb_AltDelEntry</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>HAL_MacDsMulticastDataFilterAdd</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>HAL_MacDsMulticastDataFilterDelete</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>HAL_MacDsMulticastDataFilterSearch</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>HAL_MacDsMulticastDeleteAll</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>HAL_MacDsUnicastDataFilterAdd</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>HAL_MacDsUnicastDataFilterDelete</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>HAL_MacDsUnicastDataFilterSerach</b>
+</td></tr><tr><td style="text-align:center;">6.110 - <b>7.14</b>
+</td>
+<td><b>HAL_MacDsUnicastDataFilterSerach.constprop.0</b>
+</td></tr><tr><td style="text-align:center;">4.86 - 6.51
+</td>
+<td><b>HAL_MacSupportSecondary</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>UpdateMcastDocsisCmim</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>alt_proc_open</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>apply_fwrd_rule</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>cleanup_module</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.29</b>
+</td>
+<td><b>configure_docsis_egress_hook_handler</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>counters_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>cpe_proc_open</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 6.51
+</td>
+<td><b>dbbridge_igmp_nl_rcv</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_alt</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_counters</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_cpe</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_debuge_level</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_erouter_mode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_help</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_igmp_cache_mib</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_igmp_dbg</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_igmp_if_mib</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_ipv4LanInterface_enable</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_ipv4WanInterface_enable</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_ipv6LanInterface_enable</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_ipv6WanInterface_enable</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_maxcpe</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_maxcpe_bypass</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_mcastmac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_mdfmode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_mode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_num_of_esafe</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_setLbrIf_mask</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_show</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_read_test</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_addcpe</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_addesafemac2alt</b>
+</td></tr><tr><td style="text-align:center;">4.85 - 4.86
+</td>
+<td><b>dbrctl_write_addmta</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_cmcioperntfy</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_debuge_level</b>
+</td></tr><tr><td style="text-align:center;">5.07 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_delalt</b>
+</td></tr><tr><td style="text-align:center;">4.86 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_erouter_mode</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_ipv4LanInterface_enable</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_ipv4WanInterface_enable</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_ipv6LanInterface_enable</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_ipv6WanInterface_enable</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_learncmmac</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_macageingconf</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_maxcpe</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_maxcpe_bypass</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_mcastmac</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_mode</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_setLbrIf_mask</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbrctl_write_test</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>dbresafe_proc_esafeconfdig_open</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeAddDiscards</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeAddEsafeInFrames</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeAddFilterDropPacket</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeAddForwardDiscards</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeAddInFrames</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeAddOutFrames</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeAddUnsupps</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeCtl_exit</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridgeCtl_init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridge_l2vpn_ds_ioctl</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dbridge_mdf_ioctl</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>debuge_level_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>decapsulateData</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dhcpv4_cli2srv</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dhcpv4_srv2cli</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dhcpv6_cli2srv</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>dhcpv6_srv2cli</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>erouter_mode_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>filter_internal_ip</b>
+</td></tr><tr><td style="text-align:center;">6.03 - <b>7.39</b>
+</td>
+<td><b>get_igmp_cache_entry</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>help_proc_open</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>http_request</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>http_response</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>igmp_cache_mib_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>igmp_dbg_proc_open</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>igmp_handle_M2_timeout</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>igmp_if_mib_proc_open</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>igmp_start_M1_timer</b>
+</td></tr><tr><td style="text-align:center;">6.110 - <b>7.29</b>
+</td>
+<td><b>igmp_start_M1_timer.isra.6</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>igmp_start_M2_timer</b>
+</td></tr><tr><td style="text-align:center;"><b>7.04</b>
+</td>
+<td><b>igmp_start_M2_timer.isra.5</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>igmp_updatetQueryInfo</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>init_module</b>
+</td></tr><tr><td style="text-align:center;">6.03 - <b>7.39</b>
+</td>
+<td><b>ip4_byDstPort</b>
+</td></tr><tr><td style="text-align:center;">6.03 - <b>7.39</b>
+</td>
+<td><b>ip4_bySrcPort</b>
+</td></tr><tr><td style="text-align:center;">6.03 - <b>7.39</b>
+</td>
+<td><b>ip6_byDstPort</b>
+</td></tr><tr><td style="text-align:center;">6.03 - <b>7.39</b>
+</td>
+<td><b>ip6_bySrcPort</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>ipv4LanInterface_enable_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>ipv4WanInterface_enable_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>ipv6LanInterface_enable_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>ipv6WanInterface_enable_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td><b>maxcpe_bypass_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>maxcpe_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>mcastmac_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>mdfmode_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>mode_proc_open</b>
+</td></tr><tr><td style="text-align:center;">6.20 - <b>7.39</b>
+</td>
+<td><b>nl_data_ready</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>notify_user_nl</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>num_of_esafe_proc_open</b>
+</td></tr><tr><td style="text-align:center;">6.03 - <b>7.39</b>
+</td>
+<td><b>port2str</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>router_advertisements</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>router_solicitation</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>setLbrIf_mask_proc_open</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>show_proc_open</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>stringToMacArray</b>
+</td></tr><tr><td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td><b>test_proc_open</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>tftp_data</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>tftp_rrq</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>ti_get_igmp_devices</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>ti_igmp_init</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>ti_igmp_packet_handler</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>ti_igmp_start</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>ti_igmp_stop</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>ti_igmp_timer_expired</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>time_request</b>
+</td></tr><tr><td style="text-align:center;">4.85 - <b>7.39</b>
+</td>
+<td><b>time_response</b>
+</td></tr><tr><th scope="row" colspan="2">248 symbols for this module
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="docsis_bridge.ko#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:docsis_bridge.ko" title="Property:docsis bridge.ko">Property:docsis bridge.ko</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:docsis_bridge.ko&amp;oldid=30166">https://boxmatrix.info/w/index.php?title=Property:docsis_bridge.ko&amp;oldid=30166</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Kernel-Modules&amp;action=edit&amp;redlink=1" class="new" title="Category:Kernel-Modules (page does not exist)">Kernel-Modules</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:docsis_bridge.ko">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:docsis_bridge.ko&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:docsis_bridge.ko&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:docsis_bridge.ko&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Adocsis+bridge.ko" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:docsis_bridge.ko" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:docsis_bridge.ko" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:docsis_bridge.ko&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:docsis_bridge.ko&amp;oldid=30166" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:docsis_bridge.ko&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:docsis-5Fbridge.ko" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 25 August 2018, at 10:44.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.229","walltime":"0.247","ppvisitednodes":{"value":3881,"limit":1000000},"ppgeneratednodes":{"value":6982,"limit":1000000},"postexpandincludesize":{"value":114690,"limit":4194304},"templateargumentsize":{"value":11842,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1505,"limit":5000000},"timingprofile":["100.00%  161.612      1 -total","100.00%  161.612      1 Template:KernelModule"," 99.17%  160.268      1 Template:Command"," 40.01%   64.658    248 Template:command_symbol","  5.39%    8.708     10 Template:command_model","  3.95%    6.382      1 Template:Navi","  3.70%    5.972      3 Template:updated","  2.82%    4.561      1 Template:seo","  2.26%    3.650      4 Template:dependency","  1.60%    2.579      1 Template:Navi-Sections"]},"cachereport":{"timestamp":"20221003105633","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":958});});</script></body></html>

@@ -1,0 +1,2570 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Bootloader-Environment - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Bootloader-Environment","wgTitle":"Bootloader-Environment","wgCurRevisionId":176680,"wgRevisionId":176680,"wgArticleId":26978,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","Missing-Supportdata","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Bootloader-Environment","wgRelevantArticleId":26978,"wgRequestId":"aWJFj@ya@L9ATdI3INWImwAAACc","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0dqzo1p",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Bootloader-Environment" href="../../w/index.php?title=Special:ExportRDF/Bootloader-Environment&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Bootloader-Environment rootpage-Bootloader-Environment skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Bootloader-Environment</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Environment" title="Environment">Environment</a> &gt;&gt; Bootloader-Environment</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q0bc82d207efa/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qd46ae903cbee/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__qcd9866be58af/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q4af7704571f8/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q082513013b91/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q76a43b54ceda/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><b><a href="../../wiki/Environment" title="Environment">Environment</a></b>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a class="mw-selflink selflink">Bootloader-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Bootloader-Brandings" title="Bootloader-Brandings">Brandings</a>
+</td>
+<td align="left"><a href="../../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Environment" title="Linux-Environment">Linux-Env</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Environment" title="AVM-Environment">AVM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Config-Environment" title="Config-Environment">Config-Env</a>
+</td>
+<td align="left"><a href="../../wiki/CGI-Environment" title="CGI-Environment">CGI-Env</a>
+</td>
+<td align="left"><a href="../../wiki/WebCM-Environment" title="WebCM-Environment">WebCM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Cfg</a>
+</td>
+<td align="right"><a href="../../wiki/Environment-Research" title="Environment-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>The Bootloader-Environment stores factory settings describing a model. This includes info about the hardware (<code><a href="../../wiki/HWRevision" title="HWRevision">HWRevision</a></code>, <code><a href="../../wiki/ProductID" title="ProductID">ProductID</a></code>), branding and internationalisation (<code><a href="../../wiki/annex" title="annex">annex</a></code>, <code><a href="../../wiki/country" title="country">country</a></code>, <code><a href="../../wiki/language" title="language">language</a></code>, <code><a href="../../wiki/firmware_version" title="firmware version">firmware_version</a></code>), partition tables (<code><a href="../../wiki/mtd0" title="mtd0">mtd0</a></code>++), <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> addresses, default keys for <a href="../../w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a>, and much more. It is stored in the AVM developed <a href="../../wiki/TFFS" class="mw-redirect" title="TFFS">TFFS</a> filesystem, with factory defaults stored in the Bootloader image. To access the <a href="../../wiki/TFFS" class="mw-redirect" title="TFFS">TFFS</a> filesystem the <a href="../../w/index.php?title=Bootloader&amp;action=edit&amp;redlink=1" class="new" title="Bootloader (page does not exist)">Bootloader</a> <a href="../../wiki/ADAM2" class="mw-redirect" title="ADAM2">ADAM2</a> or <a href="../../wiki/EVA" class="mw-redirect" title="EVA">EVA</a> and the <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernel</a> contain <a href="../../wiki/TFFS" class="mw-redirect" title="TFFS">TFFS</a> drivers, which contain a list with all possible variable names and their IDs. This list is used to create the <a href="../../wiki/TFFS" class="mw-redirect" title="TFFS">TFFS</a> and to access a variable by its ID. A <a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> also contains this list, to clean the <a href="../../wiki/TFFS" class="mw-redirect" title="TFFS">TFFS</a> partitions with a new filesystem.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Bootloader-Environment">Bootloader-Environment</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Bootloader-Environment&amp;action=edit&amp;section=1" title="Edit section: Bootloader-Environment">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>This list shows all variables of the TFFS name tables of all unpacked <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernels</a> and <a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> files of the <a href="../../wiki/Firmware-History" title="Firmware-History">Firmware-History</a> and their IDs,<br>
+plus some manual additions. The variables <a href="../../wiki/modulation" class="mw-redirect" title="modulation">modulation</a> and <a href="../../wiki/oam_lb_timeout" class="mw-redirect" title="oam lb timeout">oam_lb_timeout</a>, which belong to the <a href="../../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Environment</a>, are repeated here to list their IDs.<br>
+Like the <a href="../../wiki/TFFS" class="mw-redirect" title="TFFS">TFFS</a> drivers the name tables are open source and could be found in AVM's release kernel source at <b><span class="plainlinks pops"><a rel="nofollow" class="external text" href="../../hosted/avm/no_uapi_linux_tffs.h.txt" target="_blank">drivers/char/tffs/*linux_tffs.h</a></span></b>.<br>
+Each article listed below shows per model sample values, if the respective variable was used in any of the scanned <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>.
+</p><p>Daily updated index of all bootloader variables found scanning <b><a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a></b> and <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b>. Last update: 2026-01-10 06:45 GMT.<br>
+The label <code>(bootenv)</code> in the <code>Variable</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod.supp</code> and <code>Firmw.supp</code> columns show the amount of models using the respective variable in supportdata, and their firmware range.<br>
+The <code>Mod.kern</code> and <code>Firmw.kern</code> columns show the amount of models using the respective variable in kernel tffs tables, and their firmware range.<br>
+The label <code>(anon)</code> in the <code>Description</code> column shows that the sample values of the respective variable are anonymized.<br>
+The <code>TFFS-IDs</code> column shows the IDs of the respective variable in hex and decimal format. <a href="../../wiki/ADAM2" class="mw-redirect" title="ADAM2">ADAM2</a> IDs range from <code>0x0100</code> to <code>0x01FF</code>.<br></p>
+<p><b>Goto:   <a href="#A">A</a> - <a href="#B">B</a> - <a href="#C">C</a> - <a href="#D">D</a> - <a href="#E">E</a> - <a href="#F">F</a> - <a href="#G">G</a> - <a href="#H">H</a> - <a href="#I">I</a> - <a href="#J">J</a> - <a href="#K">K</a> - <a href="#L">L</a> - <a href="#M">M</a> - <a href="#N">N</a> - <a href="#O">O</a> - <a href="#P">P</a> - <a href="#Q">Q</a> - <a href="#R">R</a> - <a href="#S">S</a> - <a href="#T">T</a> - <a href="#U">U</a> - <a href="#V">V</a> - <a href="#W">W</a> - <a href="#X">X</a> - <a href="#Y">Y</a> - <a href="#Z">Z</a>   -   <a href="../../w/index.php?title=Category:Bootloader-Environment&amp;action=edit&amp;redlink=1" class="new" title="Category:Bootloader-Environment (page does not exist)">Index</a></b>
+
+</p><table class="wikitable sortable plainlinks"><tbody><tr><th>Variable
+</th>
+<th>Mod<br>supp
+</th>
+<th>Firmw<br>supp
+</th>
+<th>Mod<br>kern
+</th>
+<th>Firmw<br>kern
+</th>
+<th>Description
+</th>
+<th>TFFS<br>IDs
+</th>
+<th>Origin
+</th></tr><tr><td><span id="A"></span><b><a href="../../wiki/Property:annex_(bootenv)" title="Property:annex (bootenv)">annex</a></b> (bootenv)
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.120 - <b>8.02</b>
+</td>
+<td>The <a href="../../w/index.php?title=ADSL-Annex&amp;action=edit&amp;redlink=1" class="new" title="ADSL-Annex (page does not exist)">ADSL-Annex</a> of the current <a href="../../w/index.php?title=Firmware&amp;action=edit&amp;redlink=1" class="new" title="Firmware (page does not exist)">Firmware</a> or the initial setting
+</td>
+<td style="text-align:center;">0x01A9=425
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:autoload_(bootenv)" title="Property:autoload (bootenv)">autoload</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Whether to start the <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernel</a> automatically (yes) or to stop in <a href="../../w/index.php?title=ADAM2_Shell&amp;action=edit&amp;redlink=1" class="new" title="ADAM2 Shell (page does not exist)">ADAM2 Shell</a> prompt.
+</td>
+<td style="text-align:center;">0x0181=385
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:AutoMDIX" title="Property:AutoMDIX">AutoMDIX</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">3.14 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01AF=431
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><span id="B"></span><b><a href="../../wiki/Property:bb0" title="Property:bb0">bb0</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0200=512
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb1" title="Property:bb1">bb1</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0201=513
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb2" title="Property:bb2">bb2</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0202=514
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb3" title="Property:bb3">bb3</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0203=515
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb4" title="Property:bb4">bb4</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0204=516
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb5" title="Property:bb5">bb5</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0205=517
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb6" title="Property:bb6">bb6</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0206=518
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb7" title="Property:bb7">bb7</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0207=519
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb8" title="Property:bb8">bb8</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0208=520
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bb9" title="Property:bb9">bb9</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.44 - <b>7.81</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0209=521
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bluetooth" title="Property:bluetooth">bluetooth</a></b>
+</td>
+<td style="text-align:center;">24
+</td>
+<td style="text-align:center;">4.07 - 4.88
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of an initially planned <a href="../../w/index.php?title=Bluetooth&amp;action=edit&amp;redlink=1" class="new" title="Bluetooth (page does not exist)">Bluetooth</a> interface which never happened (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x0184=388
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bluetooth_key" title="Property:bluetooth key">bluetooth_key</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.120 - <b>8.02</b>
+</td>
+<td>The default key for an initially planned <a href="../../w/index.php?title=Bluetooth&amp;action=edit&amp;redlink=1" class="new" title="Bluetooth (page does not exist)">Bluetooth</a> interface which never happened
+</td>
+<td style="text-align:center;">0x01AC=428
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bootloaderVersion_(bootenv)" title="Property:bootloaderVersion (bootenv)">bootloaderVersion</a></b> (bootenv)
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../w/index.php?title=Bootloader&amp;action=edit&amp;redlink=1" class="new" title="Bootloader (page does not exist)">Bootloader</a> version in dotted notation. 0.18.01 = <a href="../../wiki/ADAM2" class="mw-redirect" title="ADAM2">ADAM2</a>, 1.xxx = <a href="../../wiki/EVA" class="mw-redirect" title="EVA">EVA</a>
+</td>
+<td style="text-align:center;">0x0182=386
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:bootserport" title="Property:bootserport">bootserport</a></b>
+</td>
+<td style="text-align:center;">100
+</td>
+<td style="text-align:center;">4.07 - <b>7.59</b>
+</td>
+<td style="text-align:center;">160
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The serial port of the <a href="../../w/index.php?title=SoC&amp;action=edit&amp;redlink=1" class="new" title="SoC (page does not exist)">SoC</a> to be used for the <a href="../../w/index.php?title=ADAM2_Shell&amp;action=edit&amp;redlink=1" class="new" title="ADAM2 Shell (page does not exist)">ADAM2 Shell</a> and boot prompt
+</td>
+<td style="text-align:center;">0x0183=387
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><span id="C"></span><b><a href="../../wiki/Property:companion_kernel_args" title="Property:companion kernel args">companion_kernel_args</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">7.61 - <b>8.02</b>
+</td>
+<td><a href="../../wiki/kernel_args" title="kernel args">kernel_args</a> for the <a href="../../w/index.php?title=Companion-SoC&amp;action=edit&amp;redlink=1" class="new" title="Companion-SoC (page does not exist)">Companion-SoC</a>
+</td>
+<td style="text-align:center;">0x01CE=462
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:country_(bootenv)" title="Property:country (bootenv)">country</a></b> (bootenv)
+</td>
+<td style="text-align:center;">75
+</td>
+<td style="text-align:center;">4.76 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The system <a href="../../wiki/Country" title="Country">Country</a> setting
+</td>
+<td style="text-align:center;">0x01A8=424
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:cpufrequency" title="Property:cpufrequency">cpufrequency</a></b>
+</td>
+<td style="text-align:center;">101
+</td>
+<td style="text-align:center;">4.07 - <b>7.59</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The clock frequency of the <a href="../../w/index.php?title=SoC&amp;action=edit&amp;redlink=1" class="new" title="SoC (page does not exist)">SoC</a>'s main <a href="../../w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> in Hertz
+</td>
+<td style="text-align:center;">0x0185=389
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:crash_(bootenv)" title="Property:crash (bootenv)">crash</a></b> (bootenv)
+</td>
+<td style="text-align:center;">57
+</td>
+<td style="text-align:center;">6.00 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Infos about the recent crash reason (cryptic).
+</td>
+<td style="text-align:center;">0x01A1=417
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="D"></span><b><a href="../../wiki/Property:DMC_(bootenv)" title="Property:DMC (bootenv)">DMC</a></b> (bootenv)
+</td>
+<td style="text-align:center;">41
+</td>
+<td style="text-align:center;">6.87 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Optional comma separated arguments for <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x0103=259
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:dtbsuffix" title="Property:dtbsuffix">dtbsuffix</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>Device mode for new fiber models (wan / fiber)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="E"></span><b><a href="../../wiki/Property:ethaddr_(bootenv)" title="Property:ethaddr (bootenv)">ethaddr</a></b> (bootenv)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0197=407
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><span id="F"></span><b><a href="../../wiki/Property:firmware_info_(bootenv)" title="Property:firmware info (bootenv)">firmware_info</a></b> (bootenv)
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.120 - <b>8.02</b>
+</td>
+<td>The version of the currently installed <a href="../../w/index.php?title=Firmware&amp;action=edit&amp;redlink=1" class="new" title="Firmware (page does not exist)">Firmware</a>
+</td>
+<td style="text-align:center;">0x01AE=430
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:firmware_version_(bootenv)" title="Property:firmware version (bootenv)">firmware_version</a></b> (bootenv)
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The current <a href="../../wiki/Branding" class="mw-redirect" title="Branding">Branding</a> for this box
+</td>
+<td style="text-align:center;">0x01A6=422
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:firstfreeaddress_(bootenv)" title="Property:firstfreeaddress (bootenv)">firstfreeaddress</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The first free address in <a href="../../w/index.php?title=RAM&amp;action=edit&amp;redlink=1" class="new" title="RAM (page does not exist)">RAM</a> at the end of the space <a href="../../wiki/ADAM2" class="mw-redirect" title="ADAM2">ADAM2</a> uses
+</td>
+<td style="text-align:center;">0x0186=390
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:flashsize_(bootenv)" title="Property:flashsize (bootenv)">flashsize</a></b> (bootenv)
+</td>
+<td style="text-align:center;">142
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The hexadecimal amount of <a href="../../w/index.php?title=Flash&amp;action=edit&amp;redlink=1" class="new" title="Flash (page does not exist)">Flash</a> in bytes, for new models per type of <a href="../../w/index.php?title=Flash&amp;action=edit&amp;redlink=1" class="new" title="Flash (page does not exist)">Flash</a> in MB
+</td>
+<td style="text-align:center;">0x0187=391
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><span id="G"></span><b><a href="../../wiki/Property:gpon_serial_(bootenv)" title="Property:gpon serial (bootenv)">gpon_serial</a></b> (bootenv)
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">7.01 - <b>7.81</b>
+</td>
+<td style="text-align:center;">75
+</td>
+<td style="text-align:center;">6.98 - <b>8.02</b>
+</td>
+<td>The unique ID of the <a href="../../w/index.php?title=GPON&amp;action=edit&amp;redlink=1" class="new" title="GPON (page does not exist)">GPON</a> interface of the <a href="../../wiki/5491" class="mw-redirect" title="5491">5491</a> and <a href="../../wiki/5530" class="mw-redirect" title="5530">5530</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>).
+</td>
+<td style="text-align:center;">0x01C9=457
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="H"></span><b><a href="../../wiki/Property:HardwareFeatures_(bootenv)" title="Property:HardwareFeatures (bootenv)">HardwareFeatures</a></b> (bootenv)
+</td>
+<td style="text-align:center;">23
+</td>
+<td style="text-align:center;">7.03 - <b>7.90</b>
+</td>
+<td style="text-align:center;">74
+</td>
+<td style="text-align:center;">6.98 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01CB=459
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:http_key" title="Property:http key">http_key</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">1.120 - 4.99
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01AD=429
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:HWRevision_(bootenv)" title="Property:HWRevision (bootenv)">HWRevision</a></b> (bootenv)
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The hardware design number (for early models a character) to identify a model
+</td>
+<td style="text-align:center;">0x0100=256
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:HWSubRevision_(bootenv)" title="Property:HWSubRevision (bootenv)">HWSubRevision</a></b> (bootenv)
+</td>
+<td style="text-align:center;">102
+</td>
+<td style="text-align:center;">5.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">112
+</td>
+<td style="text-align:center;">4.80 - <b>8.02</b>
+</td>
+<td>The design revision number marking minor changes to the hardware
+</td>
+<td style="text-align:center;">0x0104=260
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="J"></span><b><a href="../../wiki/Property:jffs2_size" title="Property:jffs2 size">jffs2_size</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">4.57 - <b>7.19</b>
+</td>
+<td style="text-align:center;">159
+</td>
+<td style="text-align:center;">3.98 - <b>8.02</b>
+</td>
+<td>The size of the <a href="../../w/index.php?title=JFFS&amp;action=edit&amp;redlink=1" class="new" title="JFFS (page does not exist)">JFFS</a> <a href="../../w/index.php?title=Partitions&amp;action=edit&amp;redlink=1" class="new" title="Partitions (page does not exist)">Partition</a> in blocks
+</td>
+<td style="text-align:center;">0x01B9=441
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="K"></span><b><a href="../../wiki/Property:kernel_args_(bootenv)" title="Property:kernel args (bootenv)">kernel_args</a></b> (bootenv)
+</td>
+<td style="text-align:center;">5
+</td>
+<td style="text-align:center;">4.57 - 4.88
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>A space delimited set of name=value assignments passed to <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernel</a> and <a href="../../w/index.php?title=Firmware&amp;action=edit&amp;redlink=1" class="new" title="Firmware (page does not exist)">Firmware</a>
+</td>
+<td style="text-align:center;">0x01A0=416
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:kernel_args1_(bootenv)" title="Property:kernel args1 (bootenv)">kernel_args1</a></b> (bootenv)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Merged with <a href="../../wiki/kernel_args" title="kernel args">kernel_args</a> before booting the <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernel</a>
+</td>
+<td style="text-align:center;">0x019F=415
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:kernel_args_tmp_(bootenv)" title="Property:kernel args tmp (bootenv)">kernel_args_tmp</a></b> (bootenv)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>Merged with <a href="../../wiki/kernel_args" title="kernel args">kernel_args</a> before booting the <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernel</a>, also used by <a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="L"></span><b><a href="../../wiki/Property:language_(bootenv)" title="Property:language (bootenv)">language</a></b> (bootenv)
+</td>
+<td style="text-align:center;">74
+</td>
+<td style="text-align:center;">4.76 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The system <a href="../../wiki/Language" title="Language">Language</a> setting
+</td>
+<td style="text-align:center;">0x01A7=423
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:linuxip" title="Property:linuxip">linuxip</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0199=409
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:linux_fs_start_(bootenv)" title="Property:linux fs start (bootenv)">linux_fs_start</a></b> (bootenv)
+</td>
+<td style="text-align:center;">69
+</td>
+<td style="text-align:center;">5.28 - <b>8.00</b>
+</td>
+<td style="text-align:center;">144
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Which <a href="../../w/index.php?title=Firmware&amp;action=edit&amp;redlink=1" class="new" title="Firmware (page does not exist)">Firmware</a> instance to use for new <a href="../../w/index.php?title=DualBoot&amp;action=edit&amp;redlink=1" class="new" title="DualBoot (page does not exist)">DualBoot</a> models
+</td>
+<td style="text-align:center;">0x0198=408
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:linux_fs_status_(bootenv)" title="Property:linux fs status (bootenv)">linux_fs_status</a></b> (bootenv)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">63
+</td>
+<td style="text-align:center;">7.19 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01CD=461
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="M"></span><b><a href="../../wiki/Property:maca_(bootenv)" title="Property:maca (bootenv)">maca</a></b> (bootenv)
+</td>
+<td style="text-align:center;">152
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of the (first) <a href="../../w/index.php?title=LAN&amp;action=edit&amp;redlink=1" class="new" title="LAN (page does not exist)">LAN</a> port(s) - <a href="../../wiki/eth0" title="eth0">eth0</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x0188=392
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:macb_(bootenv)" title="Property:macb (bootenv)">macb</a></b> (bootenv)
+</td>
+<td style="text-align:center;">147
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of the second <a href="../../w/index.php?title=LAN&amp;action=edit&amp;redlink=1" class="new" title="LAN (page does not exist)">LAN</a> port - <a href="../../wiki/eth1" title="eth1">eth1</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x0189=393
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:macc_(bootenv)" title="Property:macc (bootenv)">macc</a></b> (bootenv)
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">4.33
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td>TODO (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x0196=406
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:macdsl_(bootenv)" title="Property:macdsl (bootenv)">macdsl</a></b> (bootenv)
+</td>
+<td style="text-align:center;">147
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of the <a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> interface (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x018B=395
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:macwlan_(bootenv)" title="Property:macwlan (bootenv)">macwlan</a></b> (bootenv)
+</td>
+<td style="text-align:center;">146
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of the (first) <a href="../../w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> interface (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x018A=394
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:macwlan2_(bootenv)" title="Property:macwlan2 (bootenv)">macwlan2</a></b> (bootenv)
+</td>
+<td style="text-align:center;">63
+</td>
+<td style="text-align:center;">5.50 - <b>8.00</b>
+</td>
+<td style="text-align:center;">131
+</td>
+<td style="text-align:center;">4.58 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of the second <a href="../../w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> interface (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x0196=406
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:macwlan3_(bootenv)" title="Property:macwlan3 (bootenv)">macwlan3</a></b> (bootenv)
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.03 - <b>7.41</b>
+</td>
+<td style="text-align:center;">75
+</td>
+<td style="text-align:center;">6.98 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of the third <a href="../../w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> interface (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x01CA=458
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:memsize_(bootenv)" title="Property:memsize (bootenv)">memsize</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The hexadecimal amount of <a href="../../w/index.php?title=RAM&amp;action=edit&amp;redlink=1" class="new" title="RAM (page does not exist)">RAM</a> in bytes
+</td>
+<td style="text-align:center;">0x018C=396
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:modetty0" title="Property:modetty0">modetty0</a></b>
+</td>
+<td style="text-align:center;">101
+</td>
+<td style="text-align:center;">4.07 - <b>7.59</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The configuration of the first serial port of the <a href="../../w/index.php?title=SoC&amp;action=edit&amp;redlink=1" class="new" title="SoC (page does not exist)">SoC</a>
+</td>
+<td style="text-align:center;">0x018D=397
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:modetty1" title="Property:modetty1">modetty1</a></b>
+</td>
+<td style="text-align:center;">101
+</td>
+<td style="text-align:center;">4.07 - <b>7.59</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The configuration of the second serial port of the <a href="../../w/index.php?title=SoC&amp;action=edit&amp;redlink=1" class="new" title="SoC (page does not exist)">SoC</a>
+</td>
+<td style="text-align:center;">0x018E=398
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:modulation" title="Property:modulation">modulation</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td><a href="../../w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> modem training mode (<a href="../../wiki/UR8" class="mw-redirect" title="UR8">UR8</a>).
+</td>
+<td style="text-align:center;">0x019A=410
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><b><a href="../../wiki/Property:modulemem_(bootenv)" title="Property:modulemem (bootenv)">modulemem</a></b> (bootenv)
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">5.28 - <b>7.29</b>
+</td>
+<td style="text-align:center;">103
+</td>
+<td style="text-align:center;">5.27 - <b>8.02</b>
+</td>
+<td>The maximum bytes of <a href="../../w/index.php?title=RAM&amp;action=edit&amp;redlink=1" class="new" title="RAM (page does not exist)">RAM</a> all loaded <a href="../../wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a> consume.
+</td>
+<td style="text-align:center;">0x01C4=452
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd0_(bootenv)" title="Property:mtd0 (bootenv)">mtd0</a></b> (bootenv)
+</td>
+<td style="text-align:center;">138
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Hexadecimal start and end address of the <a href="../../w/index.php?title=Filesystem&amp;action=edit&amp;redlink=1" class="new" title="Filesystem (page does not exist)">Filesystem</a> (or empty) <a href="../../w/index.php?title=Partitions&amp;action=edit&amp;redlink=1" class="new" title="Partitions (page does not exist)">Partition</a>
+</td>
+<td style="text-align:center;">0x01B0=432
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd1_(bootenv)" title="Property:mtd1 (bootenv)">mtd1</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Hexadecimal start and end address of the <a href="../../w/index.php?title=Kernel&amp;action=edit&amp;redlink=1" class="new" title="Kernel (page does not exist)">Kernel</a>(+<a href="../../w/index.php?title=Filesystem&amp;action=edit&amp;redlink=1" class="new" title="Filesystem (page does not exist)">Filesystem</a>) <a href="../../w/index.php?title=Partitions&amp;action=edit&amp;redlink=1" class="new" title="Partitions (page does not exist)">Partition</a>
+</td>
+<td style="text-align:center;">0x01B1=433
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd10_(bootenv)" title="Property:mtd10 (bootenv)">mtd10</a></b> (bootenv)
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.08 - <b>7.61</b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.29 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01BC=444
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd11_(bootenv)" title="Property:mtd11 (bootenv)">mtd11</a></b> (bootenv)
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.08 - <b>7.61</b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.29 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01BD=445
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd12_(bootenv)" title="Property:mtd12 (bootenv)">mtd12</a></b> (bootenv)
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.08 - <b>7.61</b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.29 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01BE=446
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd13_(bootenv)" title="Property:mtd13 (bootenv)">mtd13</a></b> (bootenv)
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.08 - <b>7.61</b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.29 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01BF=447
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd14_(bootenv)" title="Property:mtd14 (bootenv)">mtd14</a></b> (bootenv)
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.08 - <b>7.61</b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.29 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01C6=454
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd15_(bootenv)" title="Property:mtd15 (bootenv)">mtd15</a></b> (bootenv)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.29 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01C7=455
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd2_(bootenv)" title="Property:mtd2 (bootenv)">mtd2</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Hexadecimal start and end address of the <a href="../../wiki/ADAM2" class="mw-redirect" title="ADAM2">ADAM2</a> <a href="../../w/index.php?title=Partitions&amp;action=edit&amp;redlink=1" class="new" title="Partitions (page does not exist)">Partition</a>
+</td>
+<td style="text-align:center;">0x01B2=434
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd3_(bootenv)" title="Property:mtd3 (bootenv)">mtd3</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Hexadecimal start and end address of the first <a href="../../wiki/TFFS" class="mw-redirect" title="TFFS">TFFS</a> <a href="../../w/index.php?title=Partitions&amp;action=edit&amp;redlink=1" class="new" title="Partitions (page does not exist)">Partition</a>
+</td>
+<td style="text-align:center;">0x01B3=435
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd4_(bootenv)" title="Property:mtd4 (bootenv)">mtd4</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Hexadecimal start and end address of the second <a href="../../wiki/TFFS" class="mw-redirect" title="TFFS">TFFS</a> <a href="../../w/index.php?title=Partitions&amp;action=edit&amp;redlink=1" class="new" title="Partitions (page does not exist)">Partition</a>
+</td>
+<td style="text-align:center;">0x01B4=436
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd5_(bootenv)" title="Property:mtd5 (bootenv)">mtd5</a></b> (bootenv)
+</td>
+<td style="text-align:center;">74
+</td>
+<td style="text-align:center;">4.57 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Hexadecimal start and end address of an auxiliary <a href="../../w/index.php?title=Partitions&amp;action=edit&amp;redlink=1" class="new" title="Partitions (page does not exist)">Partition</a> (if any)
+</td>
+<td style="text-align:center;">0x01B5=437
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd6_(bootenv)" title="Property:mtd6 (bootenv)">mtd6</a></b> (bootenv)
+</td>
+<td style="text-align:center;">22
+</td>
+<td style="text-align:center;">6.08 - <b>7.61</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01B6=438
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd7_(bootenv)" title="Property:mtd7 (bootenv)">mtd7</a></b> (bootenv)
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">6.08 - <b>7.61</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01B7=439
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd8_(bootenv)" title="Property:mtd8 (bootenv)">mtd8</a></b> (bootenv)
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.08 - <b>7.61</b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.29 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01BA=442
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:mtd9_(bootenv)" title="Property:mtd9 (bootenv)">mtd9</a></b> (bootenv)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.08 - <b>7.29</b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.29 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01BB=443
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:my_ipaddress_(bootenv)" title="Property:my ipaddress (bootenv)">my_ipaddress</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/IP" class="mw-redirect" title="IP">IP</a> to connect to <a href="../../wiki/ADAM2" class="mw-redirect" title="ADAM2">ADAM2</a> / <a href="../../wiki/EVA" class="mw-redirect" title="EVA">EVA</a> via <a href="../../wiki/TinyFTP" class="mw-redirect" title="TinyFTP">TinyFTP</a>, as used by the <a href="../../w/index.php?title=Recovery&amp;action=edit&amp;redlink=1" class="new" title="Recovery (page does not exist)">Recovery</a>
+</td>
+<td style="text-align:center;">0x018F=399
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><span id="N"></span><b><a href="../../wiki/Property:nfs_(bootenv)" title="Property:nfs (bootenv)">nfs</a></b> (bootenv)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">82
+</td>
+<td style="text-align:center;">1.63 - 6.87
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x019B=411
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:nfsroot" title="Property:nfsroot">nfsroot</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">82
+</td>
+<td style="text-align:center;">1.63 - 6.87
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x019C=412
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="O"></span><b><a href="../../wiki/Property:oam_lb_timeout" title="Property:oam lb timeout">oam_lb_timeout</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td><a href="../../w/index.php?title=OAM&amp;action=edit&amp;redlink=1" class="new" title="OAM (page does not exist)">OAM</a> loopback timeout in milliseconds (<a href="../../wiki/AR7" class="mw-redirect" title="AR7">AR7</a> / <a href="../../wiki/UR8" class="mw-redirect" title="UR8">UR8</a>).
+</td>
+<td style="text-align:center;">0x019D=413
+</td>
+<td style="text-align:center;">
+</td></tr><tr><td><span id="P"></span><b><a href="../../wiki/Property:plc_dak_nmk" title="Property:plc dak nmk">plc_dak_nmk</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">5.50 - <b>7.58</b>
+</td>
+<td style="text-align:center;">97
+</td>
+<td style="text-align:center;">5.27 - <b>8.02</b>
+</td>
+<td><a href="../../w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> DAK + NMK to be stored in the <a href="../../wiki/PIB" class="mw-redirect" title="PIB">PIB</a> by <a href="../../wiki/modpib" class="mw-redirect" title="modpib">modpib</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x01C5=453
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ProductID_(bootenv)" title="Property:ProductID (bootenv)">ProductID</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/ProductID" title="ProductID">ProductID</a> string for this model to be matched with the correct <a href="../../w/index.php?title=Firmware&amp;action=edit&amp;redlink=1" class="new" title="Firmware (page does not exist)">Firmware</a>
+</td>
+<td style="text-align:center;">0x0101=257
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:prompt_(bootenv)" title="Property:prompt (bootenv)">prompt</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The prompt used for the <a href="../../w/index.php?title=ADAM2_Shell&amp;action=edit&amp;redlink=1" class="new" title="ADAM2 Shell (page does not exist)">ADAM2 Shell</a>
+</td>
+<td style="text-align:center;">0x0190=400
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:provider_(bootenv)" title="Property:provider (bootenv)">provider</a></b> (bootenv)
+</td>
+<td style="text-align:center;">13
+</td>
+<td style="text-align:center;">6.20 - <b>7.59</b>
+</td>
+<td style="text-align:center;">119
+</td>
+<td style="text-align:center;">4.77 - <b>8.02</b>
+</td>
+<td>Provider additive. Optional settings for small <a href="../../w/index.php?title=IPS&amp;action=edit&amp;redlink=1" class="new" title="IPS (page does not exist)">IPSs</a>
+</td>
+<td style="text-align:center;">0x01C3=451
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:ptest_(bootenv)" title="Property:ptest (bootenv)">ptest</a></b> (bootenv)
+</td>
+<td style="text-align:center;">73
+</td>
+<td style="text-align:center;">4.07 - <b>7.90</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.120 - <b>8.02</b>
+</td>
+<td>Control variable for product end control and <a href="../../w/index.php?title=Factory-Test&amp;action=edit&amp;redlink=1" class="new" title="Factory-Test (page does not exist)">Factory-Test</a>
+</td>
+<td style="text-align:center;">0x01AA=426
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="R"></span><b><a href="../../wiki/Property:req_fullrate_freq" title="Property:req fullrate freq">req_fullrate_freq</a></b>
+</td>
+<td style="text-align:center;">101
+</td>
+<td style="text-align:center;">4.07 - <b>7.59</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x0192=402
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:reserved_(bootenv)" title="Property:reserved (bootenv)">reserved</a></b> (bootenv)
+</td>
+<td style="text-align:center;">24
+</td>
+<td style="text-align:center;">4.07 - 4.88
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>A reserved <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address for unknown purposes - never used
+</td>
+<td style="text-align:center;">0x0191=401
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="S"></span><b><a href="../../wiki/Property:SerialNumber_(bootenv)" title="Property:SerialNumber (bootenv)">SerialNumber</a></b> (bootenv)
+</td>
+<td style="text-align:center;">151
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>Serial number of the Box, <a href="../../w/index.php?title=AES&amp;action=edit&amp;redlink=1" class="new" title="AES (page does not exist)">AES</a> ecryption key for FRITZ!Media, or padded with zeros (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>).
+</td>
+<td style="text-align:center;">0x0102=258
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:SoftwareFeatures" title="Property:SoftwareFeatures">SoftwareFeatures</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.59 - <b>7.90</b>
+</td>
+<td style="text-align:center;">63
+</td>
+<td style="text-align:center;">7.19 - <b>8.02</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x01CC=460
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:subsys_id_(bootenv)" title="Property:subsys id (bootenv)">subsys_id</a></b> (bootenv)
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:sysfrequency" title="Property:sysfrequency">sysfrequency</a></b>
+</td>
+<td style="text-align:center;">101
+</td>
+<td style="text-align:center;">4.07 - <b>7.59</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The clock frequency to derive various subsystem clocks in the <a href="../../w/index.php?title=SoC&amp;action=edit&amp;redlink=1" class="new" title="SoC (page does not exist)">SoC</a>
+</td>
+<td style="text-align:center;">0x0193=403
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:systype" title="Property:systype">systype</a></b>
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">1.63 - 4.99
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">0x019E=414
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><span id="T"></span><b><a href="../../wiki/Property:tr069_passphrase_(bootenv)" title="Property:tr069 passphrase (bootenv)">tr069_passphrase</a></b> (bootenv)
+</td>
+<td style="text-align:center;">78
+</td>
+<td style="text-align:center;">4.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">150
+</td>
+<td style="text-align:center;">4.28 - <b>8.02</b>
+</td>
+<td>A 12-digit random password for <a href="../../w/index.php?title=TR-069&amp;action=edit&amp;redlink=1" class="new" title="TR-069 (page does not exist)">TR-069</a> provisioning (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x01C1=449
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:tr069_serial_(bootenv)" title="Property:tr069 serial (bootenv)">tr069_serial</a></b> (bootenv)
+</td>
+<td style="text-align:center;">78
+</td>
+<td style="text-align:center;">4.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">150
+</td>
+<td style="text-align:center;">4.28 - <b>8.02</b>
+</td>
+<td>A box idenfier for <a href="../../w/index.php?title=TR-069&amp;action=edit&amp;redlink=1" class="new" title="TR-069 (page does not exist)">TR-069</a> provisioning, derived from <a href="../../wiki/macdsl" title="macdsl">macdsl</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>).
+</td>
+<td style="text-align:center;">0x01C0=448
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><span id="U"></span><b><a href="../../wiki/Property:urlader-version" title="Property:urlader-version">urlader-version</a></b>
+</td>
+<td style="text-align:center;">101
+</td>
+<td style="text-align:center;">4.07 - <b>7.59</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.123 - <b>8.02</b>
+</td>
+<td>The <a href="../../w/index.php?title=Bootloader&amp;action=edit&amp;redlink=1" class="new" title="Bootloader (page does not exist)">Bootloader</a> version in integer notation. Discontinued for new models
+</td>
+<td style="text-align:center;">0x01FD=509
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:usb_board_mac_(bootenv)" title="Property:usb board mac (bootenv)">usb_board_mac</a></b> (bootenv)
+</td>
+<td style="text-align:center;">142
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of the <a href="../../w/index.php?title=USB-NDIS&amp;action=edit&amp;redlink=1" class="new" title="USB-NDIS (page does not exist)">USB-NDIS</a> port - box side - <a href="../../wiki/usbrndis" class="mw-redirect" title="usbrndis">usbrndis</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x0194=404
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:usb_device_id_(bootenv)" title="Property:usb device id (bootenv)">usb_device_id</a></b> (bootenv)
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The minor part of the <a href="../../w/index.php?title=USB-ID&amp;action=edit&amp;redlink=1" class="new" title="USB-ID (page does not exist)">USB-ID</a> used to introduce the <a href="../../w/index.php?title=USB-NDIS&amp;action=edit&amp;redlink=1" class="new" title="USB-NDIS (page does not exist)">USB-NDIS</a> port to a PC
+</td>
+<td style="text-align:center;">0x01A2=418
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:usb_device_name_(bootenv)" title="Property:usb device name (bootenv)">usb_device_name</a></b> (bootenv)
+</td>
+<td style="text-align:center;">132
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The device name used to introduce the <a href="../../w/index.php?title=USB-NDIS&amp;action=edit&amp;redlink=1" class="new" title="USB-NDIS (page does not exist)">USB-NDIS</a> port to a PC
+</td>
+<td style="text-align:center;">0x01A4=420
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:usb_manufacturer_name_(bootenv)" title="Property:usb manufacturer name (bootenv)">usb_manufacturer_name</a></b> (bootenv)
+</td>
+<td style="text-align:center;">136
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The manufacturer name used to introduce the <a href="../../w/index.php?title=USB-NDIS&amp;action=edit&amp;redlink=1" class="new" title="USB-NDIS (page does not exist)">USB-NDIS</a> port to a PC
+</td>
+<td style="text-align:center;">0x01A5=421
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:usb_revision_id_(bootenv)" title="Property:usb revision id (bootenv)">usb_revision_id</a></b> (bootenv)
+</td>
+<td style="text-align:center;">129
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The revision of the of the <a href="../../w/index.php?title=USB-ID&amp;action=edit&amp;redlink=1" class="new" title="USB-ID (page does not exist)">USB-ID</a> used to introduce the <a href="../../w/index.php?title=USB-NDIS&amp;action=edit&amp;redlink=1" class="new" title="USB-NDIS (page does not exist)">USB-NDIS</a> port to a PC.
+</td>
+<td style="text-align:center;">0x01A3=419
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:usb_rndis_mac_(bootenv)" title="Property:usb rndis mac (bootenv)">usb_rndis_mac</a></b> (bootenv)
+</td>
+<td style="text-align:center;">146
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.63 - <b>8.02</b>
+</td>
+<td>The <a href="../../wiki/MAC" class="mw-redirect" title="MAC">MAC</a> address of the <a href="../../w/index.php?title=USB-NDIS&amp;action=edit&amp;redlink=1" class="new" title="USB-NDIS (page does not exist)">USB-NDIS</a> port - PC side (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>)
+</td>
+<td style="text-align:center;">0x0195=405
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=TI&amp;action=edit&amp;redlink=1" class="new" title="TI (page does not exist)">TI</a>
+</td></tr><tr><td><span id="W"></span><b><a href="../../wiki/Property:webgui_pass_(bootenv)" title="Property:webgui pass (bootenv)">webgui_pass</a></b> (bootenv)
+</td>
+<td style="text-align:center;">54
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td style="text-align:center;">138
+</td>
+<td style="text-align:center;">4.49 - <b>8.02</b>
+</td>
+<td>A random password for the <a href="../../wiki/Webinterface" title="Webinterface">Webinterface</a> as written on the <a href="../../w/index.php?title=Type-Plate&amp;action=edit&amp;redlink=1" class="new" title="Type-Plate (page does not exist)">Type-Plate</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>).
+</td>
+<td style="text-align:center;">0x01C2=450
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wlan_cal_(bootenv)" title="Property:wlan cal (bootenv)">wlan_cal</a></b> (bootenv)
+</td>
+<td style="text-align:center;">16
+</td>
+<td style="text-align:center;">4.33 - 4.90
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">3.85 - <b>8.02</b>
+</td>
+<td><a href="../../w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> calibration table created during <a href="../../w/index.php?title=Factory-Test&amp;action=edit&amp;redlink=1" class="new" title="Factory-Test (page does not exist)">Factory-Test</a> of 31xx/71xx/80xx models
+</td>
+<td style="text-align:center;">0x01B8=440
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wlan_key_(bootenv)" title="Property:wlan key (bootenv)">wlan_key</a></b> (bootenv)
+</td>
+<td style="text-align:center;">139
+</td>
+<td style="text-align:center;">4.07 - <b>8.00</b>
+</td>
+<td style="text-align:center;">161
+</td>
+<td style="text-align:center;">1.120 - <b>8.02</b>
+</td>
+<td>A 16-digit initial <a href="../../w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> key for <a href="../../w/index.php?title=WPA&amp;action=edit&amp;redlink=1" class="new" title="WPA (page does not exist)">WPA</a>. 24-digits for old models and <a href="../../w/index.php?title=WEP&amp;action=edit&amp;redlink=1" class="new" title="WEP (page does not exist)">WEP</a> (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>).
+</td>
+<td style="text-align:center;">0x01AB=427
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:wlan_ssid_(bootenv)" title="Property:wlan ssid (bootenv)">wlan_ssid</a></b> (bootenv)
+</td>
+<td style="text-align:center;">55
+</td>
+<td style="text-align:center;">6.25 - <b>8.00</b>
+</td>
+<td style="text-align:center;">75
+</td>
+<td style="text-align:center;">6.98 - <b>8.02</b>
+</td>
+<td>The initial <a href="../../w/index.php?title=WLAN&amp;action=edit&amp;redlink=1" class="new" title="WLAN (page does not exist)">WLAN</a> <a href="../../w/index.php?title=SSID&amp;action=edit&amp;redlink=1" class="new" title="SSID (page does not exist)">SSID</a>, the model's name and 2 extra random characters. White space encoded as '#' (<a href="../../w/index.php?title=anon&amp;action=edit&amp;redlink=1" class="new" title="anon (page does not exist)">anon</a>).
+</td>
+<td style="text-align:center;">0x01C8=456
+</td>
+<td style="text-align:center;"><a href="../../wiki/AVM" class="mw-redirect" title="AVM">AVM</a>
+</td></tr><tr><th scope="row" colspan="8">98 variables
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="Missing_Supportdata">Missing Supportdata</span></h2> </span>  
+<p>The data in this article is incomplete due to missing <b><a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a></b> for the models listed below.<br> 
+If you own any of these models and would like to help then please <a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Model
+</th>
+<th>Method
+</th>
+<th>Info
+</th></tr><tr><td><b><a href="../../wiki/FRITZ!Box_WLAN_3270_IT" title="FRITZ!Box WLAN 3270 IT">FRITZ!Box WLAN 3270 IT</a></b>
+</td>
+<td style="text-align:center;">lua
+</td>
+<td><a rel="nofollow" class="external free" href="../../support.lua">http://fritz.box/support.lua</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_ata" title="FRITZ!Box Fon ata">FRITZ!Box Fon ata</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_ata_1020" title="FRITZ!Box Fon ata 1020">FRITZ!Box Fon ata 1020</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_5010" title="FRITZ!Box Fon 5010">FRITZ!Box Fon 5010</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_5012" title="FRITZ!Box Fon 5012">FRITZ!Box Fon 5012</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/FRITZ!Box_Fon_WLAN_7113_INT" title="FRITZ!Box Fon WLAN 7113 INT">FRITZ!Box Fon WLAN 7113 INT</a></b>
+</td>
+<td style="text-align:center;">html
+</td>
+<td><a rel="nofollow" class="external free" href="../../html/support.html">http://fritz.box/html/support.html</a>
+</td></tr><tr><td><b><a href="../../wiki/Speedport_W_501V" title="Speedport W 501V">Speedport W 501V</a></b>
+</td>
+<td style="text-align:center;">telnet
+</td>
+<td>
+</td></tr><tr><td><b><a href="../../wiki/Speedport_W_722V" title="Speedport W 722V">Speedport W 722V</a></b>
+</td>
+<td style="text-align:center;">console
+</td>
+<td>
+</td></tr><tr><td><b><a href="../../wiki/Eumex_300_IP" title="Eumex 300 IP">Eumex 300 IP</a></b>
+</td>
+<td style="text-align:center;">telnet
+</td>
+<td>
+</td></tr><tr><th scope="row" colspan="3">9 models without supportdata probes
+</th></tr></tbody></table><h2><span class="mw-headline" id="todo">todo</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Bootloader-Environment&amp;action=edit&amp;section=2" title="Edit section: todo">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<ul><li><a href="../../wiki/dtbsuffix" class="mw-redirect" title="dtbsuffix">dtbsuffix</a></li></ul><span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q4ef58206f5b3.php">https://boxmatrix.info/w/index.php?title=Bootloader-Environment&amp;oldid=176680</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:Missing-Supportdata&amp;action=edit&amp;redlink=1" class="new" title="Category:Missing-Supportdata (page does not exist)">Missing-Supportdata</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Bootloader-2DEnvironment" title="Special:Browse/:Bootloader-2DEnvironment">Bootloader-Environment</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Bootloader-Environment" title="Special:ExportRDF/Bootloader-Environment">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:Bootloader-Variables" title="Property:Bootloader-Variables">Bootloader-Variables</a></td><td class="smwprops">98  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Bootloader-2DVariables/98" title="Special:SearchByProperty/:Bootloader-2DVariables/98">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Bootloader-Environment" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Bootloader-Environment&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Bootloader-Environment&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Bootloader-Environment&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Bootloader-Environment" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-What-happened.3F"><a href="../../wiki/Project:What_happened">What happened?</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-Random-property"><a href="../../wiki/Special:Random/Property">Random property</a></li><li id="n-Random-image"><a href="../../wiki/Special:Random/Image">Random image</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Accessibility"><a href="../../wiki/Project:Accessibility">Accessibility</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-Upload-file"><a href="../../wiki/Special:Upload">Upload file</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 10 January 2026, at 13:26.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.35},"limitreport":{"cputime":"0.623","walltime":"1.306","ppvisitednodes":{"value":14431,"limit":1000000},"ppgeneratednodes":{"value":17642,"limit":1000000},"postexpandincludesize":{"value":182656,"limit":4194304},"templateargumentsize":{"value":21673,"limit":4194304},"expansiondepth":{"value":6,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%  765.398      1 -total"," 54.78%  419.270      1 Template:get_collisions"," 26.03%  199.262    918 Template:collision"," 21.37%  163.528     98 Template:bootloader_variable"," 14.67%  112.280      1 Template:Jump","  1.50%   11.482      1 Template:Navi-Environment-Section","  1.33%   10.147      1 Template:missing_supportdata","  0.96%    7.311      1 Template:Navi","  0.54%    4.161      9 Template:missing_suppdata","  0.52%    3.983      1 Template:Info"]},"cachereport":{"timestamp":"20260110095421","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":361});});</script></body></html>

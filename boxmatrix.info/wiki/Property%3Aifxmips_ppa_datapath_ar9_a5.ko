@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>ifxmips_ppa_datapath_ar9_a5.ko - Kernel-Modules - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:ifxmips_ppa_datapath_ar9_a5.ko","wgTitle":"ifxmips ppa datapath ar9 a5.ko","wgCurRevisionId":145717,"wgRevisionId":145717,"wgArticleId":11346,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["GPL-Browsers","Kernel-Modules","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:ifxmips_ppa_datapath_ar9_a5.ko","wgRelevantArticleId":11346,"wgRequestId":"Z9T8IvmfZaPqbj7FFv3ehwAAABc","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["4"],"firmw":["5.29 - 6.56","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29 - 6.56","5.29","5.29","5.29","5.29 - 6.56","5.29 - 6.56","6.10 - 6.56","6.10 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29","6.10 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29","5.29 - 6.03","5.29 - 6.56","5.59","6.10 - 6.56","5.29","5.59 - 6.56","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29","5.29 - 6.56","5.29","5.29","5.29 - 6.56","5.29","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29","5.29","5.29","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29","5.29 - 6.56","5.59","5.29 - 6.03","5.29","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.59","5.29 - 6.03","5.29 - 6.56","5.29","5.29 - 6.03","6.10 - 6.56","5.29","5.29 - 6.56","5.29","5.29","5.29","5.29","5.29","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","5.29","5.29","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","6.10 - 6.56","5.29 - 6.03","5.59 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29","5.29","5.29","5.29","5.29","5.29","5.29 - 6.03","5.29","5.29 - 6.03","5.29","5.29","5.29","5.29","5.29 - 6.03","5.29","5.29","5.29 - 6.03","6.10 - 6.56","6.10 - 6.56","5.29 - 6.03","5.59 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29 - 6.03","5.29","5.29","5.29","5.29","5.29 - 6.03","5.29","5.29 - 6.03","5.29","5.29 - 6.03","5.29","5.29","5.29 - 6.56","5.29","5.29","5.29","5.29 - 6.56","5.29","5.29 - 6.03","6.10 - 6.56","5.29","5.29","5.29","5.29 - 6.56","5.29 - 6.56","5.29 - 6.56","5.29","5.29","5.29","5.59 - 6.56","5.59 - 6.56"],"symbol":["a5_in_avm_ata_mode","adsl_led_flash","alloc_dma","alloc_skb_rx","alloc_skb_rx_aligned.constprop.24","alloc_skb_tx","alloc_skb_tx_aligned","amazon_s_switch_clr_rmon_counter_value","amazon_s_switch_get_mac_table_entry","amazon_s_switch_get_rmon_counter_value","atm_alloc_tx","atm_alloc_tx.part.16","atm_free_tx_skb_vcc","atm_free_tx_skb_vcc_delayed","atm_showtime_enter","atm_showtime_exit","avm_get_atm_qid","avm_get_eth_qid","avmnet_swi_ar9_a5_register_xmit","cleanup_module","clear_htu_entry","clear_mib_counter","dma_buffer_alloc","dma_buffer_free","dma_int_handler","dma_rx_int_handler","dsl_led_polling","dump_ar9_pmac_header","dump_atm_tx_desc.part.13","dump_atm_tx_desc.part.14","dump_atm_tx_desc.part.18","dump_eg_pkt_header","dump_eg_pkt_header.part.19","dump_flag_header.constprop.30","dump_flag_header.part.7.constprop.23","dump_ipv4_hdr","dump_ipv6_hdr","eth_xmit","ethtool_ioctl.isra.22","find_vcc","find_vpi","find_vpivci","free_dma","fw_dbg_start","fwdbg_clear_ethbuf","fwdbg_dump_iphdr","fwdbg_dump_rg","fwdbg_dump_sthdr","fwdbg_help","fwdbg_read_ethbuf","fwdbg_route","get_dslwan_qid_with_vcc","get_ip_port","get_mac","get_netif_qid_with_pkt","get_wanitf","ifx_ppa_atm_hard_start_xmit","ifx_ppa_eth_hard_start_xmit_a5","ifx_ppa_eth_ioctl_a5","ifx_ppa_eth_qos_hard_start_xmit_a5","ifx_ppa_eth_tx_timeout_a5","init_communication_data_structures.isra.21","init_hw","init_local_variables","init_module","mailbox0_irq_handler","mailbox1_irq_handler","mpoa_setup","mpoa_setup_conn","physical_port_counters_proc_read","physical_port_counters_proc_write","port0_counters_proc_read","port0_counters_proc_write","port1_counters_proc_read","port1_counters_proc_write","port2_counters_proc_read","port2_counters_proc_write","pp32_download_code.constprop.27","ppa_datapath_generic_hook","ppa_datapath_generic_hook.part.11","ppa_datapath_generic_hook.part.13","ppa_datapath_generic_hook.part.14","ppe_a5_exit","ppe_a5_init","ppe_change_qos","ppe_clk_change","ppe_close","ppe_directpath_rx_start","ppe_directpath_rx_stop","ppe_directpath_send","ppe_ioctl","ppe_open","ppe_send","ppe_send.part.14","ppe_send.part.15","ppe_send_oam","ppe_set_vlan","print_driver_ver.constprop.16","print_driver_ver.constprop.17","print_driver_ver.constprop.28","print_fw_ver","print_htu","print_mac_table_entry","print_mc","print_route","proc_buf_copy","proc_burstlen_input","proc_burstlen_output","proc_class_input","proc_class_output","proc_clk_input","proc_clk_output","proc_directforwarding_input","proc_directforwarding_output","proc_dsl_rx_bytes_output","proc_dsl_tx_bytes_output","proc_dsl_vlan_input","proc_dsl_vlan_output","proc_file_create","proc_file_delete","proc_genconf_input","proc_genconf_output","proc_hit_input","proc_hit_output","proc_ipv6_ip_output","proc_mac_output","proc_mc_output","proc_mccfg_input","proc_mccfg_output","proc_mib_input","proc_mib_output","proc_mpoa_input","proc_mtu_output","proc_out_vlan_output","proc_pppoe_output","proc_prio_input","proc_prio_output","proc_qos_output","proc_queue_output","proc_read_burstlen","proc_read_class","proc_read_clk","proc_read_directforwarding","proc_read_dsl_vlan","proc_read_flowcontrol","proc_read_fw","proc_read_genconf","proc_read_hit","proc_read_htu","proc_read_ipv6_ip","proc_read_mac","proc_read_mactable","proc_read_mc","proc_read_mib","proc_read_mpoa","proc_read_mtu","proc_read_out_vlan","proc_read_pppoe","proc_read_prio","proc_read_queue","proc_read_route","proc_read_ver","proc_tx_dma_descr_output","proc_ver_output","proc_write_burstlen","proc_write_class","proc_write_clk","proc_write_directforwarding","proc_write_dsl_vlan","proc_write_flowcontrol","proc_write_fw","proc_write_fwdbg","proc_write_genconf","proc_write_hit","proc_write_mactable","proc_write_mem","proc_write_mib","proc_write_mpoa","proc_write_prio","proc_write_queue","proc_write_route","process_backlog_a5","qsb_global_set","read_port_counters","set_htu_entry","set_qsb","setup_oam_htu_entry","skb_break_away_from_protocol","skb_break_away_from_protocol_avm","smi_reg_write.constprop.26","stop_datapath","sw_set_vlan_bypass","sw_tx_prio_to_queue","sw_tx_queue_add","sw_tx_queue_del","tokenize.constprop.29","turn_off_dma_rx","turn_on_dma_rx.constprop.25","vcc_map_skb_prio_qos_queue_datapath","vcc_set_nr_qos_queues_datapath"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1tdy8ai",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="ifxmips_ppa_datapath_ar9_a5.ko - ATM + MII0/1 Driver with Acceleration Firmware (A5) (GPL) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:ifxmips ppa datapath ar9 a5.ko" href="/w/index.php?title=Special:ExportRDF/Property:ifxmips_ppa_datapath_ar9_a5.ko&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_ifxmips_ppa_datapath_ar9_a5_ko rootpage-Property_ifxmips_ppa_datapath_ar9_a5_ko skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 04:03, 15 March 2025" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:ifxmips ppa datapath ar9 a5.ko</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; ifxmips_ppa_datapath_ar9_a5.ko</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aifxmips_ppa_datapath_ar9_a5.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aifxmips_ppa_datapath_ar9_a5.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aifxmips_ppa_datapath_ar9_a5.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aifxmips_ppa_datapath_ar9_a5.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aifxmips_ppa_datapath_ar9_a5.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aifxmips_ppa_datapath_ar9_a5.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><b><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a></b>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Module">Kernel-Module</span></h2><p>
+Note that Kernel 2.4 and builtin <code>*.o</code> modules have been renamed to <code>*.ko</code> for an easier comparison.</p><p id="wikiseob085"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>ifxmips_ppa_datapath_ar9_a5.ko</b>    -   type Mod</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22ifxmips_ppa_datapath_ar9_a5.ko%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22ifxmips_ppa_datapath_ar9_a5.ko%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22ifxmips_ppa_datapath_ar9_a5.ko%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22ifxmips_ppa_datapath_ar9_a5.ko%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22ifxmips_ppa_datapath_ar9_a5.ko%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22ifxmips_ppa_datapath_ar9_a5.ko%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Infineon</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: ./kernel/drivers/net/avm_cpmac/switch/ifx/ar9<br>Lab+Rel: ./kernel/drivers/net/avm_cpmac/switch/ifx/ar9
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 179k - 320k   -   Firmware: 5.29 - 6.56
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">ATM + MII0/1 Driver with Acceleration Firmware (A5) (GPL)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Parameters">Parameters</a>  -  <a href="#GPL-Browser">GPL-Browser</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p>todo
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Parameters">Parameters</span></h2> </span>
+<p>Daily updated index of all parameters for this module found scanning <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a>. Last update: 2025-03-14 09:23 GMT.<br>
+These parameters can be passed while loading the module like: <code><a href="/wiki/modprobe" title="modprobe">modprobe</a> &lt;module&gt; &lt;parameter&gt;=&lt;value&gt; ...</code>.<br>
+Parameters are listed multiple times if different descriptions were found in probes, which can be helpful to see evolution.
+</p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Parameter
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th></tr><tr><td><b>aal5r_max_packet_size</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>Max packet size in byte for downstream AAL5 frames (int)
+</td></tr><tr><td><b>aal5r_min_packet_size</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>Min packet size in byte for downstream AAL5 frames (int)
+</td></tr><tr><td><b>aal5s_max_packet_size</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>Max packet size in byte for upstream AAL5 frames (int)
+</td></tr><tr><td><b>avm_ata_dev</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>eth0: ethernet_wan with NAT, ath0: WLAN_WAN with NAT (charp)
+</td></tr><tr><td><b>ethwan</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>WAN mode, 2 - ETH WAN, 1 - ETH mixed, 0 - DSL WAN. (int)
+</td></tr><tr><td><b>ipv6_acc_en</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>IPv6 support, 1 - enabled, 0 - disabled. (int)
+</td></tr><tr><td><b>port_cell_rate_up</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>ATM port upstream rate in cells/s (array of int)
+</td></tr><tr><td><b>qsb_srvm</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>Maximum burst size (int)
+</td></tr><tr><td><b>qsb_tau</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>Cell delay variation. Value must be &gt; 0 (int)
+</td></tr><tr><td><b>qsb_tstep</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>n*32 cycles per sbs cycles n=1,2,4 (int)
+</td></tr><tr><td><b>unknown_session_dump_len</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>int
+</td></tr><tr><td><b>wanqos_en</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>WAN QoS support, 1 - enabled, 0 - disabled. (int)
+</td></tr><tr><td><b>write_descriptor_delay</b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>PPE core clock cycles between descriptor write and effectiveness in external RAM (int)
+</td></tr><tr><th scope="row" colspan="4">13 parameters for this module
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="GPL-Browser">GPL-Browser</span></h2> </span>
+<p>Daily updated index of all ifxmips_ppa_datapath_ar9_a5.ko code findings on the <b><a href="/wiki/GPL-Browser" title="GPL-Browser">GPL-Browser</a></b>. Last update: 2025-03-14 05:05 GMT.<br>
+The <code>Files</code> header attempts to list the files which belong to this module. Useful if a directory contains multiple modules.<br>
+The <code>Browse</code> column points to the <code>Path</code>  of the <code>Makefile</code> referring this code on the <b><span class="plainlinks"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info">gpl.boxmatrix.info</a></span></b> service.<br>
+The <code>SoC</code> column lists the <a href="/wiki/Chip-Codenames" title="Chip-Codenames">Chip-Codenames</a>, the <code>Model</code> column lists the nicks of the <a href="/wiki/Box-Models" title="Box-Models">Box-Models</a>.<br>
+The <code>Diff</code> column links the comparison of the AVM Kernel to the pristine original from Kernel.org.<br>
+The <code>Download</code> column links the full tarball the respective directory content is extracted from.<br>
+The presence of the source does not mean it fits the respective model and architecture. See the <a href="#Model-Matrix">Model-Matrix</a> where it's used.<br>
+Note that this list matches module names with hyphen (<code>-</code>) and underscore (<code>_</code>) exchangeable, same as <a href="/wiki/modprobe" title="modprobe">modprobe</a> does.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th scope="row" colspan="9" style="text-align:left; font-weight: normal;"><b>Files:</b> ifxmips_ppa_datapath_ar9_a5.c
+</th></tr><tr><th>Browse
+</th>
+<th>Path
+</th>
+<th>Makefile
+</th>
+<th>SoC
+</th>
+<th>Arch
+</th>
+<th>Model
+</th>
+<th>Firmw
+</th>
+<th>Diff
+</th>
+<th>Download
+</th></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar10-7272-687/linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9">ar10-7272-687</a></b>
+</td>
+<td>linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar10-7272-687/linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/AR10" class="mw-redirect" title="AR10">AR10</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7272" class="mw-redirect" title="7272">7272</a>
+</td>
+<td style="text-align:center;">6.87
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar10-7272-687/listings/ar10-7272-687-linux-2.6.32.61-diff.html">2.6.32.61</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7272/source-files-FRITZ.Box_7272-06.87.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar9-7330-650/linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9">ar9-7330-650</a></b>
+</td>
+<td>linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar9-7330-650/linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/AR9" class="mw-redirect" title="AR9">AR9</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7330" class="mw-redirect" title="7330">7330</a>
+</td>
+<td style="text-align:center;">6.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar9-7330-650/listings/ar9-7330-650-linux-2.6.32.61-diff.html">2.6.32.61</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7330/source-files-FRITZ.Box_7330%20-%2006.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9">dakota-7530ac-750</a></b>
+</td>
+<td>linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Dakota" class="mw-redirect" title="Dakota">Dakota</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ac" class="mw-redirect" title="7530ac">7530ac</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/listings/dakota-7530ac-750-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530/source-files-FRITZ.Box_7530-cortexa9-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9">dragonfly-4020-701</a></b>
+</td>
+<td>linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Dragonfly" class="mw-redirect" title="Dragonfly">Dragonfly</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/4020" class="mw-redirect" title="4020">4020</a>
+</td>
+<td style="text-align:center;">7.01
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/listings/dragonfly-4020-701-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-4020/source-files-FRITZ.Box_4020-07.01.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/fusiv-7390-686/linux-2.6.28.10/drivers/net/ifxmips_ppa/platform/ar9/a5">fusiv-7390-686</a></b>
+</td>
+<td>linux-2.6.28.10/drivers/net/ifxmips_ppa/platform/ar9/a5
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/fusiv-7390-686/linux-2.6.28.10/drivers/net/ifxmips_ppa/platform/ar9/a5/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Fusiv" class="mw-redirect" title="Fusiv">Fusiv</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7390" class="mw-redirect" title="7390">7390</a>
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/fusiv-7390-686/listings/fusiv-7390-686-linux-2.6.28.10-diff.html">2.6.28.10</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7390/FRITZ.Box_Fon_WLAN_7390_source-files-06.86.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9">hawkeye-5590-729</a></b>
+</td>
+<td>linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Hawkeye" class="mw-redirect" title="Hawkeye">Hawkeye</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/listings/hawkeye-5590-729-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;">-
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9">hawkeye-5590-750</a></b>
+</td>
+<td>linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Hawkeye" class="mw-redirect" title="Hawkeye">Hawkeye</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/listings/hawkeye-5590-750-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5590-fiber/source-files-FRITZ.Box_5590_Fiber-qcaarmv8-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9">honeybee-1240e-714</a></b>
+</td>
+<td>linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Honeybee" class="mw-redirect" title="Honeybee">Honeybee</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/1240e" class="mw-redirect" title="1240e">1240e</a>
+</td>
+<td style="text-align:center;">7.14
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/listings/honeybee-1240e-714-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzpowerline/fritzpowerline-1240e/source-files-FRITZ.Powerline_1240E-hbee-07.14.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400ac-727/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9">jet-2400ac-727</a></b>
+</td>
+<td>linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400ac-727/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Jet" class="mw-redirect" title="Jet">Jet</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/2400ac" class="mw-redirect" title="2400ac">2400ac</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400ac-727/listings/jet-2400ac-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;">-
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9">maple-7510-730</a></b>
+</td>
+<td>linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Maple" class="mw-redirect" title="Maple">Maple</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7510" class="mw-redirect" title="7510">7510</a>
+</td>
+<td style="text-align:center;">7.30
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/listings/maple-7510-730-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;">-
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9">maple-fsgw-759</a></b>
+</td>
+<td>linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/linux-4.4.271/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Maple" class="mw-redirect" title="Maple">Maple</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/fsgw" class="mw-redirect" title="fsgw">fsgw</a>
+</td>
+<td style="text-align:center;">7.59
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/listings/maple-fsgw-759-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzdect/fritzsmart-gateway/source-files-FRITZ.Smart_Gateway-07.59.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma5-6360-529/linux-2.6.28.10/drivers/net/ifxmips_ppa/platform/ar9/a5">puma5-6360-529</a></b>
+</td>
+<td>linux-2.6.28.10/drivers/net/ifxmips_ppa/platform/ar9/a5
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma5-6360-529/linux-2.6.28.10/drivers/net/ifxmips_ppa/platform/ar9/a5/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma5" class="mw-redirect" title="Puma5">Puma5</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6360" class="mw-redirect" title="6360">6360</a>
+</td>
+<td style="text-align:center;">5.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma5-6360-529/listings/puma5-6360-529-linux-2.6.28.10-diff.html">2.6.28.10</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6360/fritzbox6360-source-files-05.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/linux-2.6.39.4/drivers/net/avm_cpmac/switch/ifx/ar9">puma6-atom-6490-729</a></b>
+</td>
+<td>linux-2.6.39.4/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/linux-2.6.39.4/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma6" class="mw-redirect" title="Puma6">Puma6</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6490" class="mw-redirect" title="6490">6490</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/listings/puma6-atom-6490-729-linux-2.6.39.4-diff.html">2.6.39.4</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6490-cable/source-files-FRITZ.Box_6490_Cable-x86-07.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/linux-4.9.279/drivers/net/avm_cpmac/switch/ifx/ar9">puma7-atom-6591-750</a></b>
+</td>
+<td>linux-4.9.279/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/linux-4.9.279/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/listings/puma7-atom-6591-750-linux-4.9.279-diff.html">4.9.279</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/linux-5.15.153/drivers/net/avm_cpmac/switch/ifx/ar9">puma7-atom-6591-800</a></b>
+</td>
+<td>linux-5.15.153/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/linux-5.15.153/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/listings/puma7-atom-6591-800-linux-5.15.153-diff.html">5.15.153</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/linux-5.15.111/drivers/net/avm_cpmac/switch/ifx/ar9">puma7-atom-6670-761</a></b>
+</td>
+<td>linux-5.15.111/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/linux-5.15.111/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6670" class="mw-redirect" title="6670">6670</a>
+</td>
+<td style="text-align:center;">7.61
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/listings/puma7-atom-6670-761-linux-5.15.111-diff.html">5.15.111</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6670-cable/source-files-FRITZ.Box_6670_Cable-atomp7-07.61.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/linux-3.18.24/drivers/net/avm_cpmac/switch/ifx/ar9">rtl96-5690pro-762</a></b>
+</td>
+<td>linux-3.18.24/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/linux-3.18.24/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/RTL96" class="mw-redirect" title="RTL96">RTL96</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5690pro" class="mw-redirect" title="5690pro">5690pro</a>
+</td>
+<td style="text-align:center;">7.62
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/listings/rtl96-5690pro-762-linux-3.18.24-diff.html">3.18.24</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-rtl9601-07.62.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9">scorpion-1750e-727</a></b>
+</td>
+<td>linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/1750e" class="mw-redirect" title="1750e">1750e</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/listings/scorpion-1750e-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzwlan/fritzwlan-repeater-1750e/source-files-FRITZ.Repeater_1750E-07.27.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9">scorpion-7490-727</a></b>
+</td>
+<td>linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7490" class="mw-redirect" title="7490">7490</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/listings/scorpion-7490-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7490/source-files-FRITZ.Box_7490-scrpn-07.27.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/virian-300e-630/linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9">virian-300e-630</a></b>
+</td>
+<td>linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/virian-300e-630/linux-2.6.32.61/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Virian" class="mw-redirect" title="Virian">Virian</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/300e" class="mw-redirect" title="300e">300e</a>
+</td>
+<td style="text-align:center;">6.30
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/virian-300e-630/listings/virian-300e-630-linux-2.6.32.61-diff.html">2.6.32.61</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzwlan/fritzwlan-repeater-300e/FRITZ_WLAN_Repeater_300E_source_files.06.30.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/linux-3.10.107/drivers/net/avm_cpmac/switch/ifx/ar9">vr9-7490-729</a></b>
+</td>
+<td>linux-3.10.107/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/linux-3.10.107/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/VR9" class="mw-redirect" title="VR9">VR9</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7490" class="mw-redirect" title="7490">7490</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/listings/vr9-7490-729-linux-3.10.107-diff.html">3.10.107</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7490/source-files-FRITZ.Box_7490-vr9-07.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9">wasp-540e-714</a></b>
+</td>
+<td>linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/linux-4.4.60/drivers/net/avm_cpmac/switch/ifx/ar9/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Wasp" class="mw-redirect" title="Wasp">Wasp</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/540e" class="mw-redirect" title="540e">540e</a>
+</td>
+<td style="text-align:center;">7.14
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/listings/wasp-540e-714-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzpowerline/fritzpowerline-540e/source-files-FRITZ.Powerline_540E-wasp-07.14.tar.gz">Download</a>
+</td></tr><tr><th scope="row" colspan="9">22 directories containing ifxmips_ppa_datapath_ar9_a5.ko source code
+</th></tr></tbody></table><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this module. Last update: 2025-03-14 09:24 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_IFX_PPA_DATAPATH" title="Property:CONFIG IFX PPA DATAPATH">CONFIG_IFX_PPA_DATAPATH</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">5.50 - <b>7.29</b>
+</td>
+<td>PPA Acceleration Package - Data Path Driver (<a href="/wiki/ifxmips_ppa_datapath_ar9_a5.ko" class="mw-redirect" title="ifxmips ppa datapath ar9 a5.ko">ifxmips_ppa_datapath_ar9_a5.ko</a>, <a href="/wiki/ifxmips_ppa_datapath_ar9_d5.ko" class="mw-redirect" title="ifxmips ppa datapath ar9 d5.ko">ifxmips_ppa_datapath_ar9_d5.ko</a>, <a href="/wiki/ifxmips_ppa_datapath_vr9_a5.ko" class="mw-redirect" title="ifxmips ppa datapath vr9 a5.ko">ifxmips_ppa_datapath_vr9_a5.ko</a>, <a href="/wiki/ifxmips_ppa_datapath_vr9_d5.ko" class="mw-redirect" title="ifxmips ppa datapath vr9 d5.ko">ifxmips_ppa_datapath_vr9_d5.ko</a>, <a href="/wiki/ifxmips_ppa_datapath_vr9_e5.ko" class="mw-redirect" title="ifxmips ppa datapath vr9 e5.ko">ifxmips_ppa_datapath_vr9_e5.ko</a>, <a href="/wiki/ifxmips_ppa_hal_ar9_a5.ko" class="mw-redirect" title="ifxmips ppa hal ar9 a5.ko">ifxmips_ppa_hal_ar9_a5.ko</a>, <a href="/wiki/ifxmips_ppa_hal_ar9_d5.ko" class="mw-redirect" title="ifxmips ppa hal ar9 d5.ko">ifxmips_ppa_hal_ar9_d5.ko</a>, <a href="/wiki/ifxmips_ppa_hal_vr9_a5.ko" class="mw-redirect" title="ifxmips ppa hal vr9 a5.ko">ifxmips_ppa_hal_vr9_a5.ko</a>, <a href="/wiki/ifxmips_ppa_hal_vr9_d5.ko" class="mw-redirect" title="ifxmips ppa hal vr9 d5.ko">ifxmips_ppa_hal_vr9_d5.ko</a>, <a href="/wiki/ifxmips_ppa_hal_vr9_e5.ko" class="mw-redirect" title="ifxmips ppa hal vr9 e5.ko">ifxmips_ppa_hal_vr9_e5.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">1 dependency for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this module for each model. Last update: 2025-02-12 05:43 GMT.<br><b>Showing all models using this module.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom/rtl)</code> label in the <code>Model</code> column shows which <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> is meant for <a href="/wiki/Multi-Linux" class="mw-redirect" title="Multi-Linux">Multi-Linux</a> models.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_7312" title="FRITZ!Box 7312">FRITZ!Box 7312</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>./kernel/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;">179k - 320k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7330" title="FRITZ!Box 7330">FRITZ!Box 7330</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>./kernel/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;">179k - 320k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7330_SL" title="FRITZ!Box 7330 SL">FRITZ!Box 7330 SL</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.56
+</td>
+<td>./kernel/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;">179k - 320k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_Fon_WLAN_7320" title="FRITZ!Box Fon WLAN 7320">FRITZ!Box Fon WLAN 7320</a></b>
+</td>
+<td style="text-align:center;">5.29 - 6.35
+</td>
+<td>./kernel/drivers/net/avm_cpmac/switch/ifx/ar9
+</td>
+<td style="text-align:center;">179k - 320k
+</td></tr><tr><th scope="row" colspan="4">4 models use this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this module. Last update: 2025-03-14 09:24 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>a5_in_avm_ata_mode</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>adsl_led_flash</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>alloc_dma</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>alloc_skb_rx</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>alloc_skb_rx_aligned.constprop.24</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>alloc_skb_tx</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>alloc_skb_tx_aligned</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>amazon_s_switch_clr_rmon_counter_value</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>amazon_s_switch_get_mac_table_entry</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>amazon_s_switch_get_rmon_counter_value</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>atm_alloc_tx</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>atm_alloc_tx.part.16</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>atm_free_tx_skb_vcc</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>atm_free_tx_skb_vcc_delayed</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>atm_showtime_enter</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>atm_showtime_exit</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>avm_get_atm_qid</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>avm_get_eth_qid</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>avmnet_swi_ar9_a5_register_xmit</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>cleanup_module</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>clear_htu_entry</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>clear_mib_counter</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>dma_buffer_alloc</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>dma_buffer_free</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>dma_int_handler</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>dma_rx_int_handler</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>dsl_led_polling</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>dump_ar9_pmac_header</b>
+</td></tr><tr><td style="text-align:center;">5.59
+</td>
+<td><b>dump_atm_tx_desc.part.13</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>dump_atm_tx_desc.part.14</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>dump_atm_tx_desc.part.18</b>
+</td></tr><tr><td style="text-align:center;">5.59 - 6.56
+</td>
+<td><b>dump_eg_pkt_header</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>dump_eg_pkt_header.part.19</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>dump_flag_header.constprop.30</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>dump_flag_header.part.7.constprop.23</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>dump_ipv4_hdr</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>dump_ipv6_hdr</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>eth_xmit</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>ethtool_ioctl.isra.22</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>find_vcc</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>find_vpi</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>find_vpivci</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>free_dma</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>fw_dbg_start</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>fwdbg_clear_ethbuf</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>fwdbg_dump_iphdr</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>fwdbg_dump_rg</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>fwdbg_dump_sthdr</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>fwdbg_help</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>fwdbg_read_ethbuf</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>fwdbg_route</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>get_dslwan_qid_with_vcc</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>get_ip_port</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>get_mac</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>get_netif_qid_with_pkt</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>get_wanitf</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ifx_ppa_atm_hard_start_xmit</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ifx_ppa_eth_hard_start_xmit_a5</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ifx_ppa_eth_ioctl_a5</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ifx_ppa_eth_qos_hard_start_xmit_a5</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ifx_ppa_eth_tx_timeout_a5</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>init_communication_data_structures.isra.21</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>init_hw</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>init_local_variables</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>init_module</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>mailbox0_irq_handler</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>mailbox1_irq_handler</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>mpoa_setup</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>mpoa_setup_conn</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>physical_port_counters_proc_read</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>physical_port_counters_proc_write</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>port0_counters_proc_read</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>port0_counters_proc_write</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>port1_counters_proc_read</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>port1_counters_proc_write</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>port2_counters_proc_read</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>port2_counters_proc_write</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>pp32_download_code.constprop.27</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppa_datapath_generic_hook</b>
+</td></tr><tr><td style="text-align:center;">5.59
+</td>
+<td><b>ppa_datapath_generic_hook.part.11</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>ppa_datapath_generic_hook.part.13</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>ppa_datapath_generic_hook.part.14</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_a5_exit</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_a5_init</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_change_qos</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_clk_change</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_close</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_directpath_rx_start</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_directpath_rx_stop</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_directpath_send</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_ioctl</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_open</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_send</b>
+</td></tr><tr><td style="text-align:center;">5.59
+</td>
+<td><b>ppe_send.part.14</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>ppe_send.part.15</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>ppe_send_oam</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>ppe_set_vlan</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>print_driver_ver.constprop.16</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>print_driver_ver.constprop.17</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>print_driver_ver.constprop.28</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>print_fw_ver</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>print_htu</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>print_mac_table_entry</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>print_mc</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>print_route</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_buf_copy</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_burstlen_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_burstlen_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_class_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_class_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_clk_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_clk_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_directforwarding_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_directforwarding_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_dsl_rx_bytes_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_dsl_tx_bytes_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_dsl_vlan_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_dsl_vlan_output</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_file_create</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_file_delete</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_genconf_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_genconf_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_hit_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_hit_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_ipv6_ip_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_mac_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_mc_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_mccfg_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_mccfg_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_mib_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_mib_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_mpoa_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_mtu_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_out_vlan_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_pppoe_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_prio_input</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_prio_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_qos_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_queue_output</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_burstlen</b>
+</td></tr><tr><td style="text-align:center;">5.59 - 6.03
+</td>
+<td><b>proc_read_class</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_clk</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_directforwarding</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_dsl_vlan</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_flowcontrol</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_fw</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_genconf</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_hit</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_htu</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_ipv6_ip</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_mac</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_mactable</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_mc</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_mib</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_mpoa</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_mtu</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_out_vlan</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_pppoe</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_prio</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_queue</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_read_route</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_read_ver</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_tx_dma_descr_output</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>proc_ver_output</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_write_burstlen</b>
+</td></tr><tr><td style="text-align:center;">5.59 - 6.03
+</td>
+<td><b>proc_write_class</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_write_clk</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_write_directforwarding</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_write_dsl_vlan</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_write_flowcontrol</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_write_fw</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_write_fwdbg</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_write_genconf</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_write_hit</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_write_mactable</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_write_mem</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_write_mib</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_write_mpoa</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>proc_write_prio</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_write_queue</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>proc_write_route</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>process_backlog_a5</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>qsb_global_set</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>read_port_counters</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>set_htu_entry</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>set_qsb</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>setup_oam_htu_entry</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.03
+</td>
+<td><b>skb_break_away_from_protocol</b>
+</td></tr><tr><td style="text-align:center;">6.10 - 6.56
+</td>
+<td><b>skb_break_away_from_protocol_avm</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>smi_reg_write.constprop.26</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>stop_datapath</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>sw_set_vlan_bypass</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>sw_tx_prio_to_queue</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>sw_tx_queue_add</b>
+</td></tr><tr><td style="text-align:center;">5.29 - 6.56
+</td>
+<td><b>sw_tx_queue_del</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>tokenize.constprop.29</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>turn_off_dma_rx</b>
+</td></tr><tr><td style="text-align:center;">5.29
+</td>
+<td><b>turn_on_dma_rx.constprop.25</b>
+</td></tr><tr><td style="text-align:center;">5.59 - 6.56
+</td>
+<td><b>vcc_map_skb_prio_qos_queue_datapath</b>
+</td></tr><tr><td style="text-align:center;">5.59 - 6.56
+</td>
+<td><b>vcc_set_nr_qos_queues_datapath</b>
+</td></tr><tr><th scope="row" colspan="2">200 symbols for this module
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="ifxmips_ppa_datapath_ar9_a5.ko#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:ifxmips_ppa_datapath_ar9_a5.ko" title="Property:ifxmips ppa datapath ar9 a5.ko">Property:ifxmips ppa datapath ar9 a5.ko</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:ifxmips_ppa_datapath_ar9_a5.ko&amp;oldid=145717">https://boxmatrix.info/w/index.php?title=Property:ifxmips_ppa_datapath_ar9_a5.ko&amp;oldid=145717</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:GPL-Browsers&amp;action=edit&amp;redlink=1" class="new" title="Category:GPL-Browsers (page does not exist)">GPL-Browsers</a></li><li><a href="/w/index.php?title=Category:Kernel-Modules&amp;action=edit&amp;redlink=1" class="new" title="Category:Kernel-Modules (page does not exist)">Kernel-Modules</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:ifxmips_ppa_datapath_ar9_a5.ko">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:ifxmips_ppa_datapath_ar9_a5.ko&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:ifxmips_ppa_datapath_ar9_a5.ko&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:ifxmips_ppa_datapath_ar9_a5.ko&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Aifxmips+ppa+datapath+ar9+a5.ko" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:ifxmips_ppa_datapath_ar9_a5.ko" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:ifxmips_ppa_datapath_ar9_a5.ko" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:ifxmips_ppa_datapath_ar9_a5.ko&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:ifxmips_ppa_datapath_ar9_a5.ko&amp;oldid=145717" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:ifxmips_ppa_datapath_ar9_a5.ko&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:ifxmips-5Fppa-5Fdatapath-5Far9-5Fa5.ko" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="/wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="/wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="/wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 9 March 2023, at 07:47.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.266","walltime":"0.985","ppvisitednodes":{"value":4529,"limit":1000000},"ppgeneratednodes":{"value":8822,"limit":1000000},"postexpandincludesize":{"value":205617,"limit":4194304},"templateargumentsize":{"value":78201,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1577,"limit":5000000},"timingprofile":["100.00%  767.924      1 -total","100.00%  767.924      1 Template:KernelModule"," 99.26%  762.241      1 Template:Command"," 34.01%  261.190      1 Template:gplbrowser"," 27.11%  208.202    200 Template:command_symbol","  8.05%   61.794     22 Template:gpl_module","  5.38%   41.346      1 Template:parameters","  4.92%   37.773      5 Template:updated","  1.83%   14.027      1 Template:Navi","  1.82%   13.980     13 Template:parameter"]},"cachereport":{"timestamp":"20250315040350","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":3614});});</script></body></html>

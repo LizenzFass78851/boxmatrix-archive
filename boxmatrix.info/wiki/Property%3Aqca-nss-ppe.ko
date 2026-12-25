@@ -1,0 +1,2080 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>qca-nss-ppe.ko - Kernel-Modules - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:qca-nss-ppe.ko","wgTitle":"qca-nss-ppe.ko","wgCurRevisionId":169767,"wgRevisionId":169767,"wgArticleId":86117,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Kernel-Modules","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:qca-nss-ppe.ko","wgRelevantArticleId":86117,"wgRequestId":"Zw5gQsMIVoie5usdR9skrgAAAAU","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["10"],"firmw":["7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''","7.61 - '''7.62'''"],"symbol":["avm_ppe_drv_port_user_type_ds","cleanup_module","init_module","ppe_drv_acl_alloc","ppe_drv_acl_configure","ppe_drv_acl_destroy","ppe_drv_acl_enable_mirror_capture_core","ppe_drv_acl_entries_alloc","ppe_drv_acl_entries_free","ppe_drv_acl_flow_register_cb","ppe_drv_acl_flow_unregister_cb","ppe_drv_acl_get_hw_stats","ppe_drv_acl_hw_info_get","ppe_drv_acl_mirror_core_select_register_cb","ppe_drv_acl_mirror_core_select_unregister_cb","ppe_drv_acl_process_skbuff","ppe_drv_acl_rule_fill","ppe_drv_acl_rule_register_cb","ppe_drv_acl_rule_unregister_cb","ppe_drv_acl_sc_get","ppe_drv_acl_sc_return","ppe_drv_acl_stats_update","ppe_drv_avm_flow_v4_get_index","ppe_drv_avm_flow_v6_get_index","ppe_drv_avm_iface_mac_addr_add","ppe_drv_avm_iface_mac_addr_del","ppe_drv_avm_iface_mac_addr_op","ppe_drv_br_deinit","ppe_drv_br_fdb_add","ppe_drv_br_fdb_del_bymac","ppe_drv_br_fdb_lrn_ctrl","ppe_drv_br_flush_fdb","ppe_drv_br_init","ppe_drv_br_join","ppe_drv_br_leave","ppe_drv_br_port_set_learning","ppe_drv_br_set_ageing_time","ppe_drv_br_stp_state_set","ppe_drv_br_wanif_clear","ppe_drv_br_wanif_set","ppe_drv_cc_entries_alloc","ppe_drv_cc_entries_free","ppe_drv_cc_process_skbuff","ppe_drv_cc_process_v6","ppe_drv_cc_register_cb","ppe_drv_cc_unregister_cb","ppe_drv_conn_stats_general_open","ppe_drv_conn_stats_sawf_sc_open","ppe_drv_conn_stats_sawf_sc_show","ppe_drv_conn_stats_sc_open","ppe_drv_conn_stats_sc_show","ppe_drv_conn_stats_show","ppe_drv_core2queue_mapping","ppe_drv_disable_port_mtu_check_handler","ppe_drv_dp_deinit","ppe_drv_dp_get_mirr_analysis_port","ppe_drv_dp_init","ppe_drv_dp_set_mirr_analysis_port","ppe_drv_dp_set_mirror_if","ppe_drv_dp_set_ppe_offload_enable_flag","ppe_drv_eip_deinit","ppe_drv_eip_init","ppe_drv_exception_init","ppe_drv_exception_max","ppe_drv_exception_tcpflag_max","ppe_drv_fill_fse_v4_tuple_info","ppe_drv_fill_fse_v6_tuple_info","ppe_drv_flow_del","ppe_drv_flow_ds_wifi_qos_set","ppe_drv_flow_dump","ppe_drv_flow_dump_dev_open","ppe_drv_flow_dump_dev_read","ppe_drv_flow_dump_dev_release","ppe_drv_flow_dump_dev_write","ppe_drv_flow_dump_exit","ppe_drv_flow_dump_init","ppe_drv_flow_dump_prefix_add","ppe_drv_flow_dump_prefix_index_add","ppe_drv_flow_dump_prefix_remove","ppe_drv_flow_dump_v4_get","ppe_drv_flow_dump_v6_get","ppe_drv_flow_dump_write","ppe_drv_flow_dump_write_reset","ppe_drv_flow_entries_alloc","ppe_drv_flow_entries_free","ppe_drv_flow_sawf_sc_stats_add","ppe_drv_flow_stats_clear","ppe_drv_flow_v4_add","ppe_drv_flow_v4_attach_mapt_v6_conn","ppe_drv_flow_v4_detach_mapt_v6_conn","ppe_drv_flow_v4_get","ppe_drv_flow_v4_qos_clear","ppe_drv_flow_v4_qos_set","ppe_drv_flow_v4_service_code_get","ppe_drv_flow_v4_stats_update","ppe_drv_flow_v6_add","ppe_drv_flow_v6_get","ppe_drv_flow_v6_qos_clear","ppe_drv_flow_v6_qos_set","ppe_drv_flow_v6_service_code_get","ppe_drv_flow_v6_stats_update","ppe_drv_flow_valid_set","ppe_drv_fse_feature_disable","ppe_drv_fse_feature_enable","ppe_drv_fse_ops_free","ppe_drv_fse_ops_register","ppe_drv_fse_ops_unregister","ppe_drv_get_dentry","ppe_drv_handle_netdev_event","ppe_drv_host_delete","ppe_drv_host_deref","ppe_drv_host_dump","ppe_drv_host_entries_alloc","ppe_drv_host_entries_free","ppe_drv_host_ref","ppe_drv_host_v4_add","ppe_drv_host_v6_add","ppe_drv_hw_stats_sync","ppe_drv_if_bm_to_offload_handler","ppe_drv_if_map_dev_open","ppe_drv_if_map_dev_read","ppe_drv_if_map_dev_release","ppe_drv_if_map_dev_write","ppe_drv_if_map_dump_get","ppe_drv_if_map_exit","ppe_drv_if_map_init","ppe_drv_if_map_prefix_add","ppe_drv_if_map_prefix_index_add","ppe_drv_if_map_prefix_remove","ppe_drv_if_map_write","ppe_drv_if_map_write_reset","ppe_drv_iface_alloc","ppe_drv_iface_base_clear","ppe_drv_iface_base_get","ppe_drv_iface_base_set","ppe_drv_iface_check_flow_offload_enabled","ppe_drv_iface_deref","ppe_drv_iface_deref_internal","ppe_drv_iface_eip_set","ppe_drv_iface_entries_alloc","ppe_drv_iface_entries_free","ppe_drv_iface_get_by_dev","ppe_drv_iface_get_by_dev_internal","ppe_drv_iface_get_by_idx","ppe_drv_iface_get_index","ppe_drv_iface_idx_get_by_dev","ppe_drv_iface_is_physical","ppe_drv_iface_l3_if_clear","ppe_drv_iface_l3_if_get","ppe_drv_iface_l3_if_idx_get","ppe_drv_iface_l3_if_set","ppe_drv_iface_mac_addr_clear","ppe_drv_iface_mac_addr_set","ppe_drv_iface_mtu_disable","ppe_drv_iface_mtu_set","ppe_drv_iface_parent_clear","ppe_drv_iface_parent_get","ppe_drv_iface_parent_set","ppe_drv_iface_port_clear","ppe_drv_iface_port_get","ppe_drv_iface_port_idx_get","ppe_drv_iface_port_set","ppe_drv_iface_ref","ppe_drv_iface_ucast_queue_get","ppe_drv_iface_ucast_queue_set","ppe_drv_iface_vsi_clear","ppe_drv_iface_vsi_get","ppe_drv_iface_vsi_idx_get","ppe_drv_iface_vsi_set","ppe_drv_is_mht_dev","ppe_drv_is_wlan_vp_port_type","ppe_drv_l3_if_alloc","ppe_drv_l3_if_deref","ppe_drv_l3_if_disable_ttl_dec","ppe_drv_l3_if_dmac_check_set","ppe_drv_l3_if_dump","ppe_drv_l3_if_eg_mac_addr_clear","ppe_drv_l3_if_eg_mac_addr_set","ppe_drv_l3_if_entries_alloc","ppe_drv_l3_if_entries_free","ppe_drv_l3_if_free","ppe_drv_l3_if_get_index","ppe_drv_l3_if_ig_mac_add_and_ref","ppe_drv_l3_if_ig_mac_deref","ppe_drv_l3_if_mac_addr_clear","ppe_drv_l3_if_mac_addr_set","ppe_drv_l3_if_mtu_mru_clear","ppe_drv_l3_if_mtu_mru_disable","ppe_drv_l3_if_mtu_mru_set","ppe_drv_l3_if_pppoe_clear","ppe_drv_l3_if_pppoe_get","ppe_drv_l3_if_pppoe_match","ppe_drv_l3_if_pppoe_set","ppe_drv_l3_if_ref","ppe_drv_lag_deinit","ppe_drv_lag_init","ppe_drv_lag_join","ppe_drv_lag_leave","ppe_drv_mht_port_from_fdb","ppe_drv_module_exit","ppe_drv_module_init","ppe_drv_nexthop_deref","ppe_drv_nexthop_dump","ppe_drv_nexthop_entries_alloc","ppe_drv_nexthop_entries_free","ppe_drv_nexthop_ref","ppe_drv_nexthop_v4_bridge_flow_get_and_ref","ppe_drv_nexthop_v4_get_and_ref","ppe_drv_nexthop_v6_bridge_flow_get_and_ref","ppe_drv_nexthop_v6_get_and_ref","ppe_drv_notifier_ops_register","ppe_drv_notifier_ops_unregister","ppe_drv_nsm_queue_stats_update","ppe_drv_nsm_sawf_sc_stats_read","ppe_drv_policer_acl_create","ppe_drv_policer_acl_destroy","ppe_drv_policer_acl_dump","ppe_drv_policer_acl_free","ppe_drv_policer_entries_alloc","ppe_drv_policer_entries_free","ppe_drv_policer_flow_register_cb","ppe_drv_policer_flow_unregister_cb","ppe_drv_policer_get_policer_id","ppe_drv_policer_get_port_id","ppe_drv_policer_port_create","ppe_drv_policer_port_destroy","ppe_drv_policer_port_dump","ppe_drv_policer_port_free","ppe_drv_policer_user2hw_id","ppe_drv_policer_user2hw_id_map","ppe_drv_port_alloc","ppe_drv_port_check_flow_offload_enabled","ppe_drv_port_check_policer_support","ppe_drv_port_check_rfs_support","ppe_drv_port_clear_hw_vp_stats","ppe_drv_port_clear_policer_support","ppe_drv_port_deref","ppe_drv_port_destroy","ppe_drv_port_dump","ppe_drv_port_entries_alloc","ppe_drv_port_entries_free","ppe_drv_port_find_port_l3_if","ppe_drv_port_find_pppoe_l3_if","ppe_drv_port_from_dev","ppe_drv_port_from_dev_and_ref","ppe_drv_port_from_port_num","ppe_drv_port_from_tl_l3_if","ppe_drv_port_get_vp_phys_dev","ppe_drv_port_get_vp_stats","ppe_drv_port_is_physical","ppe_drv_port_is_tunnel_vp","ppe_drv_port_l3_if_attach","ppe_drv_port_l3_if_detach","ppe_drv_port_mac_addr_clear","ppe_drv_port_mac_addr_set","ppe_drv_port_mtu_cfg_update","ppe_drv_port_mtu_disable","ppe_drv_port_mtu_mru_clear","ppe_drv_port_mtu_mru_disable","ppe_drv_port_mtu_mru_set","ppe_drv_port_num_from_dev","ppe_drv_port_num_get","ppe_drv_port_num_to_dev","ppe_drv_port_phy_alloc","ppe_drv_port_pp_mtu_cfg","ppe_drv_port_ref","ppe_drv_port_set_policer_support","ppe_drv_port_src_profile_set","ppe_drv_port_tl_l3_if_attach","ppe_drv_port_tl_l3_if_detach","ppe_drv_port_tl_l3_if_get_n_ref","ppe_drv_port_to_dev","ppe_drv_port_tun_get","ppe_drv_port_tun_set","ppe_drv_port_ucast_queue_get","ppe_drv_port_ucast_queue_set","ppe_drv_port_ucast_queue_update","ppe_drv_port_vsi_attach","ppe_drv_port_vsi_detach","ppe_drv_port_xcpn_mode_set","ppe_drv_pppoe_alloc","ppe_drv_pppoe_deref","ppe_drv_pppoe_dump","ppe_drv_pppoe_entries_alloc","ppe_drv_pppoe_entries_free","ppe_drv_pppoe_find_l3_if","ppe_drv_pppoe_find_session","ppe_drv_pppoe_find_session_by_tl_l3_if","ppe_drv_pppoe_l3_if_attach","ppe_drv_pppoe_l3_if_deref","ppe_drv_pppoe_l3_if_detach","ppe_drv_pppoe_l3_if_get_and_ref","ppe_drv_pppoe_ref","ppe_drv_pppoe_session_deinit","ppe_drv_pppoe_session_init","ppe_drv_pppoe_tl_l3_if_attach","ppe_drv_pppoe_tl_l3_if_detach","ppe_drv_pppoe_tl_l3_if_get","ppe_drv_probe","ppe_drv_pub_ip_deref","ppe_drv_pub_ip_entries_alloc","ppe_drv_pub_ip_entries_free","ppe_drv_pub_ip_get_and_ref","ppe_drv_pub_ip_ref","ppe_drv_qos_default_conf_set","ppe_drv_qos_flow_shaper_reset","ppe_drv_qos_flow_shaper_set","ppe_drv_qos_int_pri_callback_register","ppe_drv_qos_int_pri_callback_unregister","ppe_drv_qos_int_pri_get","ppe_drv_qos_l0_scheduler_reset","ppe_drv_qos_l0_scheduler_set","ppe_drv_qos_l1_scheduler_set","ppe_drv_qos_mcast_queue_set","ppe_drv_qos_mcast_queue_shaper_reset","ppe_drv_qos_mcast_queue_shaper_set","ppe_drv_qos_port_bm_control_enable","ppe_drv_qos_port_res_get","ppe_drv_qos_port_shaper_reset","ppe_drv_qos_port_shaper_set","ppe_drv_qos_queue_disable","ppe_drv_qos_queue_enable","ppe_drv_qos_queue_limit_set","ppe_drv_qos_queue_shaper_reset","ppe_drv_qos_queue_shaper_set","ppe_drv_qos_queue_stats_get","ppe_drv_qos_queue_stats_get.part.0","ppe_drv_qos_queue_stats_reset","ppe_drv_remove","ppe_drv_sc_config","ppe_drv_sc_entries_alloc","ppe_drv_sc_entries_free","ppe_drv_sc_process_skbuff","ppe_drv_sc_register_cb","ppe_drv_sc_register_vp_cb","ppe_drv_sc_ucast_queue_set","ppe_drv_sc_unregister_cb","ppe_drv_sc_unregister_vp_cb","ppe_drv_stats_acl_open","ppe_drv_stats_acl_show","ppe_drv_stats_debugfs_exit","ppe_drv_stats_debugfs_init","ppe_drv_stats_policer_open","ppe_drv_stats_policer_show","ppe_drv_tun_activate","ppe_drv_tun_attach_mapt_v4_to_v6","ppe_drv_tun_attach_mapt_v6_to_v4","ppe_drv_tun_check_support","ppe_drv_tun_configure","ppe_drv_tun_deactivate","ppe_drv_tun_decap_activate","ppe_drv_tun_decap_alloc","ppe_drv_tun_decap_configure","ppe_drv_tun_decap_deconfigure","ppe_drv_tun_decap_deref","ppe_drv_tun_decap_disable","ppe_drv_tun_decap_disable_by_port_num","ppe_drv_tun_decap_enable","ppe_drv_tun_decap_enable_by_port_num","ppe_drv_tun_decap_entries_alloc","ppe_drv_tun_decap_entries_free","ppe_drv_tun_decap_map_alloc","ppe_drv_tun_decap_map_configure","ppe_drv_tun_decap_map_deconfigure","ppe_drv_tun_decap_map_deconfigure.part.0","ppe_drv_tun_decap_map_entries_alloc","ppe_drv_tun_decap_map_entries_free","ppe_drv_tun_decap_map_entry_deref","ppe_drv_tun_decap_map_entry_dump","ppe_drv_tun_decap_map_get_rule_id","ppe_drv_tun_decap_map_ref","ppe_drv_tun_decap_map_set_rule_id","ppe_drv_tun_decap_ref","ppe_drv_tun_decap_set_tl_index","ppe_drv_tun_decap_set_tl_l3_idx","ppe_drv_tun_decap_xlate_rule_alloc","ppe_drv_tun_decap_xlate_rule_configure","ppe_drv_tun_decap_xlate_rule_deref","ppe_drv_tun_decap_xlate_rule_dump","ppe_drv_tun_decap_xlate_rule_entries_alloc","ppe_drv_tun_decap_xlate_rule_entries_free","ppe_drv_tun_decap_xlate_rule_get_index","ppe_drv_tun_decap_xlate_rule_ref","ppe_drv_tun_decap_xmitport_cfg_set","ppe_drv_tun_deconfigure","ppe_drv_tun_deref","ppe_drv_tun_detach_mapt_v4_to_v6","ppe_drv_tun_detach_mapt_v6_to_v4","ppe_drv_tun_encap_alloc","ppe_drv_tun_encap_configure","ppe_drv_tun_encap_deref","ppe_drv_tun_encap_dump","ppe_drv_tun_encap_entries_alloc","ppe_drv_tun_encap_entries_free","ppe_drv_tun_encap_free","ppe_drv_tun_encap_get_len","ppe_drv_tun_encap_hdr_ctrl_deref","ppe_drv_tun_encap_hdr_ctrl_entry_free","ppe_drv_tun_encap_hdr_ctrl_free","ppe_drv_tun_encap_hdr_ctrl_init","ppe_drv_tun_encap_hdr_ctrl_l2tp_configure","ppe_drv_tun_encap_hdr_ctrl_ref","ppe_drv_tun_encap_hdr_ctrl_reset","ppe_drv_tun_encap_hdr_ctrl_set","ppe_drv_tun_encap_hdr_ctrl_vxlan_configure","ppe_drv_tun_encap_hdr_set","ppe_drv_tun_encap_ref","ppe_drv_tun_encap_set_rule_id","ppe_drv_tun_encap_tun_idx_configure","ppe_drv_tun_encap_xlate_rule_alloc","ppe_drv_tun_encap_xlate_rule_configure","ppe_drv_tun_encap_xlate_rule_deref","ppe_drv_tun_encap_xlate_rule_entries_alloc","ppe_drv_tun_encap_xlate_rule_entries_free","ppe_drv_tun_encap_xlate_rule_get_index","ppe_drv_tun_encap_xlate_rule_ref","ppe_drv_tun_get_encap_hdr_ctrl_proto_map_configured","ppe_drv_tun_global_init","ppe_drv_tun_l2tp_port_get","ppe_drv_tun_l2tp_port_set","ppe_drv_tun_l2tp_prgm_prsr_configure","ppe_drv_tun_l3_if_alloc","ppe_drv_tun_l3_if_configure","ppe_drv_tun_l3_if_deref","ppe_drv_tun_l3_if_entries_alloc","ppe_drv_tun_l3_if_entries_free","ppe_drv_tun_l3_if_get_index","ppe_drv_tun_l3_if_ref","ppe_drv_tun_mapt_port_tun_get","ppe_drv_tun_mapt_translate_v6_to_v4","ppe_drv_tun_physical_port_from_xmit_port_get","ppe_drv_tun_port_configure","ppe_drv_tun_port_encap_disable","ppe_drv_tun_port_reset_physical_port","ppe_drv_tun_port_tl_l3_if_get","ppe_drv_tun_pppoe_tl_l3_if_get","ppe_drv_tun_prgm_prsr_alloc","ppe_drv_tun_prgm_prsr_configure","ppe_drv_tun_prgm_prsr_configured","ppe_drv_tun_prgm_prsr_deconfigure","ppe_drv_tun_prgm_prsr_deref","ppe_drv_tun_prgm_prsr_entry_alloc","ppe_drv_tun_prgm_prsr_free","ppe_drv_tun_prgm_prsr_gre_configure","ppe_drv_tun_prgm_prsr_gre_deconfigure","ppe_drv_tun_prgm_prsr_l2tp_deconfigure","ppe_drv_tun_prgm_prsr_prgm_udf_configure","ppe_drv_tun_prgm_prsr_prgm_udf_deconfigure","ppe_drv_tun_prgm_prsr_prgm_udf_fill","ppe_drv_tun_prgm_prsr_ref","ppe_drv_tun_prgm_prsr_type_allocated","ppe_drv_tun_udf_alloc","ppe_drv_tun_udf_entry_alloc","ppe_drv_tun_udf_entry_configure","ppe_drv_tun_udf_entry_dref","ppe_drv_tun_udf_entry_fill","ppe_drv_tun_udf_entry_ref","ppe_drv_tun_udf_free","ppe_drv_tun_v4_conn_tun_del","ppe_drv_tun_v4_parse_l2_hdr","ppe_drv_tun_v4_port_stats_update","ppe_drv_tun_v6_conn_tun_del","ppe_drv_tun_v6_get_conn_flow","ppe_drv_tun_v6_parse_l2_hdr","ppe_drv_tun_v6_port_stats_update","ppe_drv_tun_vxlan_deconfigure","ppe_drv_tun_vxlan_tunnel_setup_allowed","ppe_drv_v4_bind_acl_policer","ppe_drv_v4_conn_fill","ppe_drv_v4_conn_flow_igmac_del","ppe_drv_v4_conn_stats_sync_invoke_cb","ppe_drv_v4_conn_sync_many","ppe_drv_v4_conn_sync_one","ppe_drv_v4_conn_tun_conn_get","ppe_drv_v4_create","ppe_drv_v4_destroy","ppe_drv_v4_flow_add","ppe_drv_v4_flow_check","ppe_drv_v4_flow_del","ppe_drv_v4_flow_vlan_set","ppe_drv_v4_flush","ppe_drv_v4_fse_flow_configure","ppe_drv_v4_if_walk","ppe_drv_v4_if_walk_release","ppe_drv_v4_l2tp_tunnel","ppe_drv_v4_mc_create","ppe_drv_v4_mc_destroy","ppe_drv_v4_mc_update","ppe_drv_v4_nsm_stats_update","ppe_drv_v4_policer_conn_fill","ppe_drv_v4_policer_flow_create","ppe_drv_v4_policer_flow_destroy","ppe_drv_v4_rfs_conn_fill","ppe_drv_v4_rfs_create","ppe_drv_v4_rfs_destroy","ppe_drv_v4_stats_callback_register","ppe_drv_v4_stats_callback_unregister","ppe_drv_v4_tun_add_ce_notify","ppe_drv_v4_tun_add_ce_validate","ppe_drv_v4_tun_allow_tunnel_create","ppe_drv_v4_tun_allow_tunnel_destroy","ppe_drv_v4_tun_del_ce_notify","ppe_drv_v4_tun_del_ce_validate","ppe_drv_v4_unbind_acl_policer","ppe_drv_v6_bind_acl_policer","ppe_drv_v6_conn_fill","ppe_drv_v6_conn_flow_igmac_del","ppe_drv_v6_conn_stats_sync_invoke_cb","ppe_drv_v6_conn_sync_many","ppe_drv_v6_conn_sync_one","ppe_drv_v6_conn_tun_conn_get","ppe_drv_v6_create","ppe_drv_v6_destroy","ppe_drv_v6_flow_add","ppe_drv_v6_flow_check","ppe_drv_v6_flow_del","ppe_drv_v6_flow_vlan_set","ppe_drv_v6_flush","ppe_drv_v6_fse_flow_configure","ppe_drv_v6_if_walk","ppe_drv_v6_if_walk_release","ppe_drv_v6_mc_create","ppe_drv_v6_mc_destroy","ppe_drv_v6_mc_update","ppe_drv_v6_nsm_stats_update","ppe_drv_v6_policer_conn_fill","ppe_drv_v6_policer_flow_create","ppe_drv_v6_policer_flow_destroy","ppe_drv_v6_rfs_conn_fill","ppe_drv_v6_rfs_create","ppe_drv_v6_rfs_destroy","ppe_drv_v6_stats_callback_register","ppe_drv_v6_stats_callback_unregister","ppe_drv_v6_tun_add_ce_notify","ppe_drv_v6_tun_add_ce_validate","ppe_drv_v6_tun_allow_tunnel_create","ppe_drv_v6_tun_del_ce_notify","ppe_drv_v6_tun_del_ce_validate","ppe_drv_v6_tun_get_tun_from_create_rule","ppe_drv_v6_unbind_acl_policer","ppe_drv_vlan_add_untag_ingress_rule","ppe_drv_vlan_add_xlate_rule","ppe_drv_vlan_deinit","ppe_drv_vlan_del_untag_ingress_rule","ppe_drv_vlan_del_xlate_rule","ppe_drv_vlan_init","ppe_drv_vlan_over_bridge_add_ig_rule","ppe_drv_vlan_over_bridge_del_ig_rule","ppe_drv_vlan_port_role_set","ppe_drv_vlan_tpid_set","ppe_drv_vp_deinit","ppe_drv_vp_init","ppe_drv_vsi_alloc","ppe_drv_vsi_deref","ppe_drv_vsi_dump","ppe_drv_vsi_entries_alloc","ppe_drv_vsi_entries_free","ppe_drv_vsi_fdb_learning_disable","ppe_drv_vsi_fdb_learning_enable","ppe_drv_vsi_l3_if_attach","ppe_drv_vsi_l3_if_deref","ppe_drv_vsi_l3_if_detach","ppe_drv_vsi_l3_if_get_and_ref","ppe_drv_vsi_match_vlan","ppe_drv_vsi_mc_disable","ppe_drv_vsi_mc_enable","ppe_drv_vsi_ref","ppe_drv_vsi_set_vlan","ppe_flow_dump_v4_get","ppe_flow_dump_v6_get"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1xh8upt",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="qca-nss-ppe.ko - NSS Packet Processor Engine (PPE) driver (GPL) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:qca-nss-ppe.ko" href="/w/index.php?title=Special:ExportRDF/Property:qca-nss-ppe.ko&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_qca-nss-ppe_ko rootpage-Property_qca-nss-ppe_ko skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 11:30, 15 October 2024" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:qca-nss-ppe.ko</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; qca-nss-ppe.ko</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aqca-nss-ppe.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aqca-nss-ppe.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aqca-nss-ppe.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aqca-nss-ppe.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aqca-nss-ppe.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Aqca-nss-ppe.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><b><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a></b>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Module">Kernel-Module</span></h2><p>
+Note that Kernel 2.4 and builtin <code>*.o</code> modules have been renamed to <code>*.ko</code> for an easier comparison.</p><p id="wikiseoa8fa"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>qca-nss-ppe.ko</b>    -   type Mod</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22qca-nss-ppe.ko%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22qca-nss-ppe.ko%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22qca-nss-ppe.ko%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22qca-nss-ppe.ko%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22qca-nss-ppe.ko%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22qca-nss-ppe.ko%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Qualcomm</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: ./extra/drv/ppe_drv<br>Lab+Rel: ./extra/drv/ppe_drv
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 688k - 696k   -   Firmware: 7.61 - <b>7.62</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/NSS" class="mw-redirect" title="NSS">NSS</a> Packet Processor Engine (PPE) driver (GPL)
+</td></tr></tbody></table><p><b>Goto:   <a href="#Parameters">Parameters</a>  -  <a href="#Firmware">Firmware</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p>todo
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Parameters">Parameters</span></h2> </span>
+<p>Daily updated index of all parameters for this module found scanning <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a>. Last update: 2024-10-15 07:23 GMT.<br>
+These parameters can be passed while loading the module like: <code><a href="/wiki/modprobe" title="modprobe">modprobe</a> &lt;module&gt; &lt;parameter&gt;=&lt;value&gt; ...</code>.<br>
+Parameters are listed multiple times if different descriptions were found in probes, which can be helpful to see evolution.
+</p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Parameter
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th></tr><tr><td><b>ipfrag_2tuple_hash</b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>RSS hash for IP fragments based on SIP &amp; DIP (bool)
+</td></tr><tr><th scope="row" colspan="4">1 parameter for this module
+</th></tr></tbody></table><span class="mw-headline"> <h2><span class="mw-headline" id="Firmware">Firmware</span></h2> </span>
+<p>qca-nss-ppe.ko - fw 7.59:
+</p>
+<pre>$ binwalk qca-nss-ppe.ko
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+0             0x0             ELF, 32-bit LSB relocatable, ARM, version 1 (SYSV)
+326183        0x4FA27         mcrypt 2.2 encrypted data, algorithm: blowfish-448, mode: CBC, keymode: 8bit
+355319        0x56BF7         mcrypt 2.2 encrypted data, algorithm: blowfish-448, mode: CBC, keymode: 8bit  
+</pre>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this module. Last update: 2024-10-15 07:24 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-ssdk.ko" title="Property:qca-ssdk.ko">qca-ssdk.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>QCA SSDK Driver (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:offload_pa.ko" title="Property:offload pa.ko">offload_pa.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>AVM compat layer for network offloading (GPL)
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-dp.ko" title="Property:qca-nss-dp.ko">qca-nss-dp.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><a href="/wiki/NSS" class="mw-redirect" title="NSS">NSS</a> Data Plane Network Driver (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-eip.ko" title="Property:qca-nss-eip.ko">qca-nss-eip.ko</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td>Driver for the EIP197 Multi-Protocol Engine (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-ppe-bridge-mgr.ko" title="Property:qca-nss-ppe-bridge-mgr.ko">qca-nss-ppe-bridge-mgr.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><a href="/wiki/NSS" class="mw-redirect" title="NSS">NSS</a> PPE bridge manager (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-ppe-ds.ko" title="Property:qca-nss-ppe-ds.ko">qca-nss-ppe-ds.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>QCA PPE DS driver (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-ppe-lag.ko" title="Property:qca-nss-ppe-lag.ko">qca-nss-ppe-lag.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><a href="/wiki/NSS" class="mw-redirect" title="NSS">NSS</a> PPE LAG Client (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-ppe-pppoe-mgr.ko" title="Property:qca-nss-ppe-pppoe-mgr.ko">qca-nss-ppe-pppoe-mgr.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><a href="/wiki/NSS" class="mw-redirect" title="NSS">NSS</a> pppoe PPE manager (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-ppe-qdisc.ko" title="Property:qca-nss-ppe-qdisc.ko">qca-nss-ppe-qdisc.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>PPE Qdisc client (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-ppe-rule.ko" title="Property:qca-nss-ppe-rule.ko">qca-nss-ppe-rule.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>PPE RULE driver (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-ppe-vlan.ko" title="Property:qca-nss-ppe-vlan.ko">qca-nss-ppe-vlan.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><a href="/wiki/NSS" class="mw-redirect" title="NSS">NSS</a> PPE vlan manager (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:qca-nss-ppe-vp.ko" title="Property:qca-nss-ppe-vp.ko">qca-nss-ppe-vp.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>PPE Virtual Port (VP) driver (GPL)
+</td>
+<td style="text-align:center;">Qualcomm
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">mod
+</td>
+<td><b><a href="/wiki/Property:wifi_3_0.ko" title="Property:wifi 3 0.ko">wifi_3_0.ko</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>TODO (GPL)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">13 dependencies for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this module for each model. Last update: 2024-10-15 05:05 GMT.<br><b>Showing all models using this module.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom/rtl)</code> label in the <code>Model</code> column shows which <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> is meant for <a href="/wiki/Multi-Linux" class="mw-redirect" title="Multi-Linux">Multi-Linux</a> models.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_5690_Pro" title="FRITZ!Box 5690 Pro">FRITZ!Box 5690 Pro</a></b> (main)
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td>./extra/drv/ppe_drv
+</td>
+<td style="text-align:center;">688k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7690" title="FRITZ!Box 7690">FRITZ!Box 7690</a></b>
+</td>
+<td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td>./extra/drv/ppe_drv
+</td>
+<td style="text-align:center;">696k
+</td></tr><tr><th scope="row" colspan="4">2 models use this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this module. Last update: 2024-10-15 07:24 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>avm_ppe_drv_port_user_type_ds</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>cleanup_module</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>init_module</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_enable_mirror_capture_core</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_flow_register_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_flow_unregister_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_get_hw_stats</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_hw_info_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_mirror_core_select_register_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_mirror_core_select_unregister_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_process_skbuff</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_rule_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_rule_register_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_rule_unregister_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_sc_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_sc_return</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_acl_stats_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_avm_flow_v4_get_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_avm_flow_v6_get_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_avm_iface_mac_addr_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_avm_iface_mac_addr_del</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_avm_iface_mac_addr_op</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_fdb_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_fdb_del_bymac</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_fdb_lrn_ctrl</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_flush_fdb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_join</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_leave</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_port_set_learning</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_set_ageing_time</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_stp_state_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_wanif_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_br_wanif_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_cc_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_cc_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_cc_process_skbuff</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_cc_process_v6</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_cc_register_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_cc_unregister_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_conn_stats_general_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_conn_stats_sawf_sc_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_conn_stats_sawf_sc_show</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_conn_stats_sc_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_conn_stats_sc_show</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_conn_stats_show</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_core2queue_mapping</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_disable_port_mtu_check_handler</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_dp_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_dp_get_mirr_analysis_port</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_dp_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_dp_set_mirr_analysis_port</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_dp_set_mirror_if</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_dp_set_ppe_offload_enable_flag</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_eip_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_eip_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_exception_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_exception_max</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_exception_tcpflag_max</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_fill_fse_v4_tuple_info</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_fill_fse_v6_tuple_info</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_del</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_ds_wifi_qos_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_dev_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_dev_read</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_dev_release</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_dev_write</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_exit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_prefix_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_prefix_index_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_prefix_remove</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_v4_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_v6_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_write</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_dump_write_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_sawf_sc_stats_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_stats_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v4_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v4_attach_mapt_v6_conn</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v4_detach_mapt_v6_conn</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v4_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v4_qos_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v4_qos_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v4_service_code_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v4_stats_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v6_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v6_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v6_qos_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v6_qos_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v6_service_code_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_v6_stats_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_flow_valid_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_fse_feature_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_fse_feature_enable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_fse_ops_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_fse_ops_register</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_fse_ops_unregister</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_get_dentry</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_handle_netdev_event</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_host_delete</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_host_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_host_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_host_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_host_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_host_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_host_v4_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_host_v6_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_hw_stats_sync</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_bm_to_offload_handler</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_dev_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_dev_read</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_dev_release</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_dev_write</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_dump_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_exit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_prefix_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_prefix_index_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_prefix_remove</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_write</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_if_map_write_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_base_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_base_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_base_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_check_flow_offload_enabled</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_deref_internal</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_eip_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_get_by_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_get_by_dev_internal</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_get_by_idx</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_get_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_idx_get_by_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_is_physical</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_l3_if_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_l3_if_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_l3_if_idx_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_l3_if_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_mac_addr_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_mac_addr_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_mtu_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_mtu_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_parent_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_parent_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_parent_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_port_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_port_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_port_idx_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_port_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_ucast_queue_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_ucast_queue_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_vsi_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_vsi_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_vsi_idx_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_iface_vsi_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_is_mht_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_is_wlan_vp_port_type</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_disable_ttl_dec</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_dmac_check_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_eg_mac_addr_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_eg_mac_addr_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_get_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_ig_mac_add_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_ig_mac_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_mac_addr_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_mac_addr_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_mtu_mru_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_mtu_mru_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_mtu_mru_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_pppoe_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_pppoe_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_pppoe_match</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_pppoe_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_l3_if_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_lag_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_lag_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_lag_join</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_lag_leave</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_mht_port_from_fdb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_module_exit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_module_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_v4_bridge_flow_get_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_v4_get_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_v6_bridge_flow_get_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nexthop_v6_get_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_notifier_ops_register</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_notifier_ops_unregister</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nsm_queue_stats_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_nsm_sawf_sc_stats_read</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_acl_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_acl_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_acl_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_acl_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_flow_register_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_flow_unregister_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_get_policer_id</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_get_port_id</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_port_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_port_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_port_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_port_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_user2hw_id</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_policer_user2hw_id_map</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_check_flow_offload_enabled</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_check_policer_support</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_check_rfs_support</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_clear_hw_vp_stats</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_clear_policer_support</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_find_port_l3_if</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_find_pppoe_l3_if</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_from_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_from_dev_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_from_port_num</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_from_tl_l3_if</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_get_vp_phys_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_get_vp_stats</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_is_physical</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_is_tunnel_vp</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_l3_if_attach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_l3_if_detach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_mac_addr_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_mac_addr_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_mtu_cfg_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_mtu_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_mtu_mru_clear</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_mtu_mru_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_mtu_mru_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_num_from_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_num_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_num_to_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_phy_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_pp_mtu_cfg</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_set_policer_support</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_src_profile_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_tl_l3_if_attach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_tl_l3_if_detach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_tl_l3_if_get_n_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_to_dev</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_tun_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_tun_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_ucast_queue_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_ucast_queue_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_ucast_queue_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_vsi_attach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_vsi_detach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_port_xcpn_mode_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_find_l3_if</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_find_session</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_find_session_by_tl_l3_if</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_l3_if_attach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_l3_if_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_l3_if_detach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_l3_if_get_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_session_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_session_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_tl_l3_if_attach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_tl_l3_if_detach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pppoe_tl_l3_if_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_probe</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pub_ip_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pub_ip_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pub_ip_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pub_ip_get_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_pub_ip_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_default_conf_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_flow_shaper_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_flow_shaper_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_int_pri_callback_register</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_int_pri_callback_unregister</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_int_pri_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_l0_scheduler_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_l0_scheduler_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_l1_scheduler_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_mcast_queue_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_mcast_queue_shaper_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_mcast_queue_shaper_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_port_bm_control_enable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_port_res_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_port_shaper_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_port_shaper_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_queue_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_queue_enable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_queue_limit_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_queue_shaper_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_queue_shaper_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_queue_stats_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_queue_stats_get.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_qos_queue_stats_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_remove</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_config</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_process_skbuff</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_register_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_register_vp_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_ucast_queue_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_unregister_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_sc_unregister_vp_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_stats_acl_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_stats_acl_show</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_stats_debugfs_exit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_stats_debugfs_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_stats_policer_open</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_stats_policer_show</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_activate</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_attach_mapt_v4_to_v6</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_attach_mapt_v6_to_v4</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_check_support</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_deactivate</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_activate</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_deconfigure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_disable_by_port_num</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_enable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_enable_by_port_num</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_deconfigure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_deconfigure.part.0</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_entry_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_entry_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_get_rule_id</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_map_set_rule_id</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_set_tl_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_set_tl_l3_idx</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xlate_rule_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xlate_rule_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xlate_rule_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xlate_rule_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xlate_rule_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xlate_rule_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xlate_rule_get_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xlate_rule_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_decap_xmitport_cfg_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_deconfigure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_detach_mapt_v4_to_v6</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_detach_mapt_v6_to_v4</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_get_len</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_entry_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_l2tp_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_reset</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_ctrl_vxlan_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_hdr_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_set_rule_id</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_tun_idx_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_xlate_rule_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_xlate_rule_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_xlate_rule_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_xlate_rule_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_xlate_rule_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_xlate_rule_get_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_encap_xlate_rule_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_get_encap_hdr_ctrl_proto_map_configured</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_global_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l2tp_port_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l2tp_port_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l2tp_prgm_prsr_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l3_if_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l3_if_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l3_if_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l3_if_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l3_if_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l3_if_get_index</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_l3_if_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_mapt_port_tun_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_mapt_translate_v6_to_v4</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_physical_port_from_xmit_port_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_port_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_port_encap_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_port_reset_physical_port</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_port_tl_l3_if_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_pppoe_tl_l3_if_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_configured</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_deconfigure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_entry_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_gre_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_gre_deconfigure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_l2tp_deconfigure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_prgm_udf_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_prgm_udf_deconfigure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_prgm_udf_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_prgm_prsr_type_allocated</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_udf_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_udf_entry_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_udf_entry_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_udf_entry_dref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_udf_entry_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_udf_entry_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_udf_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_v4_conn_tun_del</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_v4_parse_l2_hdr</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_v4_port_stats_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_v6_conn_tun_del</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_v6_get_conn_flow</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_v6_parse_l2_hdr</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_v6_port_stats_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_vxlan_deconfigure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_tun_vxlan_tunnel_setup_allowed</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_bind_acl_policer</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_conn_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_conn_flow_igmac_del</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_conn_stats_sync_invoke_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_conn_sync_many</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_conn_sync_one</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_conn_tun_conn_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_flow_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_flow_check</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_flow_del</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_flow_vlan_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_flush</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_fse_flow_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_if_walk</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_if_walk_release</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_l2tp_tunnel</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_mc_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_mc_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_mc_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_nsm_stats_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_policer_conn_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_policer_flow_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_policer_flow_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_rfs_conn_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_rfs_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_rfs_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_stats_callback_register</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_stats_callback_unregister</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_tun_add_ce_notify</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_tun_add_ce_validate</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_tun_allow_tunnel_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_tun_allow_tunnel_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_tun_del_ce_notify</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_tun_del_ce_validate</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v4_unbind_acl_policer</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_bind_acl_policer</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_conn_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_conn_flow_igmac_del</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_conn_stats_sync_invoke_cb</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_conn_sync_many</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_conn_sync_one</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_conn_tun_conn_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_flow_add</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_flow_check</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_flow_del</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_flow_vlan_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_flush</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_fse_flow_configure</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_if_walk</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_if_walk_release</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_mc_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_mc_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_mc_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_nsm_stats_update</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_policer_conn_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_policer_flow_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_policer_flow_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_rfs_conn_fill</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_rfs_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_rfs_destroy</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_stats_callback_register</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_stats_callback_unregister</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_tun_add_ce_notify</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_tun_add_ce_validate</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_tun_allow_tunnel_create</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_tun_del_ce_notify</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_tun_del_ce_validate</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_tun_get_tun_from_create_rule</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_v6_unbind_acl_policer</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_add_untag_ingress_rule</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_add_xlate_rule</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_del_untag_ingress_rule</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_del_xlate_rule</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_over_bridge_add_ig_rule</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_over_bridge_del_ig_rule</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_port_role_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vlan_tpid_set</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vp_deinit</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vp_init</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_dump</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_entries_alloc</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_entries_free</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_fdb_learning_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_fdb_learning_enable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_l3_if_attach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_l3_if_deref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_l3_if_detach</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_l3_if_get_and_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_match_vlan</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_mc_disable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_mc_enable</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_ref</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_drv_vsi_set_vlan</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_flow_dump_v4_get</b>
+</td></tr><tr><td style="text-align:center;">7.61 - <b>7.62</b>
+</td>
+<td><b>ppe_flow_dump_v6_get</b>
+</td></tr><tr><th scope="row" colspan="2">570 symbols for this module
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="qca-nss-ppe.ko#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:qca-nss-ppe.ko" title="Property:qca-nss-ppe.ko">Property:qca-nss-ppe.ko</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>q</h3>
+<ul><li><a href="/wiki/qca-nss-ppe.ko" class="mw-redirect" title="qca-nss-ppe.ko">qca-nss-ppe.ko</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:qca-nss-ppe.ko&amp;oldid=169767">https://boxmatrix.info/w/index.php?title=Property:qca-nss-ppe.ko&amp;oldid=169767</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Kernel-Modules&amp;action=edit&amp;redlink=1" class="new" title="Category:Kernel-Modules (page does not exist)">Kernel-Modules</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:qca-nss-ppe.ko">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:qca-nss-ppe.ko&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:qca-nss-ppe.ko&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:qca-nss-ppe.ko&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Aqca-nss-ppe.ko" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:qca-nss-ppe.ko" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:qca-nss-ppe.ko" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:qca-nss-ppe.ko&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:qca-nss-ppe.ko&amp;oldid=169767" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:qca-nss-ppe.ko&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:qca-2Dnss-2Dppe.ko" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="/wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="/wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="/wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 24 April 2024, at 01:16.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.006},"limitreport":{"cputime":"0.460","walltime":"1.153","ppvisitednodes":{"value":7894,"limit":1000000},"ppgeneratednodes":{"value":12789,"limit":1000000},"postexpandincludesize":{"value":240219,"limit":4194304},"templateargumentsize":{"value":31204,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1493,"limit":5000000},"timingprofile":["100.00%  576.033      1 -total","100.00%  576.033      1 Template:KernelModule"," 99.76%  574.666      1 Template:Command"," 58.44%  336.621    570 Template:command_symbol","  2.81%   16.208      1 Template:refs","  1.49%    8.570     13 Template:dependency","  1.47%    8.464      1 Template:parameters","  1.11%    6.368      4 Template:updated","  1.07%    6.142      1 Template:Navi","  0.78%    4.520      1 Template:seo"]},"cachereport":{"timestamp":"20241015122956","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":2451});});</script></body></html>

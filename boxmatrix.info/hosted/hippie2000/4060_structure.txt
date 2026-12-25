@@ -1,0 +1,133 @@
+
+00000080  hunk 1 [8] - string = ''
+00000088  hunk 3 #0 [14] - info = 'FIT for HW261'
+000000a4  hunk 3 #12 [4] - timestamp = 0x60f021cb = 1626350027
+000000b4  hunk 3 #22 [4] - avm,gu-version = 0x00015e8f = 89743
+
+000000c4  hunk 1 [12] - string = 'images'
+
+000000d0  hunk 1 [28] - string = 'qcaarmv8_HW261_kernel'
+000000ec  hunk 3 #0 [26] - info = 'Kernel for qcaarmv8_HW261'
+00000114  hunk 3 #37 [1] - avm,variants = ''
+00000124  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00000134  hunk 3 #65 [3345541] - data = <binary blob>
+00330dc8  hunk 3 #70 [7] - type = 'kernel'
+00330ddc  hunk 3 #75 [4] - arch = 'arm'
+00330dec  hunk 3 #80 [6] - os = 'linux'
+00330e00  hunk 3 #83 [5] - compression = 'lzma'
+00330e14  hunk 3 #95 [4] - load = 0x41208000
+00330e24  hunk 3 #100 [4] - entry = 0x41208000 = 1092648960
+00330e34  hunk 1 [12] - string = 'hash_0'
+00330e40  hunk 3 #106 [6] - algo = 'crc32'
+00330e54  hunk 3 #111 [4] - value = 0x51a03bed
+
+00330e64  hunk 2 [24] - string = 'avm,kallsyms'
+00330e7c  hunk 3 #117 [3] - avm,endianess = 'LE'
+00330e8c  hunk 3 #131 [4] - avm,kernel_text_start = 0xc0208000 = 3223355392
+00330e9c  hunk 3 #153 [4] - avm,names = 0xc082fc30 = 3229809712
+00330eac  hunk 3 #163 [4] - avm,token_table = 0xc08c4940 = 3230419264
+00330ebc  hunk 3 #179 [4] - avm,token_index = 0xc08c4ce0 = 3230420192
+00330ecc  hunk 3 #195 [4] - avm,num_syms = 0xc082fc20 = 3229809696
+00330edc  hunk 3 #208 [4] - avm,addresses = 0xc07fd730 = 3229603632
+00330eec  hunk 3 #222 [0] - avm,relative_base = <empty>
+00330ef8  hunk 3 #240 [0] - avm,offsets = <empty>
+
+00330f04  hunk 2 [40] - string = 'qcaarmv8_HW261_flat_dt_1'
+00330f2c  hunk 3 #0 [33] - info = 'Device Tree for qcaarmv8_HW261_1'
+00330f5c  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00330f6c  hunk 3 #65 [16134] - data = <binary blob>
+00334e80  hunk 3 #70 [8] - type = 'flat_dt'
+00334e94  hunk 3 #75 [4] - arch = 'arm'
+00334ea4  hunk 3 #83 [5] - compression = 'lzma'
+00334eb8  hunk 3 #95 [4] - load = 0x41c66000
+00334ec8  hunk 1 [12] - string = 'hash_0'
+00334ed4  hunk 3 #106 [6] - algo = 'crc32'
+00334ee8  hunk 3 #111 [4] - value = 0x1b0ad10a
+
+00334ef8  hunk 2 [40] - string = 'qcaarmv8_HW261_flat_dt_0'
+00334f20  hunk 3 #0 [33] - info = 'Device Tree for qcaarmv8_HW261_0'
+00334f50  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00334f60  hunk 3 #65 [16134] - data = <binary blob>
+00338e74  hunk 3 #70 [8] - type = 'flat_dt'
+00338e88  hunk 3 #75 [4] - arch = 'arm'
+00338e98  hunk 3 #83 [5] - compression = 'lzma'
+00338eac  hunk 3 #95 [4] - load = 0x41c66000
+00338ebc  hunk 1 [12] - string = 'hash_0'
+00338ec8  hunk 3 #106 [6] - algo = 'crc32'
+00338edc  hunk 3 #111 [4] - value = 0x1b0ad10a
+
+00338eec  hunk 2 [40] - string = 'qcaarmv8_HW261_flat_dt_2'
+00338f14  hunk 3 #0 [33] - info = 'Device Tree for qcaarmv8_HW261_2'
+00338f44  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00338f54  hunk 3 #65 [16099] - data = <binary blob>
+0033ce44  hunk 3 #70 [8] - type = 'flat_dt'
+0033ce58  hunk 3 #75 [4] - arch = 'arm'
+0033ce68  hunk 3 #83 [5] - compression = 'lzma'
+0033ce7c  hunk 3 #95 [4] - load = 0x41c66000
+0033ce8c  hunk 1 [12] - string = 'hash_0'
+0033ce98  hunk 3 #106 [6] - algo = 'crc32'
+0033ceac  hunk 3 #111 [4] - value = 0x1d4536e7
+
+0033cebc  hunk 2 [48] - string = 'qcaarmv8_HW261_squashFS_filesystem'
+0033ceec  hunk 3 #0 [28] - info = 'squashFS for qcaarmv8_HW261'
+0033cf14  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0033cf24  hunk 3 #252 [4] - avm,data-align = 0x00001000 = 4096
+0033cf34  hunk 3 #65 [26726400] - data = <binary blob>
+01cb9f40  hunk 3 #70 [11] - type = 'filesystem'
+01cb9f58  hunk 3 #83 [5] - compression = 'none'
+01cb9f6c  hunk 3 #95 [4] - load = 0x43000000
+01cb9f7c  hunk 3 #267 [97] - avm,kernel-args = 'mtdram=ram-filesystem,0x43000000,0x44a00000 mtdparts_ext=ram-filesystem:26726400@0x0(rootfs_ram)'
+01cb9fec  hunk 1 [12] - string = 'hash_0'
+01cb9ff8  hunk 3 #106 [6] - algo = 'crc32'
+01cba00c  hunk 3 #111 [4] - value = 0x64ac2890
+
+01cba01c  hunk 2 [32] - string = 'configurations'
+
+01cba03c  hunk 1 [28] - string = 'qcaarmv8_HW261_config_1'
+01cba058  hunk 3 #283 [22] - kernel = 'qcaarmv8_HW261_kernel'
+01cba07c  hunk 3 #290 [25] - fdt = 'qcaarmv8_HW261_flat_dt_1'
+01cba0a4  hunk 3 #294 [35] - squashFS = 'qcaarmv8_HW261_squashFS_filesystem'
+
+01cba0d4  hunk 2 [32] - string = 'qcaarmv8_HW261_config_0'
+01cba0f4  hunk 3 #283 [22] - kernel = 'qcaarmv8_HW261_kernel'
+01cba118  hunk 3 #290 [25] - fdt = 'qcaarmv8_HW261_flat_dt_0'
+01cba140  hunk 3 #294 [35] - squashFS = 'qcaarmv8_HW261_squashFS_filesystem'
+
+01cba170  hunk 2 [32] - string = 'qcaarmv8_HW261_config_2'
+01cba190  hunk 3 #283 [22] - kernel = 'qcaarmv8_HW261_kernel'
+01cba1b4  hunk 3 #290 [25] - fdt = 'qcaarmv8_HW261_flat_dt_2'
+01cba1dc  hunk 3 #294 [35] - squashFS = 'qcaarmv8_HW261_squashFS_filesystem'
+
+# Devicetree Blob (DTB) strings
+
+01cba20c  hunk 2 [28] - string = 'description'
+
+01cba228  hunk -> [9] - array[] = 'timestamp'
+01cba232  hunk -> [14] - array[] = 'avm,gu-version'
+01cba241  hunk -> [12] - array[] = 'avm,variants'
+01cba24e  hunk -> [14] - array[] = '#address-cells'
+01cba25d  hunk -> [4] - array[] = 'data'
+01cba262  hunk -> [4] - array[] = 'type'
+01cba267  hunk -> [4] - array[] = 'arch'
+01cba26c  hunk -> [2] - array[] = 'os'
+01cba26f  hunk -> [11] - array[] = 'compression'
+01cba27b  hunk -> [4] - array[] = 'load'
+01cba280  hunk -> [5] - array[] = 'entry'
+01cba286  hunk -> [4] - array[] = 'algo'
+01cba28b  hunk -> [5] - array[] = 'value'
+01cba291  hunk -> [13] - array[] = 'avm,endianess'
+01cba29f  hunk -> [21] - array[] = 'avm,kernel_text_start'
+01cba2b5  hunk -> [9] - array[] = 'avm,names'
+01cba2bf  hunk -> [15] - array[] = 'avm,token_table'
+01cba2cf  hunk -> [15] - array[] = 'avm,token_index'
+01cba2df  hunk -> [12] - array[] = 'avm,num_syms'
+01cba2ec  hunk -> [13] - array[] = 'avm,addresses'
+01cba2fa  hunk -> [17] - array[] = 'avm,relative_base'
+01cba30c  hunk -> [11] - array[] = 'avm,offsets'
+01cba318  hunk -> [14] - array[] = 'avm,data-align'
+01cba327  hunk -> [15] - array[] = 'avm,kernel-args'
+01cba337  hunk -> [6] - array[] = 'kernel'
+01cba33e  hunk -> [3] - array[] = 'fdt'
+01cba342  hunk -> [8] - array[] = 'squashFS'
+
+01cba34b  hunk 0 [0] - hunk end

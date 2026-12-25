@@ -1,0 +1,170 @@
+
+00000080  hunk 1 [8] - string = ''
+00000088  hunk 3 #0 [15] - info = 'FIT for HW0257'
+000000a4  hunk 3 #12 [4] - timestamp = 0x5fa14b75 = 1604406133
+000000b4  hunk 3 #22 [4] - avm,gu-version = 0x00014521 = 83233
+
+000000c4  hunk 1 [12] - string = 'images'
+
+000000d0  hunk 1 [24] - string = 'prxB_HW0257_kernel'
+000000e8  hunk 3 #0 [23] - info = 'Kernel for prxB_HW0257'
+0000010c  hunk 3 #37 [1] - avm,variants = ''
+0000011c  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+0000012c  hunk 3 #65 [1191017] - data = <binary blob>
+00122da4  hunk 3 #70 [7] - type = 'kernel'
+00122db8  hunk 3 #75 [5] - arch = 'mips'
+00122dcc  hunk 3 #80 [6] - os = 'linux'
+00122de0  hunk 3 #83 [5] - compression = 'lzma'
+00122df4  hunk 3 #95 [4] - load = 0x88000000
+00122e04  hunk 3 #100 [4] - entry = 0x88298f10 = 2284424976
+00122e14  hunk 1 [12] - string = 'hash_0'
+00122e20  hunk 3 #106 [6] - algo = 'crc32'
+00122e34  hunk 3 #111 [4] - value = 0xb4761fdd
+
+00122e44  hunk 2 [24] - string = 'avm,kallsyms'
+00122e5c  hunk 3 #117 [3] - avm,endianess = 'BE'
+00122e6c  hunk 3 #131 [4] - avm,kernel_text_start = 0x88000000 = 2281701376
+00122e7c  hunk 3 #153 [4] - avm,names = 0x882c8ec0 = 2284621504
+00122e8c  hunk 3 #163 [4] - avm,token_table = 0x882e9830 = 2284754992
+00122e9c  hunk 3 #179 [4] - avm,token_index = 0x882e9b90 = 2284755856
+00122eac  hunk 3 #195 [4] - avm,num_syms = 0x882c8eb0 = 2284621488
+00122ebc  hunk 3 #208 [0] - avm,addresses = <empty>
+00122ec8  hunk 3 #222 [4] - avm,relative_base = 0x882c8ea0 = 2284621472
+00122ed8  hunk 3 #240 [4] - avm,offsets = 0x882bcc70 = 2284571760
+
+00122ee8  hunk 2 [36] - string = 'prxB_HW0257_flat_dt_0'
+00122f0c  hunk 3 #0 [30] - info = 'Device Tree for prxB_HW0257_0'
+00122f38  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00122f48  hunk 3 #65 [1092] - data = <binary blob>
+00123398  hunk 3 #70 [8] - type = 'flat_dt'
+001233ac  hunk 3 #75 [5] - arch = 'mips'
+001233c0  hunk 3 #83 [5] - compression = 'lzma'
+001233d4  hunk 3 #95 [4] - load = 0x884e2000
+001233e4  hunk 1 [12] - string = 'hash_0'
+001233f0  hunk 3 #106 [6] - algo = 'crc32'
+00123404  hunk 3 #111 [4] - value = 0x3c53ca34
+
+00123414  hunk 2 [32] - string = 'prxB_HW0257_ramdisk'
+00123434  hunk 3 #0 [24] - info = 'Ramdisk for prxB_HW0257'
+00123458  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+00123468  hunk 3 #65 [1700705] - data = <binary blob>
+002c27d8  hunk 3 #70 [8] - type = 'ramdisk'
+002c27ec  hunk 3 #75 [5] - arch = 'mips'
+002c2800  hunk 3 #80 [6] - os = 'linux'
+002c2814  hunk 3 #83 [5] - compression = 'none'
+002c2828  hunk 3 #95 [4] - load = 0x8b000000
+002c2838  hunk 1 [12] - string = 'hash_0'
+002c2844  hunk 3 #106 [6] - algo = 'crc32'
+002c2858  hunk 3 #111 [4] - value = 0x0ef19ad8
+
+002c2868  hunk 2 [32] - string = 'prxI_HW257_kernel'
+002c2888  hunk 3 #0 [22] - info = 'Kernel for prxI_HW257'
+002c28ac  hunk 3 #37 [9] - avm,variants = 'aon, pon'
+002c28c4  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+002c28d4  hunk 3 #65 [3282652] - data = <binary blob>
+005e3fbc  hunk 3 #70 [7] - type = 'kernel'
+005e3fd0  hunk 3 #75 [5] - arch = 'mips'
+005e3fe4  hunk 3 #80 [6] - os = 'linux'
+005e3ff8  hunk 3 #83 [5] - compression = 'lzma'
+005e400c  hunk 3 #95 [4] - load = 0x70000000
+005e401c  hunk 3 #100 [4] - entry = 0x7077a400 = 1886888960
+005e402c  hunk 1 [12] - string = 'hash_0'
+005e4038  hunk 3 #106 [6] - algo = 'crc32'
+005e404c  hunk 3 #111 [4] - value = 0xaa110233
+
+005e405c  hunk 2 [24] - string = 'avm,kallsyms'
+005e4074  hunk 3 #117 [3] - avm,endianess = 'BE'
+005e4084  hunk 3 #131 [4] - avm,kernel_text_start = 0x70000000 = 1879048192
+005e4094  hunk 3 #153 [4] - avm,names = 0x70838590 = 1887667600
+005e40a4  hunk 3 #163 [4] - avm,token_table = 0x70889d20 = 1888001312
+005e40b4  hunk 3 #179 [4] - avm,token_index = 0x7088a060 = 1888002144
+005e40c4  hunk 3 #195 [4] - avm,num_syms = 0x70838580 = 1887667584
+005e40d4  hunk 3 #208 [0] - avm,addresses = <empty>
+005e40e0  hunk 3 #222 [4] - avm,relative_base = 0x70838570 = 1887667568
+005e40f0  hunk 3 #240 [4] - avm,offsets = 0x7081c620 = 1887553056
+
+005e4100  hunk 2 [40] - string = 'prxI_HW257_flat_dt_0_aon'
+005e4128  hunk 3 #0 [33] - info = 'Device Tree for prxI_HW257_0_aon'
+005e4158  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+005e4168  hunk 3 #65 [7917] - data = <binary blob>
+005e6064  hunk 3 #70 [8] - type = 'flat_dt'
+005e6078  hunk 3 #75 [5] - arch = 'mips'
+005e608c  hunk 3 #83 [5] - compression = 'lzma'
+005e60a0  hunk 3 #95 [4] - load = 0x70fe4000
+005e60b0  hunk 1 [12] - string = 'hash_0'
+005e60bc  hunk 3 #106 [6] - algo = 'crc32'
+005e60d0  hunk 3 #111 [4] - value = 0xcf9e37b4
+
+005e60e0  hunk 2 [40] - string = 'prxI_HW257_flat_dt_0_pon'
+005e6108  hunk 3 #0 [33] - info = 'Device Tree for prxI_HW257_0_pon'
+005e6138  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+005e6148  hunk 3 #65 [7884] - data = <binary blob>
+005e8020  hunk 3 #70 [8] - type = 'flat_dt'
+005e8034  hunk 3 #75 [5] - arch = 'mips'
+005e8048  hunk 3 #83 [5] - compression = 'lzma'
+005e805c  hunk 3 #95 [4] - load = 0x70fe4000
+005e806c  hunk 1 [12] - string = 'hash_0'
+005e8078  hunk 3 #106 [6] - algo = 'crc32'
+005e808c  hunk 3 #111 [4] - value = 0xb9298e1b
+
+005e809c  hunk 2 [32] - string = 'prxI_HW257_ramdisk'
+005e80bc  hunk 3 #0 [23] - info = 'Ramdisk for prxI_HW257'
+005e80e0  hunk 3 #50 [4] - #address-cells = 0x00000001 = 1
+005e80f0  hunk 3 #65 [35458093] - data = <binary blob>
+027b8d2c  hunk 3 #70 [8] - type = 'ramdisk'
+027b8d40  hunk 3 #75 [5] - arch = 'mips'
+027b8d54  hunk 3 #80 [6] - os = 'linux'
+027b8d68  hunk 3 #83 [5] - compression = 'none'
+027b8d7c  hunk 3 #95 [4] - load = 0x90000000
+027b8d8c  hunk 1 [12] - string = 'hash_0'
+027b8d98  hunk 3 #106 [6] - algo = 'crc32'
+027b8dac  hunk 3 #111 [4] - value = 0x9b59e2d4
+
+027b8dbc  hunk 2 [32] - string = 'configurations'
+
+027b8ddc  hunk 1 [28] - string = 'prxB_HW0257_config_0'
+027b8df8  hunk 3 #252 [19] - kernel = 'prxB_HW0257_kernel'
+027b8e18  hunk 3 #259 [22] - fdt = 'prxB_HW0257_flat_dt_0'
+027b8e3c  hunk 3 #263 [20] - ramdisk = 'prxB_HW0257_ramdisk'
+
+027b8e5c  hunk 2 [32] - string = 'prxI_HW257_config_0_aon'
+027b8e7c  hunk 3 #252 [18] - kernel = 'prxI_HW257_kernel'
+027b8e9c  hunk 3 #259 [25] - fdt = 'prxI_HW257_flat_dt_0_aon'
+027b8ec4  hunk 3 #263 [19] - ramdisk = 'prxI_HW257_ramdisk'
+
+027b8ee4  hunk 2 [32] - string = 'prxI_HW257_config_0_pon'
+027b8f04  hunk 3 #252 [18] - kernel = 'prxI_HW257_kernel'
+027b8f24  hunk 3 #259 [25] - fdt = 'prxI_HW257_flat_dt_0_pon'
+027b8f4c  hunk 3 #263 [19] - ramdisk = 'prxI_HW257_ramdisk'
+
+# Devicetree Blob (DTB) strings
+
+027b8f6c  hunk 2 [28] - string = 'description'
+
+027b8f88  hunk -> [9] - array[] = 'timestamp'
+027b8f92  hunk -> [14] - array[] = 'avm,gu-version'
+027b8fa1  hunk -> [12] - array[] = 'avm,variants'
+027b8fae  hunk -> [14] - array[] = '#address-cells'
+027b8fbd  hunk -> [4] - array[] = 'data'
+027b8fc2  hunk -> [4] - array[] = 'type'
+027b8fc7  hunk -> [4] - array[] = 'arch'
+027b8fcc  hunk -> [2] - array[] = 'os'
+027b8fcf  hunk -> [11] - array[] = 'compression'
+027b8fdb  hunk -> [4] - array[] = 'load'
+027b8fe0  hunk -> [5] - array[] = 'entry'
+027b8fe6  hunk -> [4] - array[] = 'algo'
+027b8feb  hunk -> [5] - array[] = 'value'
+027b8ff1  hunk -> [13] - array[] = 'avm,endianess'
+027b8fff  hunk -> [21] - array[] = 'avm,kernel_text_start'
+027b9015  hunk -> [9] - array[] = 'avm,names'
+027b901f  hunk -> [15] - array[] = 'avm,token_table'
+027b902f  hunk -> [15] - array[] = 'avm,token_index'
+027b903f  hunk -> [12] - array[] = 'avm,num_syms'
+027b904c  hunk -> [13] - array[] = 'avm,addresses'
+027b905a  hunk -> [17] - array[] = 'avm,relative_base'
+027b906c  hunk -> [11] - array[] = 'avm,offsets'
+027b9078  hunk -> [6] - array[] = 'kernel'
+027b907f  hunk -> [3] - array[] = 'fdt'
+027b9083  hunk -> [7] - array[] = 'ramdisk'
+
+027b908b  hunk 0 [0] - hunk end

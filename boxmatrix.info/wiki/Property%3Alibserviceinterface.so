@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libserviceinterface.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libserviceinterface.so","wgTitle":"libserviceinterface.so","wgCurRevisionId":121235,"wgRevisionId":121235,"wgArticleId":10615,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libserviceinterface.so","wgRelevantArticleId":10615,"wgRequestId":"Y@JqPdxr2rWqLOovZ4XOWwAAAA4","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["7"],"firmw":["6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","6.98","6.98 - '''7.51'''","7.39 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.31'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.39'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.39 - '''7.51'''","7.39 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","7.19 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","7.08 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.51'''","6.98 - '''7.16'''","6.98 - '''7.16'''","6.98 - '''7.16'''","6.98 - '''7.16'''","7.39 - '''7.51'''"],"symbol":["ServiceInterface::CheckMsgForValidity","ServiceInterface::GetSocketBindings","ServiceInterface::IsMsgReadCompletely","ServiceInterface::SAdapterData::Check","ServiceInterface::SAdapterDataActive::Check","ServiceInterface::SAdapterDataBridgedDevices::Check","ServiceInterface::SAdapterDataBridgedDevices::GetNumberOfDevices","ServiceInterface::SAdapterDataConnectionTypeToHost::Check","ServiceInterface::SAdapterDataCoupling::Check","ServiceInterface::SAdapterDataEN50561::Check","ServiceInterface::SAdapterDataEthernet::Check","ServiceInterface::SAdapterDataEthernet::SpeedToMbps","ServiceInterface::SAdapterDataFirmware::Check","ServiceInterface::SAdapterDataGdpm::Check","ServiceInterface::SAdapterDataGdpm::SAdapterDataGdpm","ServiceInterface::SAdapterDataGreenMode::Check","ServiceInterface::SAdapterDataIP::Check","ServiceInterface::SAdapterDataKeys::Check","ServiceInterface::SAdapterDataLED::Check","ServiceInterface::SAdapterDataLLDP::Check","ServiceInterface::SAdapterDataLLDP::GetNextEntry","ServiceInterface::SAdapterDataLLDP_Device::Check","ServiceInterface::SAdapterDataLLDP_Device::GetChassisID","ServiceInterface::SAdapterDataLLDP_Device::GetPortDesc","ServiceInterface::SAdapterDataLLDP_Device::GetPortID","ServiceInterface::SAdapterDataLLDP_Value::Check","ServiceInterface::SAdapterDataLocal::Check","ServiceInterface::SAdapterDataManufacturer::Check","ServiceInterface::SAdapterDataMediumUtilization::Check","ServiceInterface::SAdapterDataName::Check","ServiceInterface::SAdapterDataNetwork::Check","ServiceInterface::SAdapterDataNetwork::GetNextConnection","ServiceInterface::SAdapterDataNetwork::GetNextEntry","ServiceInterface::SAdapterDataNetworkRoles::Check","ServiceInterface::SAdapterDataNetwork_Connection::Check","ServiceInterface::SAdapterDataNetwork_Connection::Init","ServiceInterface::SAdapterDataNetwork_Connection::SAdapterDataNetwork_Connection","ServiceInterface::SAdapterDataPSD::Check","ServiceInterface::SAdapterDataProduct::Check","ServiceInterface::SAdapterDataSetPrescalerBackOff::Check","ServiceInterface::SAdapterDataTR069::Check","ServiceInterface::SAdapterDataUptime::Check","ServiceInterface::SAdapterDataZeroCross::Check","ServiceInterface::SAdapterWithData::Check","ServiceInterface::SAdapterWithData::GetNextEntry","ServiceInterface::SCnfAddAdapterToNetwork::Check","ServiceInterface::SCnfAddAdapterToNetwork::SCnfAddAdapterToNetwork","ServiceInterface::SCnfBlinkLEDs::Check","ServiceInterface::SCnfBlinkLEDs::SCnfBlinkLEDs","ServiceInterface::SCnfCancel::Check","ServiceInterface::SCnfCancel::SCnfCancel","ServiceInterface::SCnfFirmwareupdate::Check","ServiceInterface::SCnfFirmwareupdate::SCnfFirmwareupdate","ServiceInterface::SCnfFirmwareupdateURL::Check","ServiceInterface::SCnfFirmwareupdateURL::SCnfFirmwareupdateURL","ServiceInterface::SCnfGetAdapterData::Check","ServiceInterface::SCnfGetAdapterData::GetNextEntry","ServiceInterface::SCnfGetAdapterData::SCnfGetAdapterData","ServiceInterface::SCnfGetAdapterModule::Check","ServiceInterface::SCnfGetAdapterModule::GetModule","ServiceInterface::SCnfGetAdapterModule::SCnfGetAdapterModule","ServiceInterface::SCnfGetGenerateTraffic::Check","ServiceInterface::SCnfGetGenerateTraffic::GetNumberOfTraffics","ServiceInterface::SCnfGetGenerateTraffic::SCnfGetGenerateTraffic","ServiceInterface::SCnfGetPrescaler::Check","ServiceInterface::SCnfGetPrescaler::RawPrescalerValueToDecibels","ServiceInterface::SCnfGetPrescaler::SCnfGetPrescaler","ServiceInterface::SCnfGetPrescaler::ToneToFrequency","ServiceInterface::SCnfGetPsdNotches::Check","ServiceInterface::SCnfGetPsdNotches::SCnfGetPsdNotches","ServiceInterface::SCnfGetStatistics::Check","ServiceInterface::SCnfGetStatistics::GetNextEntry","ServiceInterface::SCnfGetStatistics::GetSamplingPeriodsPerDay","ServiceInterface::SCnfGetStatistics::SCnfGetStatistics","ServiceInterface::SCnfGetToneMaps::Check","ServiceInterface::SCnfGetToneMaps::FindTonemap","ServiceInterface::SCnfGetToneMaps::GetTonemap","ServiceInterface::SCnfGetToneMaps::SCnfGetToneMaps","ServiceInterface::SCnfModifyPrescaler::Check","ServiceInterface::SCnfModifyPrescaler::SCnfModifyPrescaler","ServiceInterface::SCnfProtocol::Check","ServiceInterface::SCnfProtocol::SCnfProtocol","ServiceInterface::SCnfRegisterNotifications::Check","ServiceInterface::SCnfRegisterNotifications::SCnfRegisterNotifications","ServiceInterface::SCnfReset::Check","ServiceInterface::SCnfReset::SCnfReset","ServiceInterface::SCnfSetCoupling::Check","ServiceInterface::SCnfSetCoupling::SCnfSetCoupling","ServiceInterface::SCnfSetGdpm::Check","ServiceInterface::SCnfSetGdpm::SCnfSetGdpm","ServiceInterface::SCnfSetGenerateTraffic::Check","ServiceInterface::SCnfSetGenerateTraffic::SCnfSetGenerateTraffic","ServiceInterface::SCnfSetGreenMode::Check","ServiceInterface::SCnfSetGreenMode::SCnfSetGreenMode","ServiceInterface::SCnfSetLEDs::Check","ServiceInterface::SCnfSetLEDs::SCnfSetLEDs","ServiceInterface::SCnfSetNMK::Check","ServiceInterface::SCnfSetNMK::SCnfSetNMK","ServiceInterface::SCnfSetNMKForAVLN::Check","ServiceInterface::SCnfSetNMKForAVLN::GetFailures","ServiceInterface::SCnfSetNMKForAVLN::SCnfSetNMKForAVLN","ServiceInterface::SCnfSetName::Check","ServiceInterface::SCnfSetName::SCnfSetName","ServiceInterface::SCnfSetPrescalerBackOff::Check","ServiceInterface::SCnfSetPrescalerBackOff::SCnfSetPrescalerBackOff","ServiceInterface::SCnfSetTR069::Check","ServiceInterface::SCnfSetTR069::SCnfSetTR069","ServiceInterface::SCnfSimpleConnect::Check","ServiceInterface::SCnfSimpleConnect::SCnfSimpleConnect","ServiceInterface::SCnfStartSimpleConnect::Check","ServiceInterface::SCnfStartSimpleConnect::SCnfStartSimpleConnect","ServiceInterface::SCnfWakeupAVMRepeater::Check","ServiceInterface::SCnfWakeupAVMRepeater::SCnfWakeupAVMRepeater","ServiceInterface::SGenerateTraffic::Check","ServiceInterface::SGenerateTraffic::SGenerateTraffic","ServiceInterface::SIndCommandProgress::Check","ServiceInterface::SIndCommandProgress::SIndCommandProgress","ServiceInterface::SIndOnAdapterAddRemove::Check","ServiceInterface::SIndOnAdapterAddRemove::SIndOnAdapterAddRemove","ServiceInterface::SIndOnAdapterUpdate::Check","ServiceInterface::SIndOnAdapterUpdate::SIndOnAdapterUpdate","ServiceInterface::SIndOnDebugMessage::Check","ServiceInterface::SIndOnDebugMessage::SIndOnDebugMessage","ServiceInterface::SIndOnUpdateStatistics::Check","ServiceInterface::SIndOnUpdateStatistics::SIndOnUpdateStatistics","ServiceInterface::SIndProtocol::Check","ServiceInterface::SIndProtocol::SIndProtocol","ServiceInterface::SMsgHeader::Check","ServiceInterface::SMsgHeader::GetMsg","ServiceInterface::SMsgHeader::GetMsgType","ServiceInterface::SMsgHeader::SMsgHeader","ServiceInterface::SMsgHeaderReply::Check","ServiceInterface::SMsgHeaderReply::SMsgHeaderReply","ServiceInterface::SPrescalerBackOff::Check","ServiceInterface::SPrescalerBackOff::SPrescalerBackOff","ServiceInterface::SPrescalerModification::Check","ServiceInterface::SProtocolData::Check","ServiceInterface::SProtocolData::SProtocolData","ServiceInterface::SReqAddAdapterToNetwork::Check","ServiceInterface::SReqAddAdapterToNetwork::SReqAddAdapterToNetwork","ServiceInterface::SReqBlinkLEDs::Check","ServiceInterface::SReqBlinkLEDs::SReqBlinkLEDs","ServiceInterface::SReqCancel::Check","ServiceInterface::SReqCancel::SReqCancel","ServiceInterface::SReqFirmwareupdate::Check","ServiceInterface::SReqFirmwareupdate::GetImage","ServiceInterface::SReqFirmwareupdate::GetImageLength","ServiceInterface::SReqFirmwareupdate::SReqFirmwareupdate","ServiceInterface::SReqFirmwareupdateURL::Check","ServiceInterface::SReqFirmwareupdateURL::SReqFirmwareupdateURL","ServiceInterface::SReqGetAdapterData::Check","ServiceInterface::SReqGetAdapterData::SReqGetAdapterData","ServiceInterface::SReqGetAdapterModule::Check","ServiceInterface::SReqGetAdapterModule::SReqGetAdapterModule","ServiceInterface::SReqGetGenerateTraffic::Check","ServiceInterface::SReqGetGenerateTraffic::SReqGetGenerateTraffic","ServiceInterface::SReqGetPrescaler::Check","ServiceInterface::SReqGetPrescaler::SReqGetPrescaler","ServiceInterface::SReqGetPsdNotches::Check","ServiceInterface::SReqGetPsdNotches::SReqGetPsdNotches","ServiceInterface::SReqGetStatistics::Check","ServiceInterface::SReqGetStatistics::SReqGetStatistics","ServiceInterface::SReqGetToneMaps::Check","ServiceInterface::SReqGetToneMaps::SReqGetToneMaps","ServiceInterface::SReqModifyPrescaler::Check","ServiceInterface::SReqModifyPrescaler::GetNumberOfModifications","ServiceInterface::SReqModifyPrescaler::SReqModifyPrescaler","ServiceInterface::SReqProtocol::Check","ServiceInterface::SReqProtocol::SReqProtocol","ServiceInterface::SReqRegisterNotifications::Check","ServiceInterface::SReqRegisterNotifications::SReqRegisterNotifications","ServiceInterface::SReqReset::Check","ServiceInterface::SReqReset::SReqReset","ServiceInterface::SReqSetCoupling::Check","ServiceInterface::SReqSetCoupling::SReqSetCoupling","ServiceInterface::SReqSetGdpm::Check","ServiceInterface::SReqSetGdpm::SReqSetGdpm","ServiceInterface::SReqSetGenerateTraffic::Check","ServiceInterface::SReqSetGenerateTraffic::GetNumberOfTraffics","ServiceInterface::SReqSetGenerateTraffic::SReqSetGenerateTraffic","ServiceInterface::SReqSetGreenMode::Check","ServiceInterface::SReqSetGreenMode::SReqSetGreenMode","ServiceInterface::SReqSetLEDs::Check","ServiceInterface::SReqSetLEDs::SReqSetLEDs","ServiceInterface::SReqSetNMK::Check","ServiceInterface::SReqSetNMK::SReqSetNMK","ServiceInterface::SReqSetNMKForAVLN::Check","ServiceInterface::SReqSetNMKForAVLN::SReqSetNMKForAVLN","ServiceInterface::SReqSetName::Check","ServiceInterface::SReqSetName::SReqSetName","ServiceInterface::SReqSetPrescalerBackOff::Check","ServiceInterface::SReqSetPrescalerBackOff::GetNumberOfBackOffs","ServiceInterface::SReqSetPrescalerBackOff::SReqSetPrescalerBackOff","ServiceInterface::SReqSetTR069::Check","ServiceInterface::SReqSetTR069::SReqSetTR069","ServiceInterface::SReqSimpleConnect::Check","ServiceInterface::SReqSimpleConnect::SReqSimpleConnect","ServiceInterface::SReqStartSimpleConnect::Check","ServiceInterface::SReqStartSimpleConnect::SReqStartSimpleConnect","ServiceInterface::SReqWakeupAVMRepeater::Check","ServiceInterface::SReqWakeupAVMRepeater::SReqWakeupAVMRepeater","ServiceInterface::SRspCommandProgress::Check","ServiceInterface::SRspCommandProgress::SRspCommandProgress","ServiceInterface::SRspOnAdapterAddRemove::Check","ServiceInterface::SRspOnAdapterAddRemove::SRspOnAdapterAddRemove","ServiceInterface::SRspOnAdapterUpdate::Check","ServiceInterface::SRspOnAdapterUpdate::SRspOnAdapterUpdate","ServiceInterface::SRspOnDebugMessage::Check","ServiceInterface::SRspOnDebugMessage::SRspOnDebugMessage","ServiceInterface::SRspOnUpdateStatistics::Check","ServiceInterface::SRspOnUpdateStatistics::SRspOnUpdateStatistics","ServiceInterface::SRspProtocol::Check","ServiceInterface::SRspProtocol::SRspProtocol","ServiceInterface::SStatisticsAdapter::Check","ServiceInterface::SStatisticsAdapter::GetNextEntry","ServiceInterface::SStatisticsAdapter::SStatisticsAdapter","ServiceInterface::SStatisticsData::Check","ServiceInterface::SStatisticsData::Init","ServiceInterface::SStatisticsData::SStatisticsData","ServiceInterface::SStatisticsRemoteAdapter::Check","ServiceInterface::SStatisticsRemoteAdapter::GetLast24h","ServiceInterface::SStatisticsRemoteAdapter::GetLastWeek","ServiceInterface::SStatisticsRemoteAdapter::GetNextEntryUnchecked","ServiceInterface::SStatisticsRemoteAdapter::SRange::GetNextEntry","ServiceInterface::SStatisticsRemoteAdapter::SRange::SRange","ServiceInterface::SStatisticsRemoteAdapter::SStatisticsRemoteAdapter","ServiceInterface::SStringWithNullbyte::Check","ServiceInterface::SStringWithNullbyte::GetLen","ServiceInterface::SStringWithNullbyte::GetStringLen","ServiceInterface::SToneMap::Check","ServiceInterface::SToneMap::SToneMap","ServiceInterface::SetMaxMessageLength","ServiceInterface::SetMinVersionClient","ServiceInterface::SetMinVersionServer","ServiceInterface::operator\u003C","ServiceInterface::operator==","ServiceInterface::rdp","ServiceInterface::wrp","std::pair\u003CServiceInterface::MsgValidity, CommandResult\u003E ServiceInterface::SafeCallCheckMemFunc\u003Cvoid\u003E"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@05ba0j7",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libserviceinterface.so - Abstract service interface to Powerline (PLC) devices - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libserviceinterface.so" href="/w/index.php?title=Special:ExportRDF/Property:libserviceinterface.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libserviceinterface_so rootpage-Property_libserviceinterface_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 15:11, 7 February 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libserviceinterface.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libserviceinterface.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibserviceinterface.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibserviceinterface.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibserviceinterface.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibserviceinterface.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibserviceinterface.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibserviceinterface.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseoa15e"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libserviceinterface.so</b>    -   type <b><a href="/wiki/libserviceinterface.so" class="mw-redirect" title="libserviceinterface.so">Link</a></b>, Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libserviceinterface.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libserviceinterface.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libserviceinterface.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libserviceinterface.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libserviceinterface.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libserviceinterface.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>AVM</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /lib, /usr/lib<br>Lab+Rel: /lib, /usr/lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 36.8k - 102k, Link   -   Firmware: 6.98 - <b>7.51</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Abstract service interface to <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> (<a href="/w/index.php?title=PLC&amp;action=edit&amp;redlink=1" class="new" title="PLC (page does not exist)">PLC</a>) devices
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>libserviceinterface.so</b> is an abstract service interface to <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> (<a href="/w/index.php?title=PLC&amp;action=edit&amp;redlink=1" class="new" title="PLC (page does not exist)">PLC</a>) devices.
+</p><p>It interconnects all <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> related libraries and services:
+</p>
+<ul><li><a href="/wiki/libluaplc.so" class="mw-redirect" title="libluaplc.so">libluaplc.so</a>   -   <a href="/w/index.php?title=Lua-Library&amp;action=edit&amp;redlink=1" class="new" title="Lua-Library (page does not exist)">Lua-Library</a> for accessing <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> devices</li>
+<li><a href="/wiki/libmesh_plcservice.so" class="mw-redirect" title="libmesh plcservice.so">libmesh_plcservice.so</a>   -   <a href="/wiki/meshd" title="meshd">meshd</a> topology extension for <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> devices</li>
+<li><a href="/wiki/libplcctlmgr.so" class="mw-redirect" title="libplcctlmgr.so">libplcctlmgr.so</a>   -   <a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library for accessing <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> devices</li>
+<li><a href="/wiki/dpm_manager" title="dpm manager">dpm_manager</a>   -   <a href="/w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> / <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> interference mitigation manager daemon</li>
+<li><a href="/wiki/plcd" title="plcd">plcd</a>   -   <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> remote administration daemon</li></ul><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2023-02-07 07:21 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">30
+</td>
+<td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">7.08 - <b>7.16</b>
+</td>
+<td>Networking, I/O and helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">51
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libewnwlinux.so" title="Property:libewnwlinux.so">libewnwlinux.so</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">7.08 - <b>7.16</b>
+</td>
+<td><a href="/w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a> networking functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">51
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libm.so" title="Property:libm.so">libm.so</a></b>
+</td>
+<td style="text-align:center;">39
+</td>
+<td style="text-align:center;">6.98 - <b>7.50</b>
+</td>
+<td>C math library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libplcaccess.so" title="Property:libplcaccess.so">libplcaccess.so</a></b>
+</td>
+<td style="text-align:center;">51
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> (<a href="/w/index.php?title=PLC&amp;action=edit&amp;redlink=1" class="new" title="PLC (page does not exist)">PLC</a>) access and administration <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpthread.so" title="Property:libpthread.so">libpthread.so</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">7.08 - <b>7.16</b>
+</td>
+<td><a href="/w/index.php?title=POSIX&amp;action=edit&amp;redlink=1" class="new" title="POSIX (page does not exist)">POSIX</a> threading library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libstdc%2B%2B.so" title="Property:libstdc++.so">libstdc++.so</a></b>
+</td>
+<td style="text-align:center;">51
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=GNU&amp;action=edit&amp;redlink=1" class="new" title="GNU (page does not exist)">GNU</a> C++ library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libwebsrv.so" title="Property:libwebsrv.so">libwebsrv.so</a></b>
+</td>
+<td style="text-align:center;">34
+</td>
+<td style="text-align:center;">7.08 - <b>7.16</b>
+</td>
+<td><a href="/wiki/HTTP" class="mw-redirect" title="HTTP">HTTP</a> / <a href="/wiki/HTTPS" title="HTTPS">HTTPS</a> webserver and tools.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libluaplc.so" title="Property:libluaplc.so">libluaplc.so</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=Lua-Library&amp;action=edit&amp;redlink=1" class="new" title="Lua-Library (page does not exist)">Lua-Library</a> for accessing <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> devices
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libmesh_plcservice.so" title="Property:libmesh plcservice.so">libmesh_plcservice.so</a></b>
+</td>
+<td style="text-align:center;">49
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><a href="/wiki/meshd" title="meshd">meshd</a> topology extension for <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> devices
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libplcctlmgr.so" title="Property:libplcctlmgr.so">libplcctlmgr.so</a></b>
+</td>
+<td style="text-align:center;">42
+</td>
+<td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><a href="/wiki/ctlmgr" title="ctlmgr">ctlmgr</a> plugin library for accessing <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> devices
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:dpm_manager_(avmcmd)" title="Property:dpm manager (avmcmd)">dpm_manager</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">18
+</td>
+<td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=DSL&amp;action=edit&amp;redlink=1" class="new" title="DSL (page does not exist)">DSL</a> / <a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> interference mitigation manager daemon.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:plcd_(avmcmd)" title="Property:plcd (avmcmd)">plcd</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">51
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=Powerline&amp;action=edit&amp;redlink=1" class="new" title="Powerline (page does not exist)">Powerline</a> (<a href="/w/index.php?title=PLC&amp;action=edit&amp;redlink=1" class="new" title="PLC (page does not exist)">PLC</a>) remote administration daemon.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><th scope="row" colspan="7">15 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2023-02-07 05:56 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_3490" title="FRITZ!Box 3490">FRITZ!Box 3490</a></b> (main)
+</td>
+<td style="text-align:center;">7.01 - <b>7.30</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">50.2k - 73.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4020" title="FRITZ!Box 4020">FRITZ!Box 4020</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.02</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">50.2k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4040" title="FRITZ!Box 4040">FRITZ!Box 4040</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">36.8k - 77.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_4060" title="FRITZ!Box 4060">FRITZ!Box 4060</a></b>
+</td>
+<td style="text-align:center;">7.26 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">57.4k - 73.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5490" title="FRITZ!Box 5490">FRITZ!Box 5490</a></b> (main)
+</td>
+<td style="text-align:center;">7.01 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">50.2k - 73.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5491" title="FRITZ!Box 5491">FRITZ!Box 5491</a></b> (main)
+</td>
+<td style="text-align:center;">7.01 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">50.2k - 73.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5530_Fiber" title="FRITZ!Box 5530 Fiber">FRITZ!Box 5530 Fiber</a></b> (main)
+</td>
+<td style="text-align:center;">7.21 - <b>7.30</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">86.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_5590_Fiber" title="FRITZ!Box 5590 Fiber">FRITZ!Box 5590 Fiber</a></b> (arm)
+</td>
+<td style="text-align:center;">7.27 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">57.4k - 73.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.01 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">46.6k - 69.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6430_Cable" title="FRITZ!Box 6430 Cable">FRITZ!Box 6430 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.01 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">46.6k - 69.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.00 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">46.6k - 81.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.00 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">46.6k - 81.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">6.110 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">46.6k - 81.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.110 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">46.6k - 81.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">46.6k - 85.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.04 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">46.6k - 85.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">49.6k - 85.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">49.6k - 85.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">70.3k - 85.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">70.3k - 85.3k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v1" title="FRITZ!Box 6820 LTE v1">FRITZ!Box 6820 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">50.2k - 73.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v2" title="FRITZ!Box 6820 LTE v2">FRITZ!Box 6820 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">50.2k - 73.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6820_LTE_v3" title="FRITZ!Box 6820 LTE v3">FRITZ!Box 6820 LTE v3</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.29</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">73.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_LTE" title="FRITZ!Box 6850 LTE">FRITZ!Box 6850 LTE</a></b>
+</td>
+<td style="text-align:center;">7.21 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">61.5k - 95.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6850_5G" title="FRITZ!Box 6850 5G">FRITZ!Box 6850 5G</a></b>
+</td>
+<td style="text-align:center;">7.24 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">61.5k - 77.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE" class="mw-redirect" title="FRITZ!Box 6890 LTE">FRITZ!Box 6890 LTE</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">56.7k - 95.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v1" title="FRITZ!Box 6890 LTE v1">FRITZ!Box 6890 LTE v1</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">56.7k - 95.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6890_LTE_v2" title="FRITZ!Box 6890 LTE v2">FRITZ!Box 6890 LTE v2</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">56.7k - 95.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7362_SL" title="FRITZ!Box 7362 SL">FRITZ!Box 7362 SL</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.13</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">49.2k - 51.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7430" title="FRITZ!Box 7430">FRITZ!Box 7430</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">49.2k - 73.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7490" title="FRITZ!Box 7490">FRITZ!Box 7490</a></b> (main)
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">49.2k - 90.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7510" title="FRITZ!Box 7510">FRITZ!Box 7510</a></b>
+</td>
+<td style="text-align:center;">7.30 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">57.5k - 73.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520" title="FRITZ!Box 7520">FRITZ!Box 7520</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.50</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">36.8k - 77.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7520_v2" title="FRITZ!Box 7520 v2">FRITZ!Box 7520 v2</a></b> (arm)
+</td>
+<td style="text-align:center;">7.30 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">61.5k - 77.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530" title="FRITZ!Box 7530">FRITZ!Box 7530</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">36.8k - 77.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7530_AX" title="FRITZ!Box 7530 AX">FRITZ!Box 7530 AX</a></b>
+</td>
+<td style="text-align:center;">7.20 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">61.4k - 77.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7560" title="FRITZ!Box 7560">FRITZ!Box 7560</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">55.7k - 86.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7580" title="FRITZ!Box 7580">FRITZ!Box 7580</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">55.7k - 86.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7581" title="FRITZ!Box 7581">FRITZ!Box 7581</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">36.9k - 41.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7582" title="FRITZ!Box 7582">FRITZ!Box 7582</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.16</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">36.9k - 41.4k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583" title="FRITZ!Box 7583">FRITZ!Box 7583</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.31</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">56.7k - 86.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7583_VDSL" title="FRITZ!Box 7583 VDSL">FRITZ!Box 7583 VDSL</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">86.0k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590" title="FRITZ!Box 7590">FRITZ!Box 7590</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">55.7k - 102k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_7590_AX" title="FRITZ!Box 7590 AX">FRITZ!Box 7590 AX</a></b>
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">86.0k - 102k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_3000" title="FRITZ!Repeater 3000">FRITZ!Repeater 3000</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">69.6k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Repeater_3000_AX" title="FRITZ!Repeater 3000 AX">FRITZ!Repeater 3000 AX</a></b>
+</td>
+<td style="text-align:center;"><b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">65.6k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_540E" title="FRITZ!Powerline 540E">FRITZ!Powerline 540E</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.14</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">50.2k - 51.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_546E" title="FRITZ!Powerline 546E">FRITZ!Powerline 546E</a></b>
+</td>
+<td style="text-align:center;">6.98 - <b>7.10</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">50.2k - 51.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1240E" title="FRITZ!Powerline 1240E">FRITZ!Powerline 1240E</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.14</b>
+</td>
+<td>/usr/lib
+</td>
+<td style="text-align:center;">50.2k - 51.1k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1260E" title="FRITZ!Powerline 1260E">FRITZ!Powerline 1260E</a></b>
+</td>
+<td style="text-align:center;">7.01 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">36.8k - 61.5k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Powerline_1260" title="FRITZ!Powerline 1260">FRITZ!Powerline 1260</a></b>
+</td>
+<td style="text-align:center;">7.08 - <b>7.29</b>
+</td>
+<td>/lib, /usr/lib
+</td>
+<td style="text-align:center;">37.5k - 61.5k, Link
+</td></tr><tr><th scope="row" colspan="4">51 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2023-02-07 07:21 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::CheckMsgForValidity</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::GetSocketBindings</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::IsMsgReadCompletely</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterData::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataActive::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataBridgedDevices::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataBridgedDevices::GetNumberOfDevices</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataConnectionTypeToHost::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataCoupling::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataEN50561::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataEthernet::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataEthernet::SpeedToMbps</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataFirmware::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataGdpm::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataGdpm::SAdapterDataGdpm</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataGreenMode::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataIP::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataKeys::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataLED::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataLLDP::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataLLDP::GetNextEntry</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataLLDP_Device::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataLLDP_Device::GetChassisID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataLLDP_Device::GetPortDesc</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataLLDP_Device::GetPortID</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataLLDP_Value::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98
+</td>
+<td><b>ServiceInterface::SAdapterDataLocal::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataManufacturer::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataMediumUtilization::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataName::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataNetwork::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.31</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataNetwork::GetNextConnection</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataNetwork::GetNextEntry</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataNetworkRoles::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataNetwork_Connection::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataNetwork_Connection::Init</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataNetwork_Connection::SAdapterDataNetwork_Connection</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataPSD::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataProduct::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataSetPrescalerBackOff::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataTR069::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataUptime::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterDataZeroCross::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterWithData::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SAdapterWithData::GetNextEntry</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfAddAdapterToNetwork::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfAddAdapterToNetwork::SCnfAddAdapterToNetwork</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfBlinkLEDs::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfBlinkLEDs::SCnfBlinkLEDs</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfCancel::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfCancel::SCnfCancel</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfFirmwareupdate::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfFirmwareupdate::SCnfFirmwareupdate</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfFirmwareupdateURL::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfFirmwareupdateURL::SCnfFirmwareupdateURL</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetAdapterData::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetAdapterData::GetNextEntry</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetAdapterData::SCnfGetAdapterData</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetAdapterModule::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetAdapterModule::GetModule</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetAdapterModule::SCnfGetAdapterModule</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetGenerateTraffic::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetGenerateTraffic::GetNumberOfTraffics</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetGenerateTraffic::SCnfGetGenerateTraffic</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetPrescaler::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetPrescaler::RawPrescalerValueToDecibels</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetPrescaler::SCnfGetPrescaler</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetPrescaler::ToneToFrequency</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetPsdNotches::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetPsdNotches::SCnfGetPsdNotches</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetStatistics::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetStatistics::GetNextEntry</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetStatistics::GetSamplingPeriodsPerDay</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetStatistics::SCnfGetStatistics</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetToneMaps::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetToneMaps::FindTonemap</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetToneMaps::GetTonemap</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfGetToneMaps::SCnfGetToneMaps</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfModifyPrescaler::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfModifyPrescaler::SCnfModifyPrescaler</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfProtocol::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfProtocol::SCnfProtocol</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfRegisterNotifications::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfRegisterNotifications::SCnfRegisterNotifications</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfReset::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfReset::SCnfReset</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetCoupling::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetCoupling::SCnfSetCoupling</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetGdpm::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetGdpm::SCnfSetGdpm</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetGenerateTraffic::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetGenerateTraffic::SCnfSetGenerateTraffic</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetGreenMode::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetGreenMode::SCnfSetGreenMode</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetLEDs::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetLEDs::SCnfSetLEDs</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetNMK::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetNMK::SCnfSetNMK</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetNMKForAVLN::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetNMKForAVLN::GetFailures</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetNMKForAVLN::SCnfSetNMKForAVLN</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetName::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetName::SCnfSetName</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetPrescalerBackOff::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetPrescalerBackOff::SCnfSetPrescalerBackOff</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetTR069::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSetTR069::SCnfSetTR069</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSimpleConnect::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfSimpleConnect::SCnfSimpleConnect</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfStartSimpleConnect::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfStartSimpleConnect::SCnfStartSimpleConnect</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfWakeupAVMRepeater::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SCnfWakeupAVMRepeater::SCnfWakeupAVMRepeater</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SGenerateTraffic::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SGenerateTraffic::SGenerateTraffic</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndCommandProgress::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndCommandProgress::SIndCommandProgress</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndOnAdapterAddRemove::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndOnAdapterAddRemove::SIndOnAdapterAddRemove</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndOnAdapterUpdate::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndOnAdapterUpdate::SIndOnAdapterUpdate</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndOnDebugMessage::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndOnDebugMessage::SIndOnDebugMessage</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndOnUpdateStatistics::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndOnUpdateStatistics::SIndOnUpdateStatistics</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndProtocol::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SIndProtocol::SIndProtocol</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SMsgHeader::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SMsgHeader::GetMsg</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SMsgHeader::GetMsgType</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SMsgHeader::SMsgHeader</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SMsgHeaderReply::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SMsgHeaderReply::SMsgHeaderReply</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SPrescalerBackOff::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SPrescalerBackOff::SPrescalerBackOff</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SPrescalerModification::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SProtocolData::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.39</b>
+</td>
+<td><b>ServiceInterface::SProtocolData::SProtocolData</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqAddAdapterToNetwork::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqAddAdapterToNetwork::SReqAddAdapterToNetwork</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqBlinkLEDs::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqBlinkLEDs::SReqBlinkLEDs</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqCancel::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqCancel::SReqCancel</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqFirmwareupdate::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqFirmwareupdate::GetImage</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqFirmwareupdate::GetImageLength</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqFirmwareupdate::SReqFirmwareupdate</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqFirmwareupdateURL::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqFirmwareupdateURL::SReqFirmwareupdateURL</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetAdapterData::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetAdapterData::SReqGetAdapterData</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetAdapterModule::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetAdapterModule::SReqGetAdapterModule</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetGenerateTraffic::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetGenerateTraffic::SReqGetGenerateTraffic</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetPrescaler::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetPrescaler::SReqGetPrescaler</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetPsdNotches::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetPsdNotches::SReqGetPsdNotches</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetStatistics::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetStatistics::SReqGetStatistics</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetToneMaps::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqGetToneMaps::SReqGetToneMaps</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqModifyPrescaler::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqModifyPrescaler::GetNumberOfModifications</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqModifyPrescaler::SReqModifyPrescaler</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqProtocol::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqProtocol::SReqProtocol</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqRegisterNotifications::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqRegisterNotifications::SReqRegisterNotifications</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqReset::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqReset::SReqReset</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetCoupling::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetCoupling::SReqSetCoupling</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetGdpm::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetGdpm::SReqSetGdpm</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetGenerateTraffic::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetGenerateTraffic::GetNumberOfTraffics</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetGenerateTraffic::SReqSetGenerateTraffic</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetGreenMode::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetGreenMode::SReqSetGreenMode</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetLEDs::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetLEDs::SReqSetLEDs</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetNMK::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetNMK::SReqSetNMK</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetNMKForAVLN::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetNMKForAVLN::SReqSetNMKForAVLN</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetName::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetName::SReqSetName</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetPrescalerBackOff::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetPrescalerBackOff::GetNumberOfBackOffs</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetPrescalerBackOff::SReqSetPrescalerBackOff</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetTR069::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSetTR069::SReqSetTR069</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSimpleConnect::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqSimpleConnect::SReqSimpleConnect</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqStartSimpleConnect::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqStartSimpleConnect::SReqStartSimpleConnect</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqWakeupAVMRepeater::Check</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SReqWakeupAVMRepeater::SReqWakeupAVMRepeater</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspCommandProgress::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspCommandProgress::SRspCommandProgress</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspOnAdapterAddRemove::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspOnAdapterAddRemove::SRspOnAdapterAddRemove</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspOnAdapterUpdate::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspOnAdapterUpdate::SRspOnAdapterUpdate</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspOnDebugMessage::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspOnDebugMessage::SRspOnDebugMessage</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspOnUpdateStatistics::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspOnUpdateStatistics::SRspOnUpdateStatistics</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspProtocol::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SRspProtocol::SRspProtocol</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsAdapter::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsAdapter::GetNextEntry</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsAdapter::SStatisticsAdapter</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsData::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsData::Init</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsData::SStatisticsData</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsRemoteAdapter::Check</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsRemoteAdapter::GetLast24h</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsRemoteAdapter::GetLastWeek</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsRemoteAdapter::GetNextEntryUnchecked</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsRemoteAdapter::SRange::GetNextEntry</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsRemoteAdapter::SRange::SRange</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStatisticsRemoteAdapter::SStatisticsRemoteAdapter</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStringWithNullbyte::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStringWithNullbyte::GetLen</b>
+</td></tr><tr><td style="text-align:center;">7.08 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SStringWithNullbyte::GetStringLen</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SToneMap::Check</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SToneMap::SToneMap</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SetMaxMessageLength</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SetMinVersionClient</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.51</b>
+</td>
+<td><b>ServiceInterface::SetMinVersionServer</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td><b>ServiceInterface::operator&lt;</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td><b>ServiceInterface::operator==</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td><b>ServiceInterface::rdp</b>
+</td></tr><tr><td style="text-align:center;">6.98 - <b>7.16</b>
+</td>
+<td><b>ServiceInterface::wrp</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.51</b>
+</td>
+<td><b>std::pair&lt;ServiceInterface::MsgValidity, CommandResult&gt; ServiceInterface::SafeCallCheckMemFunc&lt;void&gt;</b>
+</td></tr><tr><th scope="row" colspan="2">239 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libserviceinterface.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libserviceinterface.so" title="Property:libserviceinterface.so">Property:libserviceinterface.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libserviceinterface.so&amp;oldid=121235">https://boxmatrix.info/w/index.php?title=Property:libserviceinterface.so&amp;oldid=121235</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libserviceinterface.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libserviceinterface.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libserviceinterface.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libserviceinterface.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Alibserviceinterface.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:libserviceinterface.so" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:libserviceinterface.so" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:libserviceinterface.so&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:libserviceinterface.so&amp;oldid=121235" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:libserviceinterface.so&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:libserviceinterface.so" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 1 May 2022, at 15:36.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.300","walltime":"0.327","ppvisitednodes":{"value":5493,"limit":1000000},"ppgeneratednodes":{"value":8606,"limit":1000000},"postexpandincludesize":{"value":175512,"limit":4194304},"templateargumentsize":{"value":23942,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1537,"limit":5000000},"timingprofile":["100.00%  209.208      1 -total","100.00%  209.208      1 Template:SharedLibrary"," 99.33%  207.815      1 Template:Command"," 29.88%   62.501    239 Template:command_symbol"," 17.74%   37.107     51 Template:command_model","  4.79%   10.011     15 Template:dependency","  3.06%    6.401      3 Template:updated","  3.01%    6.307      1 Template:Navi","  2.19%    4.589      1 Template:seo","  1.19%    2.497      1 Template:Navi-Sections"]},"cachereport":{"timestamp":"20230207151159","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1146});});</script></body></html>

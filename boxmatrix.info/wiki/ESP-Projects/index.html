@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>ESP32-Projects - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"ESP32-Projects","wgTitle":"ESP32-Projects","wgCurRevisionId":67790,"wgRevisionId":67790,"wgArticleId":35677,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","OSS-Index","OSS-Topics","OSS-Projects"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"ESP32-Projects","wgRelevantArticleId":35677,"wgRequestId":"ZipGZ8kgfjKPOmKp0FUdOwAAABg","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"ESP-Projects","srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false,"wgInternalRedirectTargetUrl":"/wiki/ESP32-Projects"});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@02fqtx0",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["mediawiki.action.view.redirect","ext.smw.style","ext.smw.tooltips","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="ESP32-Projects" href="../../w/index.php?title=Special:ExportRDF/ESP32-Projects&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<link rel="canonical" href="../../wiki/ESP32-Projects/index.html"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-ESP32-Projects rootpage-ESP32-Projects skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">ESP32-Projects</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"><span class="mw-redirectedfrom">(Redirected from <a href="../../w/index.php?title=ESP-Projects&amp;redirect=no" class="mw-redirect" title="ESP-Projects">ESP-Projects</a>)</span></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Software" title="Software">Software</a> &gt;&gt; ESP32-Projects</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q26e5cfbba544/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__q54a3b595eb65/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__q01ce8239a94a/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q90d27441c386/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__q2007b79d8b4e/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q73f0f2d98d76/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="../../wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><b><a href="../../wiki/Software" title="Software">Software</a></b>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Smartphone-Apps" title="Smartphone-Apps">Smartphone</a>
+</td>
+<td align="left"><b><a href="../../wiki/Open-Source" title="Open-Source">Open-Source</a></b>
+</td>
+<td align="left"><a href="../../wiki/AVM-Drivers" title="AVM-Drivers">AVM-Drivers</a>
+</td>
+<td align="left"><a href="../../wiki/Recovery.exe" title="Recovery.exe">Recovery</a>
+</td>
+<td align="left"><a href="../../wiki/Windows-Software" title="Windows-Software">Windows</a>
+</td>
+<td align="left"><a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a>
+</td>
+<td align="left">TODO
+</td>
+<td align="center">TODO
+</td>
+<td align="right"><a href="../../wiki/Software-Research" title="Software-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Open-Source_ESP32-Projects">Open-Source ESP32-Projects</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-1" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>3-hourly updated list of FRITZ!Box related <b>ESP32</b> projects in our <a href="../../wiki/Open-Source" title="Open-Source">Open-Source</a> directory. Last update: 2024-04-25 10:21 GMT.<br>
+The <code>Added</code> column shows when each project was added to the database. The <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> symbol highlights projects which were added during the last 2 weeks.<br>
+The <code>Updated</code> column shows what the respective hoster considers an update. This is not necessarily a visible commit or change.<br>
+Click any column header to sort the list. Click any language, tag or hoster to go to the respective category.<br></p><p><b>Goto:   <a href="#Projects">Projects</a>   -   <a href="#Forks">Forks</a></b>
+</p>
+<h3><span class="mw-headline" id="Projects">Projects</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-2" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Repositories which are not forks:<br>
+If the <code>Language</code> column shows <code>Empty</code> there are no detectable commits yet. New projects often start Empty.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Language
+</th>
+<th>Project / URL / Owner
+</th>
+<th>Description / Same URL / Tags
+</th>
+<th>Host
+</th>
+<th>Added
+</th>
+<th>Updated / GMT
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../joschal/AnalogDataMeterv2/index.html" target="_blank">AnalogDataMeterv2</a></span></b><br><small>  by joschal</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../joschal/AnalogDataMeterv2/index.html" target="_blank">Display current FritzBox bandwidth using an analog voltmeter and an ESP32</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Monitoring-Projects" title="Monitoring-Projects">Monitoring</a>, <a href="../../wiki/Bandwidth-Projects" title="Bandwidth-Projects">Bandwidth</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-07-06 09:23
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../muebau/DoorBellFritzBox/index.html" target="_blank">DoorBellFritzBox</a></span></b><br><small>  by muebau</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../muebau/DoorBellFritzBox/index.html" target="_blank">Doorbell triggers FritzBox dialing via ESP32 / WLAN / TR064</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/Dialing-Projects" title="Dialing-Projects">Dialing</a>, <a href="../../wiki/DoorPhone-Projects" title="DoorPhone-Projects">DoorPhone</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-09-25 04:22
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../belzetrigger/esp-FritzKlingel/index.html" target="_blank">esp-FritzKlingel</a></span></b><br><small>  by belzetrigger</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../belzetrigger/esp-FritzKlingel/index.html" target="_blank">Turn an ESP into a dummy phone and let it forward door bells via Fritz!Box to your phone.</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/ESP8266-Projects" title="ESP8266-Projects">ESP8266</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/DoorPhone-Projects" title="DoorPhone-Projects">DoorPhone</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2024-02-23 19:56
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../slimhazard/esp32-fritzmon/index.html" target="_blank">esp32-fritzmon</a></span></b><br><small>  by slimhazard</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../slimhazard/esp32-fritzmon/index.html" target="_blank">Status indicator for a home WiFi network, where the router provides the TR-064 interface, such as the AVM Fritz!Box. LEDs indicate the state of the WiFi connection, DSL link, and IP connection. Based on the ESP32 microcontroller</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a href="../../wiki/System-Projects" title="System-Projects">System</a>, <a href="../../wiki/LEDs-Projects" title="LEDs-Projects">LEDs</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Gitlab-Projects" title="Gitlab-Projects">Gitlab</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2024-03-28 20:52
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../RalfJL/ESP32-SIP-CallMonitor/index.html" target="_blank">ESP32-SIP-CallMonitor</a></span></b><br><small>  by RalfJL</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../RalfJL/ESP32-SIP-CallMonitor/index.html" target="_blank">A call monitor on ESP32 using SIP ( connect via WiFi to a Fritz!Box)</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/CallMonitor-Projects" title="CallMonitor-Projects">CallMonitor</a>, <a href="../../wiki/VoIP-Projects" title="VoIP-Projects">VoIP</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-04-19 00:55
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C-Projects" title="C-Projects">C</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_Fritzbox_TR064_FritzDect_Controller/index.html" target="_blank">Esp32_Fritzbox_TR064_FritzDect_Controller</a></span></b><br><small>  by RoSchmi</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_Fritzbox_TR064_FritzDect_Controller/index.html" target="_blank">Use ESP32 to control a Fritzbox via TR-064 protocol (http and https) to switch and read sensor data from switchable powe...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-12-14 19:04
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_Fritzbox_TR064_Phone_Absence/index.html" target="_blank">Esp32_Fritzbox_TR064_Phone_Absence</a></span></b><br><small>  by RoSchmi</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_Fritzbox_TR064_Phone_Absence/index.html" target="_blank">This App checks if mobile phones are present or absent in the Fritzbox WLAN range and switches a DECT!200 power socket t...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-03-03 16:31
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../jogi-k/esp32_ring/index.html" target="_blank">esp32_ring</a></span></b><br><small>  by jogi-k</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../jogi-k/esp32_ring/index.html" target="_blank">ESP32 program to ring when doorbell rings on handsets connect to Fritzbox</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/DoorPhone-Projects" title="DoorPhone-Projects">DoorPhone</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-07-11 23:45
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_RingDoorBell_Alexa_Sinric_FritzPhone/index.html" target="_blank">Esp32_RingDoorBell_Alexa_Sinric_FritzPhone</a></span></b><br><small>  by RoSchmi</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_RingDoorBell_Alexa_Sinric_FritzPhone/index.html" target="_blank">Let Fritzbox DECT-Phone ring when 'Ring Video Doorbell Wired' is pressed (uses Esp32, Alexa, Sinric Pro)</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/Sinric-Projects" title="Sinric-Projects">Sinric</a>, <a href="../../wiki/VoiceControl-Projects" title="VoiceControl-Projects">VoiceControl</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/DoorPhone-Projects" title="DoorPhone-Projects">DoorPhone</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2022-01-03 23:35
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_SinricPro_FritzDect_Controller/index.html" target="_blank">Esp32_SinricPro_FritzDect_Controller</a></span></b><br><small>  by RoSchmi</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_SinricPro_FritzDect_Controller/index.html" target="_blank">Controlling and monitoring of a switchable Fritz!Dect 200 power socket ( for FritzBox ) via Sinric Pro</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a>, <a href="../../wiki/Sinric-Projects" title="Sinric-Projects">Sinric</a>, <a href="../../wiki/VoiceControl-Projects" title="VoiceControl-Projects">VoiceControl</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-12-05 19:08
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_SinricPro_FritzDect_Switch_PowerReader/index.html" target="_blank">Esp32_SinricPro_FritzDect_Switch_PowerReader</a></span></b><br><small>  by RoSchmi</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../RoSchmi/Esp32_SinricPro_FritzDect_Switch_PowerReader/index.html" target="_blank">Switch and monitor power consumption using a switchable Fritz!Dect 200 power socket (for FritzBox) via Sinric Pro</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/AHA-Projects" title="AHA-Projects">AHA</a>, <a href="../../wiki/Sinric-Projects" title="Sinric-Projects">Sinric</a>, <a href="../../wiki/VoiceControl-Projects" title="VoiceControl-Projects">VoiceControl</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-12-05 19:12
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../jfraf/fritzbox-calllist/index.html" target="_blank">fritzbox-calllist</a></span></b><br><small>  by jfraf</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../jfraf/fritzbox-calllist/index.html" target="_blank">Ardunino project using an ESP32 and a WaveShare 4.2' ePaper display to retrieve and display the list of incoming/outgoin...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/CallMonitor-Projects" title="CallMonitor-Projects">CallMonitor</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-02-25 17:05
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/C%2B%2B-Projects" title="C++-Projects">C++</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../christophreuter/TR-064/index.html" target="_blank">TR-064</a></span></b><br><small>  by christophreuter</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../christophreuter/TR-064/index.html" target="_blank">Software für ESP32 zur Steuerung Fritzbox mittels TR-064 Protokoll</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2023-02-17 08:16
+</td></tr><tr><th scope="row" colspan="7">13 ESP32 projects
+</th></tr></tbody></table><p>Legend:   <a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a> = projects live from the search.   -   <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> = projects added during the last 2 weeks.   -   <a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a> = archived projects from previous polls.<br>
+Archived projects provide search links near the tags for Project, Owner and Despription, to find a possible new location of the respective project.
+</p>
+<h3><span class="mw-headline" id="Forks">Forks</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:OSS-Topic&amp;action=edit&amp;section=T-3" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<p>Repositories which are forks:<br>
+If the <code>Language</code> column shows <code>Empty</code> the fork was not altered since creation and got no commits. This may be a backup.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>
+</th>
+<th>Language
+</th>
+<th>Project / URL / Owner
+</th>
+<th>Description / Same URL / Tags
+</th>
+<th>Host
+</th>
+<th>Added
+</th>
+<th>Updated / GMT
+</th></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../daintist/ESP32-SIP-CallMonitor/index.html" target="_blank">Fork: ESP32-SIP-CallMonitor</a></span></b><br><small>  by daintist</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../daintist/ESP32-SIP-CallMonitor/index.html" target="_blank">A call monitor on ESP32 using SIP ( connect via WiFi to a Fritz!Box)</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/CallMonitor-Projects" title="CallMonitor-Projects">CallMonitor</a>, <a href="../../wiki/VoIP-Projects" title="VoIP-Projects">VoIP</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-03-17 12:38
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../indotronic/ESP32-SIP-CallMonitor/index.html" target="_blank">Fork: ESP32-SIP-CallMonitor</a></span></b><br><small>  by indotronic</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../indotronic/ESP32-SIP-CallMonitor/index.html" target="_blank">A call monitor on ESP32 using SIP ( connect via WiFi to a Fritz!Box)</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/CallMonitor-Projects" title="CallMonitor-Projects">CallMonitor</a>, <a href="../../wiki/VoIP-Projects" title="VoIP-Projects">VoIP</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-02-25 13:17
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../awoyzc/ESP32-SIP-CallMonitor/index.html" target="_blank">Fork: ESP32-SIP-CallMonitor</a></span></b><br><small>  by awoyzc</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../awoyzc/ESP32-SIP-CallMonitor/index.html" target="_blank">A call monitor on ESP32 using SIP ( connect via WiFi to a Fritz!Box)</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Network-Projects" title="Network-Projects">Network</a>, <a href="../../wiki/Wireless-Projects" title="Wireless-Projects">Wireless</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/CallMonitor-Projects" title="CallMonitor-Projects">CallMonitor</a>, <a href="../../wiki/VoIP-Projects" title="VoIP-Projects">VoIP</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2020-12-14 15:18
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../m1bcodes/fritzbox-calllist/index.html" target="_blank">Fork: fritzbox-calllist</a></span></b><br><small>  by m1bcodes</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../m1bcodes/fritzbox-calllist/index.html" target="_blank">Ardunino project using an ESP32 and a WaveShare 4.2' ePaper display to retrieve and display the list of incoming/outgoin...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/CallMonitor-Projects" title="CallMonitor-Projects">CallMonitor</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-12-12
+</td>
+<td>2023-12-11 21:57
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../daintist/fritzbox-calllist/index.html" target="_blank">Fork: fritzbox-calllist</a></span></b><br><small>  by daintist</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../daintist/fritzbox-calllist/index.html" target="_blank">Ardunino project using an ESP32 and a WaveShare 4.2' ePaper display to retrieve and display the list of incoming/outgoin...</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Telephony-Projects" title="Telephony-Projects">Telephony</a>, <a href="../../wiki/CallMonitor-Projects" title="CallMonitor-Projects">CallMonitor</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2019-11-14 20:22
+</td></tr><tr><td><a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a>
+</td>
+<td><a href="../../wiki/Empty-Projects" title="Empty-Projects">Empty</a>
+</td>
+<td><b><span class="pops"><a rel="nofollow" class="external text" href="../../halabre/TR-064/index.html" target="_blank">Fork: TR-064</a></span></b><br><small>  by halabre</small>
+</td>
+<td><span class="pops"><a rel="nofollow" class="external text" href="../../halabre/TR-064/index.html" target="_blank">Software für ESP32 zur Steuerung Fritzbox mittels TR-064 Protokoll</a></span><br><small>  tags: <a href="../../wiki/Embedded-Projects" title="Embedded-Projects">Embedded</a>, <a class="mw-selflink selflink">ESP32</a>, <a href="../../wiki/Programming-Projects" title="Programming-Projects">Programming</a>, <a href="../../wiki/TR064-Projects" title="TR064-Projects">TR064</a>, <a href="../../wiki/Smarthome-Projects" title="Smarthome-Projects">Smarthome</a>, <a href="../../wiki/GenericSmart-Projects" title="GenericSmart-Projects">GenericSmart</a></small>
+</td>
+<td style="text-align:center;"><a href="../../wiki/Github-Projects" title="Github-Projects">Github</a>
+</td>
+<td>2023-11-02
+</td>
+<td>2021-12-14 17:23
+</td></tr><tr><th scope="row" colspan="7">6 ESP32 project forks
+</th></tr></tbody></table><p>Legend:   <a href="../../wiki/File:url_on.png" class="image" title="on"><img alt="on" src="../../w/images/8/80/url_on.png" width="16" height="16"></a> = projects live from the search.   -   <a href="../../wiki/File:url_new.png" class="image" title="new"><img alt="new" src="../../w/images/b/b5/url_new.png" width="16" height="16"></a> = projects added during the last 2 weeks.   -   <a href="../../wiki/File:url_arc.png" class="image" title="arc"><img alt="arc" src="../../w/images/f/fd/url_arc.png" width="16" height="16"></a> = archived projects from previous polls.<br>
+Archived projects provide search links near the tags for Project, Owner and Despription, to find a possible new location of the respective project.
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__q6ad8a7d7c11b.php">https://boxmatrix.info/w/index.php?title=ESP32-Projects&amp;oldid=67790</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:OSS-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Index (page does not exist)">OSS-Index</a></li><li><a href="../../w/index.php?title=Category:OSS-Topics&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Topics (page does not exist)">OSS-Topics</a></li><li><a href="../../w/index.php?title=Category:OSS-Projects&amp;action=edit&amp;redlink=1" class="new" title="Category:OSS-Projects (page does not exist)">OSS-Projects</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:ESP32-2DProjects" title="Special:Browse/:ESP32-2DProjects">ESP32-Projects</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/ESP32-Projects" title="Special:ExportRDF/ESP32-Projects">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../w/index.php?title=Property:ESP32-Projects&amp;action=edit&amp;redlink=1" class="new" title="Property:ESP32-Projects (page does not exist)">ESP32-Projects</a></td><td class="smwprops">13  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:ESP32-2DProjects/13" title="Special:SearchByProperty/:ESP32-2DProjects/13">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../w/index.php?title=Property:ESP32-Projects-Forks&amp;action=edit&amp;redlink=1" class="new" title="Property:ESP32-Projects-Forks (page does not exist)">ESP32-Projects-Forks</a></td><td class="smwprops">6  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:ESP32-2DProjects-2DForks/6" title="Special:SearchByProperty/:ESP32-2DProjects-2DForks/6">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/ESP32-Projects" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:ESP32-Projects&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=ESP32-Projects&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=ESP32-Projects&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=ESP32-Projects" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/ESP32-Projects" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/ESP32-Projects" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=ESP32-Projects&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=ESP32-Projects&amp;oldid=67790" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=ESP32-Projects&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:ESP32-2DProjects" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="../../wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 24 December 2019, at 14:53.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.005},"limitreport":{"cputime":"0.201","walltime":"0.223","ppvisitednodes":{"value":3261,"limit":1000000},"ppgeneratednodes":{"value":13524,"limit":1000000},"postexpandincludesize":{"value":65617,"limit":4194304},"templateargumentsize":{"value":8955,"limit":4194304},"expansiondepth":{"value":7,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%  138.697      1 -total","100.00%  138.697      1 Template:OSS-Topic"," 75.63%  104.899     19 Template:oss_project","  5.16%    7.163      1 Template:Navi","  2.11%    2.930      1 Template:smw","  2.09%    2.895      1 Template:updated","  2.05%    2.838      1 Template:Navi-Sections","  1.82%    2.521      1 Template:translate","  1.43%    1.985      1 Template:Navi-Software-Sections","  1.23%    1.703      6 Template:c"]},"cachereport":{"timestamp":"20240425120247","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":478});});</script></body></html>

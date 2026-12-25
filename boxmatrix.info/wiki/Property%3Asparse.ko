@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>sparse.ko - Kernel-Modules - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:sparse.ko","wgTitle":"sparse.ko","wgCurRevisionId":171277,"wgRevisionId":171277,"wgArticleId":79921,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["GPL-Browsers","Kernel-Modules","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:sparse.ko","wgRelevantArticleId":79921,"wgRequestId":"Z7Q1cuAs37sZKcCp41OQQAAAAAc","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1236vfe",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="sparse.ko - Sparse memory mappings (GPL) - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:sparse.ko" href="/w/index.php?title=Special:ExportRDF/Property:sparse.ko&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_sparse_ko rootpage-Property_sparse_ko skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 07:23, 18 February 2025" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:sparse.ko</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; sparse.ko</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Asparse.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Asparse.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Asparse.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Asparse.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Asparse.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Asparse.ko&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a>
+</td>
+<td align="left"><b><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a></b>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Module">Kernel-Module</span></h2><p>
+Note that Kernel 2.4 and builtin <code>*.o</code> modules have been renamed to <code>*.ko</code> for an easier comparison.</p><p id="wikiseob232"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>sparse.ko</b>    -   type</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22sparse.ko%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22sparse.ko%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22sparse.ko%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22sparse.ko%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22sparse.ko%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22sparse.ko%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Modules</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: <br>Lab+Rel:
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size:    -   Firmware:
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Sparse memory mappings (GPL)
+</td></tr></tbody></table><p><b>Goto:   <a href="#GPL-Browser">GPL-Browser</a>  -  <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p>todo
+</p>
+<span class="mw-headline"> <h2><span class="mw-headline" id="GPL-Browser">GPL-Browser</span></h2> </span>
+<p>Daily updated index of all sparse.ko code findings on the <b><a href="/wiki/GPL-Browser" title="GPL-Browser">GPL-Browser</a></b>. Last update: 2025-02-18 04:58 GMT.<br>
+The <code>Files</code> header attempts to list the files which belong to this module. Useful if a directory contains multiple modules.<br>
+The <code>Browse</code> column points to the <code>Path</code>  of the <code>Makefile</code> referring this code on the <b><span class="plainlinks"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info">gpl.boxmatrix.info</a></span></b> service.<br>
+The <code>SoC</code> column lists the <a href="/wiki/Chip-Codenames" title="Chip-Codenames">Chip-Codenames</a>, the <code>Model</code> column lists the nicks of the <a href="/wiki/Box-Models" title="Box-Models">Box-Models</a>.<br>
+The <code>Diff</code> column links the comparison of the AVM Kernel to the pristine original from Kernel.org.<br>
+The <code>Download</code> column links the full tarball the respective directory content is extracted from.<br>
+The presence of the source does not mean it fits the respective model and architecture. See the <a href="#Model-Matrix">Model-Matrix</a> where it's used.<br>
+Note that this list matches module names with hyphen (<code>-</code>) and underscore (<code>_</code>) exchangeable, same as <a href="/wiki/modprobe" title="modprobe">modprobe</a> does.
+</p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th scope="row" colspan="9" style="text-align:left; font-weight: normal;"><b>Files:</b> sparse.c
+</th></tr><tr><th>Browse
+</th>
+<th>Path
+</th>
+<th>Makefile
+</th>
+<th>SoC
+</th>
+<th>Arch
+</th>
+<th>Model
+</th>
+<th>Firmw
+</th>
+<th>Diff
+</th>
+<th>Download
+</th></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/alder-5690pro-762/linux-5.4.213/mm">alder-5690pro-762</a></b>
+</td>
+<td>linux-5.4.213/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/alder-5690pro-762/linux-5.4.213/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Alder" class="mw-redirect" title="Alder">Alder</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5690pro" class="mw-redirect" title="5690pro">5690pro</a>
+</td>
+<td style="text-align:center;">7.62
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/alder-5690pro-762/listings/alder-5690pro-762-linux-5.4.213-diff.html">5.4.213</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-alder-07.62.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar10-7272-687/linux-2.6.32.61/mm">ar10-7272-687</a></b>
+</td>
+<td>linux-2.6.32.61/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar10-7272-687/linux-2.6.32.61/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/AR10" class="mw-redirect" title="AR10">AR10</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7272" class="mw-redirect" title="7272">7272</a>
+</td>
+<td style="text-align:center;">6.87
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar10-7272-687/listings/ar10-7272-687-linux-2.6.32.61-diff.html">2.6.32.61</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7272/source-files-FRITZ.Box_7272-06.87.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar9-7330-650/linux-2.6.32.61/mm">ar9-7330-650</a></b>
+</td>
+<td>linux-2.6.32.61/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar9-7330-650/linux-2.6.32.61/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/AR9" class="mw-redirect" title="AR9">AR9</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7330" class="mw-redirect" title="7330">7330</a>
+</td>
+<td style="text-align:center;">6.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ar9-7330-650/listings/ar9-7330-650-linux-2.6.32.61-diff.html">2.6.32.61</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7330/source-files-FRITZ.Box_7330%20-%2006.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-731/linux-4.1.52/mm">bcm63-7530ax-731</a></b>
+</td>
+<td>linux-4.1.52/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-731/linux-4.1.52/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/BCM63" class="mw-redirect" title="BCM63">BCM63</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ax" class="mw-redirect" title="7530ax">7530ax</a>
+</td>
+<td style="text-align:center;">7.31
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-731/listings/bcm63-7530ax-731-linux-4.1.52-diff.html">4.1.52</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX-brcma9-07.31.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-756/linux-4.19.183/mm">bcm63-7530ax-756</a></b>
+</td>
+<td>linux-4.19.183/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-756/linux-4.19.183/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/BCM63" class="mw-redirect" title="BCM63">BCM63</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ax" class="mw-redirect" title="7530ax">7530ax</a>
+</td>
+<td style="text-align:center;">7.56
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-756/listings/bcm63-7530ax-756-linux-4.19.183-diff.html">4.19.183</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX-brcma9-07.56.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-800/linux-4.19.183/mm">bcm63-7530ax-800</a></b>
+</td>
+<td>linux-4.19.183/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-800/linux-4.19.183/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/BCM63" class="mw-redirect" title="BCM63">BCM63</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ax" class="mw-redirect" title="7530ax">7530ax</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7530ax-800/listings/bcm63-7530ax-800-linux-4.19.183-diff.html">4.19.183</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530-ax/source-files-FRITZ.Box_7530_AX-brcma9-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7582-715/linux-4.1.38/mm">bcm63-7582-715</a></b>
+</td>
+<td>linux-4.1.38/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7582-715/linux-4.1.38/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/BCM63" class="mw-redirect" title="BCM63">BCM63</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7582" class="mw-redirect" title="7582">7582</a>
+</td>
+<td style="text-align:center;">7.15
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/bcm63-7582-715/listings/bcm63-7582-715-linux-4.1.38-diff.html">4.1.38</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7582/source-files-FRITZ.Box_7582-brcma9-07.15.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/linux-4.4.271/mm">dakota-7530ac-750</a></b>
+</td>
+<td>linux-4.4.271/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/linux-4.4.271/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Dakota" class="mw-redirect" title="Dakota">Dakota</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7530ac" class="mw-redirect" title="7530ac">7530ac</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dakota-7530ac-750/listings/dakota-7530ac-750-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7530/source-files-FRITZ.Box_7530-cortexa9-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/davinci-8020-5504/linux-2.6.19.2/mm">davinci-8020-5504</a></b>
+</td>
+<td>linux-2.6.19.2/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/davinci-8020-5504/linux-2.6.19.2/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/DaVinci" class="mw-redirect" title="DaVinci">DaVinci</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/8020" class="mw-redirect" title="8020">8020</a>
+</td>
+<td style="text-align:center;">55.04
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/davinci-8020-5504/listings/davinci-8020-5504-linux-2.6.19.2-diff.html">2.6.19.2</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://files.boxmatrix.info/fritzmedia/fritz_media-source-files-55.04.tar.bz2">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/davinci-8020-5505/linux-2.6.19.2/mm">davinci-8020-5505</a></b>
+</td>
+<td>linux-2.6.19.2/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/davinci-8020-5505/linux-2.6.19.2/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/DaVinci" class="mw-redirect" title="DaVinci">DaVinci</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/8020" class="mw-redirect" title="8020">8020</a>
+</td>
+<td style="text-align:center;">55.05
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/davinci-8020-5505/listings/davinci-8020-5505-linux-2.6.19.2-diff.html">2.6.19.2</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://files.boxmatrix.info/fritzmedia/fritz_media-source-files-55.05.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/linux-4.4.60/mm">dragonfly-4020-701</a></b>
+</td>
+<td>linux-4.4.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/linux-4.4.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Dragonfly" class="mw-redirect" title="Dragonfly">Dragonfly</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/4020" class="mw-redirect" title="4020">4020</a>
+</td>
+<td style="text-align:center;">7.01
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/dragonfly-4020-701/listings/dragonfly-4020-701-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-4020/source-files-FRITZ.Box_4020-07.01.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-730/linux-4.9.231/mm">falcon-5530-730</a></b>
+</td>
+<td>linux-4.9.231/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-730/linux-4.9.231/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Falcon" class="mw-redirect" title="Falcon">Falcon</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5530" class="mw-redirect" title="5530">5530</a>
+</td>
+<td style="text-align:center;">7.30
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-730/listings/falcon-5530-730-linux-4.9.231-diff.html">4.9.231</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5530-fiber/source-files-FRITZ.Box_5530-prxI-07.30.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-750/linux-4.9.276/mm">falcon-5530-750</a></b>
+</td>
+<td>linux-4.9.276/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-750/linux-4.9.276/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Falcon" class="mw-redirect" title="Falcon">Falcon</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5530" class="mw-redirect" title="5530">5530</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5530-750/listings/falcon-5530-750-linux-4.9.276-diff.html">4.9.276</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5530-fiber/source-files-FRITZ.Box_5530_Fiber-prxI-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-729/linux-4.9.231/mm">falcon-5590-729</a></b>
+</td>
+<td>linux-4.9.231/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-729/linux-4.9.231/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Falcon" class="mw-redirect" title="Falcon">Falcon</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-729/listings/falcon-5590-729-linux-4.9.231-diff.html">4.9.231</a>
+</td>
+<td style="text-align:center;">-
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-750/linux-4.9.276/mm">falcon-5590-750</a></b>
+</td>
+<td>linux-4.9.276/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-750/linux-4.9.276/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Falcon" class="mw-redirect" title="Falcon">Falcon</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/falcon-5590-750/listings/falcon-5590-750-linux-4.9.276-diff.html">4.9.276</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5590-fiber/source-files-FRITZ.Box_5590_Fiber-prxI-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/fusiv-7390-686/linux-2.6.28.10/mm">fusiv-7390-686</a></b>
+</td>
+<td>linux-2.6.28.10/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/fusiv-7390-686/linux-2.6.28.10/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Fusiv" class="mw-redirect" title="Fusiv">Fusiv</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7390" class="mw-redirect" title="7390">7390</a>
+</td>
+<td style="text-align:center;">6.86
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/fusiv-7390-686/listings/fusiv-7390-686-linux-2.6.28.10-diff.html">2.6.28.10</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7390/FRITZ.Box_Fon_WLAN_7390_source-files-06.86.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/linux-4.4.60/mm">hawkeye-5590-729</a></b>
+</td>
+<td>linux-4.4.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/linux-4.4.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Hawkeye" class="mw-redirect" title="Hawkeye">Hawkeye</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-729/listings/hawkeye-5590-729-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;">-
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/linux-4.4.271/mm">hawkeye-5590-750</a></b>
+</td>
+<td>linux-4.4.271/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/linux-4.4.271/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Hawkeye" class="mw-redirect" title="Hawkeye">Hawkeye</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5590" class="mw-redirect" title="5590">5590</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/hawkeye-5590-750/listings/hawkeye-5590-750-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5590-fiber/source-files-FRITZ.Box_5590_Fiber-qcaarmv8-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/linux-4.4.60/mm">honeybee-1240e-714</a></b>
+</td>
+<td>linux-4.4.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/linux-4.4.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Honeybee" class="mw-redirect" title="Honeybee">Honeybee</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/1240e" class="mw-redirect" title="1240e">1240e</a>
+</td>
+<td style="text-align:center;">7.14
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/honeybee-1240e-714/listings/honeybee-1240e-714-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzpowerline/fritzpowerline-1240e/source-files-FRITZ.Powerline_1240E-hbee-07.14.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400ac-727/linux-4.4.60/mm">jet-2400ac-727</a></b>
+</td>
+<td>linux-4.4.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400ac-727/linux-4.4.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Jet" class="mw-redirect" title="Jet">Jet</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/2400ac" class="mw-redirect" title="2400ac">2400ac</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/jet-2400ac-727/listings/jet-2400ac-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzwlan/fritzrepeater-2400/source-files-FRITZ.Repeater_2400-07.27.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/linux-4.4.60/mm">maple-7510-730</a></b>
+</td>
+<td>linux-4.4.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/linux-4.4.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Maple" class="mw-redirect" title="Maple">Maple</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7510" class="mw-redirect" title="7510">7510</a>
+</td>
+<td style="text-align:center;">7.30
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-7510-730/listings/maple-7510-730-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7510/source-files-FRITZ.Box_7510-maple-07.30.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/linux-4.4.271/mm">maple-fsgw-759</a></b>
+</td>
+<td>linux-4.4.271/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/linux-4.4.271/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Maple" class="mw-redirect" title="Maple">Maple</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/fsgw" class="mw-redirect" title="fsgw">fsgw</a>
+</td>
+<td style="text-align:center;">7.59
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/maple-fsgw-759/listings/maple-fsgw-759-linux-4.4.271-diff.html">4.4.271</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzdect/fritzsmart-gateway/source-files-FRITZ.Smart_Gateway-07.59.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/miami-7690-761/linux-5.4.213/mm">miami-7690-761</a></b>
+</td>
+<td>linux-5.4.213/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/miami-7690-761/linux-5.4.213/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Miami" class="mw-redirect" title="Miami">Miami</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7690" class="mw-redirect" title="7690">7690</a>
+</td>
+<td style="text-align:center;">7.61
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/miami-7690-761/listings/miami-7690-761-linux-5.4.213-diff.html">5.4.213</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7690/source-files-FRITZ.Box_7690-miami-07.61.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ohio-7170-487/linux-2.6.13.1/mm">ohio-7170-487</a></b>
+</td>
+<td>linux-2.6.13.1/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ohio-7170-487/linux-2.6.13.1/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Ohio" class="mw-redirect" title="Ohio">Ohio</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7170" class="mw-redirect" title="7170">7170</a>
+</td>
+<td style="text-align:center;">4.87
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ohio-7170-487/listings/ohio-7170-487-linux-2.6.13.1-diff.html">2.6.13.1</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7170/fritzbox7170-source-files-04.87.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma5-6360-529/linux-2.6.28.10/mm">puma5-6360-529</a></b>
+</td>
+<td>linux-2.6.28.10/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma5-6360-529/linux-2.6.28.10/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma5" class="mw-redirect" title="Puma5">Puma5</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6360" class="mw-redirect" title="6360">6360</a>
+</td>
+<td style="text-align:center;">5.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma5-6360-529/listings/puma5-6360-529-linux-2.6.28.10-diff.html">2.6.28.10</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6360/fritzbox6360-source-files-05.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-arm-6490-729/linux-2.6.39.4/mm">puma6-arm-6490-729</a></b>
+</td>
+<td>linux-2.6.39.4/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-arm-6490-729/linux-2.6.39.4/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma6" class="mw-redirect" title="Puma6">Puma6</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6490" class="mw-redirect" title="6490">6490</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-arm-6490-729/listings/puma6-arm-6490-729-linux-2.6.39.4-diff.html">2.6.39.4</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6490-cable/source-files-FRITZ.Box_6490_Cable-armp6-07.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/linux-2.6.39.4/mm">puma6-atom-6490-729</a></b>
+</td>
+<td>linux-2.6.39.4/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/linux-2.6.39.4/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma6" class="mw-redirect" title="Puma6">Puma6</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6490" class="mw-redirect" title="6490">6490</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma6-atom-6490-729/listings/puma6-atom-6490-729-linux-2.6.39.4-diff.html">2.6.39.4</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6490-cable/source-files-FRITZ.Box_6490_Cable-x86-07.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-750/linux-4.9.279/mm">puma7-arm-6591-750</a></b>
+</td>
+<td>linux-4.9.279/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-750/linux-4.9.279/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-750/listings/puma7-arm-6591-750-linux-4.9.279-diff.html">4.9.279</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-armp7-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-800/linux-5.15.153/mm">puma7-arm-6591-800</a></b>
+</td>
+<td>linux-5.15.153/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-800/linux-5.15.153/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6591-800/listings/puma7-arm-6591-800-linux-5.15.153-diff.html">5.15.153</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-armp7-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6670-761/linux-5.15.111/mm">puma7-arm-6670-761</a></b>
+</td>
+<td>linux-5.15.111/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6670-761/linux-5.15.111/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6670" class="mw-redirect" title="6670">6670</a>
+</td>
+<td style="text-align:center;">7.61
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-arm-6670-761/listings/puma7-arm-6670-761-linux-5.15.111-diff.html">5.15.111</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6670-cable/source-files-FRITZ.Box_6670_Cable-armp7-07.61.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/linux-4.9.279/mm">puma7-atom-6591-750</a></b>
+</td>
+<td>linux-4.9.279/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/linux-4.9.279/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-750/listings/puma7-atom-6591-750-linux-4.9.279-diff.html">4.9.279</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/linux-5.15.153/mm">puma7-atom-6591-800</a></b>
+</td>
+<td>linux-5.15.153/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/linux-5.15.153/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6591" class="mw-redirect" title="6591">6591</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6591-800/listings/puma7-atom-6591-800-linux-5.15.153-diff.html">5.15.153</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6591-cable/source-files-FRITZ.Box_6591_Cable-atomp7-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/linux-5.15.111/mm">puma7-atom-6670-761</a></b>
+</td>
+<td>linux-5.15.111/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/linux-5.15.111/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/ATOM" title="ATOM">ATOM</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/6670" class="mw-redirect" title="6670">6670</a>
+</td>
+<td style="text-align:center;">7.61
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/puma7-atom-6670-761/listings/puma7-atom-6670-761-linux-5.15.111-diff.html">5.15.111</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-6670-cable/source-files-FRITZ.Box_6670_Cable-atomp7-07.61.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl86-7520v2-802/linux-3.18.20/mm">rtl86-7520v2-802</a></b>
+</td>
+<td>linux-3.18.20/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl86-7520v2-802/linux-3.18.20/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/RTL86" class="mw-redirect" title="RTL86">RTL86</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7520v2" class="mw-redirect" title="7520v2">7520v2</a>
+</td>
+<td style="text-align:center;">8.02
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl86-7520v2-802/listings/rtl86-7520v2-802-linux-3.18.20-diff.html">3.18.20</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7520-B/source-files-FRITZ.Box_7520_B-cortexa9-08.02.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/linux-3.18.24/mm">rtl96-5690pro-762</a></b>
+</td>
+<td>linux-3.18.24/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/linux-3.18.24/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/RTL96" class="mw-redirect" title="RTL96">RTL96</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/5690pro" class="mw-redirect" title="5690pro">5690pro</a>
+</td>
+<td style="text-align:center;">7.62
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/rtl96-5690pro-762/listings/rtl96-5690pro-762-linux-3.18.24-diff.html">3.18.24</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-5690-pro/source-files-FRITZ.Box_5690_Pro-rtl9601-07.62.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/linux-4.4.60/mm">scorpion-1750e-727</a></b>
+</td>
+<td>linux-4.4.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/linux-4.4.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/1750e" class="mw-redirect" title="1750e">1750e</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-1750e-727/listings/scorpion-1750e-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzwlan/fritzwlan-repeater-1750e/source-files-FRITZ.Repeater_1750E-07.27.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/linux-4.4.60/mm">scorpion-7490-727</a></b>
+</td>
+<td>linux-4.4.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/linux-4.4.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7490" class="mw-redirect" title="7490">7490</a>
+</td>
+<td style="text-align:center;">7.27
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/scorpion-7490-727/listings/scorpion-7490-727-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7490/source-files-FRITZ.Box_7490-scrpn-07.27.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ac-750/linux-4.9.218/mm">seale-7590ac-750</a></b>
+</td>
+<td>linux-4.9.218/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ac-750/linux-4.9.218/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Seale" class="mw-redirect" title="Seale">Seale</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7590ac" class="mw-redirect" title="7590ac">7590ac</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ac-750/listings/seale-7590ac-750-linux-4.9.218-diff.html">4.9.218</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7590/source-files-FRITZ.Box_7590-grx5-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-750/linux-4.9.218/mm">seale-7590ax-750</a></b>
+</td>
+<td>linux-4.9.218/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-750/linux-4.9.218/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Seale" class="mw-redirect" title="Seale">Seale</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7590ax" class="mw-redirect" title="7590ax">7590ax</a>
+</td>
+<td style="text-align:center;">7.50
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-750/listings/seale-7590ax-750-linux-4.9.218-diff.html">4.9.218</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7590-ax/source-files-FRITZ.Box_7590_AX-grx5-07.50.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-800/linux-4.9.325/mm">seale-7590ax-800</a></b>
+</td>
+<td>linux-4.9.325/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-800/linux-4.9.325/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Seale" class="mw-redirect" title="Seale">Seale</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7590ax" class="mw-redirect" title="7590ax">7590ax</a>
+</td>
+<td style="text-align:center;">8.00
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/seale-7590ax-800/listings/seale-7590ax-800-linux-4.9.325-diff.html">4.9.325</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7590-ax/source-files-FRITZ.Box_7590_AX-grx5-08.00.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ur8-7270-606/linux-2.6.32.60/mm">ur8-7270-606</a></b>
+</td>
+<td>linux-2.6.32.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ur8-7270-606/linux-2.6.32.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/UR8" class="mw-redirect" title="UR8">UR8</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7270" class="mw-redirect" title="7270">7270</a>
+</td>
+<td style="text-align:center;">6.06
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/ur8-7270-606/listings/ur8-7270-606-linux-2.6.32.60-diff.html">2.6.32.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7270-v3/fritzbox7270-source-files--06.06.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/virian-300e-630/linux-2.6.32.61/mm">virian-300e-630</a></b>
+</td>
+<td>linux-2.6.32.61/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/virian-300e-630/linux-2.6.32.61/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Virian" class="mw-redirect" title="Virian">Virian</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/300e" class="mw-redirect" title="300e">300e</a>
+</td>
+<td style="text-align:center;">6.30
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/virian-300e-630/listings/virian-300e-630-linux-2.6.32.61-diff.html">2.6.32.61</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzwlan/fritzwlan-repeater-300e/FRITZ_WLAN_Repeater_300E_source_files.06.30.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/linux-3.10.107/mm">vr9-7490-729</a></b>
+</td>
+<td>linux-3.10.107/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/linux-3.10.107/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/VR9" class="mw-redirect" title="VR9">VR9</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/7490" class="mw-redirect" title="7490">7490</a>
+</td>
+<td style="text-align:center;">7.29
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/vr9-7490-729/listings/vr9-7490-729-linux-3.10.107-diff.html">3.10.107</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzbox/fritzbox-7490/source-files-FRITZ.Box_7490-vr9-07.29.tar.gz">Download</a>
+</td></tr><tr><td><b><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/linux-4.4.60/mm">wasp-540e-714</a></b>
+</td>
+<td>linux-4.4.60/mm
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/linux-4.4.60/mm/Makefile">Makefile</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/Wasp" class="mw-redirect" title="Wasp">Wasp</a>
+</td>
+<td style="text-align:center;"><a href="/w/index.php?title=MIPS&amp;action=edit&amp;redlink=1" class="new" title="MIPS (page does not exist)">MIPS</a>
+</td>
+<td style="text-align:center;"><a href="/wiki/540e" class="mw-redirect" title="540e">540e</a>
+</td>
+<td style="text-align:center;">7.14
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://gpl.boxmatrix.info/wasp-540e-714/listings/wasp-540e-714-linux-4.4.60-diff.html">4.4.60</a>
+</td>
+<td style="text-align:center;"><a rel="nofollow" class="external text" href="https://osp.avm.de/fritzpowerline/fritzpowerline-540e/source-files-FRITZ.Powerline_540E-wasp-07.14.tar.gz">Download</a>
+</td></tr><tr><th scope="row" colspan="9">44 directories containing sparse.ko source code
+</th></tr></tbody></table><h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this module. Last update: 2025-02-17 07:57 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Enabled by
+</td>
+<td style="text-align:center;">kcfg
+</td>
+<td><b><a href="/wiki/Property:CONFIG_SPARSEMEM" title="Property:CONFIG SPARSEMEM">CONFIG_SPARSEMEM</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td>Sparse memory mappings (<a href="/wiki/sparse.ko" class="mw-redirect" title="sparse.ko">sparse.ko</a>)
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">1 dependency for this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this module for each model. Last update: 2025-02-12 05:43 GMT.<br><b>Showing all models using this module.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom/rtl)</code> label in the <code>Model</code> column shows which <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> is meant for <a href="/wiki/Multi-Linux" class="mw-redirect" title="Multi-Linux">Multi-Linux</a> models.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><th scope="row" colspan="4">0 models use this module
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this module. Last update: 2025-02-17 07:57 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><th scope="row" colspan="2">0 symbols for this module
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="sparse.ko#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:sparse.ko" title="Property:sparse.ko">Property:sparse.ko</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>s</h3>
+<ul><li><a href="/wiki/sparse.ko" class="mw-redirect" title="sparse.ko">sparse.ko</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:sparse.ko&amp;oldid=171277">https://boxmatrix.info/w/index.php?title=Property:sparse.ko&amp;oldid=171277</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:GPL-Browsers&amp;action=edit&amp;redlink=1" class="new" title="Category:GPL-Browsers (page does not exist)">GPL-Browsers</a></li><li><a href="/w/index.php?title=Category:Kernel-Modules&amp;action=edit&amp;redlink=1" class="new" title="Category:Kernel-Modules (page does not exist)">Kernel-Modules</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:sparse.ko">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:sparse.ko&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:sparse.ko&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:sparse.ko&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Asparse.ko" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:sparse.ko" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:sparse.ko" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:sparse.ko&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:sparse.ko&amp;oldid=171277" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:sparse.ko&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:sparse.ko" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="/wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="/wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="/wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 27 April 2024, at 04:45.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.175","walltime":"0.245","ppvisitednodes":{"value":2815,"limit":1000000},"ppgeneratednodes":{"value":6501,"limit":1000000},"postexpandincludesize":{"value":201977,"limit":4194304},"templateargumentsize":{"value":103918,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1465,"limit":5000000},"timingprofile":["100.00%  166.834      1 -total","100.00%  166.834      1 Template:KernelModule"," 99.20%  165.496      1 Template:Command"," 65.68%  109.576      1 Template:gplbrowser"," 24.55%   40.952     44 Template:gpl_module","  3.80%    6.333      4 Template:updated","  3.68%    6.135      1 Template:Navi","  2.65%    4.428      1 Template:seo","  1.49%    2.485      1 Template:Navi-Sections","  1.38%    2.305      1 Template:go"]},"cachereport":{"timestamp":"20250218072331","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1117});});</script></body></html>

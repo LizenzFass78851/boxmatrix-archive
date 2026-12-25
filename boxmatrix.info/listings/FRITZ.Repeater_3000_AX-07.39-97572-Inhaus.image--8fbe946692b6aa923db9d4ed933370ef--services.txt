@@ -1,0 +1,563 @@
+File: tffs.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/tffs
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+WantedBy=we-only.target
+
+File: multi-user.target
+
+[Unit]
+Description=The default target
+
+File: we-only.target
+
+[Unit]
+DefaultDependencies=no
+
+File: svlogd.service
+
+[Unit]
+ExecStart=/bin/svlogd --log-console
+Type=notify
+Restart=always
+RestartSec=0
+ExecStopPost=/bin/msgsend ctlmgr crashreport
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+
+File: environment.target
+
+[Unit]
+DefaultDependencies=no
+[Install]
+WantedBy=basic.target
+WantedBy=update.target
+
+File: meshd.service
+
+[Service]
+After=network.target
+ExecStart=/bin/unless_reboot4update meshd
+ExecStop=/bin/unless_reboot4update meshd -s
+RemainAfterExit=yes
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: network.target
+
+[Unit]
+Description=Network (Post)
+After=network-pre.target
+[Install]
+WantedBy=multi-user.target
+
+File: upnpd.service
+
+[Unit]
+After=avmipcd.service
+
+[Service]
+ExecStart=/bin/reboot4update_wrap /sbin/upnpd
+ExecReload=/bin/msgsend -a upnpd reload
+Type=notify
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: rekey.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/rekey
+Type=oneshot
+DefaultDependencies=no
+After=tffs.service
+Before=environment.service
+[Install]
+WantedBy=environment.target
+
+File: devnodes.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/devnodes
+Type=oneshot
+After=modules-load.service
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: qca-nss-dp-conf.service
+
+[Service]
+ExecStart=/etc/init.d/rc.qca-nss-dp-conf
+Type=oneshot
+After=kmod.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: unexpected-reboot.service
+
+[Service]
+After=environment.service
+ExecStart=/usr/sbin/unexpected-reboot
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: basic.target
+
+[Unit]
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: ctlmgr.service
+
+[Unit]
+After=avmipcd.service
+
+[Service]
+ExecStart=/usr/bin/ctlmgr
+Type=notify
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: update.target
+
+[Unit]
+DefaultDependencies=no
+
+File: rextd.service
+
+;
+; rextd sets up home and guest networks (lan/guest bridge)
+;
+
+[Unit]
+After=avmipcd.service
+
+[Service]
+ExecStart=/sbin/rextd
+ExecReload=/bin/msgsend -a rextd reload
+Type=notify
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: psetd.service
+
+[Service]
+After=avmipcd.service
+ExecStart=/sbin/psetd /etc/psetd.cfg
+[Install]
+WantedBy=multi-user.target
+
+File: flash-update.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/flash-update
+Type=oneshot
+DefaultDependencies=no
+After=environment.target
+[Install]
+WantedBy=update.target
+
+File: piglet.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/piglet
+Type=oneshot
+Before=capi.service
+After=basic.target udevadm.service
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: cortexa9.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/cortexa9
+Type=oneshot
+Before=flash-update.service
+After=environment.target
+After=udev.service
+After=udevadm.service
+DefaultDependencies=no
+[Install]
+WantedBy=basic.target
+WantedBy=update.target
+
+File: config.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/config
+Type=oneshot
+After=local-fs.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: debug.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/tail
+Type=oneshot
+After=local-fs.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: reset-target.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/reset-target
+Type=oneshot
+DefaultDependencies=no
+After=tffs.service
+[Install]
+WantedBy=we-only.target
+
+File: kmod.target
+
+[Unit]
+DefaultDependencies=no
+After=basic.target
+[Install]
+WantedBy=sysinit.target
+
+File: udevadm.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/udev
+After=udev.service
+Before=flash-update.service
+DefaultDependencies=no
+Type=oneshot
+[Install]
+WantedBy=basic.target
+WantedBy=update.target
+
+File: l2tpv3d.service
+
+;
+; l2tpv3d will wait until configured externally, e.g. from multid/rextd
+;
+
+[Unit]
+After=avmipcd.service
+
+[Service]
+ExecStart=/bin/reboot4update_wrap /sbin/l2tpv3d
+Type=notify
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: modules-load.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/modules
+Type=oneshot
+After=basic.target
+DefaultDependencies=no
+[Install]
+WantedBy=kmod.target
+
+File: deviceinfod.service
+
+[Unit]
+After=avmnexusd.service
+
+[Service]
+ExecStart=/sbin/deviceinfod
+Type=notify
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: avmntpd.service
+
+[Unit]
+After=rextd.service
+
+[Service]
+ExecStart=/sbin/avmntpd
+ExecReload=/bin/msgsend -a avmntpd reload
+Type=notify
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: capi.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/capi
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: bootslotctl.service
+
+[Unit]
+ExecStart=/sbin/bootslotctl on_boot
+Type=oneshot
+DefaultDependencies=no
+After=environment.target
+Before=flash-update.service
+[Install]
+WantedBy=update.target
+WantedBy=basic.target
+
+File: avmnexusd.service
+
+[Unit]
+After=avmipcd.service
+
+[Service]
+ExecStart=/bin/reboot4update_wrap /sbin/avmnexusd
+Type=notify
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: inetd.service
+
+[Service]
+ExecStart=/usr/sbin/inetd
+ExecStop=/usr/sbin/inetd -s
+RemainAfterExit=yes
+Type=oneshot
+Before=ptest_release.service
+[Install]
+WantedBy=multi-user.target
+
+File: kpid.service
+
+[Service]
+After=avmipcd.service network.target
+ExecStart=/sbin/kpid -d
+[Install]
+WantedBy=multi-user.target
+
+File: sysctl.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/sysctl
+Type=oneshot
+After=local-fs.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: run_clock.service
+
+[Service]
+ExecStart=/bin/run_clock -c /dev/tffs -d
+[Install]
+WantedBy=multi-user.target
+
+File: wifi.service
+
+[Service]
+After=network.target
+ExecStart=/etc/init.d/rc.wlan start
+ExecStop=/etc/init.d/rc.wlan stop
+EnvironmentFile=/var/tmp/psupport.data
+RemainAfterExit=yes
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: default-files.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/files
+Type=oneshot
+After=kmod.target
+DefaultDependencies=no
+[Install]
+WantedBy=local-fs.target
+
+File: net_basic.service
+
+[Unit]
+After=network-pre.target
+
+[Service]
+ExecStart=/etc/net_basic.sh
+Type=oneshot
+; psupport.data exports PTEST_SERVER, interpreted by libar7cfg
+EnvironmentFile=/var/tmp/psupport.data
+
+[Install]
+WantedBy=network.target
+
+File: network-pre.target
+
+[Unit]
+Description=Network (Pre)
+[Install]
+WantedBy=multi-user.target
+
+File: sysinit.target
+
+[Unit]
+
+File: filesystem.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/filesystems
+Type=oneshot
+After=kmod.target
+Before=default-files.service
+DefaultDependencies=no
+[Install]
+WantedBy=local-fs.target
+
+File: watchdog.service
+
+[Unit]
+ExecStart=/sbin/avm_watchdog init-start 120
+Type=oneshot
+After=environment.target
+DefaultDependencies=no
+[Install]
+WantedBy=basic.target
+
+File: psupport-init-prenet.service
+
+[Service]
+ExecStart=/etc/init.d/rc.ptest.release.prenet
+Type=oneshot
+[Install]
+WantedBy=network-pre.target
+
+
+File: environment.service
+
+[Unit]
+ExecStart=/etc/boot.d/rc.conf
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+
+File: local-fs.target
+
+[Unit]
+DefaultDependencies=no
+After=kmod.target
+[Install]
+WantedBy=sysinit.target
+
+File: capi-config.service
+
+[Unit]
+ExecStart=/etc/init.d/rc.capi_config.sh
+Type=oneshot
+After=basic.target
+Before=capi.service
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: meshd_config.service
+
+[Service]
+After=meshd.service
+Type=oneshot
+ExecStart=/bin/unless_reboot4update sh -c 'aicmd meshd steering steering enabled `[ $(echo wlancfg.band_steering | wlancfgctl -s) == "yes" ] && echo 1 || echo 0`'
+[Install]
+WantedBy=multi-user.target
+
+File: udev.service
+
+[Unit]
+ExecStart=/sbin/udevd
+After=environment.target
+DefaultDependencies=no
+[Install]
+WantedBy=basic.target
+WantedBy=update.target
+
+File: ptest_release.service
+
+[Service]
+After=network.target
+ExecStart=/etc/init.d/rc.ptest.release
+Type=oneshot
+[Install]
+WantedBy=multi-user.target
+
+File: avmipcd.service
+
+;
+; AVM IPC daemon that can also talk to a remote system
+;
+
+[Unit]
+After=net_basic.service
+
+[Service]
+ExecStart=/bin/avmipcd
+Type=notify
+
+[Install]
+WantedBy=network.target
+
+File: boxnotify.service
+
+[Service]
+ExecStart=/usr/bin/boxnotifyd
+[Install]
+WantedBy=multi-user.target
+
+File: disable_ipv6.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/disable_ipv6
+Type=oneshot
+DefaultDependencies=no
+[Install]
+WantedBy=environment.target
+
+File: apparmor.service
+
+[Unit]
+ExecStart=/etc/boot.d/core/apparmor
+Type=oneshot
+After=kmod.target
+DefaultDependencies=no
+[Install]
+WantedBy=sysinit.target
+
+File: configd.service
+
+[Service]
+After=ptest_release.service
+ExecStart=/bin/configd
+[Install]
+WantedBy=multi-user.target
+

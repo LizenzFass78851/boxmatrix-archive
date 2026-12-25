@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libdvbif.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libdvbif.so","wgTitle":"libdvbif.so","wgCurRevisionId":125337,"wgRevisionId":125337,"wgArticleId":10390,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libdvbif.so","wgRelevantArticleId":10390,"wgRequestId":"aVxLk3gqn36u@uYnO6b6qAAAACc","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"libdvbif.so","srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["4"],"firmw":["6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - 6.51","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.87 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.04'''","6.12 - '''7.90'''","6.12 - '''7.04'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.04'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","'''7.90'''","6.12 - '''7.90'''","7.39 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.92 - '''7.04'''","7.19 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.90'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''","6.12 - '''7.04'''"],"symbol":["DemodLocked","MxL251_ConfigTunerCreatePwrCalCoef","MxL251_Ctrl_CalCheckSum","MxL251_Ctrl_CheckIntegration","MxL251_Ctrl_ConfigDemodClockEnable","MxL251_Ctrl_ConfigDemodEqualizer","MxL251_Ctrl_ConfigIF","MxL251_Ctrl_ConfigTunerCalCutOffFreq","MxL251_Ctrl_ConfigTunerOverwriteDefault","MxL251_Ctrl_ConvertDemodIdToAddr","MxL251_Ctrl_ConvertDemodIdToChanId","MxL251_Ctrl_DelayUsec","MxL251_Ctrl_DemodInvertSpecrum","MxL251_Ctrl_DemodRestart","MxL251_Ctrl_DeviceStandby","MxL251_Ctrl_DownloadFirmwareInMbin","MxL251_Ctrl_DownloadFirmwareSegment","MxL251_Ctrl_GetBigEndian24","MxL251_Ctrl_GetBigEndian32","MxL251_Ctrl_GetChanXbarEnaRegister","MxL251_Ctrl_GetCurrTimeInUsec","MxL251_Ctrl_GetDemodChanId","MxL251_Ctrl_GetDemodClockEnable","MxL251_Ctrl_GetDemodId","MxL251_Ctrl_GetDeviceContext","MxL251_Ctrl_GetDeviceResp","MxL251_Ctrl_GetField","MxL251_Ctrl_GetIFChanId","MxL251_Ctrl_GetMCNSSD","MxL251_Ctrl_GetMpegPadDrv","MxL251_Ctrl_GetRefVCOFreqInMHz","MxL251_Ctrl_GetRfSx0SynthCal","MxL251_Ctrl_GetTunerId","MxL251_Ctrl_GetVcoFreq","MxL251_Ctrl_HostComm","MxL251_Ctrl_LoadMxLNVRAMFile","MxL251_Ctrl_MoveWbCenterIfNeeded","MxL251_Ctrl_NbChanDisable","MxL251_Ctrl_NbChannelEnable","MxL251_Ctrl_NbTuneCfgDfeXbar","MxL251_Ctrl_ProgramRegisters","MxL251_Ctrl_ReadBlock","MxL251_Ctrl_ReadRegister","MxL251_Ctrl_ReadRegisterMask","MxL251_Ctrl_ResetMxL251SF","MxL251_Ctrl_SaveMxLNVRAMFile","MxL251_Ctrl_SendDownloadCommand","MxL251_Ctrl_SendHostCommand","MxL251_Ctrl_SetBigEndian24","MxL251_Ctrl_SetBigEndian32","MxL251_Ctrl_SetField","MxL251_Ctrl_SetFir3Cic2Cic1","MxL251_Ctrl_SetMpegOutEnable","MxL251_Ctrl_SetMpegPadDrv","MxL251_Ctrl_SetNewIFLevel","MxL251_Ctrl_SetVcoThreshold","MxL251_Ctrl_SetWbCaptureBw","MxL251_Ctrl_SpinOnRegField","MxL251_Ctrl_TunerStandby","MxL251_Ctrl_UploadCustomCoefs","MxL251_Ctrl_WaitUntilIFLevelRampDone","MxL251_Ctrl_WbTunerDisable","MxL251_Ctrl_WbTunerEnable","MxL251_Ctrl_WriteBlock","MxL251_Ctrl_WriteRegister","MxL251_Ctrl_WriteRegisterField","MxL251_Ctrl_WriteRegisterMask","MxL251_GetDSCALInfo","MxL251_GetDemodAllLockStatus","MxL251_GetDeviceVersionInfo","MxL251_PwrCalDebug","MxL251_PwrCalInit","MxL251_PwrCalOneRefFrequency","MxL251_PwrCoefInit","MxL251_PwrGetTemperature","MxL251_PwrLoadCoef","MxL251_PwrMeasureRxPower","MxL251_PwrUpdateCalFreqRangeTable","MxL251_WaitForHostCommandToComplete","MxL251_close_fd","MxL251_open_fd","MxLWare251SF_API_ConfigDemod","MxLWare251SF_API_ConfigDevice","MxLWare251SF_API_ConfigTuner","MxLWare251SF_API_GetDemodStatus","MxLWare251SF_API_GetDeviceStatus","MxLWare251SF_API_GetTunerStatus","Mxl251_ConfigTunerCalDone","check_tuner","di_add_pcr_pid","di_add_pid","di_add_pids","di_alloc_stream","di_alloc_stream_param","di_automode_supported","di_close_stream","di_exit","di_free_stream","di_free_stream_param","di_get_error_rates","di_get_input_signal_power","di_get_input_signal_power_blocking","di_get_lock_status","di_get_lock_status_blocking","di_get_number_of_tuners","di_get_signal_noise_ratio","di_get_signal_noise_ratio_blocking","di_get_support_data","di_init","di_open_stream","di_read","di_recvpid_stream","di_register_cbt","di_remove_pid","di_remove_pids","di_reset","di_set_select_cb","di_spectrum_progress","di_spectrum_start","di_spectrum_stop","di_tune_stream","di_tune_stream_blocking","di_tune_stream_nonblocking","display_usage","dvb_access_add_pid","dvb_access_close_stream","dvb_access_exit","dvb_access_init","dvb_access_open_stream","dvb_access_poll_read_frame","dvb_access_read_frame","dvb_access_remove_pid","dvb_access_remove_pid_list","dvb_access_support","mod_auto_to_mxl251","mod_to_mxl251","mxl251_checkmode","mxl251_demod_bercer","mxl251_demod_locked","mxl251_demod_snr","mxl251_exit","mxl251_get_support_data","mxl251_init","mxl251_reset_i2c_master","mxl251_standby","mxl251_test_tuner","mxl251_tune","mxl251_tuner_rf_rx_pwr","mxl251_tuner_set_frequency","open_i2c_dev","pthread_i2c_worker","pthread_info_worker","pthread_spectrum","pthread_tune_worker","set_slave_addr","testDemodAdcIqFlipCfg","testDemodAllLockStatusReq","testDemodAnnexQamTypeCfg","testDemodBerUncodedBerCerReq","testDemodClkPolarityCfg","testDemodMpegOutCfg","testDemodSnrReq","testDemodStatCountersReq","testDemodSymbolRateCfg","testDevDeviceResetCfg","testDevFirmwareDownloadCfg","testDevOverwriteDefaultCfg","testDevPowerModeCfg","testDevPowerModeReq","testDevVersionInfoReq","testDevXtalSettingsCfg","testEnhancedChanTuneCfg","testTunerChanTuneCfg","testTunerRfRxPwrReq"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false,"wgInternalRedirectTargetUrl":"/wiki/Property:libdvbif.so"});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@0eq6q2f",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["mediawiki.action.view.redirect","ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libdvbif.so - DVB cable tuner API - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libdvbif.so" href="/w/index.php?title=Special:ExportRDF/Property:libdvbif.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<link rel="canonical" href="https://boxmatrix.info/wiki/Property:libdvbif.so"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libdvbif_so rootpage-Property_libdvbif_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 23:38, 5 January 2026" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libdvbif.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"><span class="mw-redirectedfrom">(Redirected from <a href="/w/index.php?title=libdvbif.so&amp;redirect=no" class="mw-redirect" title="libdvbif.so">libdvbif.so</a>)</span></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libdvbif.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibdvbif.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibdvbif.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibdvbif.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibdvbif.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibdvbif.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibdvbif.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseo9579"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libdvbif.so</b>    -   type <b><a href="/wiki/libdvbif.so" class="mw-redirect" title="libdvbif.so">Link</a></b>, Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libdvbif.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libdvbif.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libdvbif.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libdvbif.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libdvbif.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libdvbif.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Puma</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /lib<br>Lab+Rel: /lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 15.2k - 91.2k, Link   -   Firmware: 6.12 - <b>7.90</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/w/index.php?title=DVB&amp;action=edit&amp;redlink=1" class="new" title="DVB (page does not exist)">DVB</a> cable tuner <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a>
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>libdvbif.so</b> is the single CPU or <a href="/wiki/Inter-CPU" title="Inter-CPU">Inter-CPU</a> <a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> to the <a href="/w/index.php?title=DVB&amp;action=edit&amp;redlink=1" class="new" title="DVB (page does not exist)">DVB</a> cable tuners.<br>
+It is optionally loaded by <a href="/wiki/cableinfo" title="cableinfo">cableinfo</a> (no dependency), the <a href="/w/index.php?title=DVB&amp;action=edit&amp;redlink=1" class="new" title="DVB (page does not exist)">DVB</a> and <a href="/wiki/SAT-IP" class="mw-redirect" title="SAT-IP">SAT-IP</a> streaming daemon.
+</p><p>On the <a href="/wiki/Scorpion" class="mw-redirect" title="Scorpion">Scorpion</a> of the repeater <a href="/wiki/dvbc" class="mw-redirect" title="dvbc">dvbc</a> this library contains all tuner frontend code.<br>
+See all <a href="#Symbols">Symbols</a> which only exist in fw 6.12 - 7.02, which is the latest firmware for the <a href="/wiki/dvbc" class="mw-redirect" title="dvbc">dvbc</a>.
+</p><p>On <a href="/wiki/Puma6" class="mw-redirect" title="Puma6">Puma6</a> and <a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a> models this daemon is running on the <a href="/wiki/ATOM" title="ATOM">ATOM</a> CPU, while the tuners are connected to the <a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a> CPU.<br>
+The tuner frontend code on the <a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a> CPU is in <a href="/wiki/libhal_mxl_hrcls_srv.so" class="mw-redirect" title="libhal mxl hrcls srv.so">libhal_mxl_hrcls_srv.so</a>, which is used by <a href="/wiki/hal_tuner_mgr" title="hal tuner mgr">hal_tuner_mgr</a>.  
+</p>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2026-01-05 07:18 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavmcsock.so" title="Property:libavmcsock.so">libavmcsock.so</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>Networking, I/O and helper functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libclock_control.so" title="Property:libclock control.so">libclock_control.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libewnwlinux.so" title="Property:libewnwlinux.so">libewnwlinux.so</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td><a href="/w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a> networking functions
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.12 - 6.92
+</td>
+<td><a href="/w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libismd_clock_recovery.so" title="Property:libismd clock recovery.so">libismd_clock_recovery.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libismd_core.so" title="Property:libismd core.so">libismd_core.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libismd_demux.so" title="Property:libismd demux.so">libismd_demux.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libismdmessage.so" title="Property:libismdmessage.so">libismdmessage.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libm.so" title="Property:libm.so">libm.so</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td>C math library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libosal.so" title="Property:libosal.so">libosal.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=OSAL&amp;action=edit&amp;redlink=1" class="new" title="OSAL (page does not exist)">OSAL</a> (Operating System Abstraction Layer) library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpal.so" title="Property:libpal.so">libpal.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsven.so" title="Property:libsven.so">libsven.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td><a href="/w/index.php?title=API&amp;action=edit&amp;redlink=1" class="new" title="API (page does not exist)">API</a> to the System Visible Event Nexus (SVEN).
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsystem_utils.so" title="Property:libsystem utils.so">libsystem_utils.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.87 - <b>7.51</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><th scope="row" colspan="7">14 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2026-01-05 05:30 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom/rtl)</code> label in the <code>Model</code> column shows which <a href="/w/index.php?title=CPU&amp;action=edit&amp;redlink=1" class="new" title="CPU (page does not exist)">CPU</a> is meant for <a href="/wiki/Multi-Linux" class="mw-redirect" title="Multi-Linux">Multi-Linux</a> models.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_6490_Cable" title="FRITZ!Box 6490 Cable">FRITZ!Box 6490 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.85 - 6.87
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">15.2k - 25.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6590_Cable" title="FRITZ!Box 6590 Cable">FRITZ!Box 6590 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">6.83 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">20.2k - 25.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">21.9k - 27.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">21.9k - 27.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6670_Cable" title="FRITZ!Box 6670 Cable">FRITZ!Box 6670 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;"><b>7.90</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">21.3k - 27.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.90</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">21.9k - 27.2k
+</td></tr><tr><td><b><a href="/wiki/FRITZ!WLAN_Repeater_DVB-C" title="FRITZ!WLAN Repeater DVB-C">FRITZ!WLAN Repeater DVB-C</a></b>
+</td>
+<td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">86.9k - 91.2k, Link
+</td></tr><tr><th scope="row" colspan="4">7 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2026-01-05 07:18 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>DemodLocked</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_ConfigTunerCreatePwrCalCoef</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_CalCheckSum</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_CheckIntegration</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ConfigDemodClockEnable</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ConfigDemodEqualizer</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ConfigIF</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ConfigTunerCalCutOffFreq</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ConfigTunerOverwriteDefault</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ConvertDemodIdToAddr</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ConvertDemodIdToChanId</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_DelayUsec</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_DemodInvertSpecrum</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_DemodRestart</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_DeviceStandby</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_DownloadFirmwareInMbin</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_DownloadFirmwareSegment</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetBigEndian24</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetBigEndian32</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetChanXbarEnaRegister</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetCurrTimeInUsec</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetDemodChanId</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetDemodClockEnable</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetDemodId</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetDeviceContext</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetDeviceResp</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetField</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetIFChanId</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetMCNSSD</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetMpegPadDrv</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetRefVCOFreqInMHz</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetRfSx0SynthCal</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetTunerId</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_GetVcoFreq</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_HostComm</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_LoadMxLNVRAMFile</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_MoveWbCenterIfNeeded</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_NbChanDisable</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_NbChannelEnable</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_NbTuneCfgDfeXbar</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ProgramRegisters</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ReadBlock</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ReadRegister</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ReadRegisterMask</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_ResetMxL251SF</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SaveMxLNVRAMFile</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SendDownloadCommand</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SendHostCommand</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetBigEndian24</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetBigEndian32</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetField</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetFir3Cic2Cic1</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetMpegOutEnable</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetMpegPadDrv</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetNewIFLevel</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetVcoThreshold</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SetWbCaptureBw</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_SpinOnRegField</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_TunerStandby</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_UploadCustomCoefs</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_WaitUntilIFLevelRampDone</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_WbTunerDisable</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_WbTunerEnable</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_WriteBlock</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_WriteRegister</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_WriteRegisterField</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_Ctrl_WriteRegisterMask</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_GetDSCALInfo</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_GetDemodAllLockStatus</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_GetDeviceVersionInfo</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_PwrCalDebug</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_PwrCalInit</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_PwrCalOneRefFrequency</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_PwrCoefInit</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_PwrGetTemperature</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_PwrLoadCoef</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_PwrMeasureRxPower</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_PwrUpdateCalFreqRangeTable</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_WaitForHostCommandToComplete</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_close_fd</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxL251_open_fd</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxLWare251SF_API_ConfigDemod</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxLWare251SF_API_ConfigDevice</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxLWare251SF_API_ConfigTuner</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxLWare251SF_API_GetDemodStatus</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxLWare251SF_API_GetDeviceStatus</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>MxLWare251SF_API_GetTunerStatus</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>Mxl251_ConfigTunerCalDone</b>
+</td></tr><tr><td style="text-align:center;">6.12 - 6.51
+</td>
+<td><b>check_tuner</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_add_pcr_pid</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_add_pid</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_add_pids</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_alloc_stream</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_alloc_stream_param</b>
+</td></tr><tr><td style="text-align:center;">6.87 - <b>7.90</b>
+</td>
+<td><b>di_automode_supported</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_close_stream</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_exit</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_free_stream</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_free_stream_param</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_get_error_rates</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_get_input_signal_power</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>di_get_input_signal_power_blocking</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_get_lock_status</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>di_get_lock_status_blocking</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_get_number_of_tuners</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_get_signal_noise_ratio</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>di_get_signal_noise_ratio_blocking</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_get_support_data</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_init</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_open_stream</b>
+</td></tr><tr><td style="text-align:center;"><b>7.90</b>
+</td>
+<td><b>di_read</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_recvpid_stream</b>
+</td></tr><tr><td style="text-align:center;">7.39 - <b>7.90</b>
+</td>
+<td><b>di_register_cbt</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_remove_pid</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_remove_pids</b>
+</td></tr><tr><td style="text-align:center;">6.92 - <b>7.04</b>
+</td>
+<td><b>di_reset</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td><b>di_set_select_cb</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_spectrum_progress</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_spectrum_start</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_spectrum_stop</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.90</b>
+</td>
+<td><b>di_tune_stream</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>di_tune_stream_blocking</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>di_tune_stream_nonblocking</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>display_usage</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_add_pid</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_close_stream</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_exit</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_init</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_open_stream</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_poll_read_frame</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_read_frame</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_remove_pid</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_remove_pid_list</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>dvb_access_support</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mod_auto_to_mxl251</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mod_to_mxl251</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_checkmode</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_demod_bercer</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_demod_locked</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_demod_snr</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_exit</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_get_support_data</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_init</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_reset_i2c_master</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_standby</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_test_tuner</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_tune</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_tuner_rf_rx_pwr</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>mxl251_tuner_set_frequency</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>open_i2c_dev</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>pthread_i2c_worker</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>pthread_info_worker</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>pthread_spectrum</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>pthread_tune_worker</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>set_slave_addr</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodAdcIqFlipCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodAllLockStatusReq</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodAnnexQamTypeCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodBerUncodedBerCerReq</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodClkPolarityCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodMpegOutCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodSnrReq</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodStatCountersReq</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDemodSymbolRateCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDevDeviceResetCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDevFirmwareDownloadCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDevOverwriteDefaultCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDevPowerModeCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDevPowerModeReq</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDevVersionInfoReq</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testDevXtalSettingsCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testEnhancedChanTuneCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testTunerChanTuneCfg</b>
+</td></tr><tr><td style="text-align:center;">6.12 - <b>7.04</b>
+</td>
+<td><b>testTunerRfRxPwrReq</b>
+</td></tr><tr><th scope="row" colspan="2">174 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libdvbif.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libdvbif.so" title="Property:libdvbif.so">Property:libdvbif.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libdvbif.so&amp;oldid=125337">https://boxmatrix.info/w/index.php?title=Property:libdvbif.so&amp;oldid=125337</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libdvbif.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libdvbif.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libdvbif.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libdvbif.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Alibdvbif.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-What-happened.3F"><a href="/wiki/Project:What_happened">What happened?</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-Random-property"><a href="/wiki/Special:Random/Property">Random property</a></li><li id="n-Random-image"><a href="/wiki/Special:Random/Image">Random image</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="/wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="/wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Accessibility"><a href="/wiki/Project:Accessibility">Accessibility</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="/wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-Upload-file"><a href="/wiki/Special:Upload">Upload file</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 5 June 2022, at 18:55.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.193","walltime":"0.238","ppvisitednodes":{"value":3245,"limit":1000000},"ppgeneratednodes":{"value":6304,"limit":1000000},"postexpandincludesize":{"value":98996,"limit":4194304},"templateargumentsize":{"value":11162,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1481,"limit":5000000},"timingprofile":["100.00%  161.821      1 -total","100.00%  161.821      1 Template:SharedLibrary"," 99.19%  160.518      1 Template:Command"," 27.88%   45.115    174 Template:command_symbol"," 12.31%   19.927      3 Template:updated","  5.77%    9.330     14 Template:dependency","  3.92%    6.341      1 Template:Navi","  3.87%    6.268      7 Template:command_model","  2.71%    4.387      1 Template:seo","  1.67%    2.703      1 Template:Navi-Sections"]},"cachereport":{"timestamp":"20260105233859","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":890});});</script></body></html>

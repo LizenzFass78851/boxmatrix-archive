@@ -1,0 +1,29 @@
+### listing stored names - outer image ###
+
+41208000-4157a608  3614216 maple_HW270_kernel
+41208000-41a08000  8388608 * max size, 43% used *
+43000000-443f0000 20905984 maple_HW270_squashFS_filesystem
+43000000-45a00000 44040192 * max size, 47% used *
+
+### listing freetz names - outer image ###
+
+41208000-4157a608  3614216 kernel.image
+41208000-41a08000  8388608 * max size, 43% used *
+43000000-443f0000 20905984 filesystem.image
+43000000-45a00000 44040192 * max size, 47% used *
+
+### listing stored names - inner image ###
+
+41208000-41574878  3590264 maple_HW270_kernel
+41208000-41e6c0cc 12992716 * decompressed lzma *
+41208000-42271000 17207296 * max size, 76% used *
+42271000-42273b24    11044 maple_HW270_flat_dt_2
+42271000-42273aec    10988 maple_HW270_flat_dt_0
+
+### listing freetz names - inner image ###
+
+41208000-41574878  3590264 kernel.image
+41208000-41e6c0cc 12992716 * decompressed lzma *
+41208000-42271000 17207296 * max size, 76% used *
+42271000-42273b24    11044 flatdt_2.image
+42271000-42273aec    10988 flatdt_0.image

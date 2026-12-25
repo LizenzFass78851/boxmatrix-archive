@@ -1,0 +1,3263 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Kernel-Config-L - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Kernel-Config-L","wgTitle":"Kernel-Config-L","wgCurRevisionId":159157,"wgRevisionId":159157,"wgArticleId":81780,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Index","External-Data"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Kernel-Config-L","wgRelevantArticleId":81780,"wgRequestId":"Z5YVSb3U-lL0juz9EjMsjgAAAAE","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","ext.cite.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1o8fd9q",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.cite.a11y","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.cite.styles%7Cmediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="../../w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="../../w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="../../w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="url" content="../../"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Kernel-Config-L" href="../../w/index.php?title=Special:ExportRDF/Kernel-Config-L&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="../../w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="../../w/api__q65a985899bc2.php"/>
+<link rel="license" href="../../wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="../../w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Kernel-Config-L rootpage-Kernel-Config-L skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="../../wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="../../wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="../../wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="../../wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since years. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Kernel-Config-L</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="../../wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="../../wiki/Environment" title="Environment">Environment</a> &gt;&gt; Kernel-Config-L</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="../../wiki/BoxMatrix/index.html">BoxMatrix</a>   -   <a href="../../wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="../../translate_c__q1b5d92690a31/index.html" target="_blank">de</a> <a rel="nofollow" class="external text" href="../../translate_c__qa0939813bf04/index.html" target="_blank">es</a> <a rel="nofollow" class="external text" href="../../translate_c__qf2318dc0ed92/index.html" target="_blank">fr</a> <a rel="nofollow" class="external text" href="../../translate_c__q02e57dd104a7/index.html" target="_blank">it</a> <a rel="nofollow" class="external text" href="../../translate_c__qfcd5602ff2c2/index.html" target="_blank">nl</a> <a rel="nofollow" class="external text" href="../../translate_c__q874704151399/index.html" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="../../wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="../../wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="../../wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="../../wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="../../wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><b><a href="../../wiki/Environment" title="Environment">Environment</a></b>
+</td>
+<td align="left"><a href="../../wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><a href="../../wiki/Shell-Commands" title="Shell-Commands">Commands</a>
+</td>
+<td align="left"><a href="../../wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="../../wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="../../wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="../../wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="../../wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="../../wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="../../wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="../../wiki/Media" title="Media">Media</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="../../wiki/Bootloader-Environment" title="Bootloader-Environment">Bootloader-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Bootloader-Brandings" title="Bootloader-Brandings">Brandings</a>
+</td>
+<td align="left"><a href="../../wiki/TIATM-Environment" title="TIATM-Environment">TIATM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Linux-Environment" title="Linux-Environment">Linux-Env</a>
+</td>
+<td align="left"><a href="../../wiki/AVM-Environment" title="AVM-Environment">AVM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Config-Environment" title="Config-Environment">Config-Env</a>
+</td>
+<td align="left"><a href="../../wiki/CGI-Environment" title="CGI-Environment">CGI-Env</a>
+</td>
+<td align="left"><a href="../../wiki/WebCM-Environment" title="WebCM-Environment">WebCM-Env</a>
+</td>
+<td align="left"><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Cfg</a>
+</td>
+<td align="right"><a href="../../wiki/Environment-Research" title="Environment-Research">Research</a>
+</td></tr></tbody></table><hr><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td><div class="floatleft"><a href="../../wiki/File:Info2.png" class="image" title="Info"><img alt="Info" src="../../w/images/thumb/a/a4/Info2.png/48px-Info2.png" width="48" height="48" srcset="/w/images/thumb/a/a4/Info2.png/72px-Info2.png 1.5x, /w/images/thumb/a/a4/Info2.png/96px-Info2.png 2x"></a></div></td>
+<td>Similar to the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which stores compile options to build <a href="../../wiki/FRITZ!OS" title="FRITZ!OS">FRITZ!OS</a> the Kernel-Config stores compile options to build the respective Kernel. Unlike the <a href="../../wiki/Config-Environment" title="Config-Environment">Config-Environment</a> which is accessible as shell variables there is no direct way to access the Kernel-Config. However, there's a nice mechanism called <code>IKCONFIG</code> (Included Kernel-Config, <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a>)<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> which permits to embed the compressed Kernel-Config in the kernel binary. <code>IKCONFIG</code> can be located in the decompressed kernel binary by its signatures and can be accessed from the running kernel at <code>/proc/<a href="../../wiki/config.gz" class="mw-redirect" title="config.gz">config.gz</a></code>, if <a href="../../wiki/CONFIG_IKCONFIG_PROC" class="mw-redirect" title="CONFIG IKCONFIG PROC">CONFIG_IKCONFIG_PROC</a> is enabled. Unfortunately AVM only uses this feature for nearly 40 models. Thanks! Enough to create this section, but not representing all current <a href="../../wiki/Box-Models" title="Box-Models">Box-Models</a>.
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Kernel-Config">Kernel-Config</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="../../w/index.php?title=Template:Kernel-Config-Char&amp;action=edit&amp;section=T-1" title="Edit section: ">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
+<p><b><big><a href="../../wiki/Kernel-Config" title="Kernel-Config">Kernel-Config</a> variables starting with 'CONFIG_L'</big></b>
+</p>
+<p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a href="../../wiki/Kernel-Config-F" title="Kernel-Config-F">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a class="mw-selflink selflink">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a href="../../wiki/Kernel-Config-Q" title="Kernel-Config-Q">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a href="../../wiki/Kernel-Config-V" title="Kernel-Config-V">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a href="../../wiki/Kernel-Config-X" title="Kernel-Config-X">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p>
+<p><b>Dear AVM:</b> Please activate <a href="../../wiki/CONFIG_IKCONFIG" class="mw-redirect" title="CONFIG IKCONFIG">CONFIG_IKCONFIG</a> for all kernels and <a href="../../wiki/modules.builtin" class="mw-redirect" title="modules.builtin">modules.builtin</a> (ascii) in rootfs to help developers. Thanks!</p>
+<p>Daily updated index of all kernel config variables found scanning <b><a href="../../wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> . Last update: 2025-01-26 05:06 GMT.<br>
+The label <code>(kerncfg)</code> in the <code>Variable</code> column shows there are other objects in this wiki using this name.<br>
+The <code>Mod</code> column shows the amount of models using the respective variable. Click the column header to sort by this number.<br></p>
+<table class="wikitable sortable plainlinks"><tbody><tr><th>Variable
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Value
+</th>
+<th>Description
+</th>
+<th>Kernel
+</th>
+<th>Origin
+</th></tr><tr><td><span id="L"></span><b><a href="../../wiki/Property:CONFIG_L2TP" title="Property:CONFIG L2TP">CONFIG_L2TP</a></b>
+</td>
+<td style="text-align:center;">47
+</td>
+<td style="text-align:center;">6.30 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Layer Two Tunneling Protocol (L2TP) (<a href="../../wiki/l2tp_core.ko" class="mw-redirect" title="l2tp core.ko">l2tp_core.ko</a>)
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_L2TP_ETH" title="Property:CONFIG L2TP ETH">CONFIG_L2TP_ETH</a></b>
+</td>
+<td style="text-align:center;">47
+</td>
+<td style="text-align:center;">6.30 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>L2TP ethernet pseudowire support for L2TPv3
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_L2TP_IP" title="Property:CONFIG L2TP IP">CONFIG_L2TP_IP</a></b>
+</td>
+<td style="text-align:center;">47
+</td>
+<td style="text-align:center;">6.30 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>L2TP IP encapsulation for L2TPv3
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_L2TP_V3" title="Property:CONFIG L2TP V3">CONFIG_L2TP_V3</a></b>
+</td>
+<td style="text-align:center;">47
+</td>
+<td style="text-align:center;">6.30 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>L2TPv3 support
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ" title="Property:CONFIG LANTIQ">CONFIG_LANTIQ</a></b>
+</td>
+<td style="text-align:center;">24
+</td>
+<td style="text-align:center;">5.06 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq based platforms (<a href="../../wiki/fixup-lantiq.ko" class="mw-redirect" title="fixup-lantiq.ko">fixup-lantiq.ko</a>, <a href="../../wiki/platform.ko" class="mw-redirect" title="platform.ko">platform.ko</a>)
+</td>
+<td>2.6.28.8 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_11G_PHY" title="Property:CONFIG LANTIQ 11G PHY">CONFIG_LANTIQ_11G_PHY</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">5.50 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq <a href="../../wiki/PHY11G" class="mw-redirect" title="PHY11G">PHY11G</a> Phy (<a href="../../wiki/phy_11G.ko" class="mw-redirect" title="phy 11G.ko">phy_11G.ko</a>)
+</td>
+<td>2.6.32.41 - 4.4.60
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_DT_NONE" title="Property:CONFIG LANTIQ DT NONE">CONFIG_LANTIQ_DT_NONE</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>No built-in device tree
+</td>
+<td>4.9.161 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_IPQOS" title="Property:CONFIG LANTIQ IPQOS">CONFIG_LANTIQ_IPQOS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Networking options]
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_IPQOS_CLASS_ACCELERATION_DISABLE" title="Property:CONFIG LANTIQ IPQOS CLASS ACCELERATION DISABLE">CONFIG_LANTIQ_IPQOS_CLASS_ACCELERATION_DISABLE</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Networking options]
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_IPQOS_MARK_SKBPRIO" title="Property:CONFIG LANTIQ IPQOS MARK SKBPRIO">CONFIG_LANTIQ_IPQOS_MARK_SKBPRIO</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [Networking options]
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_MCAST_HELPER" title="Property:CONFIG LANTIQ MCAST HELPER">CONFIG_LANTIQ_MCAST_HELPER</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>7.57</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Lantiq Multicast Helper support (<a href="../../wiki/mcast_helper.ko" class="mw-redirect" title="mcast helper.ko">mcast_helper.ko</a>)
+</td>
+<td>3.10.12 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_MCAST_HELPER_ACL" title="Property:CONFIG LANTIQ MCAST HELPER ACL">CONFIG_LANTIQ_MCAST_HELPER_ACL</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>7.57</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Multicast Helper ACL support
+</td>
+<td>3.10.12 - 4.9.279
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_MCAST_HELPER_M2U" title="Property:CONFIG LANTIQ MCAST HELPER M2U">CONFIG_LANTIQ_MCAST_HELPER_M2U</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.98 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Multicast Helper M2U  support
+</td>
+<td>3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_PHY" title="Property:CONFIG LANTIQ PHY">CONFIG_LANTIQ_PHY</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Driver for Lantiq PHYs (<a href="../../wiki/lantiq.ko" class="mw-redirect" title="lantiq.ko">lantiq.ko</a>)
+</td>
+<td>4.9.161 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_SPI" title="Property:CONFIG LANTIQ SPI">CONFIG_LANTIQ_SPI</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.19</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq SPI/SSC driver (<a href="../../wiki/ltq_ssc.ko" class="mw-redirect" title="ltq ssc.ko">ltq_ssc.ko</a> (<a href="../../wiki/ltq_ssc.ko" class="mw-redirect" title="ltq ssc.ko">ltq_ssc.ko</a>)
+</td>
+<td>3.10.12 - 4.9.198
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_SPI_ASYNCHRONOUS" title="Property:CONFIG LANTIQ SPI ASYNCHRONOUS">CONFIG_LANTIQ_SPI_ASYNCHRONOUS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.19</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq SPI/SSC tasklet support
+</td>
+<td>3.10.12 - 4.9.198
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_SPI_FLASH" title="Property:CONFIG LANTIQ SPI FLASH">CONFIG_LANTIQ_SPI_FLASH</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq SPI Flash support (<a href="../../wiki/ltq_sflash.ko" class="mw-redirect" title="ltq sflash.ko">ltq_sflash.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LANTIQ_VRX318" title="Property:CONFIG LANTIQ VRX318">CONFIG_LANTIQ_VRX318</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>VRX318 SmartPHY PCIe EP driver (<a href="../../wiki/ltq_vrx318.ko" class="mw-redirect" title="ltq vrx318.ko">ltq_vrx318.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LAN_SDS_FEATURE" title="Property:CONFIG LAN SDS FEATURE">CONFIG_LAN_SDS_FEATURE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LAN serdes feature
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LATENCYTOP" title="Property:CONFIG LATENCYTOP">CONFIG_LATENCYTOP</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Latency measuring infrastructure  (<a href="../../wiki/latencytop.ko" class="mw-redirect" title="latencytop.ko">latencytop.ko</a>)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LBD" title="Property:CONFIG LBD">CONFIG_LBD</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">5.25 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for Large Block Devices
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LBDAF" title="Property:CONFIG LBDAF">CONFIG_LBDAF</a></b>
+</td>
+<td style="text-align:center;">40
+</td>
+<td style="text-align:center;">5.05 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for large (2TB+) block devices and files
+</td>
+<td>2.6.32.21 - 4.19.183
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LCD_CLASS_DEVICE" title="Property:CONFIG LCD CLASS DEVICE">CONFIG_LCD_CLASS_DEVICE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">6.52
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Lowlevel LCD controls (<a href="../../wiki/lcd.ko" class="mw-redirect" title="lcd.ko">lcd.ko</a>)
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LDISC_AUTOLOAD" title="Property:CONFIG LDISC AUTOLOAD">CONFIG_LDISC_AUTOLOAD</a></b>
+</td>
+<td style="text-align:center;">18
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Automatically load TTY Line Disciplines
+</td>
+<td>4.4.271 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LDM_DEBUG" title="Property:CONFIG LDM DEBUG">CONFIG_LDM_DEBUG</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">5.06 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Windows LDM extra logging
+</td>
+<td>2.6.28.8 - 3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LDM_PARTITION" title="Property:CONFIG LDM PARTITION">CONFIG_LDM_PARTITION</a></b>
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">5.06 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Windows Logical Disk Manager (Dynamic Disk) support
+</td>
+<td>2.6.28.8 - 4.19.183
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LD_DEAD_CODE_DATA_ELIMINATION" title="Property:CONFIG LD DEAD CODE DATA ELIMINATION">CONFIG_LD_DEAD_CODE_DATA_ELIMINATION</a></b>
+</td>
+<td style="text-align:center;">15
+</td>
+<td style="text-align:center;">7.21 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Dead code and data elimination (EXPERIMENTAL)
+</td>
+<td>4.9.218 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LD_IS_BFD" title="Property:CONFIG LD IS BFD">CONFIG_LD_IS_BFD</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LD_ORPHAN_WARN" title="Property:CONFIG LD ORPHAN WARN">CONFIG_LD_ORPHAN_WARN</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LD_VERSION" title="Property:CONFIG LD VERSION">CONFIG_LD_VERSION</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">23200, 24200
+</td>
+<td>TODO
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_CLASS" title="Property:CONFIG LEDS CLASS">CONFIG_LEDS_CLASS</a></b>
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED Class Support (<a href="../../wiki/hui.ko" class="mw-redirect" title="hui.ko">hui.ko</a>, <a href="../../wiki/led-class.ko" class="mw-redirect" title="led-class.ko">led-class.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_GPIO" title="Property:CONFIG LEDS GPIO">CONFIG_LEDS_GPIO</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>LED Support for GPIO connected LEDs (<a href="../../wiki/leds-gpio.ko" class="mw-redirect" title="leds-gpio.ko">leds-gpio.ko</a>)
+</td>
+<td>3.10.12 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_INTEL_SSO" title="Property:CONFIG LEDS INTEL SSO">CONFIG_LEDS_INTEL_SSO</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED support for INTEL SSO (<a href="../../wiki/leds-intel-sso.ko" class="mw-redirect" title="leds-intel-sso.ko">leds-intel-sso.ko</a>)
+</td>
+<td>4.9.198 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_IPQ" title="Property:CONFIG LEDS IPQ">CONFIG_LEDS_IPQ</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">7.19 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED Support for IPQ SoC (<a href="../../wiki/leds-ipq.ko" class="mw-redirect" title="leds-ipq.ko">leds-ipq.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_IPQ40XX" title="Property:CONFIG LEDS IPQ40XX">CONFIG_LEDS_IPQ40XX</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.52 - 6.92
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED driver for IPQ40xx
+</td>
+<td>3.14.43
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TLC591XX" title="Property:CONFIG LEDS TLC591XX">CONFIG_LEDS_TLC591XX</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.30 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED driver for TLC59108 and TLC59116 controllers (<a href="../../wiki/leds-tlc591xx.ko" class="mw-redirect" title="leds-tlc591xx.ko">leds-tlc591xx.ko</a>)
+</td>
+<td>4.4.60 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGERS" title="Property:CONFIG LEDS TRIGGERS">CONFIG_LEDS_TRIGGERS</a></b>
+</td>
+<td style="text-align:center;">25
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED Trigger support (<a href="../../wiki/led-triggers.ko" class="mw-redirect" title="led-triggers.ko">led-triggers.ko</a>, <a href="../../wiki/power_supply.ko" class="mw-redirect" title="power supply.ko">power_supply.ko</a>)
+</td>
+<td>3.10.12 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_BACKLIGHT" title="Property:CONFIG LEDS TRIGGER BACKLIGHT">CONFIG_LEDS_TRIGGER_BACKLIGHT</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED backlight Trigger (<a href="../../wiki/ledtrig-backlight.ko" class="mw-redirect" title="ledtrig-backlight.ko">ledtrig-backlight.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_DEFAULT_ON" title="Property:CONFIG LEDS TRIGGER DEFAULT ON">CONFIG_LEDS_TRIGGER_DEFAULT_ON</a></b>
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED Default ON Trigger (<a href="../../wiki/ledtrig-default-on.ko" class="mw-redirect" title="ledtrig-default-on.ko">ledtrig-default-on.ko</a>)
+</td>
+<td>3.10.12 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_GPIO" title="Property:CONFIG LEDS TRIGGER GPIO">CONFIG_LEDS_TRIGGER_GPIO</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.29 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED GPIO Trigger (<a href="../../wiki/ledtrig-gpio.ko" class="mw-redirect" title="ledtrig-gpio.ko">ledtrig-gpio.ko</a>)
+</td>
+<td>4.9.231 - 4.9.276
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_HEARTBEAT" title="Property:CONFIG LEDS TRIGGER HEARTBEAT">CONFIG_LEDS_TRIGGER_HEARTBEAT</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED Heartbeat Trigger (<a href="../../wiki/ledtrig-heartbeat.ko" class="mw-redirect" title="ledtrig-heartbeat.ko">ledtrig-heartbeat.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_IDE_DISK" title="Property:CONFIG LEDS TRIGGER IDE DISK">CONFIG_LEDS_TRIGGER_IDE_DISK</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">6.51 - 6.69
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED IDE Disk Trigger (<a href="../../wiki/ledtrig-ide-disk.ko" class="mw-redirect" title="ledtrig-ide-disk.ko">ledtrig-ide-disk.ko</a>)
+</td>
+<td>3.10.12
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_NETDEV" title="Property:CONFIG LEDS TRIGGER NETDEV">CONFIG_LEDS_TRIGGER_NETDEV</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>7.90</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED Netdev Trigger (<a href="../../wiki/ledtrig-netdev.ko" class="mw-redirect" title="ledtrig-netdev.ko">ledtrig-netdev.ko</a>)
+</td>
+<td>3.10.12 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_ONESHOT" title="Property:CONFIG LEDS TRIGGER ONESHOT">CONFIG_LEDS_TRIGGER_ONESHOT</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.29 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED One-shot Trigger (<a href="../../wiki/ledtrig-oneshot.ko" class="mw-redirect" title="ledtrig-oneshot.ko">ledtrig-oneshot.ko</a>)
+</td>
+<td>4.9.231 - 4.9.276
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_TIMER" title="Property:CONFIG LEDS TRIGGER TIMER">CONFIG_LEDS_TRIGGER_TIMER</a></b>
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED Timer Trigger (<a href="../../wiki/ledtrig-timer.ko" class="mw-redirect" title="ledtrig-timer.ko">ledtrig-timer.ko</a>)
+</td>
+<td>3.10.12 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_TRIGGER_TRANSIENT" title="Property:CONFIG LEDS TRIGGER TRANSIENT">CONFIG_LEDS_TRIGGER_TRANSIENT</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.29 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED Transient Trigger (<a href="../../wiki/ledtrig-transient.ko" class="mw-redirect" title="ledtrig-transient.ko">ledtrig-transient.ko</a>)
+</td>
+<td>4.9.231 - 4.9.276
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEDS_XRX500" title="Property:CONFIG LEDS XRX500">CONFIG_LEDS_XRX500</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LED driver for XRX500 SSO Unit (<a href="../../wiki/leds-xrx500-proc.ko" class="mw-redirect" title="leds-xrx500-proc.ko">leds-xrx500-proc.ko</a>, <a href="../../wiki/leds-xrx500.ko" class="mw-redirect" title="leds-xrx500.ko">leds-xrx500.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LED_REMAP" title="Property:CONFIG LED REMAP">CONFIG_LED_REMAP</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">4.01
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable remap of LEDs
+</td>
+<td>
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LED_REMAP_STATES" title="Property:CONFIG LED REMAP STATES">CONFIG_LED_REMAP_STATES</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;">4.99
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable remap of LED states
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEGACY_PTYS" title="Property:CONFIG LEGACY PTYS">CONFIG_LEGACY_PTYS</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Legacy (BSD) PTY support (<a href="../../wiki/pty.ko" class="mw-redirect" title="pty.ko">pty.ko</a>)
+</td>
+<td>2.6.13.1 - 4.19.183
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LEGACY_PTY_COUNT" title="Property:CONFIG LEGACY PTY COUNT">CONFIG_LEGACY_PTY_COUNT</a></b>
+</td>
+<td style="text-align:center;">33
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td style="text-align:center;">16, 256
+</td>
+<td>Maximum number of legacy PTY in use
+</td>
+<td>2.6.13.1 - 4.19.183
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LIB80211" title="Property:CONFIG LIB80211">CONFIG_LIB80211</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LIB80211 (<a href="../../wiki/lib80211.ko" class="mw-redirect" title="lib80211.ko">lib80211.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LIB80211_CRYPT_CCMP" title="Property:CONFIG LIB80211 CRYPT CCMP">CONFIG_LIB80211_CRYPT_CCMP</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LIB80211_CRYPT_CCMP (<a href="../../wiki/lib80211_crypt_ccmp.ko" class="mw-redirect" title="lib80211 crypt ccmp.ko">lib80211_crypt_ccmp.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LIB80211_CRYPT_TKIP" title="Property:CONFIG LIB80211 CRYPT TKIP">CONFIG_LIB80211_CRYPT_TKIP</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LIB80211_CRYPT_TKIP (<a href="../../wiki/lib80211_crypt_tkip.ko" class="mw-redirect" title="lib80211 crypt tkip.ko">lib80211_crypt_tkip.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LIB80211_CRYPT_WEP" title="Property:CONFIG LIB80211 CRYPT WEP">CONFIG_LIB80211_CRYPT_WEP</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LIB80211_CRYPT_WEP (<a href="../../wiki/lib80211_crypt_wep.ko" class="mw-redirect" title="lib80211 crypt wep.ko">lib80211_crypt_wep.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LIBCRC32C" title="Property:CONFIG LIBCRC32C">CONFIG_LIBCRC32C</a></b>
+</td>
+<td style="text-align:center;">43
+</td>
+<td style="text-align:center;">5.06 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, n, y
+</td>
+<td>CRC32c (Castagnoli, et al) Cyclic Redundancy-Check (<a href="../../wiki/libcrc32c.ko" class="mw-redirect" title="libcrc32c.ko">libcrc32c.ko</a>)
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LIBFDT" title="Property:CONFIG LIBFDT">CONFIG_LIBFDT</a></b>
+</td>
+<td style="text-align:center;">38
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Flat Device Tree manipulation library
+</td>
+<td>4.1.38 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LIB_MEMNEQ" title="Property:CONFIG LIB MEMNEQ">CONFIG_LIB_MEMNEQ</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Constant-time equality testing of memory regions (<a href="../../wiki/memneq.ko" class="mw-redirect" title="memneq.ko">memneq.ko</a>)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LINEAR_RANGES" title="Property:CONFIG LINEAR RANGES">CONFIG_LINEAR_RANGES</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Helpers to map values in a linear range to range index (<a href="../../wiki/linear_ranges.ko" class="mw-redirect" title="linear ranges.ko">linear_ranges.ko</a>)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LLC" title="Property:CONFIG LLC">CONFIG_LLC</a></b>
+</td>
+<td style="text-align:center;">60
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>802.2 LLC (EXPERIMENTAL) (<a href="../../wiki/cl2llc.ko" class="mw-redirect" title="cl2llc.ko">cl2llc.ko</a>, <a href="../../wiki/llc.ko" class="mw-redirect" title="llc.ko">llc.ko</a>, <a href="../../wiki/llc_macinit.ko" class="mw-redirect" title="llc macinit.ko">llc_macinit.ko</a>, <a href="../../wiki/llc_sendpdu.ko" class="mw-redirect" title="llc sendpdu.ko">llc_sendpdu.ko</a>, <a href="../../wiki/llc_utility.ko" class="mw-redirect" title="llc utility.ko">llc_utility.ko</a>, <a href="../../wiki/p8022.ko" class="mw-redirect" title="p8022.ko">p8022.ko</a>, <a href="../../wiki/psnap.ko" class="mw-redirect" title="psnap.ko">psnap.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LLD_VERSION" title="Property:CONFIG LLD VERSION">CONFIG_LLD_VERSION</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">0
+</td>
+<td>TODO
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOAD_ADDR" title="Property:CONFIG LOAD ADDR">CONFIG_LOAD_ADDR</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td style="text-align:center;">0xffffffff80500000
+</td>
+<td>MIPS kernel load address
+</td>
+<td>4.9.161 - 4.9.198
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCALVERSION" title="Property:CONFIG LOCALVERSION">CONFIG_LOCALVERSION</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td style="text-align:center;">&lt;long&gt;
+</td>
+<td>Local version - append to kernel release
+</td>
+<td>2.6.13.1 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCALVERSION_AUTO" title="Property:CONFIG LOCALVERSION AUTO">CONFIG_LOCALVERSION_AUTO</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">4.68 - 4.87
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Automatically append version information to the version string
+</td>
+<td>2.6.19.2
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCKD" title="Property:CONFIG LOCKD">CONFIG_LOCKD</a></b>
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">4.01 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Network locking process (NFS) (<a href="../../wiki/lockd.ko" class="mw-redirect" title="lockd.ko">lockd.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCKDEP_SUPPORT" title="Property:CONFIG LOCKDEP SUPPORT">CONFIG_LOCKDEP_SUPPORT</a></b>
+</td>
+<td style="text-align:center;">63
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Architecture supports the runtime locking correctness debug facility
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCKD_V4" title="Property:CONFIG LOCKD V4">CONFIG_LOCKD_V4</a></b>
+</td>
+<td style="text-align:center;">29
+</td>
+<td style="text-align:center;">4.01 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Network locking process v4 extensions (NFS) (<a href="../../wiki/lockd.ko" class="mw-redirect" title="lockd.ko">lockd.ko</a>, <a href="../../wiki/svc4proc.ko" class="mw-redirect" title="svc4proc.ko">svc4proc.ko</a>, <a href="../../wiki/xdr4.ko" class="mw-redirect" title="xdr4.ko">xdr4.ko</a>)
+</td>
+<td>2.6.19.2 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCKUP_DETECTOR" title="Property:CONFIG LOCKUP DETECTOR">CONFIG_LOCKUP_DETECTOR</a></b>
+</td>
+<td style="text-align:center;">28
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Detect Hard and Soft Lockups (<a href="../../wiki/watchdog.ko" class="mw-redirect" title="watchdog.ko">watchdog.ko</a>)
+</td>
+<td>2.6.39.4 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCK_DEBUGGING_SUPPORT" title="Property:CONFIG LOCK DEBUGGING SUPPORT">CONFIG_LOCK_DEBUGGING_SUPPORT</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lock Debugging (spinlocks, mutexes, etc...)
+</td>
+<td>4.19.183 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCK_KERNEL" title="Property:CONFIG LOCK KERNEL">CONFIG_LOCK_KERNEL</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">5.25 - 6.87
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Traditional BKL - big kernel lock  (<a href="../../wiki/kernel_lock.ko" class="mw-redirect" title="kernel lock.ko">kernel_lock.ko</a>)
+</td>
+<td>2.6.28.8 - 2.6.32.61
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOCK_SPIN_ON_OWNER" title="Property:CONFIG LOCK SPIN ON OWNER">CONFIG_LOCK_SPIN_ON_OWNER</a></b>
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MCS like lock especially tailored for optimistic spinning (<a href="../../wiki/osq_lock.ko" class="mw-redirect" title="osq lock.ko">osq_lock.ko</a>)
+</td>
+<td>4.1.38 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOG_BUF_SHIFT" title="Property:CONFIG LOG BUF SHIFT">CONFIG_LOG_BUF_SHIFT</a></b>
+</td>
+<td style="text-align:center;">68
+</td>
+<td style="text-align:center;">4.68 - <b>8.00</b>
+</td>
+<td style="text-align:center;">14, 15, 16, 17, 18
+</td>
+<td>Kernel log buffer size (16 =&gt; 64KB, 17 =&gt; 128KB)
+</td>
+<td>2.6.13.1 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LOG_CPU_MAX_BUF_SHIFT" title="Property:CONFIG LOG CPU MAX BUF SHIFT">CONFIG_LOG_CPU_MAX_BUF_SHIFT</a></b>
+</td>
+<td style="text-align:center;">26
+</td>
+<td style="text-align:center;">6.98 - <b>8.00</b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td>CPU kernel log buffer size contribution (13 =&gt; 8 KB, 17 =&gt; 128KB)
+</td>
+<td>4.1.38 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LPC_ICH" title="Property:CONFIG LPC ICH">CONFIG_LPC_ICH</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Intel ICH LPC (<a href="../../wiki/lpc_ich.ko" class="mw-redirect" title="lpc ich.ko">lpc_ich.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LPC_SCH" title="Property:CONFIG LPC SCH">CONFIG_LPC_SCH</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Intel SCH LPC (<a href="../../wiki/lpc_sch.ko" class="mw-redirect" title="lpc sch.ko">lpc_sch.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LSF" title="Property:CONFIG LSF">CONFIG_LSF</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">5.25 - 6.86
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support for Large Single Files
+</td>
+<td>2.6.28.8
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LSM" title="Property:CONFIG LSM">CONFIG_LSM</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">&lt;long&gt;
+</td>
+<td>Ordered list of enabled LSMs
+</td>
+<td>5.4.213 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTO_NONE" title="Property:CONFIG LTO NONE">CONFIG_LTO_NONE</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.61 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Build the kernel normally, without Link Time Optimization (LTO)
+</td>
+<td>5.15.111 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ" title="Property:CONFIG LTQ">CONFIG_LTQ</a></b>
+</td>
+<td style="text-align:center;">16
+</td>
+<td style="text-align:center;">5.21 - <b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable LTQ enhancements
+</td>
+<td>2.6.32.41 - 3.10.107
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_8021X" title="Property:CONFIG LTQ 8021X">CONFIG_LTQ_8021X</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LTQ ETHSW 802.1X Switch API's
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_BRIDGE_LEARNING" title="Property:CONFIG LTQ BRIDGE LEARNING">CONFIG_LTQ_BRIDGE_LEARNING</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Learn bridge sessions in PPA
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_CBM" title="Property:CONFIG LTQ CBM">CONFIG_LTQ_CBM</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Central Buffer Manager Driver (<a href="../../wiki/cbm.ko" class="mw-redirect" title="cbm.ko">cbm.ko</a>, <a href="../../wiki/cbm_config.ko" class="mw-redirect" title="cbm config.ko">cbm_config.ko</a>, <a href="../../wiki/cbm_proc.ko" class="mw-redirect" title="cbm proc.ko">cbm_proc.ko</a>, <a href="../../wiki/cbm_wrapper.ko" class="mw-redirect" title="cbm wrapper.ko">cbm_wrapper.ko</a>, <a href="../../wiki/cqm.ko" class="mw-redirect" title="cqm.ko">cqm.ko</a>, <a href="../../wiki/cqm_common.ko" class="mw-redirect" title="cqm common.ko">cqm_common.ko</a>, <a href="../../wiki/cqm_config.ko" class="mw-redirect" title="cqm config.ko">cqm_config.ko</a>, <a href="../../wiki/cqm_debugfs.ko" class="mw-redirect" title="cqm debugfs.ko">cqm_debugfs.ko</a>, <a href="../../wiki/cqm_dev.ko" class="mw-redirect" title="cqm dev.ko">cqm_dev.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_CPUFREQ" title="Property:CONFIG LTQ CPUFREQ">CONFIG_LTQ_CPUFREQ</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq CPUFreq support
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_CPUFREQ_DVS" title="Property:CONFIG LTQ CPUFREQ DVS">CONFIG_LTQ_CPUFREQ_DVS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Dynamic core Voltage Scaling support in conjunction with CPUFreq scaling
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_CPU_FREQ" title="Property:CONFIG LTQ CPU FREQ">CONFIG_LTQ_CPU_FREQ</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq CPUFreq support
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_CRYPTO_MAX_RING_USED" title="Property:CONFIG LTQ CRYPTO MAX RING USED">CONFIG_LTQ_CRYPTO_MAX_RING_USED</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td>TODO [Random Number Generation]
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DATAPATH" title="Property:CONFIG LTQ DATAPATH">CONFIG_LTQ_DATAPATH</a></b>
+</td>
+<td style="text-align:center;">16
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Datapath Lib
+</td>
+<td>3.10.12 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DATAPATH_ACA_CSUM_WORKAROUND" title="Property:CONFIG LTQ DATAPATH ACA CSUM WORKAROUND">CONFIG_LTQ_DATAPATH_ACA_CSUM_WORKAROUND</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Datapath ACA Checksum Workaround
+</td>
+<td>4.9.198
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DATAPATH_CPUFREQ" title="Property:CONFIG LTQ DATAPATH CPUFREQ">CONFIG_LTQ_DATAPATH_CPUFREQ</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Datapath DFS(COC) support
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DATAPATH_DBG" title="Property:CONFIG LTQ DATAPATH DBG">CONFIG_LTQ_DATAPATH_DBG</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Datapath Debug Tool
+</td>
+<td>3.10.12 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DATAPATH_GRX750" title="Property:CONFIG LTQ DATAPATH GRX750">CONFIG_LTQ_DATAPATH_GRX750</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.14 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Datapath Lib for GRX750
+</td>
+<td>4.9.175 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DATAPATH_HAL_GSWIP30" title="Property:CONFIG LTQ DATAPATH HAL GSWIP30">CONFIG_LTQ_DATAPATH_HAL_GSWIP30</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.19 - <b>7.31</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Datapath aggregated mib support
+</td>
+<td>4.9.161 - 4.9.198
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DATAPATH_MANUAL_PARSE" title="Property:CONFIG LTQ DATAPATH MANUAL PARSE">CONFIG_LTQ_DATAPATH_MANUAL_PARSE</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.98 - <b>7.19</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Datapath manual parse network protocol
+</td>
+<td>3.10.104 - 4.9.198
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DIRECTCONNECT_DP" title="Property:CONFIG LTQ DIRECTCONNECT DP">CONFIG_LTQ_DIRECTCONNECT_DP</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq DirectConnect Datapath driver for XRX500 series
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DIRECTCONNECT_DP_DBG" title="Property:CONFIG LTQ DIRECTCONNECT DP DBG">CONFIG_LTQ_DIRECTCONNECT_DP_DBG</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq DirectConnect Datapath Debug Tool
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DP_ACA_CSUM_WORKAROUND" title="Property:CONFIG LTQ DP ACA CSUM WORKAROUND">CONFIG_LTQ_DP_ACA_CSUM_WORKAROUND</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.80 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Datapath ACA Checksum Workaround
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DSL_CPE_MEI_VRX" title="Property:CONFIG LTQ DSL CPE MEI VRX">CONFIG_LTQ_DSL_CPE_MEI_VRX</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq DSL CPE MEI Driver for VRX Family
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_DWC3_PHY" title="Property:CONFIG LTQ DWC3 PHY">CONFIG_LTQ_DWC3_PHY</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq DWC3 USB PHY support
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_ETHSW_API" title="Property:CONFIG LTQ ETHSW API">CONFIG_LTQ_ETHSW_API</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Ethernet Switch API (<a href="../../wiki/drv_switch_api.ko" class="mw-redirect" title="drv switch api.ko">drv_switch_api.ko</a>, <a href="../../wiki/gsw_dev.ko" class="mw-redirect" title="gsw dev.ko">gsw_dev.ko</a>, <a href="../../wiki/mac_driver.ko" class="mw-redirect" title="mac driver.ko">mac_driver.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_ETH_OAM" title="Property:CONFIG LTQ ETH OAM">CONFIG_LTQ_ETH_OAM</a></b>
+</td>
+<td style="text-align:center;">14
+</td>
+<td style="text-align:center;">6.51 - <b>7.50</b>
+</td>
+<td style="text-align:center;">m, n
+</td>
+<td>Ethernet OAM handler (<a href="../../wiki/ltq_eth_oam_handler.ko" class="mw-redirect" title="ltq eth oam handler.ko">ltq_eth_oam_handler.ko</a>)
+</td>
+<td>3.10.12 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_ETH_XRX500" title="Property:CONFIG LTQ ETH XRX500">CONFIG_LTQ_ETH_XRX500</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Lantiq Ethernet driver for XRX500 series (<a href="../../wiki/ltq_eth_drv_xrx500.ko" class="mw-redirect" title="ltq eth drv xrx500.ko">ltq_eth_drv_xrx500.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_EVA_1GB" title="Property:CONFIG LTQ EVA 1GB">CONFIG_LTQ_EVA_1GB</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.21 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>EVA support for 1GB memory
+</td>
+<td>4.9.218 - 4.9.276
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_EVA_LEGACY" title="Property:CONFIG LTQ EVA LEGACY">CONFIG_LTQ_EVA_LEGACY</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>EVA setting for legacy operation
+</td>
+<td>4.9.161 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_EVA_LOAD_ADDR" title="Property:CONFIG LTQ EVA LOAD ADDR">CONFIG_LTQ_EVA_LOAD_ADDR</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.21 - <b>8.00</b>
+</td>
+<td style="text-align:center;">&lt;long&gt;
+</td>
+<td>EVA load address
+</td>
+<td>4.9.218 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_HWMCPY" title="Property:CONFIG LTQ HWMCPY">CONFIG_LTQ_HWMCPY</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Hardware Memcopy Engine (<a href="../../wiki/ltq_hwmcpy.ko" class="mw-redirect" title="ltq hwmcpy.ko">ltq_hwmcpy.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_ICC" title="Property:CONFIG LTQ ICC">CONFIG_LTQ_ICC</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.51 - 6.98
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq icc driver (<a href="../../wiki/drv_icc.ko" class="mw-redirect" title="drv icc.ko">drv_icc.ko</a>, <a href="../../wiki/icc_client.ko" class="mw-redirect" title="icc client.ko">icc_client.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_ITC" title="Property:CONFIG LTQ ITC">CONFIG_LTQ_ITC</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Inter Thread Communication support (ITC) (<a href="../../wiki/lantiq-itc.ko" class="mw-redirect" title="lantiq-itc.ko">lantiq-itc.ko</a>)
+</td>
+<td>3.10.12 - 4.9.276
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_LIST_PREFETCH" title="Property:CONFIG LTQ LIST PREFETCH">CONFIG_LTQ_LIST_PREFETCH</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TODO [IO Schedulers]
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_MCAST_LATENCY_OPTIMIZATION" title="Property:CONFIG LTQ MCAST LATENCY OPTIMIZATION">CONFIG_LTQ_MCAST_LATENCY_OPTIMIZATION</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Multicast Latency Optimization
+</td>
+<td>3.10.12 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_MCAST_SNOOPING" title="Property:CONFIG LTQ MCAST SNOOPING">CONFIG_LTQ_MCAST_SNOOPING</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>MCAST Snooping support (<a href="../../wiki/bridge.ko" class="mw-redirect" title="bridge.ko">bridge.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_MPS2" title="Property:CONFIG LTQ MPS2">CONFIG_LTQ_MPS2</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.51 - 6.98
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq mps2 driver (<a href="../../wiki/drv_mps_common.ko" class="mw-redirect" title="drv mps common.ko">drv_mps_common.ko</a>, <a href="../../wiki/drv_mps_linux.ko" class="mw-redirect" title="drv mps linux.ko">drv_mps_linux.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_MULTICAST" title="Property:CONFIG LTQ MULTICAST">CONFIG_LTQ_MULTICAST</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LTQ ETHSW MULTICAST Switch API's
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_OAM" title="Property:CONFIG LTQ OAM">CONFIG_LTQ_OAM</a></b>
+</td>
+<td style="text-align:center;">18
+</td>
+<td style="text-align:center;">6.51 - <b>7.81</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LTQ OAM support (<a href="../../wiki/koam.ko" class="mw-redirect" title="koam.ko">koam.ko</a>)
+</td>
+<td>3.10.12 - 4.4.271
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PMAC" title="Property:CONFIG LTQ PMAC">CONFIG_LTQ_PMAC</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LTQ ETHSW PMAC Switch API's
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PORT_MIRROR" title="Property:CONFIG LTQ PORT MIRROR">CONFIG_LTQ_PORT_MIRROR</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Port Mirror support (Debugging Feature) (<a href="../../wiki/ifxmips_portmirror.ko" class="mw-redirect" title="ifxmips portmirror.ko">ifxmips_portmirror.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA" title="Property:CONFIG LTQ PPA">CONFIG_LTQ_PPA</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PPA Acceleration Package
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_API" title="Property:CONFIG LTQ PPA API">CONFIG_LTQ_PPA_API</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>PPA Acceleration Package - Kernel APIs
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_API_DIRECTPATH" title="Property:CONFIG LTQ PPA API DIRECTPATH">CONFIG_LTQ_PPA_API_DIRECTPATH</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enables Litepath API
+</td>
+<td>3.10.12 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_API_DIRECTPATH_BRIDGING" title="Property:CONFIG LTQ PPA API DIRECTPATH BRIDGING">CONFIG_LTQ_PPA_API_DIRECTPATH_BRIDGING</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enables Litepath Bridging support
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_API_DIRECTPATH_HAS_NEW_API" title="Property:CONFIG LTQ PPA API DIRECTPATH HAS NEW API">CONFIG_LTQ_PPA_API_DIRECTPATH_HAS_NEW_API</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enables Litepath Extended API (<a href="../../wiki/lpal_dp.ko" class="mw-redirect" title="lpal dp.ko">lpal_dp.ko</a>)
+</td>
+<td>3.10.12 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_API_PROC" title="Property:CONFIG LTQ PPA API PROC">CONFIG_LTQ_PPA_API_PROC</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Proc Filesystem Support for PPA API
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_AVM_PA" title="Property:CONFIG LTQ PPA AVM PA">CONFIG_LTQ_PPA_AVM_PA</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>AVM Packet Accelerator for PPA
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_AVM_PA_COUNTER_INTERVAL" title="Property:CONFIG LTQ PPA AVM PA COUNTER INTERVAL">CONFIG_LTQ_PPA_AVM_PA_COUNTER_INTERVAL</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">1, 250
+</td>
+<td>AVM Packet Accelerator for PPA counter interval
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_COC_SUPPORT" title="Property:CONFIG LTQ PPA COC SUPPORT">CONFIG_LTQ_PPA_COC_SUPPORT</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PPA CoC Support - kernel APIs
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_DATAPATH" title="Property:CONFIG LTQ PPA DATAPATH">CONFIG_LTQ_PPA_DATAPATH</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>PPA Acceleration Package - Data Path Driver
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_DIRECTPATH_TX_QUEUE_NONE" title="Property:CONFIG LTQ PPA DIRECTPATH TX QUEUE NONE">CONFIG_LTQ_PPA_DIRECTPATH_TX_QUEUE_NONE</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>No Support
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_GRX500" title="Property:CONFIG LTQ PPA GRX500">CONFIG_LTQ_PPA_GRX500</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PPA Acceleration Package - GRX500 Driver
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_HAL_SELECTOR" title="Property:CONFIG LTQ PPA HAL SELECTOR">CONFIG_LTQ_PPA_HAL_SELECTOR</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PPA HAL Selector support
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_IPv6_ENABLE" title="Property:CONFIG LTQ PPA IPv6 ENABLE">CONFIG_LTQ_PPA_IPv6_ENABLE</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PPA IPv6 support
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_LRO" title="Property:CONFIG LTQ PPA LRO">CONFIG_LTQ_PPA_LRO</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>GRX500 LRO support in PPA
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_MPE_HAL" title="Property:CONFIG LTQ PPA MPE HAL">CONFIG_LTQ_PPA_MPE_HAL</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.08</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>PPA MPE HAL - kernel APIs
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_PAE_HAL" title="Property:CONFIG LTQ PPA PAE HAL">CONFIG_LTQ_PPA_PAE_HAL</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>PPA PAE HAL - kernel APIs
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_QOS" title="Property:CONFIG LTQ PPA QOS">CONFIG_LTQ_PPA_QOS</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QOS
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_QOS_RATE_SHAPING" title="Property:CONFIG LTQ PPA QOS RATE SHAPING">CONFIG_LTQ_PPA_QOS_RATE_SHAPING</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QOS Rate Shaping
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_QOS_WFQ" title="Property:CONFIG LTQ PPA QOS WFQ">CONFIG_LTQ_PPA_QOS_WFQ</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>QOS WFQ
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_TMU_HAL" title="Property:CONFIG LTQ PPA TMU HAL">CONFIG_LTQ_PPA_TMU_HAL</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PPA TMU HAL - kernel APIs
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_PPA_TMU_MIB_SUPPORT" title="Property:CONFIG LTQ PPA TMU MIB SUPPORT">CONFIG_LTQ_PPA_TMU_MIB_SUPPORT</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.98 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>PPA TMU HAL - kernel APIs
+</td>
+<td>3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_QOS" title="Property:CONFIG LTQ QOS">CONFIG_LTQ_QOS</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LTQ ETHSW QOS Switch API's
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_RCU" title="Property:CONFIG LTQ RCU">CONFIG_LTQ_RCU</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq Reset Control Unit
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_RMON" title="Property:CONFIG LTQ RMON">CONFIG_LTQ_RMON</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LTQ ETHSW RMON Switch API's
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_SPDMON" title="Property:CONFIG LTQ SPDMON">CONFIG_LTQ_SPDMON</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, y
+</td>
+<td>Speed monitor support (<a href="../../wiki/spdmon.ko" class="mw-redirect" title="spdmon.ko">spdmon.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_STP" title="Property:CONFIG LTQ STP">CONFIG_LTQ_STP</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LTQ ETHSW STP Switch API's
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_SYSTEM_RESET" title="Property:CONFIG LTQ SYSTEM RESET">CONFIG_LTQ_SYSTEM_RESET</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">6.51 - 6.98
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq system reset driver (DEPRECATED) (<a href="../../wiki/ltq_system_reset.ko" class="mw-redirect" title="ltq system reset.ko">ltq_system_reset.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_THERMAL" title="Property:CONFIG LTQ THERMAL">CONFIG_LTQ_THERMAL</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">7.19 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Temperature sensor driver for Lantiq SoCs (<a href="../../wiki/ltq_thermal.ko" class="mw-redirect" title="ltq thermal.ko">ltq_thermal.ko</a>)
+</td>
+<td>4.9.161 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_TMU" title="Property:CONFIG LTQ TMU">CONFIG_LTQ_TMU</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>TMU QoS Support (<a href="../../wiki/drv_tmu_ll.ko" class="mw-redirect" title="drv tmu ll.ko">drv_tmu_ll.ko</a>, <a href="../../wiki/drv_tmu_ll_lookup_proc.ko" class="mw-redirect" title="drv tmu ll lookup proc.ko">drv_tmu_ll_lookup_proc.ko</a>, <a href="../../wiki/drv_tmu_ll_proc.ko" class="mw-redirect" title="drv tmu ll proc.ko">drv_tmu_ll_proc.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_TOE_DRIVER" title="Property:CONFIG LTQ TOE DRIVER">CONFIG_LTQ_TOE_DRIVER</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Enable the TOE (TCP Offload Engine) driver for XRX500 (<a href="../../wiki/ltq_toe_drv.ko" class="mw-redirect" title="ltq toe drv.ko">ltq_toe_drv.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_UDP_REDIRECT" title="Property:CONFIG LTQ UDP REDIRECT">CONFIG_LTQ_UDP_REDIRECT</a></b>
+</td>
+<td style="text-align:center;">7
+</td>
+<td style="text-align:center;">6.51 - <b>7.15</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LTQ Kernel Packet Interface for UDP re-direction (<a href="../../wiki/udp_redirect_symb.ko" class="mw-redirect" title="udp redirect symb.ko">udp_redirect_symb.ko</a>)
+</td>
+<td>3.10.12 - 3.10.104
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_UMT_518_FW_SG" title="Property:CONFIG LTQ UMT 518 FW SG">CONFIG_LTQ_UMT_518_FW_SG</a></b>
+</td>
+<td style="text-align:center;">8
+</td>
+<td style="text-align:center;">7.39 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq MIPS FW TC to support 518 Bonding SG (<a href="../../wiki/mips_tc_sg.ko" class="mw-redirect" title="mips tc sg.ko">mips_tc_sg.ko</a>)
+</td>
+<td>4.9.218 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_UMT_EXPAND_MODE" title="Property:CONFIG LTQ UMT EXPAND MODE">CONFIG_LTQ_UMT_EXPAND_MODE</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq UMT in A21 expand mode (<a href="../../wiki/ltq_umt_expand.ko" class="mw-redirect" title="ltq umt expand.ko">ltq_umt_expand.ko</a>)
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_UMT_SW_INTERVAL_DEFAULT" title="Property:CONFIG LTQ UMT SW INTERVAL DEFAULT">CONFIG_LTQ_UMT_SW_INTERVAL_DEFAULT</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.21 - <b>8.00</b>
+</td>
+<td style="text-align:center;">40
+</td>
+<td>Lantiq UMT Software Interval default
+</td>
+<td>4.9.218 - 4.9.276
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_UMT_SW_MODE" title="Property:CONFIG LTQ UMT SW MODE">CONFIG_LTQ_UMT_SW_MODE</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.83 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq UMT SW mode
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_VLAN" title="Property:CONFIG LTQ VLAN">CONFIG_LTQ_VLAN</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LTQ ETHSW VLAN Switch API's
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_VMB" title="Property:CONFIG LTQ VMB">CONFIG_LTQ_VMB</a></b>
+</td>
+<td style="text-align:center;">9
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Lantiq VPE Management Block (VMB) (<a href="../../wiki/lantiq-vmb.ko" class="mw-redirect" title="lantiq-vmb.ko">lantiq-vmb.ko</a>)
+</td>
+<td>3.10.12 - 4.9.276
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_VOIP_TIMER" title="Property:CONFIG LTQ VOIP TIMER">CONFIG_LTQ_VOIP_TIMER</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">6.51 - <b>7.31</b>
+</td>
+<td style="text-align:center;">m
+</td>
+<td>Lantiq VoIP timer
+</td>
+<td>3.10.12 - 4.9.198
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LTQ_WOL" title="Property:CONFIG LTQ WOL">CONFIG_LTQ_WOL</a></b>
+</td>
+<td style="text-align:center;">12
+</td>
+<td style="text-align:center;">6.51 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Support LTQ ETHSW WOL Switch API's
+</td>
+<td>3.10.12 - 4.9.325
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LUNA_PBO_DL_DRAM_OFFSET" title="Property:CONFIG LUNA PBO DL DRAM OFFSET">CONFIG_LUNA_PBO_DL_DRAM_OFFSET</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">0x2F00000
+</td>
+<td>Luna platform PBO DL DRAM OFFSET(INVALID with Luna memory auto distribution)
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LUNA_PBO_DL_DRAM_SIZE" title="Property:CONFIG LUNA PBO DL DRAM SIZE">CONFIG_LUNA_PBO_DL_DRAM_SIZE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">0x100000
+</td>
+<td>Luna platform PBO DL DRAM SIZE
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LUNA_PBO_UL_DRAM_OFFSET" title="Property:CONFIG LUNA PBO UL DRAM OFFSET">CONFIG_LUNA_PBO_UL_DRAM_OFFSET</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">0x3F00000
+</td>
+<td>Luna platform PBO UL DRAM OFFSET(INVALID with Luna memory auto distribution)
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LUNA_PBO_UL_DRAM_SIZE" title="Property:CONFIG LUNA PBO UL DRAM SIZE">CONFIG_LUNA_PBO_UL_DRAM_SIZE</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">0x100000
+</td>
+<td>Luna platform PBO UL DRAM SIZE
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LUNA_RESERVE_DRAM_FOR_PBO" title="Property:CONFIG LUNA RESERVE DRAM FOR PBO">CONFIG_LUNA_RESERVE_DRAM_FOR_PBO</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Luna platform reserve DRAM for PBO
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LUNA_SOC_GPIO" title="Property:CONFIG LUNA SOC GPIO">CONFIG_LUNA_SOC_GPIO</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Luna SOC GPIO
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LUNA_USE_SRAM" title="Property:CONFIG LUNA USE SRAM">CONFIG_LUNA_USE_SRAM</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Luna platform 32KB SRAM mapping
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LUNA_USE_SRAM_ADDR" title="Property:CONFIG LUNA USE SRAM ADDR">CONFIG_LUNA_USE_SRAM_ADDR</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.62</b>
+</td>
+<td style="text-align:center;">0x0
+</td>
+<td>Luna platform 32KB SRAM mapping address(0 =&gt; Address of __sram section)
+</td>
+<td>3.18.24
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LXT_PHY" title="Property:CONFIG LXT PHY">CONFIG_LXT_PHY</a></b>
+</td>
+<td style="text-align:center;">1
+</td>
+<td style="text-align:center;"><b>7.29</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>Intel LXT PHYs (<a href="../../wiki/lxt.ko" class="mw-redirect" title="lxt.ko">lxt.ko</a>)
+</td>
+<td>2.6.39.4
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LZ4HC_COMPRESS" title="Property:CONFIG LZ4HC COMPRESS">CONFIG_LZ4HC_COMPRESS</a></b>
+</td>
+<td style="text-align:center;">4
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LZ4HC compress support (<a href="../../wiki/lz4hc_compress.ko" class="mw-redirect" title="lz4hc compress.ko">lz4hc_compress.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LZ4_COMPRESS" title="Property:CONFIG LZ4 COMPRESS">CONFIG_LZ4_COMPRESS</a></b>
+</td>
+<td style="text-align:center;">10
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LZ4 compress support (<a href="../../wiki/lz4_compress.ko" class="mw-redirect" title="lz4 compress.ko">lz4_compress.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LZ4_DECOMPRESS" title="Property:CONFIG LZ4 DECOMPRESS">CONFIG_LZ4_DECOMPRESS</a></b>
+</td>
+<td style="text-align:center;">11
+</td>
+<td style="text-align:center;">7.04 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LZ4 decompress support (<a href="../../wiki/lz4_decompress.ko" class="mw-redirect" title="lz4 decompress.ko">lz4_decompress.ko</a>)
+</td>
+<td>3.12.59 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LZMA_COMPRESS" title="Property:CONFIG LZMA COMPRESS">CONFIG_LZMA_COMPRESS</a></b>
+</td>
+<td style="text-align:center;">21
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LZMA compress support (<a href="../../wiki/lzma_compress.ko" class="mw-redirect" title="lzma compress.ko">lzma_compress.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LZMA_DECOMPRESS" title="Property:CONFIG LZMA DECOMPRESS">CONFIG_LZMA_DECOMPRESS</a></b>
+</td>
+<td style="text-align:center;">21
+</td>
+<td style="text-align:center;">6.52 - <b>8.00</b>
+</td>
+<td style="text-align:center;">y
+</td>
+<td>LZMA decompress support (<a href="../../wiki/lzma_decompress.ko" class="mw-redirect" title="lzma decompress.ko">lzma_decompress.ko</a>)
+</td>
+<td>3.14.43 - 5.4.213
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LZO_COMPRESS" title="Property:CONFIG LZO COMPRESS">CONFIG_LZO_COMPRESS</a></b>
+</td>
+<td style="text-align:center;">50
+</td>
+<td style="text-align:center;">5.05 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, n, y
+</td>
+<td>LZO compress support (<a href="../../wiki/lzo_compress.ko" class="mw-redirect" title="lzo compress.ko">lzo_compress.ko</a>)
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><td><b><a href="../../wiki/Property:CONFIG_LZO_DECOMPRESS" title="Property:CONFIG LZO DECOMPRESS">CONFIG_LZO_DECOMPRESS</a></b>
+</td>
+<td style="text-align:center;">55
+</td>
+<td style="text-align:center;">5.05 - <b>8.00</b>
+</td>
+<td style="text-align:center;">m, n, y
+</td>
+<td>LZO decompress support (<a href="../../wiki/lzo_decompress.ko" class="mw-redirect" title="lzo decompress.ko">lzo_decompress.ko</a>)
+</td>
+<td>2.6.28.8 - 5.15.153
+</td>
+<td style="text-align:center;"><a href="../../w/index.php?title=Linux&amp;action=edit&amp;redlink=1" class="new" title="Linux (page does not exist)">Linux</a>
+</td></tr><tr><th scope="row" colspan="7">171 config variables
+</th></tr></tbody></table><p><b>Goto:   <a href="../../wiki/Kernel-Config-0-9" title="Kernel-Config-0-9">0-9</a> - <a href="../../wiki/Kernel-Config-A" title="Kernel-Config-A">A</a> - <a href="../../wiki/Kernel-Config-B" title="Kernel-Config-B">B</a> - <a href="../../wiki/Kernel-Config-C" title="Kernel-Config-C">C</a> - <a href="../../wiki/Kernel-Config-D" title="Kernel-Config-D">D</a> - <a href="../../wiki/Kernel-Config-E" title="Kernel-Config-E">E</a> - <a href="../../wiki/Kernel-Config-F" title="Kernel-Config-F">F</a> - <a href="../../wiki/Kernel-Config-G" title="Kernel-Config-G">G</a> - <a href="../../wiki/Kernel-Config-H" title="Kernel-Config-H">H</a> - <a href="../../wiki/Kernel-Config-I" title="Kernel-Config-I">I</a> - <a href="../../wiki/Kernel-Config-J" title="Kernel-Config-J">J</a> - <a href="../../wiki/Kernel-Config-K" title="Kernel-Config-K">K</a> - <a class="mw-selflink selflink">L</a> - <a href="../../wiki/Kernel-Config-M" title="Kernel-Config-M">M</a> - <a href="../../wiki/Kernel-Config-N" title="Kernel-Config-N">N</a> - <a href="../../wiki/Kernel-Config-O" title="Kernel-Config-O">O</a> - <a href="../../wiki/Kernel-Config-P" title="Kernel-Config-P">P</a> - <a href="../../wiki/Kernel-Config-Q" title="Kernel-Config-Q">Q</a> - <a href="../../wiki/Kernel-Config-R" title="Kernel-Config-R">R</a> - <a href="../../wiki/Kernel-Config-S" title="Kernel-Config-S">S</a> - <a href="../../wiki/Kernel-Config-T" title="Kernel-Config-T">T</a> - <a href="../../wiki/Kernel-Config-U" title="Kernel-Config-U">U</a> - <a href="../../wiki/Kernel-Config-V" title="Kernel-Config-V">V</a> - <a href="../../wiki/Kernel-Config-W" title="Kernel-Config-W">W</a> - <a href="../../wiki/Kernel-Config-X" title="Kernel-Config-X">X</a> - <a href="../../wiki/Kernel-Config-Y" title="Kernel-Config-Y">Y</a> - <a href="../../wiki/Kernel-Config-Z" title="Kernel-Config-Z">Z</a>   -   <a href="../../wiki/Kernel-Config-ALL" title="Kernel-Config-ALL">ALL</a></b></p><span class="mw-headline"> <h2><span class="mw-headline" id="References">References</span></h2> </span> <span class="pops"><div class="mw-references-wrap"><ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1" target="_blank">↑</a></span> <span class="reference-text"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html" target="_blank">Linux Kernel: IKCONFIG</a></span>
+</li>
+</ol></div></span>
+<span class="mw-headline"> <h2><span class="mw-headline" id="Fact-Box">Fact-Box</span></h2> </span>
+
+
+
+</div>
+</div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="../../w/index__qd9079852f3d8.php">https://boxmatrix.info/w/index.php?title=Kernel-Config-L&amp;oldid=159157</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="../../wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="../../wiki/Category:Index" title="Category:Index">Index</a></li><li><a href="../../w/index.php?title=Category:External-Data&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Data (page does not exist)">External-Data</a></li></ul></div></div><!-- end content --><div id='mw-data-after-content'>
+	<div class="mw-parser-output"><div class="smwfact"><div class="smwfactboxhead">Facts about "<span class="swmfactboxheadbrowse"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DL" title="Special:Browse/:Kernel-2DConfig-2DL">Kernel-Config-L</a></span>"</div><div class="smwrdflink"><span class="rdflink"><a href="../../wiki/Special:ExportRDF/Kernel-Config-L" title="Special:ExportRDF/Kernel-Config-L">RDF feed</a></span></div><table class="smwfacttable" cellspacing="0" cellpadding="2"><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:KConfig-Variables" title="Property:KConfig-Variables">KConfig-Variables</a></td><td class="smwprops">171  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:KConfig-2DVariables/171" title="Special:SearchByProperty/:KConfig-2DVariables/171">+</a></span></td></tr><tr class="row-even"><td class="smwpropname"><a href="../../wiki/Property:Ref-Links" title="Property:Ref-Links">Ref-Links</a></td><td class="smwprops"><a rel="nofollow" class="external text" href="../../pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658/index.html">https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/init/Kconfig#n658</a>  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658" title="Special:SearchByProperty/:Ref-2DLinks/https:-2F-2Fgit.kernel.org-2Fpub-2Fscm-2Flinux-2Fkernel-2Fgit-2Ftorvalds-2Flinux.git-2Ftree-2Finit-2FKconfig-23n658">+</a></span></td></tr><tr class="row-odd"><td class="smwpropname"><a href="../../wiki/Property:References" title="Property:References">References</a></td><td class="smwprops">1  <span class="smwsearch"><a href="../../wiki/Special:SearchByProperty/:References/1" title="Special:SearchByProperty/:References/1">+</a></span></td></tr></table></div>
+</div>
+</div>
+<div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-main" class="selected"><a href="../../wiki/Kernel-Config-L" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk" class="new"><a href="../../w/index.php?title=Talk:Kernel-Config-L&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="../../w/index.php?title=Kernel-Config-L&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="../../w/index.php?title=Kernel-Config-L&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="../../w/index.php?title=Special:UserLogin&amp;returnto=Kernel-Config-L" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="../../wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="../../wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="../../wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="../../wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="../../wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="../../wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="../../w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="../../wiki/Special:WhatLinksHere/Kernel-Config-L" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="../../wiki/Special:RecentChangesLinked/Kernel-Config-L" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="../../wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="../../w/index.php?title=Kernel-Config-L&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="../../w/index.php?title=Kernel-Config-L&amp;oldid=159157" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="../../w/index.php?title=Kernel-Config-L&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="../../wiki/Special:Browse/:Kernel-2DConfig-2DL" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="../../wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="../../wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="../../wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot-Emu"><a href="../../wiki/FritzBot-Emu">FritzBot-Emu</a></li><li id="n-FritzBot-Aliases"><a href="../../wiki/FritzBot-Aliases">FritzBot-Aliases</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="../../wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="../../wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="../../wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="../../wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="../../wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="../../wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="../../wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="../../wiki/Development">Development</a></li><li id="n-GPL-Browser"><a href="../../wiki/GPL-Browser">GPL-Browser</a></li><li id="n-SVN-Server"><a href="../../wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="../../wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="../../wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="../../wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="../../wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="../../wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="../../wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="../../licenses/by-sa/3.0/index.html"><img src="../../w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="../../index.html"><img src="../../w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="../../wiki/Semantic_MediaWiki/index.html"><img src="../../w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 7 April 2023, at 11:16.</li><li id="copyright">Content is available under <a href="../../wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="../../wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="../../wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="../../wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.005},"limitreport":{"cputime":"0.761","walltime":"0.825","ppvisitednodes":{"value":19365,"limit":1000000},"ppgeneratednodes":{"value":22428,"limit":1000000},"postexpandincludesize":{"value":302809,"limit":4194304},"templateargumentsize":{"value":42088,"limit":4194304},"expansiondepth":{"value":8,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":445,"limit":5000000},"timingprofile":["100.00%  628.704      1 -total","100.00%  628.704      1 Template:Kernel-Config-Char"," 45.02%  283.052      1 Template:get_collisions"," 41.34%  259.905    171 Template:kernel_var"," 24.18%  152.026    918 Template:collision","  1.95%   12.291      1 Template:Navi-Environment-Section","  1.73%   10.903      1 Template:Info","  1.52%    9.531      1 Template:smw","  1.25%    7.846      1 Template:Navi","  1.21%    7.637      1 Template:refs"]},"cachereport":{"timestamp":"20250126105818","ttl":86400,"transientcontent":false}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1299});});</script></body></html>

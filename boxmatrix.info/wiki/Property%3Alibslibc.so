@@ -1,0 +1,2990 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>libslibc.so - Shared-Libraries - BoxMatrix</title>
+<script>document.documentElement.className = document.documentElement.className.replace( /(^|\s)client-nojs(\s|$)/, "$1client-js$2" );</script>
+<script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgCanonicalNamespace":"Property","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":102,"wgPageName":"Property:libslibc.so","wgTitle":"libslibc.so","wgCurRevisionId":119903,"wgRevisionId":119903,"wgArticleId":36688,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Shared-Libraries","Shell-Commands","Command-Index","External-Objects","Index"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Property:libslibc.so","wgRelevantArticleId":36688,"wgRequestId":"Y9NF4J0D6w7bkWfTfYQnxgAAABI","wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"srfFilteredConfig":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/w/extensions/PageForms","edgValues":{"dbnum":["7"],"firmw":["7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.19'''","7.14 - '''7.50'''","7.14 - '''7.19'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.19 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''","7.14 - '''7.50'''"],"symbol":["abort_handler_s","asctime_s","bsearch_s","ctime_s","fopen_s","fprintf_s","freopen_s","fscanf_s","getenv_s","gets_s","gmtime_s","ignore_handler_s","localtime_s","memcpy_s","memmove_s","memset_s","mkstemp_s","mktemp_s","printf_s","qsort_s","scanf_s","set_constraint_handler_s","slibc_call_constraint_handler","slibc_get_tmp_dir","slibc_set_tmp_dir","snprintf_s","sprintf_s","sscanf_s","strcat_s","strcpy_s","strerror_s","strerrorlen_s","strncat_s","strncpy_s","strnlen_s","strtok_s","tmpfile_s","tmpnam_s","vfprintf_s","vfscanf_s","vprintf_s","vscanf_s","vsnprintf_s","vsprintf_s","vsscanf_s","warning_handler_s"]},"wgPageFormsEDSettings":null,"wgAmericanDates":false});mw.loader.state({"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"ready","user.tokens":"loading","mediawiki.ui":"ready","mediawiki.ui.button":"ready","mediawiki.ui.input":"ready","ext.smw.browse.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","mediawiki.legacy.shared":"ready","mediawiki.legacy.commonPrint":"ready","mediawiki.sectionAnchor":"ready","mediawiki.skinning.interface":"ready","mediawiki.skinning.content.externallinks":"ready","skins.monobook.styles":"ready"});mw.loader.implement("user.tokens@1gkucoz",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"editToken":"+\\","patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});mw.loader.load(["ext.smw.style","ext.smw.tooltips","ext.smw.browse","ext.smw.tooltip","site","mediawiki.page.startup","mediawiki.user","mediawiki.hidpi","mediawiki.page.ready","jquery.tablesorter","mediawiki.searchSuggest"]);});</script>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=ext.smw.browse.styles%7Cext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=monobook"/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%2Cui%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.ui.button%2Cinput%7Cskins.monobook.styles&amp;only=styles&amp;skin=monobook"/>
+<script async="" src="/w/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=monobook"></script>
+<!--[if IE 6]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE60Fixes.css?303" media="screen"/><![endif]--><!--[if IE 7]><link rel="stylesheet" href="/w/skins/MonoBook/resources/IE70Fixes.css?303" media="screen"/><![endif]-->
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=monobook"/>
+<meta name="generator" content="MediaWiki 1.31.1"/>
+<meta name="description" content="libslibc.so - Bounds-checking C functions for use with the GNU C library - BoxMatrix FRITZ!Box Research Wiki"/>
+<meta name="url" content="https://boxmatrix.info"/>
+<meta name="revisit-after" content="7 days"/>
+<meta name="keywords" content="boxmatrix,fritz!box,fritz!os,fritz!wlan,fritz!powerline,fritz!dect,fritz!fon,avm"/>
+<meta name="subject" content="Research project about the FRITZ!Box router platform, its Linux based FRITZ!OS and further products of its Berlin based creator AVM."/>
+<meta name="author" content="Hippie2000, hippie2000@webnmail.de"/>
+<link rel="alternate" type="application/rdf+xml" title="Property:libslibc.so" href="/w/index.php?title=Special:ExportRDF/Property:libslibc.so&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="BoxMatrix (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://boxmatrix.info/w/api.php?action=rsd"/>
+<link rel="license" href="/wiki/Project:Copyrights"/>
+<!--[if lt IE 9]><script src="/w/load.php?debug=false&amp;lang=en&amp;modules=html5shiv&amp;only=scripts&amp;skin=MonoBook&amp;sync=1"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-102 ns-subject page-Property_libslibc_so rootpage-Property_libslibc_so skin-monobook action-view"><div id="globalWrapper"><div id="column-content"><div id="content" class="mw-body" role="main"><a id="top"></a><div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="en" dir="ltr"><div class="mw-parser-output"><p><b><big>If you like <a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a> then please contribute <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata</a>, <a href="/wiki/Supportdata2" title="Supportdata2">Supportdata2</a>, <a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware</a> and/or <a href="/wiki/Hardware-Probes" title="Hardware-Probes">Hardware</a> (<a href="/wiki/Special:Contact" title="Special:Contact">get in touch</a>).<br>My metamonk@yahoo.com is not reachable by me since september. Please use hippie2000@webnmail.de instead.</big></b>
+</p></div></div></div><div class="mw-indicators mw-body-content">
+<div id="mw-indicator-smw-prop-count" class="mw-indicator"><div title="Estimated usage count&#10;Last updated: 03:32, 27 January 2023" class="smw-property-page-indicator usage-count">0</div></div>
+<div id="mw-indicator-smw-prop-type" class="mw-indicator"><div class="smw-property-page-indicator property-type" title="User defined property">U</div></div>
+</div>
+<h1 id="firstHeading" class="firstHeading" lang="en">Property:libslibc.so</h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From BoxMatrix</div><div id="contentSub" lang="en" dir="ltr"></div><div id="jump-to-nav" class="mw-jump">Jump to:<a href="#column-one">navigation</a>, <a href="#searchInput">search</a></div><!-- start content --><div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p class="mw-empty-elt">
+</p>
+<hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><b><a href="/wiki/BoxMatrix" title="BoxMatrix">BoxMatrix</a></b> &gt;&gt; <a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; libslibc.so</td>
+<td align="right">@ <span class="plainlinks"><a rel="nofollow" class="external text" href="https://boxmatrix.info/wiki/BoxMatrix">BoxMatrix</a>   -   <a href="/wiki/IRC-Chat" class="mw-redirect" title="IRC-Chat">IRC-Chat</a>   -   <span class="pops"><b>Translate:</b> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=de&amp;ie=UTF-8&amp;sl=en&amp;tl=de&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibslibc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">de</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=es&amp;ie=UTF-8&amp;sl=en&amp;tl=es&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibslibc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">es</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=fr&amp;ie=UTF-8&amp;sl=en&amp;tl=fr&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibslibc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">fr</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=it&amp;ie=UTF-8&amp;sl=en&amp;tl=it&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibslibc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">it</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=nl&amp;ie=UTF-8&amp;sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibslibc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">nl</a> <a rel="nofollow" class="external text" href="http://translate.googleusercontent.com/translate_c?hl=pl&amp;ie=UTF-8&amp;sl=en&amp;tl=pl&amp;u=https%3A%2F%2Fboxmatrix.info%2Fwiki%2FProperty%3Alibslibc.so&amp;prev=_t&amp;rurl=translate.google.com" target="_blank">pl</a></span></span>
+</td></tr></tbody></table><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F0F5FF;"><tbody><tr><td><a href="/wiki/News" title="News">News</a>
+</td>
+<td align="left"><a href="/wiki/Selectors" title="Selectors">Selectors</a>
+</td>
+<td align="left"><a href="/wiki/Box-Models" title="Box-Models">Models</a>
+</td>
+<td align="left"><a href="/wiki/Accessories" title="Accessories">Accessories</a>
+</td>
+<td align="left"><a href="/wiki/Components" title="Components">Components</a>
+</td>
+<td align="left"><a href="/wiki/Environment" title="Environment">Environment</a>
+</td>
+<td align="left"><a href="/wiki/Configuration" title="Configuration">Config</a>
+</td>
+<td align="left"><b><a href="/wiki/Shell-Commands" title="Shell-Commands">Commands</a></b>
+</td>
+<td align="left"><a href="/wiki/System" title="System">System</a>
+</td>
+<td align="left"><a href="/wiki/Webinterface" title="Webinterface">Webif</a>
+</td>
+<td align="left"><a href="/wiki/Software" title="Software">Software</a>
+</td>
+<td align="left"><a href="/wiki/Development" title="Development">Develop</a>
+</td>
+<td align="left"><a href="/wiki/Lexicon" title="Lexicon">Lexicon</a>
+</td>
+<td align="left"><a href="/wiki/Community" title="Community">Community</a>
+</td>
+<td align="left"><a href="/wiki/Project-Info" title="Project-Info">Project</a>
+</td>
+<td align="right"><a href="/wiki/Gallery" title="Gallery">Gallery</a>
+</td></tr></tbody></table><hr><table width="100%" border="0" cellpadding="0" cellspacing="3" style="background-color:#F1FFF7;"><tbody><tr><td><a href="/wiki/Startup-Scripts" title="Startup-Scripts">Startup-Scr</a>
+</td>
+<td align="left"><a href="/wiki/Hotplug-Scripts" title="Hotplug-Scripts">Hotplug-Scr</a>
+</td>
+<td align="left"><a href="/wiki/BusyBox-Commands" title="BusyBox-Commands">BusyBox-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Bash-Commands" title="Bash-Commands">Bash-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/AVM-Commands" title="AVM-Commands">AVM-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Chipset-Commands" title="Chipset-Commands">Chipset-Cmds</a>
+</td>
+<td align="left"><a href="/wiki/Linux-Commands" title="Linux-Commands">Linux-Cmds</a>
+</td>
+<td align="left"><b><a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libs</a></b>
+</td>
+<td align="left"><a href="/wiki/Kernel-Modules" title="Kernel-Modules">Kernel-Mods</a>
+</td>
+<td align="right"><a href="/wiki/Commands-Research" title="Commands-Research">Research</a>
+</td></tr></tbody></table><hr><h2><span class="mw-headline" id="Shared-Library">Shared-Library</span></h2>
+<p id="wikiseo5931"></p>
+<table width="800" border="1" cellpadding="3" cellspacing="0" style="border-color:#F0F5FF;" class="plainlinks"><tbody><tr><td width="90" style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Command:</b></td>
+<td style="border-color:#F0F5FF;"><b>libslibc.so</b>    -   type <b><a href="/wiki/libslibc.so" class="mw-redirect" title="libslibc.so">Link</a></b>, Lib</td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libslibc.so%22+wiki" target="_blank">Wiki</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libslibc.so%22&amp;domains=svn.freetz.org%3Bfreetz.org&amp;sitesearch=freetz.org" target="_blank">Freetz</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libslibc.so%22&amp;domains=www.ip-phone-forum.de%3Bwiki.ip-phone-forum.de&amp;sitesearch=www.ip-phone-forum.de" target="_blank">IPPF</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libslibc.so%22&amp;domains=www.wehavemorefun.de&amp;sitesearch=www.wehavemorefun.de" target="_blank">whmf</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libslibc.so%22&amp;domains=avm.de&amp;sitesearch=avm.de" target="_blank">AVM</a></span></td>
+<td width="50" align="center" style="border-color:#F0F5FF;"><span class="pops"><a rel="nofollow" class="external text" href="http://www.google.com/search?q=%22libslibc.so%22" target="_blank">Web</a></span>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Location:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;"><a href="/wiki/Shell-Commands" title="Shell-Commands">Shell-Commands</a> &gt;&gt; <a href="/wiki/Shared-Libraries" title="Shared-Libraries">Shared-Libraries</a>   -   <a href="/w/index.php?title=Property:Command-Origin&amp;action=edit&amp;redlink=1" class="new" title="Property:Command-Origin (page does not exist)">Origin</a>: <b>Linux</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Path:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Release: /lib<br>Lab+Rel: /lib
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Properties:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Size: 116k - 144k, Link   -   Firmware: 7.14 - <b>7.50</b>
+</td></tr><tr><td style="background-color:#F0F5FF; border-color:#F0F5FF;"><b>Function:</b></td>
+<td colspan="7" style="border-color:#F0F5FF;">Bounds-checking C functions for use with the <a href="/w/index.php?title=GNU&amp;action=edit&amp;redlink=1" class="new" title="GNU (page does not exist)">GNU</a> C library
+</td></tr></tbody></table><p><b>Goto:   <a href="#Dependencies">Dependencies</a>   -   <a href="#Model-Matrix">Model-Matrix</a>   -   <a href="#Symbols">Symbols</a>   -   <a href="#SMW-Browser">SMW-Browser</a></b></p><b> <span class="mw-headline"> <h2><span class="mw-headline" id="Details">Details</span></h2> </span></b><p><b> </b>
+</p><p><b>libslibc.so</b> provides bounds-checking C functions for use with the <a href="/w/index.php?title=GNU&amp;action=edit&amp;redlink=1" class="new" title="GNU (page does not exist)">GNU</a> C library.<br>
+So far it is only used on <a href="/wiki/Puma7" class="mw-redirect" title="Puma7">Puma7</a> cable models.
+</p><p>See: <a rel="nofollow" class="external free" href="https://github.com/sbaresearch/slibc">https://github.com/sbaresearch/slibc</a>.  
+</p>
+<h2><span class="mw-headline" id="Dependencies">Dependencies</span></h2>
+<p>Daily updated index of all dependencies of this library. Last update: 2023-01-26 07:14 GMT.<br>
+A <code>*</code> in the <code>Mod</code> column marks info from <a href="/wiki/Supportdata-Probes" title="Supportdata-Probes">Supportdata-Probes</a>, which will always stay incomplete.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Relation
+</th>
+<th>Typ
+</th>
+<th>Object
+</th>
+<th>Mod
+</th>
+<th>Firmware
+</th>
+<th>Info
+</th>
+<th>Origin
+</th></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:ld.so" title="Property:ld.so">ld.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>Dynamic linker / loader
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libc.so" title="Property:libc.so">libc.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>Standard C library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Depends on
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgcc_s.so" title="Property:libgcc s.so">libgcc_s.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=GCC&amp;action=edit&amp;redlink=1" class="new" title="GCC (page does not exist)">GCC</a> low-level runtime library
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:liball_docsis.so" title="Property:liball docsis.so">liball_docsis.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavm_docsis_control.so" title="Property:libavm docsis control.so">libavm_docsis_control.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavm_docsis_qos.so" title="Property:libavm docsis qos.so">libavm_docsis_qos.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavm_docsis_stats.so" title="Property:libavm docsis stats.so">libavm_docsis_stats.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libavm_spectrum_data.so" title="Property:libavm spectrum data.so">libavm_spectrum_data.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcares.so" title="Property:libcares.so">libcares.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcli_core.so" title="Property:libcli core.so">libcli_core.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcli_menus.so" title="Property:libcli menus.so">libcli_menus.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libcrypto_docsis.so" title="Property:libcrypto docsis.so">libcrypto_docsis.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsis_cli.so" title="Property:libdocsis cli.so">libdocsis_cli.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsis_cli_plugin.so" title="Property:libdocsis cli plugin.so">libdocsis_cli_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsis_dhcp4plg.so" title="Property:libdocsis dhcp4plg.so">libdocsis_dhcp4plg.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsis_dhcp6plg.so" title="Property:libdocsis dhcp6plg.so">libdocsis_dhcp6plg.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsis_logger_plugin.so" title="Property:libdocsis logger plugin.so">libdocsis_logger_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsis_shmdb_init_plugin.so" title="Property:libdocsis shmdb init plugin.so">libdocsis_shmdb_init_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsis_todplg.so" title="Property:libdocsis todplg.so">libdocsis_todplg.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsisavmconf.so" title="Property:libdocsisavmconf.so">libdocsisavmconf.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libdocsisinfo.so" title="Property:libdocsisinfo.so">libdocsisinfo.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libextswitch.so" title="Property:libextswitch.so">libextswitch.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libextswitch_lantiq.so" title="Property:libextswitch lantiq.so">libextswitch_lantiq.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libgen_ipc.so" title="Property:libgen ipc.so">libgen_ipc.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libhal_mxl_odin_srv.so" title="Property:libhal mxl odin srv.so">libhal_mxl_odin_srv.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libhw_mbox_api.so" title="Property:libhw mbox api.so">libhw_mbox_api.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libhw_mbox_menu.so" title="Property:libhw mbox menu.so">libhw_mbox_menu.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libicc.so" title="Property:libicc.so">libicc.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libitstore_api.so" title="Property:libitstore api.so">libitstore_api.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:liblock_mem.so" title="Property:liblock mem.so">liblock_mem.so</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:liblogger.so" title="Property:liblogger.so">liblogger.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:liblogger_ldplugin.so" title="Property:liblogger ldplugin.so">liblogger_ldplugin.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libnetstats.so" title="Property:libnetstats.so">libnetstats.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_cfm.so" title="Property:libpacm cfm.so">libpacm_cfm.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_cli.so" title="Property:libpacm cli.so">libpacm_cli.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_cli_plugin.so" title="Property:libpacm cli plugin.so">libpacm_cli_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_dhcp_common_plugin.so" title="Property:libpacm dhcp common plugin.so">libpacm_dhcp_common_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_dhcp_initiator.so" title="Property:libpacm dhcp initiator.so">libpacm_dhcp_initiator.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_dhcp_plugin.so" title="Property:libpacm dhcp plugin.so">libpacm_dhcp_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_dns_util.so" title="Property:libpacm dns util.so">libpacm_dns_util.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_event_util.so" title="Property:libpacm event util.so">libpacm_event_util.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_logger_plugin.so" title="Property:libpacm logger plugin.so">libpacm_logger_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_mtacontrol_util.so" title="Property:libpacm mtacontrol util.so">libpacm_mtacontrol_util.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_prov_util.so" title="Property:libpacm prov util.so">libpacm_prov_util.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_sec_util.so" title="Property:libpacm sec util.so">libpacm_sec_util.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_shmdb_init_plugin.so" title="Property:libpacm shmdb init plugin.so">libpacm_shmdb_init_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_snmp_util.so" title="Property:libpacm snmp util.so">libpacm_snmp_util.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_util.so" title="Property:libpacm util.so">libpacm_util.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpacm_voim.so" title="Property:libpacm voim.so">libpacm_voim.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_ds.so" title="Property:libpce ds.so">libpce_ds.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_modphy.so" title="Property:libpce modphy.so">libpce_modphy.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_plugin_lan_cgp_rev_1_0.so" title="Property:libpce plugin lan cgp rev 1 0.so">libpce_plugin_lan_cgp_rev_1_0.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_plugin_lan_cgp_rev_1_1.so" title="Property:libpce plugin lan cgp rev 1 1.so">libpce_plugin_lan_cgp_rev_1_1.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_plugin_lan_cgp_rev_2_0.so" title="Property:libpce plugin lan cgp rev 2 0.so">libpce_plugin_lan_cgp_rev_2_0.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_plugin_lan_cgp_rev_3_0.so" title="Property:libpce plugin lan cgp rev 3 0.so">libpce_plugin_lan_cgp_rev_3_0.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_plugin_lan_cgp_rev_3_1_swt_2_5.so" title="Property:libpce plugin lan cgp rev 3 1 swt 2 5.so">libpce_plugin_lan_cgp_rev_3_1_swt_2_5.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_plugin_lan_cgp_rev_3_1_swt_3_5.so" title="Property:libpce plugin lan cgp rev 3 1 swt 3 5.so">libpce_plugin_lan_cgp_rev_3_1_swt_3_5.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_plugin_lan_cgp_rev_3_x_two_swt.so" title="Property:libpce plugin lan cgp rev 3 x two swt.so">libpce_plugin_lan_cgp_rev_3_x_two_swt.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_plugin_lan_pp_on_atom.so" title="Property:libpce plugin lan pp on atom.so">libpce_plugin_lan_pp_on_atom.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpce_us.so" title="Property:libpce us.so">libpce_us.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libphy11g.so" title="Property:libphy11g.so">libphy11g.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libphy211.so" title="Property:libphy211.so">libphy211.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpm_plugin_docsis.so" title="Property:libpm plugin docsis.so">libpm_plugin_docsis.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpm_plugin_lan_cgp_rev_1_0.so" title="Property:libpm plugin lan cgp rev 1 0.so">libpm_plugin_lan_cgp_rev_1_0.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpm_plugin_lan_cgp_rev_1_1.so" title="Property:libpm plugin lan cgp rev 1 1.so">libpm_plugin_lan_cgp_rev_1_1.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpm_plugin_lan_cgp_rev_2_0.so" title="Property:libpm plugin lan cgp rev 2 0.so">libpm_plugin_lan_cgp_rev_2_0.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpm_plugin_lan_cgp_rev_3_0.so" title="Property:libpm plugin lan cgp rev 3 0.so">libpm_plugin_lan_cgp_rev_3_0.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpm_plugin_lan_cgp_rev_3_1.so" title="Property:libpm plugin lan cgp rev 3 1.so">libpm_plugin_lan_cgp_rev_3_1.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpm_plugin_lan_cgp_rev_3_x_two_swt.so" title="Property:libpm plugin lan cgp rev 3 x two swt.so">libpm_plugin_lan_cgp_rev_3_x_two_swt.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpm_plugin_pacm.so" title="Property:libpm plugin pacm.so">libpm_plugin_pacm.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libpms_api.so" title="Property:libpms api.so">libpms_api.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:librce.so" title="Property:librce.so">librce.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:librollback.so" title="Property:librollback.so">librollback.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsec.so" title="Property:libsec.so">libsec.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsec_cw_management.so" title="Property:libsec cw management.so">libsec_cw_management.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsec_ext.so" title="Property:libsec ext.so">libsec_ext.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsec_load.so" title="Property:libsec load.so">libsec_load.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsec_packager.so" title="Property:libsec packager.so">libsec_packager.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsec_packager_host.so" title="Property:libsec packager host.so">libsec_packager_host.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libshmdb.so" title="Property:libshmdb.so">libshmdb.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsme.so" title="Property:libsme.so">libsme.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libsystem_utils.so" title="Property:libsystem utils.so">libsystem_utils.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libti_dhcp6c.so" title="Property:libti dhcp6c.so">libti_dhcp6c.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libti_sme.so" title="Property:libti sme.so">libti_sme.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libticc.so" title="Property:libticc.so">libticc.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libtirpc.so" title="Property:libtirpc.so">libtirpc.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libtlp.so" title="Property:libtlp.so">libtlp.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libtrusted_store.so" title="Property:libtrusted store.so">libtrusted_store.so</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libudhcpplugin.so" title="Property:libudhcpplugin.so">libudhcpplugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libusnmp.so" title="Property:libusnmp.so">libusnmp.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libvendor_util.so" title="Property:libvendor util.so">libvendor_util.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">lib
+</td>
+<td><b><a href="/wiki/Property:libvoice_logger_plugin.so" title="Property:libvoice logger plugin.so">libvoice_logger_plugin.so</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Linux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:aid_config_utility" title="Property:aid config utility">aid_config_utility</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:atom_swdl_utility" title="Property:atom swdl utility">atom_swdl_utility</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:avmpacmstated_(avmcmd)" title="Property:avmpacmstated (avmcmd)">avmpacmstated</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:bpi_auth_(chipcmd)" title="Property:bpi auth (chipcmd)">bpi_auth</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:bpi_sa_map_(chipcmd)" title="Property:bpi sa map (chipcmd)">bpi_sa_map</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:bpi_tek_(chipcmd)" title="Property:bpi tek (chipcmd)">bpi_tek</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:cable_init" title="Property:cable init">cable_init</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:cc_init_once" title="Property:cc init once">cc_init_once</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:cli" title="Property:cli">cli</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:cm_status_(chipcmd)" title="Property:cm status (chipcmd)">cm_status</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:cma_(chipcmd)" title="Property:cma (chipcmd)">cma</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:dbridge_init" title="Property:dbridge init">dbridge_init</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:dispatcher_(chipcmd)" title="Property:dispatcher (chipcmd)">dispatcher</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:dmg_provisioning_(chipcmd)" title="Property:dmg provisioning (chipcmd)">dmg_provisioning</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_bootdebug_(chipcmd)" title="Property:docsis bootdebug (chipcmd)">docsis_bootdebug</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_config_to_text" title="Property:docsis config to text">docsis_config_to_text</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_dl_box" title="Property:docsis dl box">docsis_dl_box</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_hw_status" title="Property:docsis hw status">docsis_hw_status</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_init_once" title="Property:docsis init once">docsis_init_once</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_mac_driver_(chipcmd)" title="Property:docsis mac driver (chipcmd)">docsis_mac_driver</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_mac_manager_(chipcmd)" title="Property:docsis mac manager (chipcmd)">docsis_mac_manager</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_service_manager_(chipcmd)" title="Property:docsis service manager (chipcmd)">docsis_service_manager</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_startstop" title="Property:docsis startstop">docsis_startstop</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsis_ti_dhcp6c" title="Property:docsis ti dhcp6c">docsis_ti_dhcp6c</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:docsisavmconfquery" title="Property:docsisavmconfquery">docsisavmconfquery</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:downstream_manager_(chipcmd)" title="Property:downstream manager (chipcmd)">downstream_manager</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:dvbipcd_(avmcmd)" title="Property:dvbipcd (avmcmd)">dvbipcd</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>Remote <a href="/w/index.php?title=DVB-C&amp;action=edit&amp;redlink=1" class="new" title="DVB-C (page does not exist)">DVB-C</a> tuner daemon for <a href="/w/index.php?title=Linear-TV&amp;action=edit&amp;redlink=1" class="new" title="Linear-TV (page does not exist)">Linear-TV</a>.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:edocsis_(chipcmd)" title="Property:edocsis (chipcmd)">edocsis</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:energy_manager_app_(chipcmd)" title="Property:energy manager app (chipcmd)">energy_manager_app</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:eventmgr_cm_(chipcmd)" title="Property:eventmgr cm (chipcmd)">eventmgr_cm</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:extswitch_init_(chipcmd)" title="Property:extswitch init (chipcmd)">extswitch_init</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:extswitch_watch_(avmcmd)" title="Property:extswitch watch (avmcmd)">extswitch_watch</a></b> (avmcmd)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:gim_(chipcmd)" title="Property:gim (chipcmd)">gim</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:gptimer_(chipcmd)" title="Property:gptimer (chipcmd)">gptimer</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:hal_cmd_mbox_(chipcmd)" title="Property:hal cmd mbox (chipcmd)">hal_cmd_mbox</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.14 - <b>7.24</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:hal_event_mbox_(chipcmd)" title="Property:hal event mbox (chipcmd)">hal_event_mbox</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:hal_hsif_mgr_(chipcmd)" title="Property:hal hsif mgr (chipcmd)">hal_hsif_mgr</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:hal_phy_cpu_app_(chipcmd)" title="Property:hal phy cpu app (chipcmd)">hal_phy_cpu_app</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:hal_phy_ds_lock_monitor_(chipcmd)" title="Property:hal phy ds lock monitor (chipcmd)">hal_phy_ds_lock_monitor</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:hal_tuner_mgr_(chipcmd)" title="Property:hal tuner mgr (chipcmd)">hal_tuner_mgr</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><a href="/w/index.php?title=DVB&amp;action=edit&amp;redlink=1" class="new" title="DVB (page does not exist)">DVB</a> cable tuner manager.
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:hal_vfe_mgr_(chipcmd)" title="Property:hal vfe mgr (chipcmd)">hal_vfe_mgr</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:hw_mbox_app_(chipcmd)" title="Property:hw mbox app (chipcmd)">hw_mbox_app</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:iccctl" title="Property:iccctl">iccctl</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:intel_dns_app" title="Property:intel dns app">intel_dns_app</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ipc_plugin_app_(chipcmd)" title="Property:ipc plugin app (chipcmd)">ipc_plugin_app</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:lan_init" title="Property:lan init">lan_init</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:logger_(lincmd)" title="Property:logger (lincmd)">logger</a></b> (lincmd)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>Enter messages into the system log.
+</td>
+<td style="text-align:center;">UtilLinux
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:mac_addr_db_init" title="Property:mac addr db init">mac_addr_db_init</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:memory_monitor_(chipcmd)" title="Property:memory monitor (chipcmd)">memory_monitor</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:mlx_(chipcmd)" title="Property:mlx (chipcmd)">mlx</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:mptint_(chipcmd)" title="Property:mptint (chipcmd)">mptint</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ncp" title="Property:ncp">ncp</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.24 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:netip_sec_server_(chipcmd)" title="Property:netip sec server (chipcmd)">netip_sec_server</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:nvread" title="Property:nvread">nvread</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ofdm_mer_monitor_(chipcmd)" title="Property:ofdm mer monitor (chipcmd)">ofdm_mer_monitor</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ofdm_sw_pll_(chipcmd)" title="Property:ofdm sw pll (chipcmd)">ofdm_sw_pll</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:opt_(chipcmd)" title="Property:opt (chipcmd)">opt</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_doim_(chipcmd)" title="Property:pacm doim (chipcmd)">pacm_doim</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_event_mgr_(chipcmd)" title="Property:pacm event mgr (chipcmd)">pacm_event_mgr</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_init" title="Property:pacm init">pacm_init</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_mta_control_(chipcmd)" title="Property:pacm mta control (chipcmd)">pacm_mta_control</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_security_(chipcmd)" title="Property:pacm security (chipcmd)">pacm_security</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_snmp_agent_(chipcmd)" title="Property:pacm snmp agent (chipcmd)">pacm_snmp_agent</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_tftp" title="Property:pacm tftp">pacm_tftp</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_ti_dhcp6c" title="Property:pacm ti dhcp6c">pacm_ti_dhcp6c</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pacm_vendor_app_(chipcmd)" title="Property:pacm vendor app (chipcmd)">pacm_vendor_app</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pcd_(chipcmd)" title="Property:pcd (chipcmd)">pcd</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>Process Control Daemon, a <a href="/wiki/supervisor" title="supervisor">supervisor</a> alike service manager daemon.
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pce_adapter_(chipcmd)" title="Property:pce adapter (chipcmd)">pce_adapter</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pce_app_(chipcmd)" title="Property:pce app (chipcmd)">pce_app</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:phison" title="Property:phison">phison</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.29</b>
+</td>
+<td>Firmware updating tool for Phison <a href="/w/index.php?title=EMMC&amp;action=edit&amp;redlink=1" class="new" title="EMMC (page does not exist)">EMMC</a> controllers.
+</td>
+<td style="text-align:center;">Phison
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pm_init_app" title="Property:pm init app">pm_init_app</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pmap_dump" title="Property:pmap dump">pmap_dump</a></b>
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pmap_set_(chipcmd)" title="Property:pmap set (chipcmd)">pmap_set</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pmsrv_(chipcmd)" title="Property:pmsrv (chipcmd)">pmsrv</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:pnm_(chipcmd)" title="Property:pnm (chipcmd)">pnm</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:portmap_(lincmd)" title="Property:portmap (lincmd)">portmap</a></b> (lincmd)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>DARPA port to RPC program number mapper.
+</td>
+<td style="text-align:center;">Nfs
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ppwatchd" title="Property:ppwatchd">ppwatchd</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.39 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:production_data" title="Property:production data">production_data</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:puma-power-app" title="Property:puma-power-app">puma-power-app</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:puma_startup" title="Property:puma startup">puma_startup</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:puma_startup_rdkb" title="Property:puma startup rdkb">puma_startup_rdkb</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:qos_dsx_sm_(chipcmd)" title="Property:qos dsx sm (chipcmd)">qos_dsx_sm</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rce" title="Property:rce">rce</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:regs" title="Property:regs">regs</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.29</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:resetcvcaccess" title="Property:resetcvcaccess">resetcvcaccess</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpc_ifconfig" title="Property:rpc ifconfig">rpc_ifconfig</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpc_management_client" title="Property:rpc management client">rpc_management_client</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpc_management_server_(chipcmd)" title="Property:rpc management server (chipcmd)">rpc_management_server</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpcbind_(lincmd)" title="Property:rpcbind (lincmd)">rpcbind</a></b> (lincmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>A server that converts RPC program numbers into universal addresses.
+</td>
+<td style="text-align:center;">Nfs
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:rpcinfo" title="Property:rpcinfo">rpcinfo</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>Report RPC information.
+</td>
+<td style="text-align:center;">Nfs
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:sched_(chipcmd)" title="Property:sched (chipcmd)">sched</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:sec_fw_load" title="Property:sec fw load">sec_fw_load</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:sec_fw_loadx" title="Property:sec fw loadx">sec_fw_loadx</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:sec_pm_daemon_(chipcmd)" title="Property:sec pm daemon (chipcmd)">sec_pm_daemon</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:sec_pm_notifier" title="Property:sec pm notifier">sec_pm_notifier</a></b>
+</td>
+<td style="text-align:center;">6
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:setstartup" title="Property:setstartup">setstartup</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:shmdb_init_app" title="Property:shmdb init app">shmdb_init_app</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:showcmlog" title="Property:showcmlog">showcmlog</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><a href="/wiki/supportdata" class="mw-redirect" title="supportdata">supportdata</a> helper showing the <a href="/w/index.php?title=DOCSIS&amp;action=edit&amp;redlink=1" class="new" title="DOCSIS (page does not exist)">DOCSIS</a> cable modem event log.
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:showdqos" title="Property:showdqos">showdqos</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><a href="/wiki/supportdata" class="mw-redirect" title="supportdata">supportdata</a> helper showing <a href="/w/index.php?title=DOCSIS&amp;action=edit&amp;redlink=1" class="new" title="DOCSIS (page does not exist)">DOCSIS</a> <a href="/w/index.php?title=QOS&amp;action=edit&amp;redlink=1" class="new" title="QOS (page does not exist)">QOS</a> information (<a href="/w/index.php?title=ARM&amp;action=edit&amp;redlink=1" class="new" title="ARM (page does not exist)">ARM</a>).
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:showpacmlog" title="Property:showpacmlog">showpacmlog</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:showpacmstate" title="Property:showpacmstate">showpacmstate</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">AVM
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:snmp_agent_cm_(chipcmd)" title="Property:snmp agent cm (chipcmd)">snmp_agent_cm</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:snmpcmd" title="Property:snmpcmd">snmpcmd</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:testHalRng" title="Property:testHalRng">testHalRng</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ti_dhcp6c_(chipcmd)" title="Property:ti dhcp6c (chipcmd)">ti_dhcp6c</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">2
+</td>
+<td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ti_todc" title="Property:ti todc">ti_todc</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:ti_udhcpc_(chipcmd)" title="Property:ti udhcpc (chipcmd)">ti_udhcpc</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:tuner_init" title="Property:tuner init">tuner_init</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:upgradebox" title="Property:upgradebox">upgradebox</a></b>
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>Multi-call binary for <a href="/wiki/cefdk" title="cefdk">cefdk</a>, <a href="/wiki/dl" class="mw-redirect" title="dl">dl</a>, <a href="/wiki/update" title="update">update</a>.
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:upstream_manager_(chipcmd)" title="Property:upstream manager (chipcmd)">upstream_manager</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:upstream_manager_1q_(chipcmd)" title="Property:upstream manager 1q (chipcmd)">upstream_manager_1q</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><td>Required by
+</td>
+<td style="text-align:center;">cmd
+</td>
+<td><b><a href="/wiki/Property:watchdog_rt_(chipcmd)" title="Property:watchdog rt (chipcmd)">watchdog_rt</a></b> (chipcmd)
+</td>
+<td style="text-align:center;">3
+</td>
+<td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td>TODO
+</td>
+<td style="text-align:center;">Puma
+</td></tr><tr><th scope="row" colspan="7">204 dependencies for this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Model-Matrix">Model-Matrix</span></h2>
+<p>Daily updated index of the presence, path and size of this library for each model. Last update: 2023-01-26 05:53 GMT.<br><b>Showing all models using this library.</b> Click any column header (click-wait-click) to sort the list by the respective data.<br>
+The <code>(main/scrpn/boot/arm/prx/atom)</code> label in the <code>Model</code> column shows which CPU is meant for models with multiple Linux instances.<br>
+Note that this list is merged from <b><a href="/wiki/Firmware-Probes" title="Firmware-Probes">Firmware-Probes</a></b> of all known AVM firmware for a model, including <a href="/wiki/Recovery.exe" title="Recovery.exe">Recovery.exe</a> and <a href="/wiki/Labor-Files" title="Labor-Files">Labor-Files</a>.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Model
+</th>
+<th>Firmware
+</th>
+<th>Path
+</th>
+<th>Size
+</th></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 144k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6591_Cable" title="FRITZ!Box 6591 Cable">FRITZ!Box 6591 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.19 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">131k - 144k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">116k - 144k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6660_Cable" title="FRITZ!Box 6660 Cable">FRITZ!Box 6660 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.14 - <b>7.39</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">116k - 144k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (arm)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">127k - 144k, Link
+</td></tr><tr><td><b><a href="/wiki/FRITZ!Box_6690_Cable" title="FRITZ!Box 6690 Cable">FRITZ!Box 6690 Cable</a></b> (atom)
+</td>
+<td style="text-align:center;">7.28 - <b>7.50</b>
+</td>
+<td>/lib
+</td>
+<td style="text-align:center;">135k - 144k, Link
+</td></tr><tr><th scope="row" colspan="4">6 models use this library
+</th></tr></tbody></table><h2><span class="mw-headline" id="Symbols">Symbols</span></h2>
+<p>Daily updated index of all symbols of this library. Last update: 2023-01-26 07:14 GMT.<br></p>
+<table class="wikitable smwtable sortable"><tbody><tr><th>Firmware
+</th>
+<th>Symbol
+</th></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>abort_handler_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>asctime_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>bsearch_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>ctime_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td><b>fopen_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>fprintf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.19</b>
+</td>
+<td><b>freopen_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>fscanf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>getenv_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>gets_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>gmtime_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>ignore_handler_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>localtime_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>memcpy_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>memmove_s</b>
+</td></tr><tr><td style="text-align:center;">7.19 - <b>7.50</b>
+</td>
+<td><b>memset_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>mkstemp_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>mktemp_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>printf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>qsort_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>scanf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>set_constraint_handler_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>slibc_call_constraint_handler</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>slibc_get_tmp_dir</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>slibc_set_tmp_dir</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>snprintf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>sprintf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>sscanf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>strcat_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>strcpy_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>strerror_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>strerrorlen_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>strncat_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>strncpy_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>strnlen_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>strtok_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>tmpfile_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>tmpnam_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>vfprintf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>vfscanf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>vprintf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>vscanf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>vsnprintf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>vsprintf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>vsscanf_s</b>
+</td></tr><tr><td style="text-align:center;">7.14 - <b>7.50</b>
+</td>
+<td><b>warning_handler_s</b>
+</td></tr><tr><th scope="row" colspan="2">46 symbols for this library
+</th></tr></tbody></table><p class="mw-empty-elt">
+</p>
+<h2><span class="mw-headline" id="SMW-Browser">SMW-Browser</span></h2>
+<div class="smwb-container" data-subject="libslibc.so#102#" data-options='{"dir":null,"offset":null,"printable":null,"showInverse":false,"showAll":true,"including":true}'><div class="smwb-status"><noscript><div class="smw-callout smw-callout-error">It is suspected that JavaScript is disabled or not available and we recommend to use a browser where this is supported. Other options are discussed on the <a rel="nofollow" class="external text" href="https://www.semantic-mediawiki.org/wiki/Help:%24smwgBrowseByApi">$smwgBrowseByApi</a> settings page.</div></noscript></div><div class="smwb-emptysheet is-disabled"><span class="smw-overlay-spinner large inline"></span><div class="smwb-content"><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-title"><a href="/wiki/Property:libslibc.so" title="Property:libslibc.so">Property:libslibc.so</a></div></div><div class="smw-table smwb-factbox smwb-bottom"><div class="smw-table-row smwb-propvalue"><div class="smw-table-cell smwb-cell smwb-prophead"></div><div class="smw-table-cell smwb-cell smwb-propval">Information is currently being retrieved from the backend.</div></div></div><div class="smw-table smwb-factbox"><div class="smw-table-row smwb-center"> </div></div></div></div></div>
+
+
+
+</div><div id="smwfootbr"></div><div id="smw-propertylist-redirect"><h2>Synonyms</h2>
+<p>Showing 1 related property.</p><h3>l</h3>
+<ul><li><a href="/wiki/libslibc.so" class="mw-redirect" title="libslibc.so">libslibc.so</a></li></ul>
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://boxmatrix.info/w/index.php?title=Property:libslibc.so&amp;oldid=119903">https://boxmatrix.info/w/index.php?title=Property:libslibc.so&amp;oldid=119903</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/w/index.php?title=Category:Shared-Libraries&amp;action=edit&amp;redlink=1" class="new" title="Category:Shared-Libraries (page does not exist)">Shared-Libraries</a></li><li><a href="/wiki/Category:Shell-Commands" title="Category:Shell-Commands">Shell-Commands</a></li><li><a href="/w/index.php?title=Category:Command-Index&amp;action=edit&amp;redlink=1" class="new" title="Category:Command-Index (page does not exist)">Command-Index</a></li><li><a href="/w/index.php?title=Category:External-Objects&amp;action=edit&amp;redlink=1" class="new" title="Category:External-Objects (page does not exist)">External-Objects</a></li><li><a href="/wiki/Category:Index" title="Category:Index">Index</a></li></ul></div></div><!-- end content --><div class="visualClear"></div></div></div></div><div id="column-one" lang="en" dir="ltr"><h2>Navigation menu</h2><div role="navigation" class="portlet" id="p-cactions" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label" lang="en" dir="ltr">Views</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="ca-nstab-property" class="selected"><a href="/wiki/Property:libslibc.so">Property</a></li><li id="ca-talk" class="new"><a href="/w/index.php?title=Property_talk:libslibc.so&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page (page does not exist) [t]" accesskey="t">Discussion</a></li><li id="ca-viewsource"><a href="/w/index.php?title=Property:libslibc.so&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li id="ca-history"><a href="/w/index.php?title=Property:libslibc.so&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li></ul></div></div><div role="navigation" class="portlet" id="p-personal" aria-labelledby="p-personal-label"><h3 id="p-personal-label" lang="en" dir="ltr">Personal tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="pt-login"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Property%3Alibslibc.so" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li></ul></div></div><div class="portlet" id="p-logo" role="banner"><a href="/wiki/BoxMatrix" class="mw-wiki-logo" title="Visit the main page"></a></div><div role="navigation" class="portlet generated-sidebar" id="p-navigation" aria-labelledby="p-navigation-label"><h3 id="p-navigation-label" lang="en" dir="ltr">Navigation</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-BoxMatrix-home"><a href="/wiki/BoxMatrix">BoxMatrix home</a></li><li id="n-Wiki-changes-blog"><a href="/wiki/Wiki-Blog">Wiki changes blog</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-randompage"><a href="/wiki/Special:Random" title="Load a random page [x]" accesskey="x">Random page</a></li><li id="n-RSS-feeds"><a href="/wiki/RSS-Feeds">RSS-feeds</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3 id="p-search-label" lang="en" dir="ltr"><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/w/index.php" id="searchform"><input type="hidden" value="Special:Search" name="title"/><input type="search" name="search" placeholder="Search BoxMatrix" title="Search BoxMatrix [f]" accesskey="f" id="searchInput"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton"/>&#160; <input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton"/></form></div></div><div role="navigation" class="portlet" id="p-tb" aria-labelledby="p-tb-label"><h3 id="p-tb-label" lang="en" dir="ltr">Tools</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Property:libslibc.so" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Property:libslibc.so" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/w/index.php?title=Property:libslibc.so&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/w/index.php?title=Property:libslibc.so&amp;oldid=119903" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/w/index.php?title=Property:libslibc.so&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Property:libslibc.so" rel="search">Browse properties</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-chat" aria-labelledby="p-chat-label"><h3 id="p-chat-label" lang="en" dir="ltr">chat</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-IRC-Channels"><a href="/wiki/IRC-Channels">IRC-Channels</a></li><li id="n-IRC-Bots"><a href="/wiki/IRC-Bots">IRC-Bots</a></li><li id="n-BoxMatrix-Bot"><a href="/wiki/BoxMatrix-Bot">BoxMatrix-Bot</a></li><li id="n-FritzBot"><a href="/wiki/FritzBot">FritzBot</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-project" aria-labelledby="p-project-label"><h3 id="p-project-label" lang="en" dir="ltr">project</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-About-BoxMatrix"><a href="/wiki/Project:About">About BoxMatrix</a></li><li id="n-Export-content"><a href="/wiki/Project:Export">Export content</a></li><li id="n-Privacy-policy"><a href="/wiki/Project:Privacy">Privacy policy</a></li><li id="n-Disclaimers"><a href="/wiki/Project:Disclaimers">Disclaimers</a></li><li id="n-Copyrights"><a href="/wiki/Project:Copyrights">Copyrights</a></li><li id="n-Credits"><a href="/wiki/Project:Credits">Credits</a></li><li id="n-Please-contribute.21"><a href="/wiki/Project:Contribute">Please contribute!</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-developers" aria-labelledby="p-developers-label"><h3 id="p-developers-label" lang="en" dir="ltr">developers</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Development"><a href="/wiki/Development">Development</a></li><li id="n-SVN-Server"><a href="/wiki/SVN-Server">SVN-Server</a></li><li id="n-Trac-Server"><a href="/wiki/Trac-Server">Trac-Server</a></li></ul></div></div><div role="navigation" class="portlet generated-sidebar" id="p-admin" aria-labelledby="p-admin-label"><h3 id="p-admin-label" lang="en" dir="ltr">admin</h3><div class="pBody"><ul lang="en" dir="ltr"><li id="n-Contact-admin"><a href="/wiki/Special:Contact">Contact admin</a></li><li id="n-Admin-log-in"><a href="/wiki/Special:UserLogin">Admin log in</a></li><li id="n-AVM-wishlist"><a href="/wiki/AVM-Wishlist">AVM wishlist</a></li><li id="n-Freetz-findings"><a href="/wiki/Freetz-Findings">Freetz findings</a></li><li id="n-Todo-scratchpad"><a href="/wiki/Project:TODO">Todo scratchpad</a></li></ul></div></div></div><!-- end of the left (by default at least) column --><div class="visualClear"></div><div id="footer" role="contentinfo" lang="en" dir="ltr"><div id="f-copyrightico" class="footer-icons"><a href="https://creativecommons.org/licenses/by-sa/3.0/"><img src="/w/resources/assets/licenses/cc-by-sa.png" alt="Creative Commons Attribution-ShareAlike" width="88" height="31"/></a></div><div id="f-poweredbyico" class="footer-icons"><a href="//www.mediawiki.org/"><img src="/w/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/w/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /w/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31"/></a><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki"><img src="/w/extensions/SemanticMediaWiki/includes/../res/images/smw_button.png" alt="Powered by Semantic MediaWiki" width="88" height="31"/></a></div><ul id="f-list"><li id="lastmod"> This page was last edited on 20 April 2022, at 12:52.</li><li id="copyright">Content is available under <a href="/wiki/Project:Copyrights" title="Project:Copyrights">Creative Commons Attribution-ShareAlike</a> unless otherwise noted.</li><li id="privacy"><a href="/wiki/Project:Privacy_policy" class="mw-redirect" title="Project:Privacy policy">Privacy policy</a></li><li id="about"><a href="/wiki/Project:About" title="Project:About">About BoxMatrix</a></li><li id="disclaimer"><a href="/wiki/Project:General_disclaimer" class="mw-redirect" title="Project:General disclaimer">Disclaimers</a></li></ul></div></div><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0.001},"limitreport":{"cputime":"0.375","walltime":"0.399","ppvisitednodes":{"value":8062,"limit":1000000},"ppgeneratednodes":{"value":14046,"limit":1000000},"postexpandincludesize":{"value":239405,"limit":4194304},"templateargumentsize":{"value":19276,"limit":4194304},"expansiondepth":{"value":10,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":1481,"limit":5000000},"timingprofile":["100.00%  231.486      1 -total","100.00%  231.486      1 Template:SharedLibrary"," 99.43%  230.165      1 Template:Command"," 51.20%  118.516    204 Template:dependency","  5.57%   12.886     46 Template:command_symbol","  2.64%    6.117      1 Template:Navi","  2.46%    5.703      6 Template:command_model","  2.23%    5.162      3 Template:updated","  1.90%    4.394      1 Template:seo","  1.06%    2.459      1 Template:Navi-Sections"]},"cachereport":{"timestamp":"20230127033249","ttl":0,"transientcontent":true}}});});</script><script>(window.RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":1335});});</script></body></html>
