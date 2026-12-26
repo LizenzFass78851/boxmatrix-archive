@@ -20,19 +20,19 @@ original website at the time of capture.
 
 ## Adding the archive
 
-The archive is stored in `docs/boxmatrix.info/`.
+The archive is stored in `boxmatrix.info/` at the repository root.
 
 To replace or update it:
 
 1. Create a copy of the website separately, for example with
    `wayback-machine-downloader`.
-2. Copy the downloaded files into `docs/boxmatrix.info/`.
-3. Make sure that `docs/boxmatrix.info/index.html` exists.
+2. Copy the downloaded files into `boxmatrix.info/`.
+3. Make sure that `boxmatrix.info/index.html` exists.
 4. Commit and push the changes to the `main` branch.
 
-GitHub Actions publishes the contents of the `docs/` directory to GitHub Pages.
-The archive is served as static files; no website download is started during
-the build.
+GitHub Pages publishes the repository's configured Pages source. The archive
+is served from `boxmatrix.info/` as static files; no website download is
+started during publishing.
 
 ## About this archive
 
