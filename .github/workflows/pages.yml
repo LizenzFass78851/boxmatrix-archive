@@ -1,0 +1,68 @@
+name: Build and deploy static site
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      SITE_DIR: _site
+      ARCHIVE_DIR: boxmatrix.info
+      OVERRIDE_DIR: archive-override
+      OVERRIDE_CSS: archive-override.css
+      INJECT_SCRIPT: .github/scripts/inject_archive_override.py
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@main
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@main
+
+      - name: Build landing page with Jekyll
+        uses: actions/jekyll-build-pages@main
+        with:
+          source: ./
+          destination: ./${{ env.SITE_DIR }}
+
+      - name: Make generated site writable
+        run: |
+          sudo mkdir -p "${SITE_DIR}"
+          sudo chown -R "$(id -u):$(id -g)" "${SITE_DIR}"
+          sudo chmod -R u+rwX "${SITE_DIR}"
+
+      - name: Copy original archive and apply presentation overlay
+        run: |
+          rm -rf "${SITE_DIR}/${ARCHIVE_DIR}"
+          cp -a "${ARCHIVE_DIR}" "${SITE_DIR}/${ARCHIVE_DIR}"
+
+          mkdir -p "${SITE_DIR}/${OVERRIDE_DIR}"
+          cp "${OVERRIDE_DIR}/${OVERRIDE_CSS}" "${SITE_DIR}/${OVERRIDE_DIR}/${OVERRIDE_CSS}"
+
+          python3 "${INJECT_SCRIPT}" \
+            --archive-dir "${SITE_DIR}/${ARCHIVE_DIR}" \
+            --stylesheet "${SITE_DIR}/${OVERRIDE_DIR}/${OVERRIDE_CSS}"
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@main
+        with:
+          path: ./${{ env.SITE_DIR }}
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@main
